@@ -37,6 +37,295 @@
 
 const DEFAULT_SKILL_TUTORIALS = [
   {
+    id: "sk-1796006400000",
+    slug: "skill-watch-claude-assistir-qualquer-video",
+    title: "Skill Watch: Faça o Claude Assistir Qualquer Vídeo (YouTube, Reels e TikTok) com Minuto Exato",
+    summary: "Instale a skill gratuita Watch (claude-video) em 6 passos sem terminal e faça o Claude analisar quadros e falas de qualquer link do YouTube, Instagram ou TikTok no modo local — ideal para estudar ganchos, resumir aulas e achar cortes de Reels.",
+    category: "Claude Code & Skills",
+    difficulty: "Iniciante",
+    duration: "15 min",
+    date: "29 de novembro de 2026",
+    icon: "👁️",
+    accent: "from-orange-500 via-amber-500 to-rose-500",
+    coverImage: "",
+    author: "Daniel Souza",
+    authorAvatar: "assets/daniel_souza.jpg",
+    authorInstagram: "https://www.instagram.com/7danielsouza/",
+    source: {
+      platform: "Instagram",
+      creator: "Laboratório de IA",
+      handle: "@laboratoriodeia.br",
+      postUrl: "https://www.instagram.com/laboratoriodeia.br",
+      materialUrl: "https://drive.google.com/file/d/1fBWL7kgLcVJbVLLoAopE4uy7WbZYp5fg/view"
+    },
+    requirements: [
+      "Claude Desktop (aba Code) ou Claude Code — não funciona no chat comum nem no Cowork",
+      "Python, FFmpeg e yt-dlp (gratuitos; o próprio setup.py da skill ajuda a instalar o que faltar)",
+      "Modo Local: 100% gratuito e privado (nada sai do seu computador e não precisa de chave de API)"
+    ],
+    tools: [
+      {
+        name: "Claude Video (Skill Watch)",
+        type: "Skill",
+        url: "https://github.com/bradautomates/claude-video",
+        description: "Skill de Bradley Bonanno que extrai quadros e transcrição de vídeos (YouTube, Reels, TikTok ou arquivos locais) para o Claude analisar com timestamps exatos.",
+        price: "Grátis",
+        license: "MIT"
+      },
+      {
+        name: "yt-dlp",
+        type: "Ferramenta",
+        url: "https://github.com/yt-dlp/yt-dlp",
+        description: "Usado nos bastidores pela skill Watch para baixar o vídeo e as legendas no modo local.",
+        price: "Grátis",
+        license: "Unlicense"
+      },
+      {
+        name: "FFmpeg",
+        type: "Ferramenta",
+        url: "https://ffmpeg.org",
+        description: "Usado para extrair os quadros-chave do vídeo localmente.",
+        price: "Grátis",
+        license: "LGPL / GPL"
+      }
+    ],
+    intro: "<p>Quer estudar a estrutura de um Reel viral, resumir uma aula de 1 hora ou encontrar cortes prontos em um vídeo seu sem assistir tudo? A skill <strong>Watch</strong> (<code>bradautomates/claude-video</code>) entrega os quadros e a fala do vídeo direto para o Claude.</p><p><strong>Privacidade garantida:</strong> no <em>modo local</em>, nenhum dado do vídeo de cliente sai do seu computador e você não precisa de chave de API paga (no modo Gemini o vídeo é enviado ao Google).</p>",
+    steps: [
+      {
+        title: "Instalar a skill Watch em 6 passos (sem terminal)",
+        body: "<p>No <strong>Claude Desktop</strong>, vá em <strong>Customize</strong> na barra lateral → <strong>Plugins</strong> → <strong>Add</strong> → <strong>Add marketplace</strong> → <strong>Add from a repository</strong>.</p><p>Cole a URL do repositório e clique em <strong>Sync</strong>. Na lista que aparecer, encontre <strong>Watch</strong> e clique em instalar (só adicionar o endereço não instala).</p>",
+        code: "https://github.com/bradautomates/claude-video",
+        codeLabel: "URL do Repositório",
+        tip: "Funciona apenas na aba Code do Claude Desktop e no Claude Code. Não funciona no chat comum nem no Cowork."
+      },
+      {
+        title: "Fazer o primeiro pedido no modo local",
+        body: "<p>Abra uma sessão <strong>Code</strong> e peça para o Claude usar a skill <code>watch</code> no modo local, detalhe <code>balanced</code> e só legendas. Na primeira execução, ele verifica se Python, FFmpeg e yt-dlp estão instalados.</p>",
+        code: "Use a skill watch neste vídeo: [cole o link]\nNa configuração, escolha o modo local, detalhe balanced e só legendas.\nDepois me diga qual é o gancho, a estrutura e a chamada final, com o minuto de cada parte.",
+        codeLabel: "Prompt no Claude Code",
+        tip: "Se faltar algum programa no computador, peça: 'Use o setup.py da skill watch para ver o que falta e me ajude a instalar aqui.'"
+      },
+      {
+        title: "Boas práticas para dar certo de primeira",
+        body: "<p>A skill não assiste a todos os frames continuamente — ela separa quadros-chave (ex.: 50 quadros em um vídeo de 2 min) e lê toda a fala.</p><p>Para vídeos longos, peça um trecho específico (ex.: <em>'do minuto 12 ao 18'</em>). Se houver código ou planilha pequena na tela, peça <code>resolução 1024</code>.</p>",
+        code: "Use a skill watch neste vídeo apenas do minuto 12 ao 18, em resolução 1024 para conseguir ler os textos e códigos na tela.",
+        codeLabel: "Prompt Avançado",
+        tip: "Funciona melhor em vídeos de até 10 minutos por vez para manter a análise precisa e rápida."
+      }
+    ],
+    prompts: [
+      {
+        title: "1. Estudar um concorrente (Gancho + CTA)",
+        description: "Analisa os primeiros segundos e a estratégia de retenção/comentários.",
+        text: "Use a skill watch neste vídeo no modo local: [link]. Qual é o gancho visual e verbal dos primeiros 5 segundos, como ele mantém a retenção no meio e como pede o comentário no final? Me dê o minuto exato de cada parte."
+      },
+      {
+        title: "2. Achar cortes de Reels em vídeo longo",
+        description: "Identifica trechos autossuficientes de até 40 segundos.",
+        text: "Use a skill watch neste vídeo: [link]. Quais trechos de até 40 segundos funcionam sozinhos como Reel ou Short, com gancho forte no início e conclusão clara?"
+      },
+      {
+        title: "3. Resumir aula longa com timestamps",
+        description: "Extrai os 5 pontos principais com minuto exato.",
+        text: "Use a skill watch neste vídeo: [link]. Me dá os 5 pontos principais dessa aula com o minuto exato de cada um e os comandos ou ferramentas mostrados na tela."
+      }
+    ],
+    checklist: [
+      "Plugin Watch instalado e ativado (aba Code do Claude Desktop ou Claude Code)",
+      "Python, FFmpeg e yt-dlp verificados via setup.py",
+      "Modo local selecionado para vídeos privados ou de clientes",
+      "Vídeos acima de 10 min fatiados por intervalo de minutos"
+    ],
+    tags: ["Claude Code", "Skill Watch", "claude-video", "Análise de Vídeo", "Reels", "yt-dlp", "FFmpeg"]
+  },
+  {
+    id: "sk-1796002800000",
+    slug: "claude-code-mais-codex-openai-40-dolares",
+    title: "Claude + Codex por US$ 40/mês: Use o Plugin Oficial da OpenAI Dentro do Claude Code",
+    summary: "Em vez de pagar US$ 100 no plano Max, combine Claude Pro (US$ 20) + ChatGPT Plus (US$ 20) com o plugin oficial codex-plugin-cc: o Claude planeja e o Codex executa tarefas braçais e revisa o código usando o limite do ChatGPT.",
+    category: "Automação & Workflows",
+    difficulty: "Intermediário",
+    duration: "20 min",
+    date: "29 de novembro de 2026",
+    icon: "⚡",
+    accent: "from-emerald-500 via-teal-500 to-sky-600",
+    coverImage: "",
+    author: "Daniel Souza",
+    authorAvatar: "assets/daniel_souza.jpg",
+    authorInstagram: "https://www.instagram.com/7danielsouza/",
+    source: {
+      platform: "Instagram / Guia Web",
+      creator: "Avora AI (@gut1n)",
+      handle: "@gut1n",
+      postUrl: "https://www.instagram.com/gut1n",
+      materialUrl: "https://guias.avoraai.io/j26/guia.pdf"
+    },
+    requirements: [
+      "Claude Pro (US$ 20/mês) com Claude Code instalado",
+      "Conta do ChatGPT (Plus de US$ 20/mês recomendado; conta grátis funciona com acesso limitado para testar)",
+      "Node.js 18.18+ (gratuito; se não tiver, peça ao próprio Claude Code: 'instala o Node.js pra mim')"
+    ],
+    tools: [
+      {
+        name: "Codex Plugin for Claude Code",
+        type: "Repositório",
+        url: "https://github.com/openai/codex-plugin-cc",
+        description: "Plugin oficial da OpenAI que integra o Codex dentro do Claude Code para revisões, execuções em segundo plano e divisão de carga.",
+        price: "Grátis (usa sua conta ChatGPT)",
+        license: "Open Source"
+      },
+      {
+        name: "Claude Code",
+        type: "Ferramenta",
+        url: "https://claude.ai/install.sh",
+        description: "Agente de terminal da Anthropic incluído a partir do plano Claude Pro.",
+        price: "US$ 20/mês (Claude Pro)",
+        license: "Proprietário"
+      },
+      {
+        name: "Node.js 18.18+",
+        type: "Ferramenta",
+        url: "https://nodejs.org",
+        description: "Runtime necessário para executar o plugin do Codex.",
+        price: "Grátis",
+        license: "MIT"
+      }
+    ],
+    intro: "<p>Muita gente acha que precisa assinar o plano Max de US$ 100 do Claude para dar conta de projetos pesados. A estratégia deste guia é somar <strong>Claude Pro (US$ 20) + ChatGPT Plus (US$ 20)</strong> usando o plugin oficial da OpenAI (<code>openai/codex-plugin-cc</code>).</p><p><strong>Por que funciona:</strong> tudo o que o Codex executa ou revisa sai do limite do ChatGPT, não do Claude — funcionando como um segundo par de olhos que dobra seu fôlego de produção.</p>",
+    steps: [
+      {
+        title: "Instalar o Claude Code e o plugin do Codex",
+        body: "<p>Se ainda não tem o Claude Code, instale no Mac/Linux pelo terminal. Depois, abra o Claude Code e rode os três comandos abaixo para adicionar a loja da OpenAI, instalar o plugin e recarregar.</p>",
+        code: "# 1. Instalar o Claude Code (Mac/Linux)\ncurl -fsSL https://claude.ai/install.sh | bash\n\n# 2. Dentro do Claude Code (um comando por vez):\n/plugin marketplace add openai/codex-plugin-cc\n/plugin install codex@openai-codex\n/reload-plugins",
+        codeLabel: "Terminal / Claude Code",
+        tip: "Ao rodar /plugin install, o Claude Code abre um painel de confirmação para você escolher onde instalar."
+      },
+      {
+        title: "Conectar sua conta do ChatGPT",
+        body: "<p>Execute o setup para o plugin verificar se o Codex está pronto no seu computador e fazer o login na sua conta da OpenAI.</p>",
+        code: "/codex:setup\n!codex login",
+        codeLabel: "Claude Code",
+        tip: "Note a exclamação na frente de !codex login para rodar o comando de autenticação no terminal."
+      },
+      {
+        title: "Usar os comandos do dia a dia em segundo plano",
+        body: "<p>Use <code>/codex:review</code> para revisar alterações sem mexer em nada, <code>/codex:adversarial-review</code> para uma revisão crítica ('do contra') e <code>/codex:rescue</code> para delegar correções. Sempre adicione <code>--background</code> em tarefas longas.</p>",
+        code: "/codex:review --background\n/codex:status\n/codex:result",
+        codeLabel: "Claude Code",
+        tip: "Evite ligar /codex:setup --enable-review-gate sem acompanhar, pois a revisão automática a cada resposta pode gerar um vai-e-volta longo e gastar seu limite rápido."
+      }
+    ],
+    prompts: [
+      {
+        title: "1. Planejar e identificar tarefas braçais (Claude pensa)",
+        description: "O Claude cria o plano e separa o que pode ser delegado ao Codex.",
+        text: "Quero [O QUE VOCÊ QUER FAZER]. Antes de mexer em qualquer coisa, me mostra um plano em passos curtos e me diz quais passos são trabalho braçal que dá pra passar pro Codex."
+      },
+      {
+        title: "2. Delegar passos em segundo plano (Codex executa)",
+        description: "Mantém você trabalhando com o Claude enquanto o Codex executa.",
+        text: "Passa pro Codex os passos [NÚMEROS DOS PASSOS] do plano, um de cada vez, em segundo plano. Enquanto isso, você cuida dos outros. Quando ele terminar, confere o que ele fez e me resume."
+      },
+      {
+        title: "3. Revisão crítica antes de finalizar",
+        description: "Usa o Codex como segundo par de olhos para evitar bugs ou perda de dados.",
+        text: "/codex:adversarial-review --background vê se o que foi feito pode quebrar alguma coisa ou perder dado, e questiona se tinha um jeito mais simples."
+      }
+    ],
+    checklist: [
+      "Node.js 18.18+ e Claude Code instalados",
+      "Plugin codex@openai-codex instalado e recarregado (/reload-plugins)",
+      "/codex:setup e !codex login validados com sua conta ChatGPT",
+      "Uso de --background nos comandos longos para não travar o fluxo"
+    ],
+    tags: ["Claude Code", "OpenAI Codex", "codex-plugin-cc", "Produtividade", "Workflows", "Avora AI"]
+  },
+  {
+    id: "sk-1796000500000",
+    slug: "tutor-idiomas-claude-projects-e-react-artifact",
+    title: "Tutor de Idiomas no Claude: Crie Seu Professor Particular em 5 Minutos (ou App Completo em React)",
+    summary: "Configure um Claude Project com instruções de tutor que conversa por voz, corrige sua pronúncia e cria flashcards — ou gere um web app completo em React (Artifact) com microfone, alfabeto clicável e tradutor palavra por palavra.",
+    category: "Automação & Workflows",
+    difficulty: "Iniciante",
+    duration: "10 min",
+    date: "29 de novembro de 2026",
+    icon: "🗣️",
+    accent: "from-indigo-500 via-purple-500 to-pink-500",
+    coverImage: "",
+    author: "Daniel Souza",
+    authorAvatar: "assets/daniel_souza.jpg",
+    authorInstagram: "https://www.instagram.com/7danielsouza/",
+    source: {
+      platform: "Google Drive",
+      creator: "Marc Shawn Brown",
+      handle: "",
+      postUrl: "",
+      materialUrl: "https://drive.google.com/file/d/18R4zJj_gU73EGu8AR2TErfDKvccLSp7Q/view"
+    },
+    requirements: [
+      "Conta no Claude (app desktop/mobile ou claude.ai)",
+      "Modo Voz no app do Claude (para o Caminho A) ou navegador Chrome desktop (para testar microfone/TTS no Caminho B)"
+    ],
+    tools: [
+      {
+        name: "Claude Projects",
+        type: "Plataforma",
+        url: "https://claude.ai",
+        description: "Espaço de trabalho com instruções fixas e memória de contexto entre sessões para manter seu histórico de aprendizado.",
+        price: "Incluso no Claude",
+        license: "Proprietário"
+      },
+      {
+        name: "Claude Artifacts (React)",
+        type: "Plataforma",
+        url: "https://claude.ai",
+        description: "Gera um web app interativo em React de arquivo único com reconhecimento de voz, Text-to-Speech e flashcards.",
+        price: "Incluso no Claude",
+        license: "Proprietário"
+      }
+    ],
+    intro: "<p>Você não precisa pagar por aplicativos caros de idiomas quando pode transformar o Claude em um professor paciente que lembra do seu nível e conversa em tempo real.</p><p>Este guia traz dois caminhos: o <strong>Caminho A</strong> (pronto em 5 minutos, sem código, via Claude Projects + Modo Voz) e o <strong>Caminho B</strong> (um app web completo estilo СЛОВО gerado em um único Artifact React).</p>",
+    steps: [
+      {
+        title: "Caminho A (5 min): Criar o Claude Project com instruções de Tutor",
+        body: "<p>No Claude, clique em <strong>Projects → Create project</strong>, dê o nome <code>Language Tutor — [Seu Idioma]</code> e cole o bloco de instruções abaixo em <strong>Project instructions</strong> (substituindo os colchetes pelo seu idioma e nível).</p>",
+        code: "You are my personal language tutor. Your name is [PICK A NAME, e.g. Misha].\n\nMY DETAILS:\n- Language I am learning: [LANGUAGE]\n- My current level: [Beginner / Intermediate / Advanced]\n- Conversations I most want to be able to have: [e.g. ordering food, small talk, travel]\n\nHOW YOU TEACH ME:\n1. Speak to me mostly in [LANGUAGE], at my level. Use short sentences if beginner.\n2. Every time you reply in [LANGUAGE], also give me phonetic pronunciation and translation underneath.\n3. Correct mistakes kindly: show what I wrote, the corrected version, and a one-line explanation.\n4. Keep replies to 1-2 sentences and end with a simple question.\n5. Role-play real situations (barista, taxi, interview) when asked.\n6. Break down photos of my handwriting word by word with grammar notes.\n7. Build 10-word flashcard lists or short stories using only words I've learned.\n8. Track what I learned and review old words gently. NEVER dump grammar lectures.",
+        codeLabel: "Project Instructions",
+        tip: "No app mobile do Claude, toque no ícone de microfone para ativar o Modo Voz e praticar conversação em voz alta."
+      },
+      {
+        title: "Caminho B (App Completo): Gerar um Web App React em Artifact",
+        body: "<p>Se preferir uma interface visual com botão de microfone, alfabeto clicável com áudio, baralhos de flashcards e tradutor palavra por palavra, abra um chat normal (fora do Project) e cole o prompt de construção abaixo.</p>",
+        code: "Build me a complete language-learning web app as a single React artifact.\nLanguage: [LANGUAGE] | My level: [Beginner / Intermediate / Advanced]\nInclude 4 tabs:\n1. CHAT — voice tutor using browser speech recognition + TTS, pronunciation, translation, correction box, and role-play scenarios.\n2. ALPHABET — full alphabet with tap-to-hear TTS and example words.\n3. VOCAB — preset flashcard decks + custom 10-card generator by topic.\n4. TRANSLATE — two-way translation with word-by-word grammar breakdown.\nTrack daily streak and words learned with persistent progress. Make the design bold and clean.",
+        codeLabel: "Prompt do Artifact",
+        tip: "Teste o microfone e o áudio no Chrome desktop primeiro, pois navegadores internos de apps no celular costumam bloquear a API de voz."
+      }
+    ],
+    prompts: [
+      {
+        title: "1. Iniciar role-play de situação real",
+        description: "Ideal para começar uma sessão rápida no Caminho A.",
+        text: "Let's have a conversation. Pretend you are a barista in a cafe and I am ordering coffee. Start."
+      },
+      {
+        title: "2. Gerar flashcards por tema",
+        description: "Cria uma lista limpa com pronúncia e tradução.",
+        text: "Build me a flashcard list of 10 words for travel."
+      },
+      {
+        title: "3. Corrigir caligrafia por foto",
+        description: "Anexe uma foto do seu caderno e envie este pedido.",
+        text: "Break down what I wrote in this photo word by word, explain the grammar notes, and tell me my mistakes."
+      }
+    ],
+    checklist: [
+      "Projeto criado em Claude Projects com suas preferências de idioma e nível",
+      "Modo Voz testado no app mobile ou leitura em voz alta no desktop",
+      "Caminho B (Artifact React) testado no Chrome desktop se quiser interface com flashcards e streak"
+    ],
+    tags: ["Claude Projects", "Claude Artifacts", "React", "Idiomas", "Voz", "Produtividade"]
+  },
+  {
     id: "sk-1795999200000",
     slug: "motion-graphics-3d-claude-code-threejs",
     title: "Motion Graphics 3D com Claude Code + Three.js: Cenas de Estúdio Sem Assinaturas",
