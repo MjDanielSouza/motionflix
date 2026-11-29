@@ -37,6 +37,146 @@
 
 const DEFAULT_SKILL_TUTORIALS = [
   {
+    id: "sk-1795999200000",
+    slug: "motion-graphics-3d-claude-code-threejs",
+    title: "Motion Graphics 3D com Claude Code + Three.js: Cenas de Estúdio Sem Assinaturas",
+    summary: "Aprenda a instalar as skills gratuitas de Three.js (r186, WebGL e WebGPU) no Claude Code para gerar animações 3D de produtos, ícones e cenas cinematográficas a partir de referências visuais — sem After Effects ou assinaturas externas.",
+    category: "Animação em Código",
+    difficulty: "Intermediário",
+    duration: "35 min",
+    date: "29 de novembro de 2026",
+    icon: "🧊",
+    accent: "from-cyan-500 via-blue-500 to-indigo-600",
+    coverImage: "",
+    author: "Redação Motionflix",
+    source: {
+      platform: "YouTube",
+      creator: "Felipe Borges",
+      handle: "@FelipeBorgesFalaIA",
+      postUrl: "https://youtu.be/kqB_IFcQfAg",
+      materialUrl: "https://tally.so/r/Bz0qk5"
+    },
+    requirements: [
+      "Node.js 18+ (para npx skills add e servidor local / Vite)",
+      "Claude Code (ou Cursor / Codex)",
+      "FFmpeg ou Playwright (opcional, para gravar o canvas WebGL/WebGPU em MP4 frame a frame)",
+      "Uma imagem ou vídeo curto de referência para guiar iluminação, câmera e movimento"
+    ],
+    tools: [
+      {
+        name: "Three.js Skills (CloudAI-X)",
+        type: "Skill",
+        url: "https://github.com/CloudAI-X/threejs-skills",
+        description: "14 skills modulares atualizadas para Three.js r186, React Three Fiber 9.8, WebGPURenderer e TSL (materiais, luzes, shaders e animação).",
+        price: "Grátis",
+        license: "MIT"
+      },
+      {
+        name: "Three.js Claude Skill Package",
+        type: "Skill",
+        url: "https://github.com/Impertio-Studio/Three.js-Claude-Skill-Package",
+        description: "24 skills determinísticas para Three.js, WebGL, WebGPU, React Three Fiber, Drei e física 3D no Claude Code.",
+        price: "Grátis",
+        license: "MIT"
+      },
+      {
+        name: "WebGL Animation Skills (iart.ai)",
+        type: "Skill",
+        url: "https://github.com/iart-ai/webgl-animation-skills",
+        description: "Pack de skills focadas em animações 3D e WebGL para agentes de código.",
+        price: "Grátis",
+        license: "MIT"
+      },
+      {
+        name: "Material da Comunidade Fala IA",
+        type: "Documentação",
+        url: "https://tally.so/r/Bz0qk5",
+        description: "Material de apoio gratuito compartilhado por Felipe Borges na descrição do vídeo.",
+        price: "Grátis",
+        license: "Comunidade"
+      }
+    ],
+    intro: "<p>Sem skills, o Claude Code mistura APIs antigas de Three.js (<code>r140–r160</code>) com versões atuais, gerando erros de shader, iluminação chapada e câmera travada.</p><p>Ao carregar as skills do <code>CloudAI-X/threejs-skills</code>, o agente passa a dominar <strong>Three.js r186</strong>, <strong>WebGPURenderer</strong> e <strong>TSL</strong> — usando <code>HDRLoader</code>, <code>Timer</code>, materiais PBR realistas, pós-processamento (<code>Bloom</code>, <code>DOF</code>) e movimento de câmera suave a partir de uma referência visual.</p>",
+    steps: [
+      {
+        title: "Instalar as skills de Three.js do jeito certo",
+        body: "<p>Use o CLI oficial (<code>npx skills add</code>) ou copie apenas o conteúdo da subpasta <code>skills/</code> para <code>~/.claude/skills/</code>.</p>",
+        code: "# Opção A (Recomendada): Instalar via skills CLI\nnpx skills add cloudai-x/threejs-skills\n\n# Opção B (Manual): Copiar as 14 subpastas de skills/ para o Claude Code\ngit clone https://github.com/CloudAI-X/threejs-skills.git\nmkdir -p ~/.claude/skills && cp -r threejs-skills/skills/* ~/.claude/skills/",
+        codeLabel: "Terminal",
+        tip: "Erro comum nos comentários do vídeo: nunca clone o repositório inteiro direto dentro de ~/.claude/skills/threejs-skills sem copiar a subpasta skills/* — o Claude exige que o arquivo SKILL.md esteja no primeiro nível de cada pasta de skill."
+      },
+      {
+        title: "Recriar um Motion 3D a partir de uma referência",
+        body: "<p>Salve um print ou vídeo curto de referência na pasta do projeto (<code>refs/ref.png</code> ou <code>refs/ref.mp4</code>) e peça ao Claude Code para decompor geometria, materiais PBR, iluminação HDRI, movimento de câmera e pós-processamento antes de escrever o código.</p>",
+        code: "# Criar projeto rápido com Vite + Three.js r186\nnpm create vite@latest motion-3d -- --template vanilla\ncd motion-3d && npm install three@latest",
+        codeLabel: "Terminal",
+        tip: "Peça ao Claude para expor controles de camera.fov, bloomStrength e timelineProgress em um painel simples ou via teclado — assim você ajusta o enquadramento em tempo real antes de exportar."
+      },
+      {
+        title: "Exportar a cena 3D em MP4 com 60fps limpos",
+        body: "<p>Para transformar o canvas WebGL/WebGPU em vídeo pronto para Reels ou edição, peça ao Claude para adicionar um modo de <strong>render determinístico frame a frame</strong> (avançando o <code>Timer</code> em passos fixos de <code>1/60s</code> e salvando os frames ou gravando via Playwright + FFmpeg).</p>",
+        code: "# Converter sequência de frames PNG gerada pelo canvas em MP4 60fps\nffmpeg -framerate 60 -i frames/frame_%04d.png -c:v libx264 -pix_fmt yuv420p -crf 16 out/motion_3d.mp4",
+        codeLabel: "Terminal",
+        tip: "Renderizar frame a frame em vez de gravar a tela ao vivo garante 0 engasgos (dropped frames) mesmo em cenas pesadas com shaders e pós-processamento."
+      }
+    ],
+    library: {
+      title: "Principais Módulos do Three.js Skills (r186)",
+      description: "Cada módulo ensina padrões atuais de código para evitar APIs depreciadas.",
+      items: [
+        {
+          name: "threejs-fundamentals & geometry",
+          badge: "Base",
+          description: "Setup de cena, câmeras, Timer, BufferGeometry, instancing e BatchedMesh.",
+          link: "https://github.com/CloudAI-X/threejs-skills/tree/main/skills/threejs-fundamentals"
+        },
+        {
+          name: "threejs-materials & lighting",
+          badge: "Realismo",
+          description: "Materiais PBR, node materials, sombras físicas e HDRLoader para iluminação de estúdio.",
+          link: "https://github.com/CloudAI-X/threejs-skills/tree/main/skills/threejs-lighting"
+        },
+        {
+          name: "threejs-shaders & postprocessing",
+          badge: "Look",
+          description: "ShaderMaterial, TSL (Three Shading Language), EffectComposer e RenderPipeline WebGPU.",
+          link: "https://github.com/CloudAI-X/threejs-skills/tree/main/skills/threejs-shaders"
+        },
+        {
+          name: "threejs-animation & react-three-fiber",
+          badge: "Movimento",
+          description: "Keyframes, AnimationMixer, morph targets e integração com React Three Fiber 9.8.",
+          link: "https://github.com/CloudAI-X/threejs-skills/tree/main/skills/threejs-animation"
+        }
+      ]
+    },
+    prompts: [
+      {
+        title: "1. Recriar uma cena 3D a partir de referência",
+        description: "Decompõe iluminação, materiais e movimento de câmera com base em uma imagem.",
+        text: "Analise a referência em refs/ref.png. Usando as skills de threejs-materials, threejs-lighting, threejs-animation e threejs-postprocessing, crie uma cena 3D em Three.js r186 em 1080×1920 replicando a iluminação de estúdio, reflexos metálicos/glass e movimento orbital suave da câmera com easing exponencial."
+      },
+      {
+        title: "2. Animar produto ou ícone 3D para Reels",
+        description: "Gera loop perfeito de 6 segundos a 60fps pronto para exportação frame a frame.",
+        text: "Crie uma animação 3D de 6 segundos (loop perfeito a 60fps) de um smartphone/card flutuando com iluminação rim-light ciano e roxa, partículas sutis de profundidade e Bloom controlado. Adicione suporte para avançar o tempo deterministicamente frame a frame para exportação em MP4."
+      },
+      {
+        title: "3. Corrigir visual 'plástico' e melhorar realismo",
+        description: "Substitui luzes básicas por HDRI de estúdio e tone mapping ACESFilmic.",
+        text: "Revise os materiais e luzes da cena atual usando threejs-lighting e threejs-materials: substitua luzes básicas por um environment HDRI de estúdio, ajuste roughness/metalness para resposta PBR realista e adicione ACESFilmicToneMapping."
+      }
+    ],
+    checklist: [
+      "Skills threejs-* visíveis dentro de ~/.claude/skills/ (com SKILL.md no primeiro nível)",
+      "Projeto rodando com three@latest (r186+) sem avisos de API depreciada",
+      "Iluminação configurada com HDRLoader / environment map e tone mapping (ACESFilmic)",
+      "Animação usando curvas de easing suaves e duração definida (ex.: 6s @ 60fps)",
+      "Exportação validada em MP4 1080×1920 sem engasgos"
+    ],
+    tags: ["Claude Code", "Three.js", "Motion 3D", "WebGL", "WebGPU", "Felipe Borges", "Skills", "Animação em Código"]
+  },
+  {
     id: "sk-1795995600000",
     slug: "estilo-curiosidades-claude-code-documentario-colagem",
     title: "Estilo Curiosidades no Claude Code: Edite Reels Estilo Documentário em Colagem (Com Painel de Aprovação)",
