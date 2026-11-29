@@ -4,6 +4,299 @@
 
 const DEFAULT_INSIGHTS = [
   {
+    id: "ins-013",
+    title: "O Futuro do Editor de Vídeo e do Motion Designer na Era dos Agentes (2026–2027)",
+    slug: "futuro-editor-de-video-motion-designer-era-dos-agentes",
+    category: "Mercado & Tendências",
+    badgeColor: "from-rose-500 via-fuchsia-500 to-indigo-600",
+    date: "29 de Novembro de 2026",
+    readTime: "8 min de leitura",
+    author: "Daniel Souza",
+    authorAvatar: "assets/daniel_souza.jpg",
+    authorInstagram: "https://www.instagram.com/7danielsouza/",
+    coverImage: "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=1200&auto=format&fit=crop&q=80",
+    summary: "Com modelos gerando 30 segundos em 1080p com som por US$ 2,40 (MAGI-2), agentes controlando timelines via MCP e Claude Code animando em Three.js e HyperFrames, quem apenas executa tarefas mecânicas está em risco — mas quem domina direção, ritmo e sistemas vive a maior oportunidade da década.",
+    keyTakeaways: [
+      "O trabalho puramente operacional (cortar silêncios, legendar e adaptar 16:9 para 9:16) virou commodity automatizada por agentes locais e FFmpeg via MCP.",
+      "O mercado audiovisual está se dividindo em três perfis: Operador de Timeline, Diretor de Ritmo & Gosto (Taste) e Arquiteto de Pipeline Audiovisual.",
+      "Assim como o programa OpenWorks da OpenAI prova na prática, clientes pagam mais caro por quem implementa esteiras completas de produção — não por horas avulsas de software."
+    ],
+    contentHtml: `
+      <p class="text-lg text-slate-300 leading-relaxed mb-6 font-medium">A última semana de novembro de 2026 escancarou uma mudança estrutural que todo editor de vídeo e motion designer precisa encarar de frente. De um lado, modelos como o <strong>MAGI-2</strong> passaram a gerar 30 segundos de vídeo em 1080p com áudio sincronizado por US$ 2,40. Do outro, agentes como o <strong>Claude Code</strong> e o <strong>Claude Duet</strong> já operam timelines, escrevem cenas 3D em <strong>Three.js</strong>, renderizam HTML em MP4 via <strong>HyperFrames</strong> e se transformam em aplicativos nativos no desktop.</p>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">✂️ O que morreu na edição tradicional (e não volta mais)</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">Durante anos, grande parte da receita de freelancers e estúdios vinha de tarefas repetitivas: limpar silêncios de um talking-head, aplicar legendas dinâmicas, fazer reframe vertical 9:16 e duplicar templates de lower-third. Hoje, scripts locais combinando <code>Whisper</code> + <code>FFmpeg</code> + skills de agentes fazem esse trabalho em minutos, com custo praticamente zero.</p>
+      <p class="text-slate-300 leading-relaxed mb-4">Isso significa o fim do editor? <strong>Não.</strong> Significa o fim da cobrança por <em>esforço braçal de software</em>. Quando a execução técnica fica barata, o valor migra inteiramente para a <strong>decisão criativa</strong> e para a <strong>arquitetura de entrega</strong>.</p>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">🧭 Os 3 novos perfis do mercado audiovisual</h3>
+      <div class="overflow-x-auto my-6">
+        <table class="w-full text-left border-collapse border border-white/10 rounded-xl overflow-hidden bg-slate-900/60 text-sm">
+          <thead>
+            <tr class="bg-white/5 text-slate-200 border-b border-white/10">
+              <th class="p-3 font-semibold">Perfil</th>
+              <th class="p-3 font-semibold">Onde Foca</th>
+              <th class="p-3 font-semibold">Tendência de Valor</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-white/5 text-slate-300">
+            <tr>
+              <td class="p-3 font-medium text-red-300">1. Operador de Timeline</td>
+              <td class="p-3">Cortes secos, legendas padrão, templates prontos sem direção.</td>
+              <td class="p-3 text-red-400">Em queda: substituído por skills e automação.</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-medium text-indigo-300">2. Diretor de Ritmo &amp; Gosto (Taste)</td>
+              <td class="p-3">Gancho dos primeiros 3s, tensão narrativa, sound design, física de curvas no Graph Editor.</td>
+              <td class="p-3 text-emerald-400">Em alta: IA gera opções, mas não tem critério cultural nem intenção.</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-medium text-amber-300">3. Arquiteto de Pipeline com IA</td>
+              <td class="p-3">Conecta MCP no After Effects, Whisper, FFmpeg, Three.js e modelos de vídeo para escalar entregas.</td>
+              <td class="p-3 text-emerald-400">Altíssima demanda: entrega velocidade de agência operando sozinho.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">💡 O efeito "OpenWorks" no Audiovisual</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">Quando a OpenAI lança um programa pagando até US$ 8 mil/mês para implementadores levarem IA a pequenas empresas, ela confirma uma regra de ouro: <strong>ferramentas sozinhas não geram resultado</strong>. Uma marca ou criador não quer comprar "um prompt de Kling ou MAGI-2"; ela quer um sistema confiável que transforme ideias brutas em vídeos consistentes, on-brand e que retenham audiência.</p>
+
+      <div class="p-5 rounded-2xl bg-indigo-500/10 border border-indigo-500/30 my-6">
+        <h4 class="text-base font-bold text-indigo-300 mb-2">🛡️ 4 Pilares para se Blindar em 2027</h4>
+        <ul class="list-disc list-inside space-y-2 text-sm text-slate-300">
+          <li><strong>Refine seu repertório visual (Taste):</strong> estude referências reais de cinema, tipografia e ritmo — é isso que diferencia uma cena genérica de IA de uma peça memorável.</li>
+          <li><strong>Domine física de movimento:</strong> entender antecipação, overshoot, easing exponencial e micro-interações permite dirigir tanto o After Effects quanto agentes de código (HyperFrames/Three.js).</li>
+          <li><strong>Aprenda a orquestrar agentes e MCP:</strong> automatize a parte pesada (transcrição, proxies, batch rendering) para sobrar tempo para direção de arte.</li>
+          <li><strong>Construa suas próprias ferramentas:</strong> use Claude Artifacts / Claude Apps para criar seus geradores de briefing, calculadoras de curva e checklists de entrega.</li>
+        </ul>
+      </div>
+    `,
+    relatedLinks: [
+      { label: "Catálogo de Skills & Repos Motionflix", url: "https://mjdanielsouza.github.io/motionflix/skills.html" },
+      { label: "Dossiê Adobe MAX 2026 & MCP", url: "https://mjdanielsouza.github.io/motionflix/insights.html" }
+    ],
+    tags: ["Mercado", "Futuro do Motion", "Editor de Vídeo", "Agentes de IA", "Taste", "Carreira"]
+  },
+  {
+    id: "ins-012",
+    title: "Claude Duet Chega ao Brasil: O Agente Proativo que Trabalha Mesmo Com o App Fechado",
+    slug: "claude-duet-chega-ao-brasil-agente-proativo-anthropic",
+    category: "Inteligência Artificial",
+    badgeColor: "from-violet-500 to-purple-600",
+    date: "29 de Novembro de 2026",
+    readTime: "6 min de leitura",
+    author: "Redação Motionflix",
+    coverImage: "https://assets.claude.com/f66071070c4701ea2c37fc01b3c0f83623cf29d3.jpg?w=1200&h=630&fit=crop",
+    summary: "Em 25 de novembro de 2026, a Anthropic expandiu o Claude Duet para fora dos EUA pela primeira vez, liberando convites no Brasil para assinantes Pro, Max e Ultra. Diferente de um chatbot comum, o Duet monitora seus apps e executa tarefas na nuvem mesmo com seu dispositivo desligado.",
+    keyTakeaways: [
+      "Expansão internacional: Brasil, Índia, Indonésia e Japão entraram na primeira onda fora dos EUA em 25 de novembro de 2026.",
+      "Agente assíncrono e proativo: roda em Opus 5.5 na nuvem, conecta-se a +6.000 ferramentas (Gmail, Slack, Calendar, Stripe, Canva) e envia um briefing matinal.",
+      "Trava de segurança humana: o Duet nunca envia mensagens, assina documentos, paga ou apaga arquivos sem sua aprovação explícita."
+    ],
+    contentHtml: `
+      <p class="text-lg text-slate-300 leading-relaxed mb-6 font-medium">A Anthropic deu um passo decisivo na corrida dos agentes pessoais: em <strong>25 de novembro de 2026</strong>, o <strong>Claude Duet</strong> deixou de ser exclusivo dos Estados Unidos e começou a enviar convites da lista de espera para assinantes <strong>Pro, Max e Ultra no Brasil</strong> (junto com Índia, Indonésia e Japão).</p>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">🔄 Do Chatbot Reativo ao Agente Proativo</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">Em um chat tradicional, a IA só existe quando você abre a janela e escreve um prompt. O Claude Duet inverte essa lógica: ele funciona como uma conversa de mensagem contínua que inicia o contato quando algo exige sua atenção.</p>
+      <p class="text-slate-300 leading-relaxed mb-4">Alimentado pelo <strong>Claude Opus 5.5</strong> e integrado a mais de <strong>6.000 conectores</strong> (Gmail, Google Calendar, Slack, HubSpot, Stripe, Docusign, Canva e Shopify), o Duet opera em um computador próprio na nuvem. Você envia um áudio ou texto curto — como pedir para consolidar um relatório ou preparar uma proposta — guarda o celular no bolso, e ele continua trabalhando em segundo plano.</p>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">🛡️ Limites, Segurança e Acesso no Brasil</h3>
+      <ul class="list-disc list-inside space-y-2 text-slate-300 mb-6 bg-slate-900/50 p-5 rounded-xl border border-white/5">
+        <li><strong>Aprovação obrigatória:</strong> antes de disparar um e-mail, assinar um contrato, pagar ou deletar qualquer item, o Duet pausa e pede seu "sim".</li>
+        <li><strong>Resets de teste:</strong> usuários Pro admitidos no preview recebem <strong>3 resets completos</strong> de limite de uso (Max e Ultra recebem 1), válidos até <strong>15 de dezembro de 2026</strong>.</li>
+        <li><strong>Ponto de atenção:</strong> por ainda estar em <em>research preview</em>, a própria Anthropic alerta que o agente pode interpretar mal a urgência de uma thread e ainda não oferece visualização ao vivo do navegador em nuvem.</li>
+      </ul>
+
+      <div class="p-4 rounded-xl bg-purple-500/10 border border-purple-500/30 text-sm text-purple-200">
+        <strong>Para criadores e estúdios:</strong> o Duet brilha na triagem matinal de briefings, cobranças de clientes e acompanhamento de aprovações — liberando seu foco criativo para a edição e o design.
+      </div>
+    `,
+    relatedLinks: [
+      { label: "Página Oficial do Claude Duet", url: "https://claude.com/product/claude-duet" },
+      { label: "Claude Help Center — Get Started", url: "https://support.claude.com/en/articles/17631495-get-started-with-claude-duet" }
+    ],
+    tags: ["Claude Duet", "Anthropic", "Agentes de IA", "Brasil", "Opus 5.5", "Produtividade"]
+  },
+  {
+    id: "ins-011",
+    title: "MAGI-2 (Sand AI) vs. Seedance 2.5: Vídeo de 30 Segundos com Som Nativo 7,5x Mais Barato",
+    slug: "magi-2-sand-ai-vs-seedance-2-5-benchmark-preco",
+    category: "Inteligência Artificial",
+    badgeColor: "from-cyan-500 to-blue-600",
+    date: "29 de Novembro de 2026",
+    readTime: "7 min de leitura",
+    author: "Redação Motionflix",
+    coverImage: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=1200&auto=format&fit=crop&q=80",
+    summary: "Lançado em 24 de novembro pela Sand AI com 480 bilhões de parâmetros, o MAGI-2 gera clipes de até 30 segundos em 1080p com diálogo, lip-sync, foley e trilha no mesmo passe — custando até 7,5x menos que o Seedance 2.5 em testes reais de API.",
+    keyTakeaways: [
+      "Arquitetura massiva e eficiente: 480B de parâmetros totais (~28B ativos por passo), gerando 4 a 30s em 1080p @ 25fps com áudio nativo.",
+      "Diferença brutal de custo: US$ 0,08/segundo no MAGI-2 (US$ 2,40 por 30s em 1080p) contra US$ 0,597/segundo no Seedance 2.5 (US$ 17,94 por 30s).",
+      "Troca estratégica: Seedance 2.5 continua mais rápido, chega a 4K e permite estender clipes, mas o MAGI-2 assume a liderança em custo-benefício para prototipagem e B-rolls."
+    ],
+    contentHtml: `
+      <p class="text-lg text-slate-300 leading-relaxed mb-6 font-medium">A guerra dos modelos geradores de vídeo ganhou um novo competidor de peso em <strong>24 de novembro de 2026</strong>. A <strong>Sand AI</strong> lançou oficialmente o <strong>MAGI-2</strong>, modelo de 480 bilhões de parâmetros (com cerca de 28B ativos por inferência) capaz de gerar clipes contínuos de <strong>4 a 30 segundos em 1080p (25fps)</strong> já com áudio sincronizado — incluindo falas com lip-sync, efeitos de foley, ambiência e música.</p>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">⚔️ Benchmark Real: MAGI-2 vs. Seedance 2.5 (ByteDance)</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">Testes independentes publicados em 29 de novembro na plataforma FlyMy.AI e no OpenArt colocaram o MAGI-2 lado a lado com o <strong>Seedance 2.5</strong> usando exatamente os mesmos prompts em 1080p com som ligado:</p>
+
+      <div class="overflow-x-auto my-6">
+        <table class="w-full text-left border-collapse border border-white/10 rounded-xl overflow-hidden bg-slate-900/60 text-sm">
+          <thead>
+            <tr class="bg-white/5 text-slate-200 border-b border-white/10">
+              <th class="p-3 font-semibold">Critério</th>
+              <th class="p-3 font-semibold">MAGI-2 (Sand AI)</th>
+              <th class="p-3 font-semibold">Seedance 2.5 (ByteDance)</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-white/5 text-slate-300">
+            <tr>
+              <td class="p-3 font-medium text-slate-400">Preço por segundo (1080p)</td>
+              <td class="p-3 text-emerald-400 font-bold">US$ 0,08 / seg</td>
+              <td class="p-3 text-amber-300">US$ 0,597 / seg</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-medium text-slate-400">Clipe de 8 segundos (1080p)</td>
+              <td class="p-3 text-emerald-400 font-bold">US$ 0,64</td>
+              <td class="p-3">US$ 4,80 (7,5x mais caro)</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-medium text-slate-400">Clipe de 30 segundos (1080p)</td>
+              <td class="p-3 text-emerald-400 font-bold">US$ 2,40</td>
+              <td class="p-3">~US$ 17,94</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-medium text-slate-400">Resolução máxima</td>
+              <td class="p-3">1080p fixo</td>
+              <td class="p-3 text-emerald-400">Até 4K (via BytePlus / OpenArt)</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-medium text-slate-400">Referências (Ref-to-Video)</td>
+              <td class="p-3">Até 20 arquivos (10 imgs, 5 vídeos, 5 áudios)</td>
+              <td class="p-3 text-emerald-400">Até 50 arquivos + extensão de clipe</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-medium text-slate-400">Tempo médio (8s @ 1080p)</td>
+              <td class="p-3">~5m00s</td>
+              <td class="p-3 text-emerald-400">~3m21s</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">🔍 A diferença entre MAGI-2 Preview e MAGI-2 Completo</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">Vale não confundir os lançamentos: o <strong>MAGI-2 Preview</strong> (agosto de 2026) é um modelo menor de pesquisa com 114B de parâmetros e pesos abertos para download. Já o <strong>MAGI-2 completo</strong> de novembro (480B) roda atualmente via plataformas como OpenArt, Higgsfield, FlyMy.AI e Syntx — com promessa da Sand AI de liberar pesos futuramente.</p>
+    `,
+    relatedLinks: [
+      { label: "FlyMy.AI — Benchmark MAGI-2 vs Seedance 2.5", url: "https://flymy.ai/blog/magi-2-vs-seedance-2-5/" },
+      { label: "OpenArt — Tests, Limits and Real Cost", url: "https://openart.ai/blog/magi-2-vs-seedance-2-5/" }
+    ],
+    tags: ["MAGI-2", "Sand AI", "Seedance 2.5", "Vídeo IA", "Benchmark", "Lip-Sync"]
+  },
+  {
+    id: "ins-010",
+    title: "Claude Apps: Como Transformar Qualquer Artifact em Aplicativo Nativo no Mac e Windows",
+    slug: "claude-apps-transformar-artifacts-em-apps-nativos-mac-windows",
+    category: "Workflows & Ferramentas",
+    badgeColor: "from-indigo-500 to-cyan-500",
+    date: "29 de Novembro de 2026",
+    readTime: "5 min de leitura",
+    author: "Redação Motionflix",
+    coverImage: "https://assets.claude.com/1eec21fd9f2fe2cdc0afbb00e826d0bdccac7895.jpg?w=1200&h=630&fit=crop",
+    summary: "Desde 24 de novembro de 2026, qualquer ferramenta interativa criada nos Artifacts do Claude pode ser instalada com um clique como aplicativo nativo no Mac ou Windows — com ícone próprio, janela independente e notificações.",
+    keyTakeaways: [
+      "Recurso 'Install as app': transforma Artifacts de chat em apps reais de desktop no macOS e Windows sem configurar Xcode, Electron ou compiladores.",
+      "Integração nativa: os apps ficam acessíveis pelo Menu Iniciar, Dock e pelo menu File → Apps dentro do Claude Desktop.",
+      "Uso prático para criadores: construa suas próprias micro-ferramentas de produção (calculadoras de easing, geradores de briefing e organizadores de prompts) em minutos."
+    ],
+    contentHtml: `
+      <p class="text-lg text-slate-300 leading-relaxed mb-6 font-medium">Em <strong>24 de novembro de 2026</strong>, a Anthropic lançou uma atualização silenciosa que muda a forma como criadores e profissionais constroem suas ferramentas do dia a dia: o botão <strong>"Install as app"</strong> dentro dos Artifacts do Claude.</p>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">🧩 Como funciona na prática</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">Antes, um Artifact (como um dashboard, calculadora ou mini-sistema em React) ficava preso dentro da aba do navegador ou de um chat específico do Claude. Agora, basta descrever o que você precisa, testar o Artifact e clicar em <strong>Install as app</strong>.</p>
+      <p class="text-slate-300 leading-relaxed mb-4">O cliente desktop do Claude empacota a interface como um aplicativo separado no <strong>macOS</strong> ou <strong>Windows</strong>, ganhando ícone próprio na barra de tarefas/Dock, janela dedicada fora do navegador e suporte a notificações do sistema.</p>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">🎬 3 ideias de Claude Apps para Editores &amp; Motion Designers</h3>
+      <ol class="list-decimal list-inside space-y-3 text-slate-300 mb-6 bg-slate-900/50 p-5 rounded-xl border border-white/5">
+        <li><strong class="text-white">Visualizador de Curvas Cubic-Bezier:</strong> gere e teste curvas de velocidade com preview em 60fps e copie os valores prontos para CSS ou After Effects.</li>
+        <li><strong class="text-white">Conversor de Timecode &amp; Calculadora de Frames:</strong> converta durações entre 24fps, 25fps, 30fps e 60fps instantaneamente durante reuniões de briefing.</li>
+        <li><strong class="text-white">Banco Local de Prompts de Vídeo IA:</strong> organize suas estruturas de câmera, lentes e iluminação para Kling, MAGI-2 e Runway em um app sempre aberto ao lado da timeline.</li>
+      </ol>
+
+      <div class="p-4 rounded-xl bg-amber-500/10 border border-amber-500/30 text-sm text-amber-200">
+        <strong>Detalhe importante:</strong> os Claude Apps instalados continuam usando os limites de consumo do seu plano Claude (Free, Pro, Max ou Ultra) sempre que chamam o modelo por dentro do aplicativo.
+      </div>
+    `,
+    relatedLinks: [
+      { label: "Anthropic — Turn artifacts into Mac and Windows apps", url: "https://claude.com/resources/articles/install-as-app" },
+      { label: "Download Claude Desktop", url: "https://claude.com/download" }
+    ],
+    tags: ["Claude Apps", "Artifacts", "Anthropic", "macOS", "Windows", "No-Code"]
+  },
+  {
+    id: "ins-009",
+    title: "OpenAI OpenWorks: Por Que a OpenAI Está Pagando Até US$ 8 Mil/Mês Para Implementadores de IA",
+    slug: "openai-openworks-paga-8-mil-por-mes-implementadores-ia",
+    category: "Mercado & Tendências",
+    badgeColor: "from-emerald-500 to-teal-600",
+    date: "29 de Novembro de 2026",
+    readTime: "6 min de leitura",
+    author: "Redação Motionflix",
+    coverImage: "https://images.ctfassets.net/kftzwdyauwt9/518oqW6YzLm5PrZAZImTBE/3dd7a341190b9cc719ccd5d00f743ec7/openworks-workshop-hero.jpg?w=1600&q=80",
+    summary: "Lançado em 23 de novembro de 2026 em 20 cidades dos EUA, o programa OpenWorks remunera especialistas locais em até US$ 8.000/mês para implementar IA gratuitamente em pequenas empresas — revelando onde está o verdadeiro valor da economia da IA.",
+    keyTakeaways: [
+      "Programa piloto em 20 cidades americanas: a OpenAI financia 'OpenWorks Partners' com bolsas de até US$ 8.000/mês.",
+      "Custo zero para o pequeno empresário: as empresas recebem implementação prática + 3 meses de ChatGPT Business sem pagar consultoria.",
+      "A lição estratégica: o gargalo da IA não é mais acesso ao modelo, mas sim saber encaixar workflows de IA dentro de operações reais."
+    ],
+    contentHtml: `
+      <p class="text-lg text-slate-300 leading-relaxed mb-6 font-medium">Em <strong>23 de novembro de 2026</strong>, a OpenAI anunciou o <strong>OpenWorks</strong>, uma iniciativa que chama atenção menos pela tecnologia e mais pelo modelo de distribuição: a empresa decidiu pagar diretamente até <strong>US$ 8.000 por mês</strong> para praticantes locais de IA trabalharem lado a lado com donos de pequenas e médias empresas.</p>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">🏗️ A camada que faltava: implementação real</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">O piloto começou em 20 cidades dos Estados Unidos. Para o pequeno empresário, o programa não tem custo de consultoria e ainda inclui <strong>três meses de ChatGPT Business</strong>. Em troca, a OpenAI constrói uma rede capilar de especialistas que mapeiam processos manuais, criam fluxos reais e treinam as equipes locais.</p>
+      <p class="text-slate-300 leading-relaxed mb-4">A leitura de mercado por trás do movimento é clara: <strong>vender apenas a assinatura do modelo não garante retenção</strong>. A maioria das empresas não sabe transformar um chat em ganho operacional mensurável — e é exatamente aí que o implementador ganha protagonismo.</p>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">🎥 O que isso ensina ao mercado de Vídeo &amp; Motion</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">Mesmo fora dos EUA, a lógica do OpenWorks se aplica 100% ao audiovisual. Negócios locais, e-commerces e infoprodutores não precisam de alguém que apenas "saiba usar o CapCut ou o After Effects": eles pagam muito mais para quem implementa uma <strong>linha de produção audiovisual com IA</strong> (roteiro, avatar/B-roll, legendagem automática e distribuição multi-formato).</p>
+    `,
+    relatedLinks: [
+      { label: "Página Oficial OpenWorks — OpenAI", url: "https://openai.com/openworks/" },
+      { label: "Forbes — OpenAI Will Pay AI Experts Up To $8,000 a Month", url: "https://www.forbes.com/sites/jonmarkman/2026/11/24/openai-will-pay-ai-experts-up-to-8000-a-month-to-help-small-businesses/" }
+    ],
+    tags: ["OpenAI", "OpenWorks", "Mercado de IA", "PMEs", "Consultoria", "Negócios"]
+  },
+  {
+    id: "ins-008",
+    title: "A Reviravolta na NVIDIA: Jensen Huang Volta ao Cargo de CEO 11 Dias Após Renunciar",
+    slug: "reviravolta-nvidia-jensen-huang-volta-ceo-11-dias",
+    category: "Mercado & Tendências",
+    badgeColor: "from-lime-500 to-emerald-600",
+    date: "29 de Novembro de 2026",
+    readTime: "5 min de leitura",
+    author: "Redação Motionflix",
+    coverImage: "https://nvidianews.nvidia.com/media/sites/219/images/social-image.jpg",
+    summary: "Em menos de duas semanas, a gigante dos chips de IA viveu sua maior turbulência de governança: Jensen Huang renunciou em 12 de novembro e foi reintegrado pelo Conselho em 23 de novembro, em meio a questionamentos de Wall Street sobre um plano de US$ 500 bilhões.",
+    keyTakeaways: [
+      "Cronologia relâmpago: renúncia anunciada em 12 de novembro (com a CFO Colette Kress na transição) e retorno oficial como Presidente e CEO em 23 de novembro.",
+      "Pressão financeira: analistas cobram execução do plano de financiamento de infraestrutura de US$ 500 bilhões, que ainda não teve capital alocado.",
+      "Por que importa para Vídeo & 3D: estabilidade na NVIDIA dita o ritmo de oferta de GPUs e os custos de renderização em nuvem para modelos de vídeo."
+    ],
+    contentHtml: `
+      <p class="text-lg text-slate-300 leading-relaxed mb-6 font-medium">Poucas vezes o setor de tecnologia assistiu a uma reviravolta tão rápida no topo de uma empresa trilionária. Em <strong>12 de novembro de 2026</strong>, a NVIDIA surpreendeu o mercado ao anunciar a saída de <strong>Jensen Huang</strong> da presidência, com a CFO Colette Kress assumindo interinamente. Apenas <strong>11 dias depois</strong>, em <strong>23 de novembro</strong>, o Conselho de Administração reintegrou Huang imediatamente como Presidente, CEO e membro do Conselho.</p>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">📉 O contexto além das manchetes</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">O retorno encerrou um vácuo de liderança que vinha abalando a confiança dos investidores, mas não zerou as cobranças. Relatórios de mercado desta semana apontam que Wall Street passou a examinar com lupa a iniciativa de financiamento de infraestrutura de IA de <strong>US$ 500 bilhões</strong> anunciada pela companhia — que, apesar da visibilidade, ainda não havia alocado capital efetivo até o fechamento de novembro.</p>
+      <p class="text-slate-300 leading-relaxed mb-4">Ao mesmo tempo, a competição no mercado de aceleradores de IA se intensifica com avanços de AMD, Intel e chips proprietários de big techs.</p>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">🎬 Por que editores e artistas 3D devem acompanhar</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">Toda a revolução atual de vídeo generativo (MAGI-2, Seedance, Kling), renderização 3D em tempo real e modelos locais como Whisper e MotionClone depende da capacidade de hardware da NVIDIA. Oscilações na liderança e no ritmo de investimento em data centers impactam diretamente a disponibilidade de GPUs e o preço por segundo dos renders em nuvem em 2027.</p>
+    `,
+    relatedLinks: [
+      { label: "NVIDIA Newsroom — Board Reinstates Jensen Huang", url: "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director" },
+      { label: "Forbes — Timeline of the Nvidia Leadership Transition", url: "https://www.forbes.com/sites/alisondurkee/2026/11/25/jensen-huang-returns-timeline-of-the-nvidia-scandal-as-trump-isnt-ruling-out-pardon/" }
+    ],
+    tags: ["NVIDIA", "Jensen Huang", "Hardware", "GPUs", "Mercado de IA", "Infraestrutura"]
+  },
+  {
     id: "ins-007",
     title: "Adobe MAX 2026: O 'USB-C da IA' chega à Creative Cloud com MCP no After Effects, Premiere, Photoshop e Hub Multi-Modelo",
     slug: "adobe-max-2026-mcp-creative-cloud-after-effects",
