@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>MOTIONFLIX SKILLS &amp; REPOS · Tutoriais de Ferramentas, Skills e Repositórios</title>
+  <meta name="description" content="Tutoriais escritos passo a passo a partir de dicas do Instagram: skills, repositórios open source, workflows e ferramentas de Motion Design e IA.">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <!-- Favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧰</text></svg>">
+
+  <!-- Google Fonts: Plus Jakarta Sans, Space Grotesk & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              red: '#E50914',
+              hoverRed: '#B20710',
+              dark: '#0B0C10',
+              card: '#14161F',
+              cardHover: '#1B1E2B',
+              border: '#272A38',
+              accent: '#6366F1',
+              neon: '#00F2FE'
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            display: ['"Space Grotesk"', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace']
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    ::-webkit-scrollbar { width: 6px; height: 6px; }
+    ::-webkit-scrollbar-track { background: #0B0C10; }
+    ::-webkit-scrollbar-thumb { background: #272A38; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #10B981; }
+    .line-clamp-2 { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .line-clamp-3 { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+    .scrollbar-none::-webkit-scrollbar { display: none; }
+    * { -webkit-tap-highlight-color: transparent; }
+
+    /* Rich text inside tutorials */
+    .tut-rich p { margin-bottom: 0.85rem; line-height: 1.75; color: #cbd5e1; }
+    .tut-rich p:last-child { margin-bottom: 0; }
+    .tut-rich strong { color: #fff; }
+    .tut-rich em { color: #a7f3d0; font-style: normal; }
+    .tut-rich a { color: #34d399; text-decoration: underline; text-underline-offset: 3px; }
+    .tut-rich code { font-family: "JetBrains Mono", monospace; font-size: 0.82em; padding: 0.1rem 0.4rem; border-radius: 0.35rem; background: rgba(16,185,129,0.12); color: #6ee7b7; border: 1px solid rgba(16,185,129,0.2); }
+    .tut-rich ul { list-style: disc; padding-left: 1.25rem; margin-bottom: 0.85rem; color: #cbd5e1; }
+    .tut-rich h3 { font-family: "Space Grotesk", sans-serif; font-weight: 700; color: #fff; font-size: 1.15rem; margin: 1.25rem 0 0.5rem; }
+
+    .code-block { font-family: "JetBrains Mono", monospace; }
+    .fade-in { animation: fadeIn .35s ease-out both; }
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+  </style>
+</head>
+<body class="bg-brand-dark text-slate-100 font-sans min-h-screen antialiased selection:bg-emerald-500 selection:text-white pb-24 md:pb-12">
+
+  <!-- ==================== HEADER (UNIFIED WITH INDEX.HTML) ==================== -->
+  <header id="main-header" class="fixed top-0 left-0 right-0 z-40 transition-all duration-300 bg-brand-dark/95 backdrop-blur-md border-b border-brand-border/60">
+    <div class="max-w-[1920px] mx-auto px-3 sm:px-6 lg:px-10 h-14 sm:h-16 flex items-center justify-between gap-2 sm:gap-4">
+
+      <!-- Logo & Brand -->
+      <div class="flex items-center gap-4 sm:gap-8 shrink-0">
+        <a href="index.html" class="flex items-center gap-2 group">
+          <div class="w-8 h-8 rounded-lg bg-gradient-to-tr from-brand-red to-rose-600 flex items-center justify-center shadow-lg shadow-brand-red/30 group-hover:scale-105 transition-transform">
+            <svg class="w-4 h-4 text-white fill-current" viewBox="0 0 24 24"><path d="M4 3h4l4 7-4 7H4l4-7-4-7zm12 0h4l-4 7 4 7h-4l-4-7 4-7z"/></svg>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <span class="font-display font-black text-lg sm:text-xl tracking-wider text-white">
+              MOTION<span class="text-brand-red">FLIX</span>
+            </span>
+            <span class="hidden sm:inline-block text-[9px] uppercase font-bold tracking-widest px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/30">SKILLS</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Tabs (Unified across Motionflix) -->
+        <nav class="hidden lg:flex items-center gap-2 text-xs sm:text-sm font-semibold text-slate-300">
+          <a href="index.html?view=home" class="px-3.5 py-1.5 rounded-full bg-white/5 hover:bg-white/10 hover:text-white border border-white/10 transition-all flex items-center gap-1.5">
+            <span>🏠 Home</span>
+          </a>
+          <a href="index.html?view=creators" class="px-3.5 py-1.5 rounded-full bg-white/5 hover:bg-white/10 hover:text-white border border-white/10 transition-all flex items-center gap-1.5">
+            <span>👥 Creators</span>
+          </a>
+          <a href="index.html?view=styles" class="px-3.5 py-1.5 rounded-full bg-white/5 hover:bg-white/10 hover:text-white border border-white/10 transition-all flex items-center gap-1.5">
+            <span>🎨 By Style</span>
+          </a>
+          <a href="index.html?view=grid" class="px-3.5 py-1.5 rounded-full bg-white/5 hover:bg-white/10 hover:text-white border border-white/10 transition-all flex items-center gap-1.5">
+            <span>🎬 Showcase</span>
+          </a>
+          <a href="insights.html" class="px-3.5 py-1.5 rounded-full bg-indigo-500/15 hover:bg-indigo-500/25 text-indigo-200 hover:text-white border border-indigo-500/30 transition-all flex items-center gap-1.5">
+            <span>⚡ AI Insights</span>
+          </a>
+          <a href="skills.html" id="tab-skills" class="px-3.5 py-1.5 rounded-full bg-emerald-600/30 text-white border border-emerald-500/50 transition-all flex items-center gap-1.5 shadow-md shadow-emerald-600/20">
+            <span>🧰 Skills &amp; Repos</span>
+            <span class="text-[9px] px-1.5 py-0.5 rounded-full bg-emerald-500/40 text-emerald-100 border border-emerald-400/50 font-bold uppercase">New</span>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Right: search -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <div class="relative flex items-center">
+          <span class="absolute left-3 text-slate-400 text-xs pointer-events-none">🔍</span>
+          <input type="text" id="search-input" oninput="handleSearch(this.value)" placeholder="Buscar tutorial, skill, repo..."
+            class="bg-brand-card/90 text-xs sm:text-sm text-white placeholder-slate-400 pl-8 pr-3 py-1.5 sm:py-2 rounded-full w-40 xs:w-48 sm:w-64 md:w-80 border border-brand-border focus:border-emerald-500 focus:outline-none transition-all duration-300">
+        </div>
+      </div>
+    </div>
+  </header>
+  <div class="h-14 sm:h-16"></div>
+
+  <!-- ==================== LIST VIEW ==================== -->
+  <div id="list-view">
+    <!-- Banner -->
+    <section class="relative overflow-hidden border-b border-white/5 bg-gradient-to-b from-emerald-950/30 via-brand-dark to-brand-dark py-8 sm:py-12 px-4 sm:px-6 lg:px-8">
+      <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-emerald-500/10 blur-3xl pointer-events-none"></div>
+      <div class="absolute -bottom-32 -left-16 w-80 h-80 rounded-full bg-cyan-500/10 blur-3xl pointer-events-none"></div>
+      <div class="relative max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
+          <div>
+            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 border border-emerald-500/20 text-emerald-300 text-xs font-semibold mb-3">
+              <span>🧰</span>
+              <span>Do Reels para o passo a passo</span>
+            </div>
+            <h1 class="font-display font-black text-2xl sm:text-4xl lg:text-5xl tracking-tight text-white">
+              Skills, Repos &amp; <span class="bg-gradient-to-r from-emerald-400 via-teal-300 to-cyan-400 bg-clip-text text-transparent">Ferramentas</span>
+            </h1>
+            <p class="mt-2 text-sm sm:text-base text-slate-400 max-w-2xl leading-relaxed">
+              Aquela dica rápida do Instagram, transformada em tutorial escrito: instalação, comandos prontos para copiar, prompts testáveis e todos os links de repositórios e ferramentas em um só lugar.
+            </p>
+          </div>
+
+          <!-- Quick Stats -->
+          <div class="flex items-center gap-3 shrink-0">
+            <div class="bg-brand-card/90 border border-brand-border px-4 py-2.5 rounded-xl">
+              <span class="block text-xl font-extrabold text-white font-display" id="stat-tutorials">0</span>
+              <span class="text-[11px] text-slate-400 uppercase tracking-wider font-medium">Tutoriais</span>
+            </div>
+            <div class="bg-brand-card/90 border border-brand-border px-4 py-2.5 rounded-xl">
+              <span class="block text-xl font-extrabold text-emerald-400 font-display" id="stat-tools">0</span>
+              <span class="text-[11px] text-slate-400 uppercase tracking-wider font-medium">Ferramentas</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- View switch + category pills -->
+        <div class="mt-8 flex flex-col lg:flex-row gap-3 lg:items-center justify-between">
+          <div class="inline-flex p-1 rounded-xl bg-brand-card border border-brand-border self-start">
+            <button id="mode-tutorials" onclick="setMode('tutorials')" class="px-4 py-1.5 rounded-lg text-xs sm:text-sm font-bold bg-emerald-600 text-white transition-all">📘 Tutoriais</button>
+            <button id="mode-toolbox" onclick="setMode('toolbox')" class="px-4 py-1.5 rounded-lg text-xs sm:text-sm font-semibold text-slate-300 hover:text-white transition-all">🧩 Toolbox</button>
+          </div>
+          <div class="flex items-center gap-1.5 overflow-x-auto pb-1 -mx-4 px-4 sm:mx-0 sm:px-0 scrollbar-none" id="filter-pills">
+            <!-- Injected by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+      <!-- Tutorials grid -->
+      <div id="tutorials-section">
+        <h2 class="text-xl sm:text-2xl font-bold font-display text-white flex items-center gap-2 mb-6">
+          <span>Tutoriais Escritos</span>
+          <span id="results-count" class="text-xs px-2 py-0.5 rounded bg-white/10 text-slate-300 font-sans font-semibold">0</span>
+        </h2>
+        <div id="tutorials-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </div>
+
+      <!-- Toolbox grid -->
+      <div id="toolbox-section" class="hidden">
+        <h2 class="text-xl sm:text-2xl font-bold font-display text-white flex items-center gap-2 mb-2">
+          <span>Toolbox: todos os links</span>
+          <span id="toolbox-count" class="text-xs px-2 py-0.5 rounded bg-white/10 text-slate-300 font-sans font-semibold">0</span>
+        </h2>
+        <p class="text-sm text-slate-400 mb-6">Cada repositório, skill e ferramenta citada nos tutoriais, com o tutorial de origem.</p>
+        <div id="toolbox-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4"></div>
+      </div>
+
+      <!-- Empty State -->
+      <div id="empty-state" class="hidden text-center py-16 bg-brand-card/40 rounded-2xl border border-brand-border">
+        <span class="text-4xl block mb-2">🧰</span>
+        <h3 class="text-lg font-bold text-white">Nada encontrado</h3>
+        <p class="text-sm text-slate-400 mt-1 max-w-md mx-auto">Tente outro termo ou limpe os filtros.</p>
+        <button onclick="resetFilters()" class="mt-4 px-4 py-2 rounded-xl bg-emerald-600 text-white text-xs font-semibold hover:bg-emerald-500 transition-colors">Limpar filtros</button>
+      </div>
+    </main>
+  </div>
+
+  <!-- ==================== DETAIL VIEW ==================== -->
+  <div id="detail-view" class="hidden"></div>
+
+  <!-- Copy toast -->
+  <div id="toast" class="fixed bottom-20 md:bottom-8 left-1/2 -translate-x-1/2 z-50 px-4 py-2 rounded-xl bg-emerald-600 text-white text-xs font-bold shadow-2xl shadow-emerald-600/30 opacity-0 pointer-events-none transition-opacity duration-300">✓ Copiado!</div>
+
+  <!-- ==================== MOBILE BOTTOM NAVBAR (STANDARDIZED) ==================== -->
+  <nav class="fixed bottom-0 left-0 right-0 z-40 bg-brand-dark/95 backdrop-blur-xl border-t border-brand-border/80 px-2 py-1.5 flex items-center justify-around md:hidden text-[10px] font-medium text-slate-400 shadow-2xl">
+    <a href="index.html?view=home" class="flex flex-col items-center gap-0.5 py-1 px-2 hover:text-white transition-colors">
+      <span class="text-lg leading-5">🏠</span><span>Home</span>
+    </a>
+    <a href="index.html?view=creators" class="flex flex-col items-center gap-0.5 py-1 px-2 hover:text-white transition-colors">
+      <span class="text-lg leading-5">👥</span><span>Creators</span>
+    </a>
+    <a href="index.html?view=grid" class="flex flex-col items-center gap-0.5 py-1 px-2 hover:text-white transition-colors">
+      <span class="text-lg leading-5">🎬</span><span>Showcase</span>
+    </a>
+    <a href="insights.html" class="flex flex-col items-center gap-0.5 py-1 px-2 hover:text-white transition-colors">
+      <span class="text-lg leading-5">⚡</span><span>Insights</span>
+    </a>
+    <a href="skills.html" class="flex flex-col items-center gap-0.5 py-1 px-2 text-emerald-400 font-bold transition-colors">
+      <span class="text-lg leading-5">🧰</span><span>Skills</span>
+    </a>
+  </nav>
+
+  <!-- SCRIPT -->
+  <script src="skills_data.js"></script>
+  <script>
+    const CATEGORIES = [
+      { id: 'all', label: 'Todos' },
+      { id: 'Claude Code & Skills', label: '🤖 Claude Code & Skills' },
+      { id: 'Animação em Código', label: '💻 Animação em Código' },
+      { id: 'IA Generativa', label: '✨ IA Generativa' },
+      { id: 'Automação & Workflows', label: '⚙️ Automação & Workflows' }
+    ];
+    const TOOL_TYPES = ['all', 'Repositório', 'Skill', 'Ferramenta', 'Plataforma', 'Biblioteca', 'Documentação'];
+    const TYPE_STYLE = {
+      'Repositório': { icon: '📦', cls: 'bg-slate-500/15 text-slate-200 border-slate-400/30' },
+      'Skill': { icon: '🧠', cls: 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30' },
+      'Ferramenta': { icon: '🛠️', cls: 'bg-sky-500/15 text-sky-300 border-sky-500/30' },
+      'Plataforma': { icon: '☁️', cls: 'bg-violet-500/15 text-violet-300 border-violet-500/30' },
+      'Biblioteca': { icon: '📚', cls: 'bg-amber-500/15 text-amber-300 border-amber-500/30' },
+      'Documentação': { icon: '📄', cls: 'bg-cyan-500/15 text-cyan-300 border-cyan-500/30' }
+    };
+    const DIFF_STYLE = {
+      'Iniciante': 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30',
+      'Intermediário': 'bg-amber-500/15 text-amber-300 border-amber-500/30',
+      'Avançado': 'bg-rose-500/15 text-rose-300 border-rose-500/30'
+    };
+
+    let allTutorials = [];
+    let mode = 'tutorials';
+    let currentFilter = 'all';
+    let searchQuery = '';
+    let currentTutorial = null;
+
+    const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    const typeStyle = (t) => TYPE_STYLE[t] || { icon: '🔗', cls: 'bg-white/10 text-slate-300 border-white/20' };
+    const igHandle = (url) => '@' + String(url || '').replace(/\/$/, '').split('/').pop();
+
+    document.addEventListener('DOMContentLoaded', () => {
+      allTutorials = (typeof DEFAULT_SKILL_TUTORIALS !== 'undefined') ? DEFAULT_SKILL_TUTORIALS : [];
+      document.getElementById('stat-tutorials').innerText = allTutorials.length;
+      document.getElementById('stat-tools').innerText = getAllTools().length;
+      renderPills();
+      route();
+      window.addEventListener('hashchange', route);
+    });
+
+    // ---------- Routing (skills.html#/slug) ----------
+    function route() {
+      const slug = decodeURIComponent(location.hash.replace(/^#\/?/, ''));
+      const tut = slug && allTutorials.find(t => t.slug === slug || t.id === slug);
+      if (tut) {
+        showDetail(tut);
+      } else {
+        document.getElementById('detail-view').classList.add('hidden');
+        document.getElementById('list-view').classList.remove('hidden');
+        document.title = 'MOTIONFLIX SKILLS & REPOS · Tutoriais de Ferramentas, Skills e Repositórios';
+        renderList();
+      }
+    }
+
+    function openTutorial(slug) { location.hash = '/' + slug; window.scrollTo({ top: 0 }); }
+    function backToList() { history.pushState('', document.title, location.pathname + location.search); route(); window.scrollTo({ top: 0 }); }
+
+    // ---------- Toolbox aggregation ----------
+    function getAllTools() {
+      const map = new Map();
+      allTutorials.forEach(t => (t.tools || []).forEach(tool => {
+        const key = (tool.url || tool.name).toLowerCase() + '|' + tool.name.toLowerCase();
+        if (!map.has(key)) map.set(key, { ...tool, from: [] });
+        map.get(key).from.push({ slug: t.slug, title: t.title });
+      }));
+      return [...map.values()];
+    }
+
+    // ---------- Filters ----------
+    function renderPills() {
+      const el = document.getElementById('filter-pills');
+      const opts = mode === 'tutorials'
+        ? CATEGORIES
+        : TOOL_TYPES.map(t => ({ id: t, label: t === 'all' ? 'Todos' : `${typeStyle(t).icon} ${t}` }));
+      el.innerHTML = opts.map(o => `
+        <button onclick="setFilter('${o.id.replace(/'/g, "\\'")}')" class="px-3.5 py-1.5 rounded-full text-xs whitespace-nowrap transition-all ${currentFilter === o.id ? 'bg-emerald-600 text-white font-bold' : 'bg-white/5 hover:bg-white/10 text-slate-300 font-semibold'}">${o.label}</button>
+      `).join('');
+    }
+    function setFilter(id) { currentFilter = id; renderPills(); renderList(); }
+    function setMode(m) {
+      mode = m; currentFilter = 'all';
+      document.getElementById('mode-tutorials').className = `px-4 py-1.5 rounded-lg text-xs sm:text-sm transition-all ${m === 'tutorials' ? 'font-bold bg-emerald-600 text-white' : 'font-semibold text-slate-300 hover:text-white'}`;
+      document.getElementById('mode-toolbox').className = `px-4 py-1.5 rounded-lg text-xs sm:text-sm transition-all ${m === 'toolbox' ? 'font-bold bg-emerald-600 text-white' : 'font-semibold text-slate-300 hover:text-white'}`;
+      renderPills(); renderList();
+    }
+    function handleSearch(v) {
+      searchQuery = v.trim().toLowerCase();
+      if (location.hash) backToList(); else renderList();
+    }
+    function resetFilters() { currentFilter = 'all'; searchQuery = ''; document.getElementById('search-input').value = ''; renderPills(); renderList(); }
+
+    // ---------- List rendering ----------
+    function renderList() {
+      const isTut = mode === 'tutorials';
+      document.getElementById('tutorials-section').classList.toggle('hidden', !isTut);
+      document.getElementById('toolbox-section').classList.toggle('hidden', isTut);
+      let count = 0;
+
+      if (isTut) {
+        const items = allTutorials.filter(t => {
+          const okCat = currentFilter === 'all' || t.category === currentFilter;
+          const hay = [t.title, t.summary, t.category, ...(t.tags || []), ...(t.tools || []).map(x => x.name), t.source?.creator].join(' ').toLowerCase();
+          return okCat && (!searchQuery || hay.includes(searchQuery));
+        });
+        count = items.length;
+        document.getElementById('results-count').innerText = count;
+        document.getElementById('tutorials-grid').innerHTML = items.map(tutorialCard).join('');
+      } else {
+        const tools = getAllTools().filter(tool => {
+          const okType = currentFilter === 'all' || tool.type === currentFilter;
+          const hay = [tool.name, tool.type, tool.description, tool.url].join(' ').toLowerCase();
+          return okType && (!searchQuery || hay.includes(searchQuery));
+        });
+        count = tools.length;
+        document.getElementById('toolbox-count').innerText = count;
+        document.getElementById('toolbox-grid').innerHTML = tools.map(toolCard).join('');
+      }
+      document.getElementById('empty-state').classList.toggle('hidden', count > 0);
+    }
+
+    function coverBlock(t, size = 'card') {
+      const h = size === 'card' ? 'h-44' : 'h-full';
+      if (t.coverImage) {
+        return `<img src="${esc(t.coverImage)}" alt="${esc(t.title)}" class="w-full ${h} object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">`;
+      }
+      return `
+        <div class="relative w-full ${h} bg-gradient-to-br ${t.accent || 'from-emerald-500 to-cyan-500'} flex items-center justify-center overflow-hidden">
+          <div class="absolute inset-0 opacity-20" style="background-image: radial-gradient(circle at 1px 1px, white 1px, transparent 0); background-size: 18px 18px;"></div>
+          <div class="absolute -bottom-10 -right-10 w-40 h-40 rounded-full bg-black/20 blur-2xl"></div>
+          <span class="relative ${size === 'card' ? 'text-6xl' : 'text-7xl sm:text-8xl'} drop-shadow-2xl group-hover:scale-110 transition-transform duration-500">${t.icon || '🧰'}</span>
+        </div>`;
+    }
+
+    function tutorialCard(t) {
+      const tools = t.tools || [];
+      return `
+        <article onclick="openTutorial('${esc(t.slug)}')" class="cursor-pointer bg-brand-card border border-brand-border hover:border-emerald-500/50 rounded-2xl overflow-hidden shadow-lg hover:shadow-emerald-500/10 transition-all flex flex-col group transform hover:-translate-y-1 fade-in">
+          <div class="relative overflow-hidden">
+            ${coverBlock(t)}
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[11px] font-bold text-white bg-black/60 backdrop-blur-md border border-white/10">${esc(t.category)}</span>
+            <span class="absolute top-3 right-3 px-2 py-0.5 rounded-full text-[10px] font-bold border backdrop-blur-md ${DIFF_STYLE[t.difficulty] || 'bg-white/10 text-white border-white/20'}">${esc(t.difficulty || '')}</span>
+          </div>
+          <div class="p-5 flex-1 flex flex-col">
+            <div class="flex items-center gap-2 text-[11px] text-slate-400 mb-2">
+              <span>⏱ ${esc(t.duration || '')}</span><span class="text-slate-600">•</span>
+              <span>${(t.steps || []).length} passos</span><span class="text-slate-600">•</span>
+              <span>${tools.length} links</span>
+            </div>
+            <h3 class="text-base sm:text-lg font-bold font-display text-white group-hover:text-emerald-300 transition-colors leading-snug line-clamp-2">${esc(t.title)}</h3>
+            <p class="mt-2 text-xs sm:text-sm text-slate-300 leading-relaxed line-clamp-3">${esc(t.summary)}</p>
+            <div class="mt-4 flex flex-wrap gap-1.5">
+              ${tools.slice(0, 4).map(x => `<span class="text-[10px] px-2 py-0.5 rounded-md border font-semibold ${typeStyle(x.type).cls}">${typeStyle(x.type).icon} ${esc(x.name)}</span>`).join('')}
+              ${tools.length > 4 ? `<span class="text-[10px] px-2 py-0.5 rounded-md bg-white/5 text-slate-400 font-semibold">+${tools.length - 4}</span>` : ''}
+            </div>
+            <div class="mt-auto pt-4 mt-5 border-t border-white/10 flex items-center justify-between text-[11px]">
+              <span class="text-slate-400 truncate">${t.source?.creator ? `📲 Via <strong class="text-slate-200">${esc(t.source.creator)}</strong>` : esc(t.date || '')}</span>
+              <span class="text-emerald-400 font-bold group-hover:translate-x-1 transition-transform shrink-0">Abrir tutorial →</span>
+            </div>
+          </div>
+        </article>`;
+    }
+
+    function toolCard(tool) {
+      const st = typeStyle(tool.type);
+      return `
+        <div class="bg-brand-card border border-brand-border hover:border-emerald-500/40 rounded-2xl p-4 flex flex-col gap-2 transition-all fade-in">
+          <div class="flex items-start justify-between gap-2">
+            <span class="text-[10px] px-2 py-0.5 rounded-md border font-bold ${st.cls}">${st.icon} ${esc(tool.type || 'Link')}</span>
+            ${tool.price ? `<span class="text-[10px] text-slate-400 font-semibold text-right">${esc(tool.price)}</span>` : ''}
+          </div>
+          <h4 class="font-display font-bold text-white text-base leading-tight">${esc(tool.name)}</h4>
+          <p class="text-xs text-slate-400 leading-relaxed flex-1">${esc(tool.description || '')}</p>
+          <div class="text-[10px] text-slate-500">Citado em: ${tool.from.map(f => `<a href="#/${esc(f.slug)}" class="text-emerald-400 hover:text-emerald-300 underline underline-offset-2">${esc(f.title.length > 38 ? f.title.slice(0, 38) + '…' : f.title)}</a>`).join(', ')}</div>
+          ${tool.url ? `<a href="${esc(tool.url)}" target="_blank" rel="noopener noreferrer" class="mt-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-emerald-600/15 hover:bg-emerald-600 text-emerald-300 hover:text-white border border-emerald-500/30 text-xs font-bold transition-all">Abrir link ↗</a>` : ''}
+        </div>`;
+    }
+
+    // ---------- Detail rendering ----------
+    function showDetail(t) {
+      currentTutorial = t;
+      document.title = `${t.title} · MOTIONFLIX Skills & Repos`;
+      document.getElementById('list-view').classList.add('hidden');
+      const el = document.getElementById('detail-view');
+      el.classList.remove('hidden');
+
+      const src = t.source || {};
+      const hasAuthorProfile = !!t.authorInstagram;
+      const steps = t.steps || [];
+      const prompts = t.prompts || [];
+      const lib = t.library;
+
+      const tocItems = [
+        t.intro ? ['sec-intro', 'Visão geral'] : null,
+        (t.requirements || []).length ? ['sec-req', 'Antes de começar'] : null,
+        steps.length ? ['sec-steps', `Passo a passo (${steps.length})`] : null,
+        lib && (lib.items || []).length ? ['sec-lib', lib.title] : null,
+        prompts.length ? ['sec-prompts', `Prompts prontos (${prompts.length})`] : null,
+        (t.checklist || []).length ? ['sec-check', 'Checklist final'] : null
+      ].filter(Boolean);
+
+      el.innerHTML = `
+        <!-- Hero -->
+        <section class="relative border-b border-white/5 overflow-hidden">
+          <div class="absolute inset-0 bg-gradient-to-br ${t.accent || 'from-emerald-500 to-cyan-500'} opacity-[0.12]"></div>
+          <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-10">
+            <button onclick="backToList()" class="mb-5 inline-flex items-center gap-1.5 text-xs font-semibold text-slate-300 hover:text-white px-3 py-1.5 rounded-full bg-white/5 border border-white/10 hover:bg-white/10 transition-all">← Todos os tutoriais</button>
+            <div class="flex flex-col lg:flex-row gap-8 items-start">
+              <div class="flex-1 min-w-0">
+                <div class="flex flex-wrap items-center gap-2 mb-3 text-xs">
+                  <span class="px-2.5 py-1 rounded-full font-bold text-white bg-gradient-to-r ${t.accent || 'from-emerald-500 to-cyan-500'}">${esc(t.category)}</span>
+                  <span class="px-2 py-0.5 rounded-full font-bold border ${DIFF_STYLE[t.difficulty] || ''}">${esc(t.difficulty || '')}</span>
+                  <span class="text-slate-300">⏱ ${esc(t.duration || '')}</span>
+                  <span class="text-slate-600">•</span>
+                  <span class="text-slate-400">${esc(t.date || '')}</span>
+                </div>
+                <h1 class="font-display font-black text-2xl sm:text-4xl lg:text-[2.75rem] tracking-tight text-white leading-tight">${esc(t.title)}</h1>
+                <p class="mt-3 text-sm sm:text-lg text-slate-300 leading-relaxed max-w-3xl">${esc(t.summary)}</p>
+                <div class="mt-5 flex flex-wrap items-center gap-2 text-xs">
+                  <div class="flex items-center gap-2 bg-white/5 border border-white/10 px-3 py-1.5 rounded-xl">
+                    ${t.authorAvatar ? `<img src="${esc(t.authorAvatar)}" alt="${esc(t.author)}" class="w-6 h-6 rounded-full object-cover border border-emerald-400/50">` : `<span class="w-6 h-6 rounded-full bg-emerald-600/30 flex items-center justify-center text-[11px]">M</span>`}
+                    <span class="text-slate-300">Por <strong class="text-white">${esc(t.author || 'Redação Motionflix')}</strong></span>
+                    ${hasAuthorProfile ? `<a href="${esc(t.authorInstagram)}" target="_blank" rel="noopener noreferrer" class="text-pink-400 hover:text-pink-300 font-semibold">${esc(igHandle(t.authorInstagram))} ↗</a>` : ''}
+                  </div>
+                  ${src.creator ? `
+                  <div class="flex items-center gap-2 bg-pink-500/10 border border-pink-500/25 px-3 py-1.5 rounded-xl text-pink-200">
+                    <span>📲</span>
+                    <span>Dica original de <strong class="text-white">${esc(src.creator)}</strong>${src.handle ? ` <span class="text-pink-300">${esc(src.handle)}</span>` : ''}</span>
+                    ${src.postUrl ? `<a href="${esc(src.postUrl)}" target="_blank" rel="noopener noreferrer" class="font-bold hover:text-white">ver post ↗</a>` : ''}
+                  </div>` : ''}
+                </div>
+              </div>
+              <div class="hidden lg:block w-72 h-48 rounded-2xl overflow-hidden border border-white/10 shadow-2xl shrink-0 group">${coverBlock(t, 'hero')}</div>
+            </div>
+          </div>
+        </section>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10 grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_340px] gap-8 lg:gap-10">
+
+          <!-- MAIN -->
+          <article class="min-w-0 space-y-10">
+
+            ${tocItems.length > 2 ? `
+            <nav class="lg:hidden flex gap-2 overflow-x-auto scrollbar-none -mx-4 px-4">
+              <a href="javascript:void(0)" onclick="scrollToSec('sec-tools')" class="whitespace-nowrap text-[11px] px-3 py-1.5 rounded-full bg-emerald-600/20 border border-emerald-500/40 text-emerald-200 font-bold">🔗 Links (${(t.tools || []).length})</a>
+              ${tocItems.map(([id, label]) => `<a href="javascript:void(0)" onclick="scrollToSec('${id}')" class="whitespace-nowrap text-[11px] px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-slate-300">${esc(label)}</a>`).join('')}
+            </nav>` : ''}
+
+            ${t.intro ? `
+            <section id="sec-intro" class="tut-rich text-sm sm:text-base">${t.intro}</section>` : ''}
+
+            ${(t.requirements || []).length ? `
+            <section id="sec-req" class="p-5 rounded-2xl bg-amber-500/[0.06] border border-amber-500/20">
+              <h2 class="text-xs font-bold uppercase tracking-wider text-amber-300 flex items-center gap-1.5 mb-3">⚠️ Antes de começar, você precisa de:</h2>
+              <ul class="grid sm:grid-cols-2 gap-2 text-sm text-slate-200">
+                ${t.requirements.map(r => `<li class="flex items-start gap-2"><span class="text-amber-400 shrink-0">▸</span><span>${esc(r)}</span></li>`).join('')}
+              </ul>
+            </section>` : ''}
+
+            ${steps.length ? `
+            <section id="sec-steps">
+              <h2 class="font-display font-bold text-xl sm:text-2xl text-white mb-6 flex items-center gap-2">🪜 Passo a passo</h2>
+              <ol class="relative space-y-6 before:content-[''] before:absolute before:left-[17px] before:top-2 before:bottom-2 before:w-px before:bg-gradient-to-b before:from-emerald-500/60 before:via-emerald-500/20 before:to-transparent">
+                ${steps.map((s, i) => `
+                <li class="relative pl-12">
+                  <span class="absolute left-0 top-0 w-9 h-9 rounded-full bg-brand-dark border-2 border-emerald-500 text-emerald-300 font-display font-black text-sm flex items-center justify-center shadow-lg shadow-emerald-500/20">${i + 1}</span>
+                  <h3 class="font-display font-bold text-white text-base sm:text-lg leading-snug pt-1.5">${esc(s.title)}</h3>
+                  ${s.body ? `<div class="tut-rich text-sm mt-2">${s.body}</div>` : ''}
+                  ${s.code ? codeBlock(s.code, s.codeLabel || 'Código', `step-${i}`) : ''}
+                  ${s.tip ? `<div class="mt-3 p-3 rounded-xl bg-emerald-500/[0.07] border border-emerald-500/20 text-xs sm:text-sm text-emerald-100/90 flex gap-2"><span class="shrink-0">💡</span><span>${esc(s.tip)}</span></div>` : ''}
+                </li>`).join('')}
+              </ol>
+            </section>` : ''}
+
+            ${lib && (lib.items || []).length ? `
+            <section id="sec-lib">
+              <h2 class="font-display font-bold text-xl sm:text-2xl text-white mb-1 flex items-center gap-2">🗂️ ${esc(lib.title)}</h2>
+              ${lib.description ? `<p class="text-sm text-slate-400 mb-5">${esc(lib.description)}</p>` : ''}
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                ${lib.items.map((it, i) => `
+                <div class="p-4 rounded-xl bg-brand-card border border-brand-border hover:border-emerald-500/40 transition-all flex flex-col gap-1.5">
+                  <div class="flex items-center justify-between gap-2">
+                    <h4 class="font-display font-bold text-white text-sm"><span class="text-slate-500 font-mono text-xs mr-1">${String(i + 1).padStart(2, '0')}</span>${esc(it.name)}</h4>
+                    ${it.badge ? `<span class="text-[10px] px-2 py-0.5 rounded-full font-bold border ${/c[oó]digo/i.test(it.badge) ? 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30' : 'bg-violet-500/15 text-violet-300 border-violet-500/30'}">${esc(it.badge)}</span>` : ''}
+                  </div>
+                  <p class="text-xs text-slate-400 leading-relaxed flex-1">${esc(it.description || '')}</p>
+                  ${it.link ? `<a href="${esc(it.link)}" target="_blank" rel="noopener noreferrer" class="text-[11px] text-emerald-400 hover:text-emerald-300 font-semibold self-start">Referência ↗</a>` : ''}
+                </div>`).join('')}
+              </div>
+            </section>` : ''}
+
+            ${prompts.length ? `
+            <section id="sec-prompts">
+              <h2 class="font-display font-bold text-xl sm:text-2xl text-white mb-1 flex items-center gap-2">💬 Prompts prontos para copiar</h2>
+              <p class="text-sm text-slate-400 mb-5">Troque tudo que está entre [colchetes] pelo seu contexto.</p>
+              <div class="space-y-4">
+                ${prompts.map((p, i) => `
+                <details class="group/p rounded-2xl bg-brand-card border border-brand-border open:border-emerald-500/40 overflow-hidden" ${i === 0 ? 'open' : ''}>
+                  <summary class="cursor-pointer list-none p-4 sm:p-5 flex items-start justify-between gap-3">
+                    <div>
+                      <h4 class="font-display font-bold text-white text-sm sm:text-base">${esc(p.title)}</h4>
+                      ${p.description ? `<p class="text-xs text-slate-400 mt-1">${esc(p.description)}</p>` : ''}
+                    </div>
+                    <span class="shrink-0 text-slate-400 group-open/p:rotate-180 transition-transform">⌄</span>
+                  </summary>
+                  <div class="px-4 sm:px-5 pb-5">${codeBlock(p.text, 'Prompt', `prompt-${i}`, true)}</div>
+                </details>`).join('')}
+              </div>
+            </section>` : ''}
+
+            ${(t.checklist || []).length ? `
+            <section id="sec-check" class="p-5 sm:p-6 rounded-2xl bg-gradient-to-br from-emerald-950/40 to-brand-card border border-emerald-500/20">
+              <h2 class="font-display font-bold text-lg sm:text-xl text-white mb-4 flex items-center gap-2">✅ Checklist final</h2>
+              <ul class="space-y-2.5">
+                ${t.checklist.map((c, i) => `
+                <li><label class="flex items-start gap-3 cursor-pointer text-sm text-slate-200 hover:text-white">
+                  <input type="checkbox" class="mt-0.5 w-4 h-4 accent-emerald-500 shrink-0" onchange="this.nextElementSibling.classList.toggle('line-through', this.checked); this.nextElementSibling.classList.toggle('text-slate-500', this.checked)">
+                  <span>${esc(c)}</span>
+                </label></li>`).join('')}
+              </ul>
+            </section>` : ''}
+
+            <!-- Tags -->
+            <div class="flex flex-wrap gap-1.5 pt-2">
+              ${(t.tags || []).map(tag => `<button onclick="searchTag('${esc(tag).replace(/'/g, "\\'")}')" class="px-2.5 py-1 rounded-full text-xs bg-white/5 hover:bg-white/10 text-slate-400 hover:text-white border border-white/5 font-medium">#${esc(tag)}</button>`).join('')}
+            </div>
+
+            <div class="pt-6 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
+              <button onclick="backToList()" class="px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-semibold transition-colors">← Voltar para Skills &amp; Repos</button>
+              <a href="insights.html" class="text-xs text-indigo-400 hover:text-indigo-300 font-semibold">Ler matérias no AI Insights →</a>
+            </div>
+          </article>
+
+          <!-- SIDEBAR -->
+          <aside id="sec-tools" class="space-y-5 lg:sticky lg:top-24 self-start">
+            <div class="rounded-2xl bg-brand-card border border-brand-border overflow-hidden">
+              <div class="px-5 py-4 border-b border-white/5 flex items-center justify-between">
+                <h3 class="font-display font-bold text-white text-sm flex items-center gap-1.5">🔗 Ferramentas &amp; Links</h3>
+                <span class="text-[10px] px-2 py-0.5 rounded bg-white/10 text-slate-300 font-bold">${(t.tools || []).length}</span>
+              </div>
+              <div class="divide-y divide-white/5 max-h-[60vh] overflow-y-auto">
+                ${(t.tools || []).map(tool => {
+                  const st = typeStyle(tool.type);
+                  return `
+                  <a href="${esc(tool.url || '#')}" target="_blank" rel="noopener noreferrer" class="block px-5 py-3.5 hover:bg-white/[0.03] transition-colors group/tool">
+                    <div class="flex items-center justify-between gap-2">
+                      <span class="font-semibold text-sm text-white group-hover/tool:text-emerald-300 transition-colors">${esc(tool.name)}</span>
+                      <span class="text-slate-500 group-hover/tool:text-emerald-400 text-xs">↗</span>
+                    </div>
+                    <div class="mt-1 flex flex-wrap items-center gap-1.5">
+                      <span class="text-[10px] px-1.5 py-0.5 rounded border font-bold ${st.cls}">${st.icon} ${esc(tool.type || 'Link')}</span>
+                      ${tool.price ? `<span class="text-[10px] text-slate-400">${esc(tool.price)}</span>` : ''}
+                      ${tool.license ? `<span class="text-[10px] text-slate-500">· ${esc(tool.license)}</span>` : ''}
+                    </div>
+                    ${tool.description ? `<p class="mt-1.5 text-[11px] text-slate-400 leading-relaxed">${esc(tool.description)}</p>` : ''}
+                  </a>`;
+                }).join('')}
+              </div>
+            </div>
+
+            ${src.creator || src.postUrl || src.materialUrl ? `
+            <div class="rounded-2xl p-5 bg-gradient-to-br from-pink-600/10 via-rose-600/5 to-amber-600/10 border border-pink-500/20">
+              <h3 class="font-display font-bold text-white text-sm mb-2 flex items-center gap-1.5">📲 Fonte original</h3>
+              <p class="text-xs text-slate-300 leading-relaxed">Este tutorial foi escrito a partir de uma publicação ${src.platform ? `no <strong>${esc(src.platform)}</strong>` : ''}${src.creator ? ` de <strong class="text-white">${esc(src.creator)}</strong>` : ''}${src.handle ? ` (${esc(src.handle)})` : ''}. Todos os créditos da dica ao autor original.</p>
+              <div class="mt-3 flex flex-wrap gap-2">
+                ${src.postUrl ? `<a href="${esc(src.postUrl)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-gradient-to-r from-pink-600 via-rose-600 to-amber-600 text-white text-[11px] font-bold hover:opacity-90">Ver post ↗</a>` : ''}
+                ${src.materialUrl ? `<a href="${esc(src.materialUrl)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white text-[11px] font-bold">Material do autor ↗</a>` : ''}
+              </div>
+            </div>` : ''}
+
+            ${tocItems.length > 2 ? `
+            <div class="hidden lg:block rounded-2xl p-5 bg-brand-card/60 border border-brand-border">
+              <h3 class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-3">Neste tutorial</h3>
+              <ul class="space-y-1.5 text-sm">
+                ${tocItems.map(([id, label]) => `<li><a href="javascript:void(0)" onclick="scrollToSec('${id}')" class="text-slate-300 hover:text-emerald-300 transition-colors">${esc(label)}</a></li>`).join('')}
+              </ul>
+            </div>` : ''}
+          </aside>
+        </div>
+      `;
+    }
+
+    function codeBlock(text, label, key, isPrompt = false) {
+      return `
+        <div class="mt-3 rounded-xl overflow-hidden border ${isPrompt ? 'border-emerald-500/20' : 'border-white/10'} bg-black/50">
+          <div class="flex items-center justify-between px-3.5 py-1.5 bg-white/[0.04] border-b border-white/5">
+            <span class="text-[10px] uppercase tracking-wider font-bold text-slate-400 flex items-center gap-1.5">
+              ${isPrompt ? '💬' : '<span class="flex gap-1"><span class="w-2 h-2 rounded-full bg-rose-500/70"></span><span class="w-2 h-2 rounded-full bg-amber-500/70"></span><span class="w-2 h-2 rounded-full bg-emerald-500/70"></span></span>'} ${esc(label)}
+            </span>
+            <button onclick="copyBlock('${key}', this)" class="text-[11px] font-bold text-emerald-300 hover:text-white px-2 py-0.5 rounded-md hover:bg-emerald-600/40 transition-all">📋 Copiar</button>
+          </div>
+          <pre class="code-block p-4 text-[12px] sm:text-[13px] leading-relaxed ${isPrompt ? 'text-slate-200 whitespace-pre-wrap' : 'text-emerald-200 overflow-x-auto'} max-h-[460px] overflow-y-auto">${esc(text)}</pre>
+        </div>`;
+    }
+
+    function copyBlock(key, btn) {
+      const [kind, idx] = key.split('-');
+      const t = currentTutorial;
+      const text = kind === 'step' ? t.steps[+idx].code : t.prompts[+idx].text;
+      const done = () => {
+        const toast = document.getElementById('toast');
+        toast.style.opacity = '1';
+        btn.innerText = '✓ Copiado';
+        setTimeout(() => { toast.style.opacity = '0'; btn.innerText = '📋 Copiar'; }, 1600);
+      };
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(text).then(done);
+      } else {
+        const ta = document.createElement('textarea');
+        ta.value = text; document.body.appendChild(ta); ta.select();
+        document.execCommand('copy'); ta.remove(); done();
+      }
+    }
+
+    function scrollToSec(id) {
+      const el = document.getElementById(id);
+      if (el) window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - 84, behavior: 'smooth' });
+    }
+
+    function searchTag(tag) {
+      document.getElementById('search-input').value = tag;
+      searchQuery = tag.toLowerCase();
+      if (mode !== 'tutorials') setMode('tutorials');
+      backToList();
+    }
+  </script>
+</body>
+</html>

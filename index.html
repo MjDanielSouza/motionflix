@@ -171,6 +171,9 @@
             <span>⚡ AI Insights</span>
             <span class="text-[9px] px-1.5 py-0.5 rounded-full bg-indigo-500/30 text-indigo-300 border border-indigo-500/40 font-bold uppercase">Daily</span>
           </a>
+          <a href="skills.html" id="tab-skills" class="px-3.5 py-1.5 rounded-full bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-200 hover:text-white border border-emerald-500/30 transition-all flex items-center gap-1.5">
+            <span>🧰 Skills &amp; Repos</span>
+          </a>
         </nav>
       </div>
 
@@ -221,6 +224,10 @@
       <span class="text-lg leading-5">⚡</span>
       <span class="font-bold">Insights</span>
     </a>
+    <a href="skills.html" class="flex flex-col items-center gap-0.5 py-1 px-2.5 text-emerald-400 hover:text-white transition-colors">
+      <span class="text-lg leading-5">🧰</span>
+      <span class="font-bold">Skills</span>
+    </a>
   </nav>
 
   <!-- ==================== HERO BILLBOARD (FEATURED REFERENCE) ==================== -->
@@ -231,6 +238,13 @@
     <div class="absolute inset-0 z-0 bg-gradient-to-t from-brand-dark via-brand-dark/50 to-transparent"></div>
 
     <div class="relative z-10 max-w-[1720px] mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Clear Site Context Strip -->
+      <div class="mb-5 sm:mb-7 inline-flex flex-wrap items-center gap-x-3 gap-y-1.5 px-3.5 py-2 rounded-2xl bg-brand-card/80 backdrop-blur-md border border-white/10 text-xs text-slate-300 shadow-lg">
+        <span class="font-bold text-white flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-brand-red"></span> Palácio Mental do Motion Design</span>
+        <span class="text-slate-600 hidden sm:inline">|</span>
+        <span class="text-slate-400">Referências dissecadas, criadores, <a href="insights.html" class="text-indigo-300 hover:text-white underline underline-offset-2">notícias de IA</a> e <a href="skills.html" class="text-emerald-300 hover:text-white underline underline-offset-2">tutoriais de ferramentas</a></span>
+      </div>
+
       <div class="max-w-3xl flex flex-col items-start gap-3 sm:gap-4">
         
         <!-- Category & Badges -->
@@ -314,7 +328,7 @@
       <!-- Quick Filter Pills Bar: STRICT TUTORIALS & EXAMPLES -->
       <div class="flex items-center gap-2 overflow-x-auto pb-2 pt-1 border-b border-white/5 no-scrollbar -mx-3 px-3 sm:mx-0 sm:px-0">
         <span class="text-[10px] sm:text-xs uppercase font-bold text-slate-500 whitespace-nowrap pl-1">Filtrar:</span>
-        <button onclick="filterByType('all')" class="type-pill active px-3.5 py-1 rounded-full text-[11px] sm:text-xs font-semibold bg-brand-red text-white transition-all whitespace-nowrap">All (126)</button>
+        <button onclick="filterByType('all')" class="type-pill active px-3.5 py-1 rounded-full text-[11px] sm:text-xs font-semibold bg-brand-red text-white transition-all whitespace-nowrap">Todos (126)</button>
         <button onclick="filterByType('Tutorial')" class="type-pill px-3.5 py-1 rounded-full text-[11px] sm:text-xs font-semibold bg-indigo-950/80 text-indigo-300 border border-indigo-700/60 hover:bg-indigo-900 transition-all whitespace-nowrap">🎓 Apenas Tutoriais (44)</button>
         <button onclick="filterByType('Exemplo')" class="type-pill px-3.5 py-1 rounded-full text-[11px] sm:text-xs font-semibold bg-amber-950/80 text-amber-300 border border-amber-700/60 hover:bg-amber-900 transition-all whitespace-nowrap">🎬 Apenas Exemplos (76)</button>
         <span class="text-slate-700">|</span>
@@ -778,103 +792,6 @@
     </div>
   </div>
 
-  <!-- ==================== ADD NEW REFERENCE MODAL (PINTEREST / YOUTUBE) ==================== -->
-  <div id="add-modal" class="fixed inset-0 z-50 flex items-center justify-center p-3 sm:p-4 bg-black/85 backdrop-blur-xl opacity-0 pointer-events-none transition-all duration-300">
-    <div class="relative bg-brand-card w-full max-w-xl max-h-[92vh] overflow-y-auto rounded-2xl border border-brand-border shadow-2xl p-4 sm:p-6 space-y-4">
-      
-      <div class="flex items-center justify-between border-b border-white/10 pb-3">
-        <div class="flex items-center gap-2.5">
-          <div class="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-brand-red flex items-center justify-center text-white font-bold text-sm">
-            +
-          </div>
-          <h3 class="font-display font-bold text-lg sm:text-xl text-white">Adicionar Tutorial ou Exemplo</h3>
-        </div>
-        <button onclick="closeAddModal()" class="text-slate-400 hover:text-white p-1">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
-        </button>
-      </div>
-
-      <form id="add-reference-form" onsubmit="handleAddNewReference(event)" class="space-y-3.5 text-xs">
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-          <div class="sm:col-span-2">
-            <label class="block text-slate-300 font-semibold mb-1">Título *</label>
-            <input type="text" id="add-title" required placeholder="Ex.: Como animar vidros líquidos no AE" class="w-full bg-brand-dark border border-brand-border rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-brand-red">
-          </div>
-          <div>
-            <label class="block text-slate-300 font-semibold mb-1">Tipo *</label>
-            <select id="add-type" class="w-full bg-brand-dark border border-brand-border rounded-xl px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-brand-red">
-              <option value="Tutorial">🎓 Tutorial</option>
-              <option value="Exemplo">🎬 Exemplo de Motion</option>
-            </select>
-          </div>
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-          <div>
-            <label class="block text-slate-300 font-semibold mb-1">Creator / Studio *</label>
-            <input type="text" id="add-creator" required placeholder="Ex.: Jake In Motion, Ordinary Folk or @studio" class="w-full bg-brand-dark border border-brand-border rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-brand-red">
-          </div>
-          <div>
-            <label class="block text-slate-300 font-semibold mb-1">Plataforma</label>
-            <select id="add-platform" class="w-full bg-brand-dark border border-brand-border rounded-xl px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-brand-red">
-              <option value="YouTube">YouTube</option>
-              <option value="Pinterest">Pinterest</option>
-              <option value="Instagram">Instagram</option>
-              <option value="TikTok">TikTok</option>
-              <option value="Template">Template</option>
-            </select>
-          </div>
-        </div>
-
-        <div>
-          <label class="block text-slate-300 font-semibold mb-1">Link Direto (Vídeo ou Board) *</label>
-          <input type="url" id="add-url" required placeholder="https://www.youtube.com/watch?v=... ou https://pinterest.com/pin/..." class="w-full bg-brand-dark border border-brand-border rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-brand-red">
-        </div>
-
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
-          <div>
-            <label class="block text-slate-300 font-semibold mb-1">Formato</label>
-            <input type="text" id="add-aspect" placeholder="16:9 / 9:16 / 1:1" value="16:9" class="w-full bg-brand-dark border border-brand-border rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-brand-red">
-          </div>
-          <div>
-            <label class="block text-slate-300 font-semibold mb-1">Duração</label>
-            <input type="text" id="add-duration" placeholder="Ex.: 15 min ou 30 s" class="w-full bg-brand-dark border border-brand-border rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-brand-red">
-          </div>
-          <div>
-            <label class="block text-slate-300 font-semibold mb-1">Estilo Principal</label>
-            <select id="add-style" class="w-full bg-brand-dark border border-brand-border rounded-xl px-3.5 py-2.5 text-sm text-white focus:outline-none focus:border-brand-red">
-              <option value="Interface de produto">Interface de Produto</option>
-              <option value="Apple claro">Apple Claro</option>
-              <option value="SaaS">SaaS</option>
-              <option value="Sound design">Sound Design</option>
-              <option value="3D">3D</option>
-              <option value="Escuro com neon">Escuro com Neon</option>
-              <option value="Tipografia cinética">Tipografia Cinética</option>
-              <option value="Colagem">Colagem</option>
-              <option value="Cinematográfico">Cinematográfico</option>
-            </select>
-          </div>
-        </div>
-
-        <div>
-          <label class="block text-slate-300 font-semibold mb-1">Técnicas Utilizadas</label>
-          <input type="text" id="add-techniques" placeholder="Ex.: mola inercial, shape morphing, graph editor, corte na batida" class="w-full bg-brand-dark border border-brand-border rounded-xl px-3.5 py-2.5 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-brand-red">
-        </div>
-
-        <div>
-          <label class="block text-slate-300 font-semibold mb-1">Resumo / O que ensina ou demonstra</label>
-          <textarea id="add-description" rows="3" placeholder="Explique a lição técnica ou o que este exemplo demonstra..." class="w-full bg-brand-dark border border-brand-border rounded-xl px-3.5 py-2 text-sm text-white placeholder-slate-500 focus:outline-none focus:border-brand-red"></textarea>
-        </div>
-
-        <div class="flex items-center justify-end gap-3 pt-2">
-          <button type="button" onclick="closeAddModal()" class="px-4 py-2.5 rounded-xl bg-white/5 hover:bg-white/10 text-slate-300 font-semibold">Cancelar</button>
-          <button type="submit" class="px-5 py-2.5 rounded-xl bg-brand-red hover:bg-rose-600 text-white font-bold shadow-lg shadow-brand-red/30">Salvar Referência</button>
-        </div>
-      </form>
-
-    </div>
-  </div>
-
   <!-- ==================== TOAST NOTIFICATION ==================== -->
   <div id="toast" class="fixed bottom-16 md:bottom-6 right-4 sm:right-6 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none px-4 py-3 rounded-xl bg-brand-card border border-brand-border shadow-2xl text-xs font-semibold text-white flex items-center gap-2">
     <span id="toast-icon">✓</span>
@@ -890,7 +807,6 @@
     let currentHeroId = 2; // Default to Bart_VFX Apple Morph Tutorial
     let savedList = JSON.parse(localStorage.getItem('motion_saved_items') || '[]');
     let completedList = JSON.parse(localStorage.getItem('motion_completed_items') || '[]');
-    let customItems = JSON.parse(localStorage.getItem('motion_custom_items') || '[]');
     let allData = [];
     let currentTypeFilter = 'all';
 
@@ -902,9 +818,8 @@
         if (banner) banner.classList.remove('hidden');
       }
 
-      // Merge base data with any custom added items
       const baseData = window.MOTION_DATA || [];
-      allData = [...baseData, ...customItems];
+      allData = [...baseData];
       
       updateStats();
       populateCreatorsAndStyles();
@@ -2458,65 +2373,6 @@
       setTimeout(() => {
         toast.classList.add('opacity-0', 'translate-y-20', 'pointer-events-none');
       }, 2500);
-    }
-
-    // Add Reference Modal
-    function openAddModal() {
-      document.getElementById('add-modal').classList.remove('opacity-0', 'pointer-events-none');
-      document.body.style.overflow = 'hidden';
-    }
-
-    function closeAddModal() {
-      document.getElementById('add-modal').classList.add('opacity-0', 'pointer-events-none');
-      document.getElementById('add-reference-form').reset();
-      document.body.style.overflow = '';
-    }
-
-    function handleAddNewReference(e) {
-      e.preventDefault();
-      const title = document.getElementById('add-title').value.trim();
-      const type = document.getElementById('add-type').value;
-      const creator = document.getElementById('add-creator').value.trim();
-      const platform = document.getElementById('add-platform').value;
-      const url = document.getElementById('add-url').value.trim();
-      const aspect = document.getElementById('add-aspect').value.trim() || '16:9';
-      const duration = document.getElementById('add-duration').value.trim() || 'Aula';
-      const style = document.getElementById('add-style').value;
-      const techniques = document.getElementById('add-techniques').value.trim();
-      const desc = document.getElementById('add-description').value.trim();
-
-      // Extract YouTube ID if applicable
-      let ytId = null;
-      const ytMatch = url.match(/(?:youtube\.com\/watch\?v=|youtu\.be\/|youtube\.com\/shorts\/)([a-zA-Z0-9_-]+)/);
-      if (ytMatch) ytId = ytMatch[1];
-
-      const newItem = {
-        id: allData.length + 1,
-        title,
-        type,
-        creator,
-        platform,
-        url,
-        has_link: true,
-        date: new Date().toLocaleDateString('pt-BR'),
-        aspect,
-        duration,
-        styles: [style],
-        techniques,
-        description: desc,
-        youtube_id: ytId,
-        is_bonus: true
-      };
-
-      customItems.push(newItem);
-      localStorage.setItem('motion_custom_items', JSON.stringify(customItems));
-      allData.push(newItem);
-
-      closeAddModal();
-      updateStats();
-      renderCarousels();
-      applyGridFilters();
-      showToast('Nova referência cadastrada com sucesso!');
     }
 
     // Custom Branded Fallback for Instagram, Pinterest, Templates
