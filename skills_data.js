@@ -37,6 +37,252 @@
 
 const DEFAULT_SKILL_TUTORIALS = [
   {
+    id: "sk-1795992000000",
+    slug: "stack-video-ia-14-repositorios-claude-code-ffmpeg-motion",
+    title: "Stack Completa de Vídeo com IA: 14 Repositórios Open Source para Claude Code, FFmpeg e Motion",
+    summary: "Guia prático que transforma uma lista de 14 repositórios open-source em um pipeline real de produção: baixe e transcreva takes, edite com FFmpeg via MCP, gere Reels automáticos e anime motion graphics e 3D direto em código.",
+    category: "Claude Code & Skills",
+    difficulty: "Intermediário",
+    duration: "15 min",
+    date: "29 de novembro de 2026",
+    icon: "🎬",
+    accent: "from-violet-500 to-fuchsia-600",
+    coverImage: "",
+    author: "Redação Motionflix",
+    source: {
+      platform: "Google Docs",
+      creator: "Curadoria de Repositórios GitHub",
+      handle: "",
+      postUrl: "",
+      materialUrl: "https://docs.google.com/document/u/0/d/1y0D_YQqIY6yKonPhElAlZ8v9agBNMGA9OTK8rswPEfM/mobilebasic?pli=1"
+    },
+    requirements: [
+      "Node.js 18+ (para rodar npx skills add e projetos Remotion/HTML)",
+      "Python 3.10+ e pip (para yt-dlp, whisper e MotionClone)",
+      "FFmpeg instalado no sistema (brew install ffmpeg no Mac ou winget install Gyan.FFmpeg no Windows)",
+      "Um agente de código compatível: Claude Code, Codex ou Cursor"
+    ],
+    tools: [
+      {
+        name: "yt-dlp",
+        type: "Ferramenta",
+        url: "https://github.com/yt-dlp/yt-dlp",
+        description: "Downloader de áudio e vídeo em linha de comando para capturar referências, B-rolls e takes em alta qualidade.",
+        price: "Grátis",
+        license: "Unlicense"
+      },
+      {
+        name: "OpenAI Whisper",
+        type: "Ferramenta",
+        url: "https://github.com/openai/whisper",
+        description: "Reconhecimento de fala robusto para gerar transcrições e legendas (.srt/.json) com timestamps precisos localmente.",
+        price: "Grátis",
+        license: "MIT"
+      },
+      {
+        name: "FFmpeg Skill (kajisho5)",
+        type: "Skill",
+        url: "https://github.com/kajisho5/ffmpeg-skill",
+        description: "Editor local para agentes com 42 ferramentas FFmpeg e servidor MCP: cortes, legendas, reframe 9:16 e loudness sem nuvem.",
+        price: "Grátis",
+        license: "Open Source"
+      },
+      {
+        name: "Claude FFmpeg Skill (ychoi-kr)",
+        type: "Skill",
+        url: "https://github.com/ychoi-kr/claude-ffmpeg-skill",
+        description: "Skill enxuta para ensinar o Claude Code a montar e executar pipelines FFmpeg complexos via terminal.",
+        price: "Grátis",
+        license: "Open Source"
+      },
+      {
+        name: "Ghost Editor",
+        type: "Skill",
+        url: "https://github.com/kurbaitaev/ghost-editor",
+        description: "Editor open-source para Claude Code: entra um take bruto de talking-head, sai um Reel finalizado em até 19 estilos visuais.",
+        price: "Grátis",
+        license: "MIT"
+      },
+      {
+        name: "Claude Shorts",
+        type: "Skill",
+        url: "https://github.com/AgriciDaniel/claude-shorts",
+        description: "Converte vídeos longos em Shorts com score de ganchos por IA, legendas animadas em Remotion e corte inteligente por áudio.",
+        price: "Grátis",
+        license: "MIT"
+      },
+      {
+        name: "Three.js Skills (CloudAI-X)",
+        type: "Skill",
+        url: "https://github.com/CloudAI-X/threejs-skills",
+        description: "Skills para criar cenas 3D, shaders e animações WebGL com Three.js guiadas por agente de código.",
+        price: "Grátis",
+        license: "MIT"
+      },
+      {
+        name: "Three.js Claude Skill Package",
+        type: "Skill",
+        url: "https://github.com/Impertio-Studio/Three.js-Claude-Skill-Package",
+        description: "24 skills determinísticas para Three.js, WebGL, WebGPU, React Three Fiber, Drei e física 3D no Claude Code.",
+        price: "Grátis",
+        license: "MIT"
+      },
+      {
+        name: "Motion Skills (iart.ai)",
+        type: "Skill",
+        url: "https://github.com/iart-ai/motion-skills",
+        description: "56 skills divididas em 19 pacotes (tipografia cinética, mapas estilo Vox, data-viz, lower thirds, Manim e WebGL) com loop de verificação visual.",
+        price: "Grátis",
+        license: "MIT"
+      },
+      {
+        name: "Motion Graphics (Barty-Bart)",
+        type: "Skill",
+        url: "https://github.com/Barty-Bart/motion-graphics",
+        description: "Conjunto de skills de motion graphics otimizadas para Claude Code e Codex.",
+        price: "Grátis",
+        license: "Open Source"
+      },
+      {
+        name: "Motion Graphics Skill (mattypark)",
+        type: "Skill",
+        url: "https://github.com/mattypark/Motion-graphics-skill",
+        description: "Skill para planejar, animar, legendar e aplicar sound design em vídeos completos renderizados localmente sem After Effects.",
+        price: "Grátis",
+        license: "Open Source"
+      },
+      {
+        name: "MotionClone",
+        type: "Repositório",
+        url: "https://github.com/LPengYang/MotionClone",
+        description: "Implementação oficial (ICLR 2025) para clonar o movimento de um vídeo de referência e transferi-lo para novas gerações de vídeo sem treino prévio.",
+        price: "Grátis",
+        license: "Open Source"
+      },
+      {
+        name: "HyperFrames (HeyGen)",
+        type: "Repositório",
+        url: "https://github.com/heygen-com/hyperframes",
+        description: "Editor de vídeo IA onde você escreve HTML/CSS/JS e renderiza MP4, com integração nativa para Claude Code, Codex e Studio App.",
+        price: "Grátis (App com plano free)",
+        license: "Apache 2.0"
+      },
+      {
+        name: "Awesome Claude Video Skills",
+        type: "Documentação",
+        url: "https://github.com/zhuyansen/awesome-claude-video-skills",
+        description: "Catálogo com mais de 180 repositórios e skills de vídeo para agentes de código, categorizados por tipo e nota de segurança.",
+        price: "Grátis",
+        license: "Open Source"
+      }
+    ],
+    intro: "<p>Em vez de instalar repositórios soltos, o segredo para produzir vídeos com agentes de código é montar uma esteira em <strong>5 camadas</strong>: captura (<code>yt-dlp</code> + <code>Whisper</code>), edição bruta (<code>FFmpeg Skills</code>), empacotamento para redes sociais (<code>Ghost Editor</code> / <code>Claude Shorts</code>), animação programática (<code>HyperFrames</code> / <code>Motion Skills</code> / <code>Three.js</code>) e transferência de movimento (<code>MotionClone</code>).</p><p>Abaixo está o passo a passo prático para conectar todos esses repositórios diretamente no seu terminal.</p>",
+    steps: [
+      {
+        title: "Monte a base de captura e transcrição local (yt-dlp + Whisper)",
+        body: "<p>Antes de editar ou animar, você precisa baixar referências e B-rolls limpos e gerar transcrições com timestamp exato por palavra para o agente saber onde cortar.</p>",
+        code: "# 1. Baixar vídeo de referência em MP4 (máxima qualidade)\nyt-dlp -f \"bv*+ba/b\" --merge-output-format mp4 \"URL_DO_VIDEO\" -o \"raw/take.mp4\"\n\n# 2. Transcrever localmente com timestamps em JSON e SRT\nwhisper raw/take.mp4 --model medium --language Portuguese --output_format all --output_dir transcript/",
+        codeLabel: "Terminal",
+        tip: "O arquivo .json gerado pelo Whisper entrega o tempo exato de cada palavra — essencial para legendas dinâmicas estilo TikTok/Reels e cortes precisos."
+      },
+      {
+        title: "Dê superpoderes de edição local ao agente com FFmpeg Skills",
+        body: "<p>Com <code>kajisho5/ffmpeg-skill</code> (42 ferramentas via MCP) ou <code>ychoi-kr/claude-ffmpeg-skill</code>, o Claude Code corta silêncios, normaliza áudio (-14 LUFS) e converte 16:9 para 9:16 direto na sua máquina, sem nuvem e sem API paga.</p>",
+        code: "# Instalar o servidor MCP / Skill de FFmpeg\nnpx skills add kajisho5/ffmpeg-skill\n\n# Exemplo de comando que o agente executa nos bastidores:\nffmpeg -i raw/take.mp4 -af \"loudnorm=I=-14:TP=-1.5:LRA=11\" -vf \"crop=ih*9/16:ih\" out/reel_9x16.mp4",
+        codeLabel: "Terminal",
+        tip: "Peça ao agente para gerar primeiro um proxy em 720p para validar o ritmo dos cortes antes de renderizar o arquivo final em 4K."
+      },
+      {
+        title: "Transforme takes brutos em Reels ou Shorts prontos (Ghost Editor & Claude Shorts)",
+        body: "<p>Se você gravou um talking-head com vários erros de fala, o <code>ghost-editor</code> descarta as tentativas ruins e aplica até 19 estilos prontos (Kinetic doc, Clean OS, Swiss Grid). Para podcasts ou vídeos longos, o <code>claude-shorts</code> pontua os melhores ganchos e renderiza em Remotion.</p>",
+        code: "# Instalar Ghost Editor no Claude Code\ngit clone https://github.com/kurbaitaev/ghost-editor ~/.claude/skills/ghost-editor\n\n# Ou instalar Claude Shorts para cortes de vídeo longo\ngit clone https://github.com/AgriciDaniel/claude-shorts ~/.claude/skills/claude-shorts",
+        codeLabel: "Terminal",
+        tip: "No Ghost Editor, sempre revise a página de aprovação de cortes (frame por frame) antes de liberar o render final com B-rolls e sound design."
+      },
+      {
+        title: "Gere Motion Graphics em código sem abrir o After Effects",
+        body: "<p>Para tipografia cinética, gráficos animados, mapas estilo Vox e lower thirds transparentes, instale pacotes específicos do <code>iart-ai/motion-skills</code> ou use o <code>heygen-com/hyperframes</code> (HTML/CSS direto para MP4).</p>",
+        code: "# Instalar HyperFrames (HTML-to-MP4) no seu agente\nnpx skills add heygen-com/hyperframes\n\n# Instalar pacotes específicos de Motion Skills\nnpx skills add iart-ai/motion-skills\nnpx skills add iart-ai/kinetic-typography-skills\nnpx skills add iart-ai/map-animation-skills",
+        codeLabel: "Terminal",
+        tip: "As skills da iart.ai usam um loop 'renderiza frame → tira screenshot → verifica', garantindo que o texto não vaze da safe area do Reels."
+      },
+      {
+        title: "Adicione 3D determinístico (Three.js) e clonagem de movimento (MotionClone)",
+        body: "<p>Quer cenas 3D em WebGL/WebGPU ou replicar exatamente o movimento de câmera de uma referência? Use os pacotes de Three.js para elementos 3D em código e o <code>MotionClone</code> (GPU recomendada) para transferir movimento em vídeos gerados por IA.</p>",
+        code: "# Instalar 24 skills determinísticas de Three.js\nnpx skills add Impertio-Studio/Three.js-Claude-Skill-Package\n\n# Clonar o MotionClone (ambiente Python + PyTorch/GPU)\ngit clone https://github.com/LPengYang/MotionClone\ncd MotionClone && pip install -r requirements.txt",
+        codeLabel: "Terminal",
+        tip: "Use o zhuyansen/awesome-claude-video-skills sempre que quiser descobrir novas skills — ele já classifica os repositórios por nota de segurança antes de você instalar."
+      }
+    ],
+    library: {
+      title: "Mapa Rápido dos 14 Repositórios por Função",
+      description: "Todos os links apontam direto para o repositório oficial no GitHub (duplicata do MotionClone removida e buscas de FFmpeg resolvidas).",
+      items: [
+        {
+          name: "Captura & Transcrição",
+          badge: "Camada 1",
+          description: "yt-dlp (download de vídeo/áudio) + OpenAI Whisper (transcrição local com timestamps).",
+          link: "https://github.com/yt-dlp/yt-dlp"
+        },
+        {
+          name: "Edição Local via FFmpeg",
+          badge: "Camada 2",
+          description: "kajisho5/ffmpeg-skill (42 ferramentas MCP) + ychoi-kr/claude-ffmpeg-skill.",
+          link: "https://github.com/kajisho5/ffmpeg-skill"
+        },
+        {
+          name: "Reels & Shorts Automáticos",
+          badge: "Camada 3",
+          description: "Ghost Editor (19 estilos de Reel) + Claude Shorts (long-to-short em Remotion).",
+          link: "https://github.com/kurbaitaev/ghost-editor"
+        },
+        {
+          name: "Motion Graphics em Código",
+          badge: "Camada 4",
+          description: "HyperFrames, iart-ai/motion-skills (56 skills), Barty-Bart/motion-graphics e mattypark/Motion-graphics-skill.",
+          link: "https://github.com/iart-ai/motion-skills"
+        },
+        {
+          name: "3D WebGL & Motion Transfer",
+          badge: "Camada 5",
+          description: "Three.js Skills, Three.js Claude Skill Package (24 skills) e MotionClone (ICLR 2025).",
+          link: "https://github.com/LPengYang/MotionClone"
+        },
+        {
+          name: "Diretório Curado de Segurança",
+          badge: "Radar",
+          description: "awesome-claude-video-skills (+180 repositórios categorizados e auditados).",
+          link: "https://github.com/zhuyansen/awesome-claude-video-skills"
+        }
+      ]
+    },
+    prompts: [
+      {
+        title: "1. Cortar take bruto e transformar em Reel (Ghost Editor + Whisper)",
+        description: "Ideal para transformar gravações com vários erros de fala em um Reel limpo e legendado.",
+        text: "Analise o vídeo em raw/take.mp4 usando o Whisper para identificar repetições e erros de fala. Descarte as tentativas ruins mantendo apenas a melhor entrega de cada frase, faça o reframe para 9:16 (1080x1920), normalize o áudio para -14 LUFS e aplique legendas dinâmicas no estilo Kinetic doc respeitando as safe areas do Instagram Reels."
+      },
+      {
+        title: "2. Criar cena de Motion Graphics em HTML/MP4 (HyperFrames)",
+        description: "Gera cards animados com easing exponencial e verificação de frame.",
+        text: "Usando a skill HyperFrames, crie uma animação de 10 segundos em 1080x1920 a 60fps mostrando 3 métricas de crescimento em cards glassmorphism escuros. Use easing exponencial na entrada, stagger de 120ms entre os cards, renderize um frame de teste aos 3s para verificar alinhamento e exporte o MP4 final."
+      },
+      {
+        title: "3. Extrair melhores momentos de podcast (Claude Shorts + FFmpeg)",
+        description: "Seleciona ganchos fortes e exporta cortes verticais centralizados.",
+        text: "Transcreva podcast_ep12.mp4 com Whisper, pontue os 3 trechos com maior potencial de retenção (gancho forte nos primeiros 3 segundos), corte cada clipe exatamente nos limites de frase sem cortar palavras, adicione crop vertical centralizado no falante e exporte os 3 arquivos prontos em exports/."
+      }
+    ],
+    checklist: [
+      "FFmpeg, Python e Node.js instalados e acessíveis no PATH do terminal",
+      "Teste rápido do yt-dlp + whisper gerando um .srt e .json válidos",
+      "Pelo menos 1 skill de edição (ffmpeg-skill ou ghost-editor) instalada em ~/.claude/skills/",
+      "Pelo menos 1 skill de motion em código (hyperframes ou motion-skills) testada com render de 1 frame",
+      "Pasta de saída (exports/) configurada com verificação de safe area para 9:16"
+    ],
+    tags: ["Claude Code", "Skills", "FFmpeg", "Whisper", "yt-dlp", "HyperFrames", "Ghost Editor", "Three.js", "MotionClone", "Open Source"]
+  },
+  {
     id: "sk-1795986000000",
     slug: "hyperframes-claude-code-17-efeitos",
     title: "HyperFrames + Claude Code: 17 efeitos de Reels feitos só com prompt (e zero editor)",
