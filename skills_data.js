@@ -37,6 +37,133 @@
 
 const DEFAULT_SKILL_TUTORIALS = [
   {
+    id: "sk-1795995600000",
+    slug: "estilo-curiosidades-claude-code-documentario-colagem",
+    title: "Estilo Curiosidades no Claude Code: Edite Reels Estilo Documentário em Colagem (Com Painel de Aprovação)",
+    summary: "Instale a skill open-source edicao-estilo-curiosidades no Claude Code e transforme um vídeo bruto falando para a câmera em um Reel 9:16 estilo documentário em colagem — com mesa escura, legenda amarela, 25 princípios visuais e painel HTML de aprovação.",
+    category: "Claude Code & Skills",
+    difficulty: "Intermediário",
+    duration: "60 min",
+    date: "29 de novembro de 2026",
+    icon: "🎞️",
+    accent: "from-amber-500 via-orange-500 to-rose-600",
+    coverImage: "",
+    author: "Redação Motionflix",
+    source: {
+      platform: "GitHub / YouTube",
+      creator: "Felipe Borges",
+      handle: "@FelipeBorgesFalaIA",
+      postUrl: "https://www.youtube.com/@FelipeBorgesFalaIA",
+      materialUrl: "https://github.com/Felpborges/edicao-estilo-curiosidades"
+    },
+    requirements: [
+      "Claude Code (ou app do Claude com acesso a arquivos e terminal)",
+      "Python 3.10+ e pip",
+      "FFmpeg instalado no sistema (brew install ffmpeg / winget install ffmpeg / apt install ffmpeg)",
+      "whisper.cpp (whisper-cli) com o modelo ggml-large-v3-turbo.bin",
+      "Um vídeo vertical bruto (1080×1920)"
+    ],
+    tools: [
+      {
+        name: "Edição Estilo Curiosidades",
+        type: "Skill",
+        url: "https://github.com/Felpborges/edicao-estilo-curiosidades",
+        description: "Skill em português para Claude Code que edita Reels 9:16 no estilo documentário em colagem com 25 princípios visuais e painel HTML de aprovação.",
+        price: "Grátis (vídeos editados podem ser usados comercialmente)",
+        license: "CC BY-NC 4.0"
+      },
+      {
+        name: "whisper.cpp",
+        type: "Ferramenta",
+        url: "https://github.com/ggml-org/whisper.cpp",
+        description: "Implementação em C/C++ do Whisper para transcrição local rápida e alinhamento preciso de palavras (ctx.ataque).",
+        price: "Grátis",
+        license: "MIT"
+      },
+      {
+        name: "FFmpeg",
+        type: "Ferramenta",
+        url: "https://ffmpeg.org",
+        description: "Motor de processamento de áudio e vídeo usado nos cortes, normalização e renderização final.",
+        price: "Grátis",
+        license: "LGPL / GPL"
+      }
+    ],
+    intro: "<p>Criada por <strong>Felipe Borges (@FelipeBorgesFalaIA)</strong> a partir da análise quadro a quadro de 5 reels de referência (<code>@fineasjackson</code>), esta skill transforma o Claude Code em um editor estilo <em>documentário em colagem</em>.</p><p><strong>Regra central:</strong> 79% a 86% do tempo é cena em tela cheia sobre mesa escura (<code>#100e0c</code> / <code>#221f1d</code>), com cartões de borda clara, discos creme, legenda amarela em tarja escura e cortes secos amarrados exatamente ao ataque da palavra.</p>",
+    steps: [
+      {
+        title: "Clonar a skill na pasta do Claude Code",
+        body: "<p>Baixe o repositório oficial diretamente para o diretório de skills do Claude Code no seu sistema.</p>",
+        code: "# macOS / Linux\ngit clone https://github.com/Felpborges/edicao-estilo-curiosidades.git ~/.claude/skills/edicao-estilo-curiosidades\n\n# Windows (PowerShell)\ngit clone https://github.com/Felpborges/edicao-estilo-curiosidades.git \"$env:USERPROFILE\\.claude\\skills\\edicao-estilo-curiosidades\"",
+        codeLabel: "Terminal",
+        tip: "Para atualizar a skill no futuro, basta rodar: git -C ~/.claude/skills/edicao-estilo-curiosidades pull"
+      },
+      {
+        title: "Instalar dependências Python e verificar o ambiente",
+        body: "<p>Entre na pasta da skill, instale os pacotes Python necessários (<code>numpy</code>, <code>opencv</code>, <code>Pillow</code>) e execute o script de diagnóstico para confirmar se <code>ffmpeg</code>, <code>whisper-cli</code> e o modelo <code>ggml-large-v3-turbo.bin</code> estão prontos.</p>",
+        code: "cd ~/.claude/skills/edicao-estilo-curiosidades\npip install -r requirements.txt\npython3 ferramentas/verifica_ambiente.py",
+        codeLabel: "Terminal",
+        tip: "Se o modelo do whisper.cpp estiver em outra pasta, defina a variável WHISPER_MODEL ou salve em ~/.cache/whisper-cpp/ggml-large-v3-turbo.bin."
+      },
+      {
+        title: "Rodar o pipeline e escolher os designs no Painel HTML",
+        body: "<p>Abra o Claude Code na pasta do seu vídeo bruto e peça a edição. O Claude corta silêncios e erros, divide o vídeo em trechos e <strong>abre um painel HTML local</strong> com exatamente <strong>3 opções visuais (A, B, C)</strong> por trecho e a recomendação marcada.</p><p>Você escolhe os designs, clica em <em>Copiar plano</em>, cola no chat, fornece suas imagens/prints e o motor Python renderiza o Reel final.</p>",
+        code: "# Dentro da pasta com o seu vídeo bruto (ex.: meu-reel.mp4):\nclaude\n\n# No chat do Claude Code, peça:\nEdita esse vídeo no estilo curiosidades. O bruto é meu-reel.mp4, o tema é [o assunto].",
+        codeLabel: "Claude Code",
+        tip: "Qualidade antes da velocidade: reserve cerca de 1 hora por Reel para aprovar o painel e validar as imagens do seu tema."
+      }
+    ],
+    library: {
+      title: "Destaques dos 25 Princípios Visuais (P01 a P25)",
+      description: "Biblioteca de composição medida quadro a quadro incluída em references/principios/.",
+      items: [
+        {
+          name: "Legendas & Tipografia (P01–P05)",
+          badge: "Texto",
+          description: "Legenda amarela em tarja escura (P01), título sobre o rosto (P02), palavra a palavra (P03), rótulo digitado (P04) e etiqueta de papel (P05).",
+          link: "https://github.com/Felpborges/edicao-estilo-curiosidades/blob/main/references/principios/_INDICE.md"
+        },
+        {
+          name: "Cartões & Câmera Viva (P06–P13)",
+          badge: "Colagem",
+          description: "Imagem em cartão inclinado com câmera viva (P06), pilha de cartões (P08), cartão que cai por cima (P09) e viagem de câmera entre peças (P11).",
+          link: "https://github.com/Felpborges/edicao-estilo-curiosidades/blob/main/references/principios/_INDICE.md"
+        },
+        {
+          name: "Recortes, Mapas & 3D (P14–P25)",
+          badge: "Avançado",
+          description: "Disco creme com recorte (P14), lupa circular (P15), documento com marca-texto (P20), mapa com marcação (P22) e cena 3D narrativa (P24).",
+          link: "https://github.com/Felpborges/edicao-estilo-curiosidades/blob/main/references/principios/_INDICE.md"
+        }
+      ]
+    },
+    prompts: [
+      {
+        title: "1. Iniciar edição completa no Estilo Curiosidades",
+        description: "Dispara o fluxo completo: corte limpo, transcrição e abertura do painel HTML.",
+        text: "Edita esse vídeo no estilo curiosidades. O bruto é meu-reel.mp4, o tema é [descreva o assunto]."
+      },
+      {
+        title: "2. Abrir apenas o painel de planejamento",
+        description: "Útil para revisar ou alterar as escolhas de design de um projeto em andamento.",
+        text: "Abre o painel de edição desse vídeo."
+      },
+      {
+        title: "3. Trocar princípio visual de um trecho específico",
+        description: "Ajusta o design mantendo as regras de piso de leitura e corte seco no ataque da palavra.",
+        text: "No trecho 04, troque a opção escolhida para pilha de cartões (P08) e mantenha a transição por corte seco exatamente no ataque da palavra."
+      }
+    ],
+    checklist: [
+      "python3 ferramentas/verifica_ambiente.py retornou tudo OK (ffmpeg, whisper-cli, numpy, opencv, Pillow)",
+      "Vídeo bruto em 9:16 (1080×1920) na pasta de trabalho",
+      "Painel HTML revisado com escolha A/B/C para cada trecho",
+      "Imagens do tema aprovadas e conferidas (sem dados sensíveis ou marcas não autorizadas)",
+      "Render final conferido com a lista do que foi e do que não foi verificado"
+    ],
+    tags: ["Claude Code", "Skills", "Estilo Curiosidades", "Felipe Borges", "Reels", "FFmpeg", "whisper.cpp", "Documentário em Colagem"]
+  },
+  {
     id: "sk-1795992000000",
     slug: "stack-video-ia-14-repositorios-claude-code-ffmpeg-motion",
     title: "Stack Completa de Vídeo com IA: 14 Repositórios Open Source para Claude Code, FFmpeg e Motion",
