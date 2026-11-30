@@ -1160,6 +1160,7 @@
             platforms: {},
             firstId: item.id,
             ytId: null,
+            sampleThumb: null,
             sampleUrl: null,
             sampleTech: item.techniques || '',
             items: []
@@ -1168,6 +1169,9 @@
         creatorMap[c].count++;
         creatorMap[c].items.push(item);
         if (!creatorMap[c].ytId && item.youtube_id) creatorMap[c].ytId = item.youtube_id;
+        if (item.thumbnail && (!creatorMap[c].sampleThumb || (creatorMap[c].sampleThumb.endsWith('.svg') && !item.thumbnail.endsWith('.svg')))) {
+          creatorMap[c].sampleThumb = item.thumbnail;
+        }
         if (!creatorMap[c].sampleUrl && item.url) creatorMap[c].sampleUrl = item.url;
         (item.styles || []).forEach(s => {
           creatorMap[c].styles[s] = (creatorMap[c].styles[s] || 0) + 1;
@@ -1190,6 +1194,7 @@
           primaryPlatform: sortedPlats[0] ? sortedPlats[0][0] : 'Web',
           dominantStyle: sortedStyles[0] ? sortedStyles[0][0] : 'Motion Design',
           ytId: c.ytId,
+          sampleThumb: c.sampleThumb,
           sampleUrl: c.sampleUrl,
           sampleTech: c.sampleTech,
           items: c.items
@@ -1327,7 +1332,7 @@
           hex = '0D9488';
         }
 
-        const coverBannerImg = c.ytId ? `https://img.youtube.com/vi/${c.ytId}/mqdefault.jpg` : '';
+        const coverBannerImg = c.ytId ? `https://img.youtube.com/vi/${c.ytId}/mqdefault.jpg` : (c.sampleThumb || '');
         const avatarUrl = getCreatorAvatarUrl(c.name, hex);
 
         const card = document.createElement('div');
@@ -1425,7 +1430,7 @@
       if (!modal || !content) return;
 
       const avatarUrl = getCreatorAvatarUrl(c.name, 'E50914');
-      const coverBannerImg = c.ytId ? `https://img.youtube.com/vi/${c.ytId}/maxresdefault.jpg` : '';
+      const coverBannerImg = c.ytId ? `https://img.youtube.com/vi/${c.ytId}/maxresdefault.jpg` : (c.sampleThumb || '');
       const platIcon = getPlatformIcon(c.primaryPlatform);
 
       const styleBadges = c.rawStyles.map(s => `
@@ -1752,6 +1757,8 @@
       const backdrop = document.getElementById('hero-backdrop');
       if (item.youtube_id) {
         backdrop.style.backgroundImage = `url('https://img.youtube.com/vi/${item.youtube_id}/maxresdefault.jpg')`;
+      } else if (item.thumbnail) {
+        backdrop.style.backgroundImage = `url('${item.thumbnail}')`;
       } else {
         backdrop.style.backgroundImage = `linear-gradient(135deg, #1e1b4b 0%, #0f172a 100%)`;
       }
