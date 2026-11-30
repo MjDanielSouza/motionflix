@@ -232,10 +232,16 @@
   <div id="reading-modal" class="fixed inset-0 z-50 hidden overflow-y-auto bg-black/80 backdrop-blur-md p-3 sm:p-6 md:p-8 flex items-center justify-center animate-fadeIn">
     <div class="relative w-full max-w-4xl bg-brand-card border border-brand-border rounded-2xl sm:rounded-3xl shadow-2xl overflow-hidden my-auto">
       
-      <!-- Modal Close Button -->
-      <button onclick="closeReadingModal()" class="absolute top-4 right-4 z-20 w-9 h-9 rounded-full bg-black/70 hover:bg-black text-white flex items-center justify-center transition-transform hover:scale-110">
-        ✕
-      </button>
+      <!-- Modal Top Actions -->
+      <div class="absolute top-4 right-4 z-20 flex items-center gap-2">
+        <button id="modal-share-btn" onclick="shareInsight(currentModalId, event)" class="h-9 px-3.5 rounded-full bg-black/70 hover:bg-indigo-600 text-white text-xs font-bold flex items-center gap-1.5 border border-white/15 backdrop-blur-md transition-all">
+          <span>🔗</span>
+          <span>Compartilhar</span>
+        </button>
+        <button onclick="closeReadingModal()" class="w-9 h-9 rounded-full bg-black/70 hover:bg-black text-white flex items-center justify-center transition-transform hover:scale-110">
+          ✕
+        </button>
+      </div>
 
       <!-- Modal Header Cover -->
       <div class="relative h-56 sm:h-80 w-full overflow-hidden">
@@ -306,17 +312,26 @@
         </div>
 
         <!-- Modal Footer Actions -->
-        <div class="mt-8 pt-6 border-t border-white/10 flex items-center justify-between">
-          <button onclick="closeReadingModal()" class="px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-semibold transition-colors">
-            ← Voltar para o Radar
-          </button>
+        <div class="mt-8 pt-6 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
+          <div class="flex items-center gap-2">
+            <button onclick="closeReadingModal()" class="px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-semibold transition-colors">
+              ← Voltar para o Radar
+            </button>
+            <button onclick="shareInsight(currentModalId, event)" class="px-4 py-2 rounded-xl bg-indigo-600/20 hover:bg-indigo-600 text-indigo-300 hover:text-white border border-indigo-500/30 text-xs font-bold transition-all flex items-center gap-1.5">
+              <span>🔗</span>
+              <span>Compartilhar matéria</span>
+            </button>
+          </div>
           <a href="index.html" class="inline-flex items-center gap-1.5 text-xs text-indigo-400 hover:text-indigo-300 font-semibold">
-            Ir para Tutoriais em Vídeo →
+            Ir para o Catálogo →
           </a>
         </div>
       </div>
     </div>
   </div>
+
+  <!-- Toast -->
+  <div id="toast" class="fixed bottom-20 md:bottom-8 left-1/2 -translate-x-1/2 z-[60] px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-bold shadow-2xl shadow-indigo-600/30 opacity-0 pointer-events-none transition-opacity duration-300">✓ Link da matéria copiado!</div>
 
   <!-- ==================== MOBILE BOTTOM NAVBAR (STANDARDIZED) ==================== -->
   <nav class="fixed bottom-0 left-0 right-0 z-40 bg-brand-dark/95 backdrop-blur-xl border-t border-brand-border/80 px-2 py-1.5 flex items-center justify-around md:hidden text-[10px] font-medium text-slate-400 shadow-2xl">
@@ -348,12 +363,22 @@
     let allInsights = [];
     let currentCategory = 'all';
     let searchQuery = '';
+    let currentModalId = null;
 
     // Init
     document.addEventListener('DOMContentLoaded', () => {
       loadInsights();
       renderAll();
+      openFromHash();
+      window.addEventListener('hashchange', openFromHash);
     });
+
+    function openFromHash() {
+      const id = decodeURIComponent(location.hash.replace(/^#\/?/, ''));
+      if (id && allInsights.some(i => i.id === id)) {
+        openReadingModal(id, false);
+      }
+    }
 
     function loadInsights() {
       allInsights = [...DEFAULT_INSIGHTS];
@@ -444,6 +469,10 @@
                 <span>Ler Matéria Completa</span>
                 <span>→</span>
               </button>
+              <button onclick="shareInsight('${featured.id}', event)" class="px-4 py-2.5 rounded-xl bg-white/5 hover:bg-white/15 text-slate-200 hover:text-white border border-white/10 font-semibold text-sm transition-all flex items-center gap-1.5" title="Compartilhar matéria">
+                <span>🔗</span>
+                <span>Compartilhar</span>
+              </button>
               ${renderAuthorChip(featured, false)}
             </div>
           </div>
@@ -495,14 +524,17 @@
               ` : ''}
             </div>
 
-            <div class="mt-6 pt-3 border-t border-white/10 flex items-center justify-between">
+            <div class="mt-6 pt-3 border-t border-white/10 flex items-center justify-between gap-2">
               <div class="flex flex-wrap gap-1">
                 ${(item.tags || []).slice(0, 2).map(t => `<span class="text-[10px] px-2 py-0.5 rounded bg-white/5 text-slate-400 font-medium">${t}</span>`).join('')}
               </div>
-              <button onclick="openReadingModal('${item.id}')" class="text-xs text-indigo-400 hover:text-indigo-300 font-bold inline-flex items-center gap-1 group-hover:translate-x-1 transition-transform">
-                <span>Ler</span>
-                <span>→</span>
-              </button>
+              <div class="flex items-center gap-3 shrink-0">
+                <button onclick="shareInsight('${item.id}', event)" class="text-xs text-slate-400 hover:text-white font-semibold transition-colors" title="Compartilhar matéria">🔗 Compartilhar</button>
+                <button onclick="openReadingModal('${item.id}')" class="text-xs text-indigo-400 hover:text-indigo-300 font-bold inline-flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+                  <span>Ler</span>
+                  <span>→</span>
+                </button>
+              </div>
             </div>
           </div>
         </article>
@@ -528,9 +560,13 @@
       renderAll();
     }
 
-    function openReadingModal(id) {
+    function openReadingModal(id, updateHash = true) {
       const item = allInsights.find(i => i.id === id);
       if (!item) return;
+      currentModalId = id;
+      if (updateHash && location.hash !== '#/' + id) {
+        history.replaceState(null, '', '#/' + id);
+      }
 
       document.getElementById('modal-cover').src = item.coverImage;
       document.getElementById('modal-category').innerText = item.category;
@@ -597,6 +633,32 @@
     function closeReadingModal() {
       document.getElementById('reading-modal').classList.add('hidden');
       document.body.style.overflow = '';
+      currentModalId = null;
+      if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+    }
+
+    function shareInsight(id, event) {
+      if (event) event.stopPropagation();
+      const item = allInsights.find(i => i.id === id);
+      if (!item) return;
+      const url = location.origin + location.pathname + '#/' + item.id;
+      const isMobile = /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent);
+      if (isMobile && navigator.share) {
+        navigator.share({ title: item.title, text: item.summary, url }).catch(() => {});
+        return;
+      }
+      const done = () => {
+        const toast = document.getElementById('toast');
+        toast.style.opacity = '1';
+        setTimeout(() => { toast.style.opacity = '0'; }, 1800);
+      };
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(url).then(done);
+      } else {
+        const ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        document.execCommand('copy'); ta.remove(); done();
+      }
     }
   </script>
 </body>
