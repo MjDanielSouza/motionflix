@@ -4,6 +4,255 @@
 
 const DEFAULT_INSIGHTS = [
   {
+    id: "ins-015",
+    title: "Remotion vs. HyperFrames: O Duelo dos Motores Open-Source de Vídeo por Código — Benchmarks, Tokens, Comunidade, Licenças e Comandos",
+    slug: "remotion-vs-hyperframes-duelo-motores-video-codigo-benchmarks-tokens-comunidade-comandos",
+    category: "Repositórios Open Source",
+    badgeColor: "from-blue-500 via-cyan-500 to-emerald-500",
+    date: "30 de Novembro de 2026",
+    readTime: "11 min de leitura",
+    author: "Daniel Souza",
+    authorAvatar: "assets/daniel_souza.jpg",
+    authorInstagram: "https://www.instagram.com/7danielsouza/",
+    coverImage: "assets/capa-remotion-vs-hyperframes.jpg",
+    summary: "A comunidade de vídeo programático e agentes de IA está dividida entre o veterano Remotion (React + TypeScript) e o meteórico HyperFrames da HeyGen (HTML + CSS + GSAP). Colocamos os dois no ringue com números reais de novembro de 2026: estrelas no GitHub, tempo de render, consumo de tokens na IA, pegadinhas de licença e os comandos exatos para instalar e usar cada um.",
+    keyTakeaways: [
+      "Arquitetura define o fluxo: o Remotion transforma componentes React/TSX em frames (ideal para devs e players embutidos), enquanto o HyperFrames renderiza HTML + CSS + GSAP puro sem build step (feito sob medida para agentes de IA e criadores visuais).",
+      "Cada um vence em uma arena de performance: o Remotion é 2,6× a 3,3× mais rápido no render local de motion graphics puros, mas o HyperFrames vira o jogo em vídeos reais com footage/overlays (1,3× a 1,75× mais FPS) e ocupa ~6,5× menos espaço em disco.",
+      "Olho no bolso (licença e tokens): o HyperFrames já passou de 93k stars no GitHub com licença Apache 2.0 (grátis para qualquer empresa), mas tende a consumir mais tokens em vídeos longos por usar loops visuais de QA — enquanto o Remotion é mais econômico nas revisões graças ao TypeScript, porém cobra licença a partir de 4 funcionários."
+    ],
+    contentHtml: `
+      <p class="text-lg text-slate-300 leading-relaxed mb-6 font-medium">Se você acompanha o universo de Motion Design com Inteligência Artificial, já percebeu que a comunidade se partiu ao meio. No canto azul do ringue, o veterano <strong>Remotion</strong>, padrão ouro de vídeo programático desde 2020. No canto verde-ciano, o meteórico <strong>HyperFrames</strong> (lançado pela HeyGen em março de 2026), que ultrapassou 93 mil estrelas no GitHub em apenas oito meses apostando em uma tese direta: <em>agentes de IA escrevem HTML puro mais rápido do que React</em>.</p>
+
+      <p class="text-slate-300 leading-relaxed mb-6">Por baixo dos panos, ambos fazem o mesmo truque: abrem um Chrome sem janela (<em>headless browser</em>), avançam a animação quadro a quadro, capturam cada frame e entregam para o <strong>FFmpeg</strong> empacotar um MP4 determinístico (idêntico pixel por pixel em qualquer render). Mas, na prática, escolher um ou outro muda radicalmente seu <strong>tempo de render</strong>, o <strong>consumo de tokens da sua IA</strong>, o peso no seu SSD, as ferramentas de apoio disponíveis — e até quanto sua produtora precisa pagar de licença.</p>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">1. A Diferença Real por Baixo do Capô: React vs. HTML Puro</h3>
+      <ul class="list-disc list-inside space-y-3 text-slate-300 mb-6 bg-slate-900/50 p-5 rounded-xl border border-white/5">
+        <li><strong>Remotion (React + TypeScript):</strong> cada vídeo é uma aplicação React completa. Você lê o quadro atual com o hook <code>useCurrentFrame()</code> e calcula posição, escala, opacidade e física de mola com <code>interpolate()</code> e <code>spring()</code>. Como tudo passa por TypeScript e bundler, erros de sintaxe são travados antes do render — e o mesmo componente pode rodar ao vivo dentro de um site ou SaaS via <strong>Remotion Player</strong>.</li>
+        <li><strong>HyperFrames (HTML + CSS + GSAP):</strong> cada cena é uma página HTML comum controlada por uma timeline <strong>GSAP</strong> pausada, que o renderizador avança frame a frame. Não há etapa de compilação nem pasta <code>node_modules</code> gigante por projeto: qualquer animação web (SVG, Tailwind, gráficos, código gerado por um agente) vira MP4 direto. O contraponto, admitido no próprio guia da HeyGen, é que violar o contrato da timeline (como usar relógio real ou aleatoriedade sem <em>seed</em>) faz o vídeo "quebrar silenciosamente" no visual.</li>
+      </ul>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">2. Comunidade, Adoção e Ecossistema: Qual é Maior Hoje?</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">Aqui existe uma diferença importante entre <strong>crescimento explosivo no GitHub</strong> e <strong>maturidade acumulada em produção</strong>. Veja o retrato atualizado no fim de novembro de 2026:</p>
+
+      <div class="overflow-x-auto my-6">
+        <table class="w-full text-left border-collapse border border-white/10 rounded-xl overflow-hidden bg-slate-900/60 text-sm">
+          <thead>
+            <tr class="bg-white/5 text-slate-200 border-b border-white/10">
+              <th class="p-3 font-semibold">Critério (Nov/2026)</th>
+              <th class="p-3 font-semibold text-blue-300">Remotion</th>
+              <th class="p-3 font-semibold text-emerald-300">HyperFrames (HeyGen)</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-white/5 text-slate-300">
+            <tr>
+              <td class="p-3 font-medium text-white">Lançamento</td>
+              <td class="p-3">Junho de 2020 (6+ anos de estrada)</td>
+              <td class="p-3">Março de 2026 (~8 meses de vida)</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-medium text-white">GitHub Stars (30/11/2026)</td>
+              <td class="p-3">~76.700 stars (6.604 forks)</td>
+              <td class="p-3 text-emerald-400 font-semibold">~93.000 stars (8.691 forks)</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-medium text-white">Downloads no npm</td>
+              <td class="p-3 text-blue-300 font-semibold">~2,2M / semana (produção consolidada)</td>
+              <td class="p-3">~1,4M / semana (crescimento acelerado)</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-medium text-white">Licença</td>
+              <td class="p-3">Remotion License (grátis até 3 pessoas)</td>
+              <td class="p-3 text-emerald-400 font-semibold">Apache 2.0 (grátis para qualquer empresa)</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-medium text-white">Pré-requisitos</td>
+              <td class="p-3">Node 16+ (FFmpeg já vem embutido)</td>
+              <td class="p-3">Node 22.19+ e FFmpeg instalado à parte</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-medium text-white">Interface Visual</td>
+              <td class="p-3">Remotion Studio (browser) + Player embutível</td>
+              <td class="p-3">Preview no browser + <strong>HyperFrames Studio</strong> (app desktop grátis)</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-medium text-white">Render na Nuvem</td>
+              <td class="p-3 text-blue-300 font-semibold">Remotion Lambda (AWS, ultra maduro)</td>
+              <td class="p-3">HeyGen Cloud, AWS Lambda, Cloud Run ou Docker</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="text-slate-300 leading-relaxed mb-4"><strong>O que isso implica em ferramentas de apoio e material de estudo?</strong></p>
+      <ul class="list-disc list-inside space-y-2 text-slate-300 mb-6 bg-slate-900/50 p-5 rounded-xl border border-white/5">
+        <li><strong>Ecossistema Remotion (profundidade):</strong> 6 anos de comunidade resultaram em dezenas de cursos, templates prontos, bibliotecas comunitárias como o <strong>Remocn</strong> e pacotes oficiais para tudo: <code>@remotion/three</code> (3D), <code>@remotion/lottie</code>, <code>@remotion/rive</code>, <code>@remotion/skia</code>, <code>@remotion/captions</code> e <code>@remotion/transitions</code>. Se você travar em um bug raro, provavelmente já existe solução documentada no Discord ou GitHub.</li>
+        <li><strong>Ecossistema HyperFrames (nativo de agentes):</strong> nasceu já pensado para Claude Code, Codex, Cursor e Antigravity. Traz um <strong>catálogo oficial com ~450 blocos prontos</strong> (transições, legendas cinéticas, gráficos, mapas, câmera 3D), <strong>9 skills oficiais</strong> — incluindo <code>/figma</code>, engenharia reversa de vídeos (<code>/reverse-any-video</code>) e até uma skill de migração (<code>/remotion-to-hyperframes</code>) — além do app desktop gratuito <strong>HyperFrames Studio</strong>, para editar gravações reais conversando sem tocar no terminal.</li>
+      </ul>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">3. Tempo de Render e Peso em Disco: Os Benchmarks Reais</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">Quem pesquisa "qual renderiza mais rápido" costuma achar respostas opostas — e há um motivo técnico claro. Dois benchmarks independentes de <strong>novembro de 2026</strong> (Orkas em máquina local Apple Silicon e StaffOS em servidor Linux 8-vCPU) mostram que <strong>cada motor domina um tipo de carga</strong>:</p>
+
+      <div class="overflow-x-auto my-6">
+        <table class="w-full text-left border-collapse border border-white/10 rounded-xl overflow-hidden bg-slate-900/60 text-sm">
+          <thead>
+            <tr class="bg-white/5 text-slate-200 border-b border-white/10">
+              <th class="p-3 font-semibold">Cenário Testado (Nov/2026)</th>
+              <th class="p-3 font-semibold text-blue-300">Remotion (v4.0.543)</th>
+              <th class="p-3 font-semibold text-emerald-300">HyperFrames (v0.9.38–43)</th>
+              <th class="p-3 font-semibold">Vencedor</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-white/5 text-slate-300">
+            <tr>
+              <td class="p-3 font-medium text-white">Setup de projeto novo (Orkas, M4 Max)</td>
+              <td class="p-3">1m 34s (338 pacotes)</td>
+              <td class="p-3 text-emerald-400 font-semibold">19,7s (sem npm install local)</td>
+              <td class="p-3 text-emerald-300">HyperFrames (~4,8×)</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-medium text-white">Espaço em disco por projeto (Orkas)</td>
+              <td class="p-3">771 MB a 950 MB por projeto</td>
+              <td class="p-3 text-emerald-400 font-semibold">119 MB (+ 193 MB browser compartilhado)</td>
+              <td class="p-3 text-emerald-300">HyperFrames (~6,5× menor)</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-medium text-white">Motion puro 8s 1080p30 — 1º / 2º render</td>
+              <td class="p-3 text-blue-300 font-semibold">4,4s / 2,8s (CRF 18 padrão)</td>
+              <td class="p-3">14,3s / 7,3s (CRF 16 + cold start npx)</td>
+              <td class="p-3 text-blue-300">Remotion (2,6× a 3,3×)</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-medium text-white">Footage + Overlays 1080×1920 (StaffOS, 8 vCPUs)</td>
+              <td class="p-3">11,2 fps (13,2 fps em chunk 30s)</td>
+              <td class="p-3 text-emerald-400 font-semibold">17,7 fps (23,1 fps em chunk 30s)</td>
+              <td class="p-3 text-emerald-300">HyperFrames (1,3× a 1,75×)</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-medium text-white">Vídeo com Canal Alpha atrás do speaker</td>
+              <td class="p-3">6,4 fps (extrai alpha como PNG/frame)</td>
+              <td class="p-3 text-emerald-400 font-semibold">12,7 fps</td>
+              <td class="p-3 text-emerald-300">HyperFrames (~2×)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="p-4 rounded-xl bg-indigo-500/10 border border-indigo-500/30 text-sm text-indigo-200 mb-6">
+        <strong>Resumo do render:</strong> para <strong>motion graphics puros e curtos rodando localmente</strong>, o <strong>Remotion</strong> entrega renders mais rápidos (e evita o cold-start do <code>npx</code>). Já quando entra <strong>vídeo real (talking-head / UGC) com legendas, callouts e canal alpha</strong>, o <strong>HyperFrames</strong> vira o jogo. <em>Bônus:</em> aceleradores open-source como <strong>Strobe</strong> e <strong>ultrafast.mov</strong> já estão surgindo para acelerar ambos entre 3× e 11×.
+      </div>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">4. Tempo de Construção com IA e Consumo de Tokens: Qual Pesa Mais no Bolso?</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">Essa é a dúvida número 1 de quem usa agentes de IA (Antigravity, Claude Code, Codex ou Cursor) para construir vídeos: <strong>os dois gastam a mesma quantidade de tokens e esforço da IA para montar o mesmo vídeo?</strong> Na prática, <strong>não</strong> — e a vantagem muda conforme o tamanho e a complexidade da peça:</p>
+
+      <div class="overflow-x-auto my-6">
+        <table class="w-full text-left border-collapse border border-white/10 rounded-xl overflow-hidden bg-slate-900/60 text-sm">
+          <thead>
+            <tr class="bg-white/5 text-slate-200 border-b border-white/10">
+              <th class="p-3 font-semibold">Métrica com Agente de IA</th>
+              <th class="p-3 font-semibold text-blue-300">Remotion</th>
+              <th class="p-3 font-semibold text-emerald-300">HyperFrames</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-white/5 text-slate-300">
+            <tr>
+              <td class="p-3 font-medium text-white">Tempo de construção (1 promo — teste HeyGen)</td>
+              <td class="p-3">12 min 30 s (10 arquivos TS / 1.037 linhas)</td>
+              <td class="p-3 text-emerald-400 font-semibold">11 min 50 s (4 arquivos HTML / 822 linhas)</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-medium text-white">Volume de código em clipe de 8s (Orkas)</td>
+              <td class="p-3">138 linhas (React/TSX)</td>
+              <td class="p-3 text-emerald-400 font-semibold">91 linhas (HTML/CSS/GSAP)</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-medium text-white">Tokens em peças curtas (5s a 20s)</td>
+              <td class="p-3">Moderado (mais boilerplate de React)</td>
+              <td class="p-3 text-emerald-400 font-semibold">Leve vantagem (menos arquivos e zero build)</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-medium text-white">Tokens em vídeos longos/complexos (1 min+)</td>
+              <td class="p-3 text-blue-300 font-semibold">Mais previsível e econômico (TypeScript trava bugs)</td>
+              <td class="p-3 text-amber-300">Mais "token-hungry" (skills pesadas + loops visuais)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <ul class="list-disc list-inside space-y-2 text-slate-300 mb-6 bg-slate-900/50 p-5 rounded-xl border border-white/5">
+        <li><strong>Por que o HyperFrames pode gastar mais tokens em vídeos longos:</strong> além de carregar skills extensas no contexto, erros de animação em HTML/GSAP costumam ser "silenciosos" (o código roda sem erro, mas o visual fica desalinhado). Isso obriga o agente a renderizar frames, inspecionar screenshots com visão computacional (que consomem muitos tokens de entrada) e repetir ciclos de correção. Em um teste real de custo de API para um vídeo complexo de 1m24s (Woshipm), o <strong>Remotion</strong> fechou a peça inteira por <strong>US$ 43</strong>, enquanto o <strong>HyperFrames</strong> já havia gasto <strong>US$ 28</strong> ainda pela metade. <em>(Em novembro de 2026, a própria HeyGen publicou um novo coding harness interno no HyperFrames Studio que organiza o contexto sob demanda e promete cortar ~30% desse gasto frente ao Claude Code padrão.)</em></li>
+        <li><strong>Por que o Remotion economiza nas revisões:</strong> componentes React isolados + checagem de tipos do TypeScript permitem alterar a cena 5 sem quebrar a cena 2, e erros são pegos via texto em segundos sem gastar tokens de visão.</li>
+        <li><strong>Regra de ouro para economizar tokens nos DOIS:</strong> nunca peça 60 segundos prontos em um único prompt ("one-shot"). Construa <strong>cena por cena</strong>, valide 1 frame em 720p, troque de chat quando o histórico ficar longo e instale apenas as skills que vai realmente usar.</li>
+      </ul>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">5. A Pegadinha da Licença e Custos (Leia Antes de Escolher para sua Produtora)</h3>
+      <div class="p-5 rounded-2xl bg-amber-500/10 border border-amber-500/30 mb-6 text-sm text-amber-100 space-y-2">
+        <p><strong>HyperFrames (Apache 2.0):</strong> 100% gratuito para rodar localmente ou no seu próprio servidor/Docker/AWS — seja você freelancer solo ou uma agência com 50 pessoas, sem royalties. Só há custo se você optar pela nuvem da HeyGen (créditos) ou pelo plano Pro do Studio (US$ 25/mês para modelos pagos de vídeo/voz).</p>
+        <p><strong>Remotion (Remotion License):</strong> gratuito para <strong>indivíduos, ONGs e empresas de até 3 funcionários</strong>. A partir do <strong>4º funcionário</strong>, exige licença comercial: <strong>Creators</strong> a US$ 25/mês por pessoa que cria vídeos; <strong>Automators</strong> (SaaS, pipelines automáticos ou Player embutido) a US$ 0,01/render com mínimo de US$ 100/mês; ou <strong>Enterprise</strong> a partir de US$ 500/mês.</p>
+      </div>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">6. Quando Escolher Cada Um? (Guia de Decisão Rápida)</h3>
+      <ul class="list-disc list-inside space-y-2 text-slate-300 mb-6 bg-slate-900/50 p-5 rounded-xl border border-white/5">
+        <li><strong>Escolha o Remotion se você:</strong> já programa em React/TypeScript; precisa embutir um player ao vivo dentro de um produto/SaaS (<code>@remotion/player</code>); vai renderizar milhares de vídeos data-driven na nuvem com <strong>Remotion Lambda</strong>; faz vídeos longos e complexos onde o TypeScript economiza revisões; ou depende de integrações maduras com <strong>Lottie, Rive, Three.js ou Skia</strong>.</li>
+        <li><strong>Escolha o HyperFrames se você:</strong> quer que um agente de IA (Antigravity, Claude Code, Codex, Cursor) prototipe e ajuste vídeos curtos rapidamente em HTML/CSS/GSAP; trabalha em uma <strong>agência ou estúdio com 4+ pessoas</strong> e quer licença Apache 2.0 sem custo de assentos; produz <strong>Reels, TikToks, UGC, podcasts e explainers sobre gravações reais</strong> (especialmente no app desktop <strong>HyperFrames Studio</strong>); ou quer manter o SSD leve sem 800 MB de dependências em cada projeto.</li>
+      </ul>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">7. Como Instalar e Usar na Prática (Comandos Oficiais)</h3>
+
+      <p class="text-blue-300 font-bold mb-2">🔵 Começando com o Remotion</p>
+      <pre class="p-4 rounded-xl bg-black/60 border border-white/10 text-xs text-sky-300 overflow-x-auto leading-relaxed mb-6"># 1. Crie um novo projeto (abre o assistente de templates)
+npx create-video@latest
+
+# 2. Entre na pasta do projeto
+cd meu-video
+
+# 3. Instale a skill oficial para Claude Code / Antigravity / Cursor
+npx skills add remotion-dev/skills
+# Alternativa da própria CLI: npx remotion skills add
+
+# 4. Abra o Remotion Studio no navegador (preview ao vivo + timeline)
+npx remotion studio
+
+# 5. Renderize o vídeo final em MP4
+npx remotion render</pre>
+
+      <p class="text-emerald-300 font-bold mb-2">🟢 Começando com o HyperFrames <span class="text-xs font-normal text-slate-400">(requer Node.js 22.19+ e FFmpeg instalados)</span></p>
+      <pre class="p-4 rounded-xl bg-black/60 border border-white/10 text-xs text-emerald-300 overflow-x-auto leading-relaxed mb-6"># 1. Instale as skills oficiais para seu agente de IA (Antigravity, Claude Code, Codex, Cursor)
+npx skills add heygen-com/hyperframes
+
+# 2. Crie um projeto novo (rápido e sem node_modules gigante)
+npx hyperframes init meu-video
+cd meu-video
+
+# 3. Abra o preview interativo no navegador (timeline + inspetor de cenas)
+npx hyperframes preview
+
+# 4. Renderize o MP4 final localmente (sem marca d'água e sem conta)
+npx hyperframes render --output video.mp4
+
+# Extra para Claude Code (plugin nativo):
+claude plugin marketplace add heygen-com/hyperframes
+claude plugin install hyperframes@hyperframes</pre>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">🎬 O Que Isso Significa Para o Editor de Vídeo e Motion Designer?</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">Você <strong>não precisa abandonar o After Effects ou o Premiere Pro</strong> — e muito menos escolher uma única bandeira para o resto da carreira. No fluxo híbrido do Editor Copiloto:</p>
+      <ul class="list-disc list-inside space-y-2 text-slate-300 mb-4 bg-slate-900/50 p-5 rounded-xl border border-white/5">
+        <li>Use o <strong>HyperFrames</strong> como seu <strong>laboratório ágil de Motion &amp; Reels</strong>: crie legendas cinéticas, gráficos animados, aberturas de produto e overlays sobre footage em minutos com IA — ou converta a estrutura para <code>.jsx</code> se quiser lapidar o easing no Graph Editor do After Effects.</li>
+        <li>Use o <strong>Remotion</strong> quando o projeto virar <strong>esteira de produção em escala</strong>: séries automatizadas alimentadas por planilhas/APIs, vídeos personalizados dentro de um SaaS ou projetos onde engenheiros vão manter o código em React junto ao produto.</li>
+      </ul>
+    `,
+    relatedLinks: [
+      { label: "Remotion — Repositório Oficial no GitHub", url: "https://github.com/remotion-dev/remotion" },
+      { label: "Remotion — Documentação Oficial & Skills", url: "https://www.remotion.dev/docs/" },
+      { label: "HyperFrames (HeyGen) — Repositório Oficial no GitHub", url: "https://github.com/heygen-com/hyperframes" },
+      { label: "HyperFrames Studio — App Desktop Gratuito & Docs", url: "https://hyperframes.heygen.com/" },
+      { label: "Benchmark Orkas (Nov/2026): HyperFrames vs Remotion Lado a Lado", url: "https://orkas.ai/blog/hyperframes-vs-remotion/" },
+      { label: "Benchmark StaffOS (Nov/2026): Velocidade de Render em 8 vCPUs", url: "https://staffos.xyz/blog/hyperframes-vs-remotion-render-benchmark" },
+      { label: "HeyGen Engineering: Coding Harness & Redução de Tokens (-30%)", url: "https://hyperframes.heygen.com/blog/how-we-build-our-coding-harness-for-video" }
+    ],
+    tags: ["Remotion", "HyperFrames", "Open Source", "Vídeo Programático", "Motion Graphics", "Tokens IA", "Claude Code", "Antigravity", "GSAP", "React"]
+  },
+  {
     id: "ins-014",
     title: "Por Onde Começar na IA Para Vídeo & Motion: O Manual Prático do Editor Copiloto (Google AI Pro, Antigravity, Flow e MCP)",
     slug: "por-onde-comecar-ia-video-motion-google-ai-pro-antigravity-flow-mcp",
