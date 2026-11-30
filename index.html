@@ -657,10 +657,16 @@
   <!-- ==================== CREATOR PROFILE MODAL (DEDICATED CREATOR BIO & WORKS) ==================== -->
   <div id="creator-profile-modal" class="fixed inset-0 z-50 flex items-end sm:items-center justify-center p-0 sm:p-4 md:p-6 bg-black/85 backdrop-blur-xl opacity-0 pointer-events-none transition-all duration-300">
     <div id="creator-modal-box" class="relative bg-brand-card w-full max-w-5xl h-[94vh] sm:h-auto sm:max-h-[90vh] rounded-t-3xl sm:rounded-3xl border-t sm:border border-brand-border shadow-2xl overflow-hidden flex flex-col scale-95 transition-transform duration-300">
-      <!-- Close Button -->
-      <button onclick="closeCreatorProfileModal()" class="absolute top-4 right-4 z-30 w-10 h-10 rounded-full bg-brand-dark/80 hover:bg-brand-red text-white flex items-center justify-center backdrop-blur-md border border-white/15 transition-colors shadow-lg">
-        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
-      </button>
+      <!-- Top Actions: Share + Close -->
+      <div class="absolute top-4 right-4 z-30 flex items-center gap-2">
+        <button id="creator-share-btn" onclick="shareCurrentCreator(event)" class="h-10 px-3.5 rounded-full bg-brand-dark/80 hover:bg-indigo-600 text-white text-xs font-bold flex items-center gap-1.5 backdrop-blur-md border border-white/15 transition-colors shadow-lg">
+          <span>🔗</span>
+          <span>Compartilhar</span>
+        </button>
+        <button onclick="closeCreatorProfileModal()" class="w-10 h-10 rounded-full bg-brand-dark/80 hover:bg-brand-red text-white flex items-center justify-center backdrop-blur-md border border-white/15 transition-colors shadow-lg">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+        </button>
+      </div>
 
       <!-- Creator Modal Content Injected via JS -->
       <div id="creator-modal-content" class="overflow-y-auto flex-1"></div>
@@ -722,6 +728,10 @@
             </button>
             <button id="modal-check-btn" onclick="toggleCompleteCurrentModal()" class="flex-1 sm:flex-none px-3.5 py-2 rounded-xl bg-brand-cardHover border border-brand-border text-xs font-semibold text-slate-200 hover:text-emerald-400 flex items-center justify-center gap-1.5 transition-all">
               <span id="modal-check-text">Marcar Estudada</span>
+            </button>
+            <button id="modal-share-btn" onclick="shareCurrentRef(event)" class="flex-1 sm:flex-none px-3.5 py-2 rounded-xl bg-indigo-600/20 hover:bg-indigo-600 border border-indigo-500/35 text-xs font-bold text-indigo-300 hover:text-white flex items-center justify-center gap-1.5 transition-all">
+              <span>🔗</span>
+              <span>Compartilhar</span>
             </button>
             <a id="modal-direct-link" href="#" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-4 py-2 rounded-xl bg-brand-red hover:bg-rose-600 text-xs font-bold text-white flex items-center justify-center gap-1.5 shadow-md shadow-brand-red/30 transition-all">
               <span>Link Original</span>
@@ -1419,10 +1429,19 @@
       });
     }
 
+    let currentCreatorModalName = null;
+    const DEFAULT_INDEX_TITLE = document.title;
+
     // Open Dedicated Creator Profile Modal (Bio + Technical Signature + All Works of that Creator)
-    function openCreatorProfileModal(creatorName) {
+    function openCreatorProfileModal(creatorName, updateHash = true) {
       const c = allCreatorsList.find(x => x.name === creatorName);
       if (!c) return;
+      currentCreatorModalName = c.name;
+      const hashTarget = '#/creator/' + encodeURIComponent(c.name);
+      if (updateHash && location.hash !== hashTarget) {
+        history.pushState(null, '', hashTarget);
+      }
+      document.title = `${c.name} · MOTIONFLIX`;
 
       const modal = document.getElementById('creator-profile-modal');
       const box = document.getElementById('creator-modal-box');
@@ -1521,7 +1540,7 @@
       document.body.style.overflow = 'hidden';
     }
 
-    function closeCreatorProfileModal() {
+    function closeCreatorProfileModal(updateHash = true) {
       const modal = document.getElementById('creator-profile-modal');
       const box = document.getElementById('creator-modal-box');
       if (!modal || !box) return;
@@ -1529,6 +1548,11 @@
       box.classList.add('scale-95');
       box.classList.remove('scale-100');
       document.body.style.overflow = '';
+      currentCreatorModalName = null;
+      document.title = DEFAULT_INDEX_TITLE;
+      if (updateHash && location.hash.startsWith('#/creator/')) {
+        history.pushState(null, '', location.pathname + location.search);
+      }
     }
 
     function handleCreatorSearch(val) {
@@ -1537,9 +1561,19 @@
     }
 
     // Select & Render Separated Style Sections on #styles-view
-    function selectStyleSection(styleName) {
+    function selectStyleSection(styleName, updateHash = true) {
       currentSelectedStyleSection = styleName;
       setView('styles');
+      if (updateHash) {
+        if (styleName && styleName !== 'all') {
+          const target = '#/style/' + encodeURIComponent(styleName);
+          if (location.hash !== target) history.pushState(null, '', target);
+          document.title = `${styleName} · MOTIONFLIX`;
+        } else if (location.hash.startsWith('#/style/')) {
+          history.pushState(null, '', location.pathname + location.search);
+          document.title = DEFAULT_INDEX_TITLE;
+        }
+      }
 
       document.querySelectorAll('#style-pills-container .style-pill').forEach((btn, idx) => {
         const btnStyle = btn.getAttribute('data-style-name');
@@ -2174,10 +2208,15 @@
     // Modal Details Logic
     let currentModalItem = null;
 
-    function openModal(id) {
+    function openModal(id, updateHash = true) {
       const item = allData.find(x => x.id === id);
       if (!item) return;
       currentModalItem = item;
+      const hashTarget = '#/ref/' + item.id;
+      if (updateHash && location.hash !== hashTarget) {
+        history.pushState(null, '', hashTarget);
+      }
+      document.title = `${item.title} · MOTIONFLIX`;
 
       document.getElementById('modal-ref-id').innerText = `#${item.id}`;
       document.getElementById('modal-title').innerText = item.title;
@@ -2293,7 +2332,7 @@
       document.getElementById('modal-check-text').innerText = isCompleted ? '✓ Concluída' : 'Marcar Estudada';
     }
 
-    function closeModal() {
+    function closeModal(updateHash = true) {
       const modal = document.getElementById('detail-modal');
       const box = document.getElementById('modal-box');
       const playerBox = document.getElementById('modal-player-container');
@@ -2304,6 +2343,10 @@
       playerBox.innerHTML = '';
       currentModalItem = null;
       document.body.style.overflow = '';
+      document.title = DEFAULT_INDEX_TITLE;
+      if (updateHash && location.hash.startsWith('#/ref/')) {
+        history.pushState(null, '', location.pathname + location.search);
+      }
     }
 
     // Save and Complete Actions
@@ -2541,8 +2584,59 @@
       showToast('Catálogo exportado em JSON!');
     }
 
+    // Share Helpers & Deep-Link Hash Routing
+    function shareMotionflixUrl(title, text, hashPath, event) {
+      if (event) event.stopPropagation();
+      const url = location.origin + location.pathname + hashPath;
+      const isMobile = /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent);
+      if (isMobile && navigator.share) {
+        navigator.share({ title, text, url }).catch(() => {});
+        return;
+      }
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(url).then(() => showToast('🔗 Link copiado para compartilhar!'));
+      } else {
+        const ta = document.createElement('textarea');
+        ta.value = url; document.body.appendChild(ta); ta.select();
+        document.execCommand('copy'); ta.remove();
+        showToast('🔗 Link copiado para compartilhar!');
+      }
+    }
+
+    function shareCurrentRef(event) {
+      if (!currentModalItem) return;
+      shareMotionflixUrl(currentModalItem.title, currentModalItem.description || '', '#/ref/' + currentModalItem.id, event);
+    }
+
+    function shareCurrentCreator(event) {
+      if (!currentCreatorModalName) return;
+      shareMotionflixUrl(`${currentCreatorModalName} · Motionflix`, 'Perfil e referências no Motionflix', '#/creator/' + encodeURIComponent(currentCreatorModalName), event);
+    }
+
+    function handleIndexHash() {
+      const h = location.hash || '';
+      if (h.startsWith('#/ref/')) {
+        const id = parseInt(h.replace('#/ref/', ''), 10);
+        if (!isNaN(id)) openModal(id, false);
+      } else if (h.startsWith('#/creator/')) {
+        const name = decodeURIComponent(h.replace('#/creator/', ''));
+        setView('creators');
+        openCreatorProfileModal(name, false);
+      } else if (h.startsWith('#/style/')) {
+        const styleName = decodeURIComponent(h.replace('#/style/', ''));
+        selectStyleSection(styleName, false);
+      } else if (!h) {
+        if (currentModalItem) closeModal(false);
+        if (currentCreatorModalName) closeCreatorProfileModal(false);
+      }
+    }
+
     // Start
-    window.addEventListener('DOMContentLoaded', init);
+    window.addEventListener('DOMContentLoaded', () => {
+      init();
+      handleIndexHash();
+    });
+    window.addEventListener('hashchange', handleIndexHash);
   </script>
 </body>
 </html>

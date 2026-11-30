@@ -130,7 +130,7 @@
   <div class="h-14 sm:h-16"></div>
 
   <!-- ==================== SUB-HEADER / BANNER ==================== -->
-  <section class="relative overflow-hidden border-b border-white/5 bg-gradient-to-b from-indigo-950/20 via-brand-dark to-brand-dark py-8 sm:py-12 px-4 sm:px-6 lg:px-8">
+  <section id="insights-hero" class="relative overflow-hidden border-b border-white/5 bg-gradient-to-b from-indigo-950/20 via-brand-dark to-brand-dark py-8 sm:py-12 px-4 sm:px-6 lg:px-8">
     <div class="max-w-7xl mx-auto">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
         <div>
@@ -196,7 +196,7 @@
   </section>
 
   <!-- ==================== MAIN CONTENT ==================== -->
-  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
+  <main id="insights-feed-view" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
     
     <!-- FEATURED STORY (HERO) -->
     <div id="featured-story-container" class="mb-12">
@@ -228,20 +228,19 @@
     </div>
   </main>
 
-  <!-- ==================== READING MODAL ==================== -->
-  <div id="reading-modal" class="fixed inset-0 z-50 hidden overflow-y-auto bg-black/80 backdrop-blur-md p-3 sm:p-6 md:p-8 flex items-center justify-center animate-fadeIn">
-    <div class="relative w-full max-w-4xl bg-brand-card border border-brand-border rounded-2xl sm:rounded-3xl shadow-2xl overflow-hidden my-auto">
-      
-      <!-- Modal Top Actions -->
-      <div class="absolute top-4 right-4 z-20 flex items-center gap-2">
-        <button id="modal-share-btn" onclick="shareInsight(currentModalId, event)" class="h-9 px-3.5 rounded-full bg-black/70 hover:bg-indigo-600 text-white text-xs font-bold flex items-center gap-1.5 border border-white/15 backdrop-blur-md transition-all">
-          <span>🔗</span>
-          <span>Compartilhar</span>
-        </button>
-        <button onclick="closeReadingModal()" class="w-9 h-9 rounded-full bg-black/70 hover:bg-black text-white flex items-center justify-center transition-transform hover:scale-110">
-          ✕
-        </button>
-      </div>
+  <!-- ==================== DEDICATED ARTICLE PAGE VIEW ==================== -->
+  <section id="reading-modal" class="hidden max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-10">
+    <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
+      <button onclick="closeReadingModal()" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/10 text-xs sm:text-sm font-semibold transition-all">
+        <span>←</span>
+        <span>Voltar para todas as matérias</span>
+      </button>
+      <button id="modal-share-btn" onclick="shareInsight(currentModalId, event)" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-indigo-600/20 hover:bg-indigo-600 text-indigo-300 hover:text-white text-xs sm:text-sm font-bold border border-indigo-500/35 transition-all">
+        <span>🔗</span>
+        <span>Compartilhar matéria</span>
+      </button>
+    </div>
+    <div class="relative w-full bg-brand-card border border-brand-border rounded-2xl sm:rounded-3xl shadow-2xl overflow-hidden">
 
       <!-- Modal Header Cover -->
       <div class="relative h-56 sm:h-80 w-full overflow-hidden">
@@ -328,7 +327,7 @@
         </div>
       </div>
     </div>
-  </div>
+  </section>
 
   <!-- Toast -->
   <div id="toast" class="fixed bottom-20 md:bottom-8 left-1/2 -translate-x-1/2 z-[60] px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-bold shadow-2xl shadow-indigo-600/30 opacity-0 pointer-events-none transition-opacity duration-300">✓ Link da matéria copiado!</div>
@@ -374,9 +373,14 @@
     });
 
     function openFromHash() {
-      const id = decodeURIComponent(location.hash.replace(/^#\/?/, ''));
-      if (id && allInsights.some(i => i.id === id)) {
-        openReadingModal(id, false);
+      const key = decodeURIComponent(location.hash.replace(/^#\/?/, ''));
+      if (!key) {
+        if (currentModalId) closeReadingModal(false);
+        return;
+      }
+      const found = allInsights.find(i => i.slug === key || i.id === key);
+      if (found) {
+        openReadingModal(found.id, false);
       }
     }
 
@@ -560,13 +564,17 @@
       renderAll();
     }
 
+    const DEFAULT_INSIGHTS_TITLE = document.title;
+
     function openReadingModal(id, updateHash = true) {
-      const item = allInsights.find(i => i.id === id);
+      const item = allInsights.find(i => i.id === id || i.slug === id);
       if (!item) return;
-      currentModalId = id;
-      if (updateHash && location.hash !== '#/' + id) {
-        history.replaceState(null, '', '#/' + id);
+      currentModalId = item.id;
+      const routeKey = item.slug || item.id;
+      if (updateHash && location.hash !== '#/' + routeKey) {
+        history.pushState(null, '', '#/' + routeKey);
       }
+      document.title = `${item.title} · MOTIONFLIX INSIGHTS`;
 
       document.getElementById('modal-cover').src = item.coverImage;
       document.getElementById('modal-category').innerText = item.category;
@@ -591,7 +599,7 @@
         linksEl.innerHTML = item.relatedLinks.map(l => `
           <a href="${l.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-indigo-600/20 hover:bg-indigo-600 text-indigo-300 hover:text-white border border-indigo-500/30 text-xs font-semibold transition-all">
             <span>🔗</span>
-            <span>${l.title}</span>
+            <span>${l.title || l.label || l.url}</span>
             <span class="text-[10px] opacity-70">↗</span>
           </a>
         `).join('');
@@ -626,22 +634,27 @@
         }
       }
 
+      document.getElementById('insights-hero').classList.add('hidden');
+      document.getElementById('insights-feed-view').classList.add('hidden');
       document.getElementById('reading-modal').classList.remove('hidden');
-      document.body.style.overflow = 'hidden';
+      window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
-    function closeReadingModal() {
+    function closeReadingModal(updateHash = true) {
       document.getElementById('reading-modal').classList.add('hidden');
-      document.body.style.overflow = '';
+      document.getElementById('insights-hero').classList.remove('hidden');
+      document.getElementById('insights-feed-view').classList.remove('hidden');
+      document.title = DEFAULT_INSIGHTS_TITLE;
       currentModalId = null;
-      if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+      if (updateHash && location.hash) history.pushState(null, '', location.pathname + location.search);
+      window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
     function shareInsight(id, event) {
       if (event) event.stopPropagation();
       const item = allInsights.find(i => i.id === id);
       if (!item) return;
-      const url = location.origin + location.pathname + '#/' + item.id;
+      const url = location.origin + location.pathname + '#/' + (item.slug || item.id);
       const isMobile = /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent);
       if (isMobile && navigator.share) {
         navigator.share({ title: item.title, text: item.summary, url }).catch(() => {});
