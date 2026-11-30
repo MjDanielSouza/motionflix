@@ -1806,8 +1806,8 @@
       const isCompleted = completedList.includes(item.id);
 
       // Thumbnail Image
-      let thumbUrl = '';
-      if (item.youtube_id) {
+      let thumbUrl = item.thumbnail || '';
+      if (!thumbUrl && item.youtube_id) {
         thumbUrl = `https://img.youtube.com/vi/${item.youtube_id}/mqdefault.jpg`;
       }
 

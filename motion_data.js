@@ -61,7 +61,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 4,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_3.svg"
   },
   {
     "id": 4,
@@ -83,7 +84,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 8,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_4.svg"
   },
   {
     "id": 5,
@@ -105,7 +107,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 9,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_5.svg"
   },
   {
     "id": 6,
@@ -192,7 +195,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 16,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_9.svg"
   },
   {
     "id": 10,
@@ -214,7 +218,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 17,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_10.svg"
   },
   {
     "id": 11,
@@ -236,7 +241,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 18,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_11.svg"
   },
   {
     "id": 12,
@@ -280,7 +286,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 21,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_13.svg"
   },
   {
     "id": 14,
@@ -478,7 +485,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 32,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_22.svg"
   },
   {
     "id": 23,
@@ -499,7 +507,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 33,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_23.svg"
   },
   {
     "id": 24,
@@ -521,7 +530,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 34,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_24.svg"
   },
   {
     "id": 25,
@@ -587,7 +597,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 37,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_27.svg"
   },
   {
     "id": 28,
@@ -1074,7 +1085,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 62,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_50.svg"
   },
   {
     "id": 51,
@@ -1161,7 +1173,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 66,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_54.svg"
   },
   {
     "id": 55,
@@ -1182,7 +1195,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 67,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_55.svg"
   },
   {
     "id": 56,
@@ -1205,7 +1219,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 68,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_56.svg"
   },
   {
     "id": 57,
@@ -1227,7 +1242,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 69,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_57.svg"
   },
   {
     "id": 58,
@@ -1271,7 +1287,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 71,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_59.svg"
   },
   {
     "id": 60,
@@ -1292,7 +1309,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 73,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_60.svg"
   },
   {
     "id": 61,
@@ -1335,7 +1353,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 75,
     "type": "Tutorial",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_62.svg"
   },
   {
     "id": 63,
@@ -1357,7 +1376,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 76,
     "type": "Tutorial",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_63.svg"
   },
   {
     "id": 64,
@@ -1378,7 +1398,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 79,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_64.svg"
   },
   {
     "id": 65,
@@ -1399,7 +1420,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 81,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_65.svg"
   },
   {
     "id": 66,
@@ -1421,7 +1443,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 82,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_66.svg"
   },
   {
     "id": 67,
@@ -1442,7 +1465,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 83,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_67.svg"
   },
   {
     "id": 68,
@@ -1465,7 +1489,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 85,
     "type": "Tutorial",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_68.svg"
   },
   {
     "id": 69,
@@ -1510,7 +1535,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 87,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_70.svg"
   },
   {
     "id": 71,
@@ -1686,7 +1712,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 96,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_78.svg"
   },
   {
     "id": 79,
@@ -1708,7 +1735,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 97,
     "type": "Tutorial",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_79.svg"
   },
   {
     "id": 80,
@@ -1730,7 +1758,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 98,
     "type": "Tutorial",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_80.svg"
   },
   {
     "id": 81,
@@ -1752,7 +1781,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 99,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_81.svg"
   },
   {
     "id": 82,
@@ -1773,7 +1803,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 100,
     "type": "Tutorial",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_82.svg"
   },
   {
     "id": 83,
@@ -1794,7 +1825,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 101,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_83.svg"
   },
   {
     "id": 84,
@@ -1815,7 +1847,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 102,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_84.svg"
   },
   {
     "id": 85,
@@ -1836,7 +1869,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 103,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_85.svg"
   },
   {
     "id": 86,
@@ -1857,7 +1891,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 104,
     "type": "Tutorial",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_86.svg"
   },
   {
     "id": 87,
@@ -1878,7 +1913,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 105,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_87.svg"
   },
   {
     "id": 88,
@@ -1900,7 +1936,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 106,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_88.svg"
   },
   {
     "id": 89,
@@ -1921,7 +1958,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 107,
     "type": "Tutorial",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_89.svg"
   },
   {
     "id": 90,
@@ -1942,7 +1980,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 108,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_90.svg"
   },
   {
     "id": 91,
@@ -1964,7 +2003,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 109,
     "type": "Tutorial",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_91.svg"
   },
   {
     "id": 92,
@@ -1985,7 +2025,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 110,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_92.svg"
   },
   {
     "id": 93,
@@ -2006,7 +2047,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 111,
     "type": "Tutorial",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_93.svg"
   },
   {
     "id": 94,
@@ -2027,7 +2069,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 112,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_94.svg"
   },
   {
     "id": 95,
@@ -2048,7 +2091,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 113,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_95.svg"
   },
   {
     "id": 96,
@@ -2068,7 +2112,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 114,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_96.svg"
   },
   {
     "id": 97,
@@ -2090,7 +2135,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 115,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_97.svg"
   },
   {
     "id": 98,
@@ -2111,7 +2157,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 116,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_98.svg"
   },
   {
     "id": 99,
@@ -2132,7 +2179,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 117,
     "type": "Tutorial",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_99.svg"
   },
   {
     "id": 100,
@@ -2153,7 +2201,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 118,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_100.svg"
   },
   {
     "id": 101,
@@ -2174,7 +2223,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 119,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_101.svg"
   },
   {
     "id": 102,
@@ -2195,7 +2245,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 120,
     "type": "Tutorial",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_102.svg"
   },
   {
     "id": 103,
@@ -2216,7 +2267,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 121,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_103.svg"
   },
   {
     "id": 104,
@@ -2237,7 +2289,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 122,
     "type": "Tutorial",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_104.svg"
   },
   {
     "id": 105,
@@ -2258,7 +2311,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 123,
     "type": "Tutorial",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_105.svg"
   },
   {
     "id": 106,
@@ -2280,7 +2334,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 124,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_106.svg"
   },
   {
     "id": 107,
@@ -2300,7 +2355,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 125,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_107.svg"
   },
   {
     "id": 108,
@@ -2322,7 +2378,8 @@ window.MOTION_DATA = [
     "youtube_id": null,
     "original_id": 126,
     "type": "Exemplo",
-    "is_bonus": false
+    "is_bonus": false,
+    "thumbnail": "assets/thumbs/ref_108.svg"
   },
   {
     "id": 109,
@@ -2498,7 +2555,8 @@ window.MOTION_DATA = [
     "description": "Seleção curada de 45 pranchas e exemplos práticos de interfaces futuristas, dashboards cibernéticos e elementos de HUD com iluminação volumétrica.",
     "youtube_id": null,
     "is_bonus": true,
-    "id": 116
+    "id": 116,
+    "thumbnail": "assets/thumbs/ref_116.svg"
   },
   {
     "original_id": 136,
@@ -2520,7 +2578,8 @@ window.MOTION_DATA = [
     "description": "Coleção de exemplos visuais de animações móveis e microinterações, explorando sombras macias e texturas de vidro líquido.",
     "youtube_id": null,
     "is_bonus": true,
-    "id": 117
+    "id": 117,
+    "thumbnail": "assets/thumbs/ref_117.svg"
   },
   {
     "original_id": 137,
@@ -2542,7 +2601,8 @@ window.MOTION_DATA = [
     "description": "Exemplos de posters cinéticos que combinam a estética internacional suíça com animação tipográfica moderna e looping rítmico.",
     "youtube_id": null,
     "is_bonus": true,
-    "id": 118
+    "id": 118,
+    "thumbnail": "assets/thumbs/ref_118.svg"
   },
   {
     "original_id": 138,
@@ -2610,7 +2670,8 @@ window.MOTION_DATA = [
     "techniques": "camadas de vidro acrílico com aberração cromática nas bordas, oclusão dinâmica no espaço Z, sombras projetadas em planos reais e cursor ocular com micro-pulso elástico.",
     "description": "Pranchas e loops de interfaces espaciais inspiradas no visionOS da Apple. Estudo essencial de refração em vidros grossos, iluminação ambiente reativa e ergonomia de movimento tridimensional.",
     "youtube_id": null,
-    "is_bonus": true
+    "is_bonus": true,
+    "thumbnail": "assets/thumbs/ref_121.svg"
   },
   {
     "id": 122,
@@ -2632,7 +2693,8 @@ window.MOTION_DATA = [
     "techniques": "deformação de caracteres por mapa de deslocamento (Displacement Map), cortes sincopados em 12fps, tracking elástico com overshoot de 2 frames e contraste extremo monocromático com vermelho suíço.",
     "description": "Seleção de pôsteres em movimento com tipografia pesada, animação em grid quebrado e loops hipnóticos. Ideal para inspirar vinhetas de branding, capas de singles e campanhas de moda streetwear.",
     "youtube_id": null,
-    "is_bonus": true
+    "is_bonus": true,
+    "thumbnail": "assets/thumbs/ref_122.svg"
   },
   {
     "id": 123,
@@ -2654,7 +2716,8 @@ window.MOTION_DATA = [
     "techniques": "stagger escalonado de 2 frames em listas de dados, morphing de gráficos vetoriais de linha para barra, expansão de pílulas flutuantes para modais com easing 85/15 e cursor simulando navegação fluida.",
     "description": "Coleção de dashboards analíticos B2B, landing pages interativas e demonstrações de produtos de software. Referência direta para animações corporativas limpas e modernas.",
     "youtube_id": null,
-    "is_bonus": true
+    "is_bonus": true,
+    "thumbnail": "assets/thumbs/ref_123.svg"
   },
   {
     "id": 124,
@@ -2676,7 +2739,8 @@ window.MOTION_DATA = [
     "techniques": "simulação de dinâmica de tecidos pesados (Cloth Engine), shaders de cromo com dispersão especular, luz volumétrica direcional contra fundo escuro e câmeras lentas de 60fps desaceleradas.",
     "description": "Estudo estético de simulações procedurais em 3D (Blender / Cinema 4D / Octane). Texturas orgânicas, reflexos metálicos e física de fluidos para intros luxuosas e aberturas cinematográficas.",
     "youtube_id": null,
-    "is_bonus": true
+    "is_bonus": true,
+    "thumbnail": "assets/thumbs/ref_124.svg"
   },
   {
     "id": 125,
@@ -2698,7 +2762,8 @@ window.MOTION_DATA = [
     "techniques": "morfismo contínuo de caminhos vetoriais fechados (Path Morphing), conservação de massa em formas geométricas, aceleração exponencial na saída e snap mecânico de precisão no enquadramento final.",
     "description": "Guia de referências para animações de marcas e sistemas visuais flexíveis. Mostra como logotipos se comportam em movimento contínuo sem perder a pregnância da forma.",
     "youtube_id": null,
-    "is_bonus": true
+    "is_bonus": true,
+    "thumbnail": "assets/thumbs/ref_125.svg"
   },
   {
     "id": 126,
@@ -2720,6 +2785,7 @@ window.MOTION_DATA = [
     "techniques": "composição de conceitos visuais para Runway Gen-3 e Kling, transições por dilatação de lente (Lens Warp), iluminação de néon em neblina densa e granulação de filme 35mm para quebrar o aspecto digital.",
     "description": "Pranchas conceituais e estudos de direção de arte para fluxos de IA em motion. Como compor prompts de iluminação e profundidade para obter vídeos cinemáticos sem imperfeições.",
     "youtube_id": null,
-    "is_bonus": true
+    "is_bonus": true,
+    "thumbnail": "assets/thumbs/ref_126.svg"
   }
 ];
