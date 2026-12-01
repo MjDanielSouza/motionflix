@@ -4,6 +4,97 @@
 
 const DEFAULT_INSIGHTS = [
   {
+    id: "ins-014",
+    title: "Por Onde Começar na IA Para Vídeo & Motion: O Manual Prático do Editor Copiloto (Google AI Pro, Antigravity, Flow e MCP)",
+    slug: "por-onde-comecar-ia-video-motion-google-ai-pro-antigravity-flow-mcp",
+    category: "Workflows & Ferramentas",
+    badgeColor: "from-sky-500 via-indigo-500 to-violet-600",
+    date: "29 de Novembro de 2026",
+    readTime: "12 min de leitura",
+    author: "Daniel Souza",
+    authorAvatar: "assets/daniel_souza.jpg",
+    authorInstagram: "https://www.instagram.com/7danielsouza/",
+    coverImage: "https://www.gstatic.com/aitestkitchen/website/flow/social/og-flow-1200x627.png",
+    summary: "Um manual passo a passo, sem jargão de programador, para quem já edita vídeo, faz motion no After Effects ou trabalha com 3D — mostrando como usar uma única assinatura (Google AI Pro) com Antigravity, Google Flow, Flow Music, browser integrado e MCP como copiloto real na ilha de edição.",
+    keyTakeaways: [
+      "Porta de entrada econômica: com a assinatura Google AI Pro (inclusive com oferta promocional de estudante), você une Antigravity, Google Flow e Flow Music em uma única conta.",
+      "Fluxo sem bagunça: comece criando uma estrutura de pastas limpa (01-brutos até 06-exports) e use o browser integrado do Antigravity para gerar imagens e vídeos direto no projeto.",
+      "Copiloto real no Premiere e After Effects: analise pastas inteiras de B-roll com Whisper, monte rough cuts, controle timelines via MCP ou converta animações em scripts .jsx editáveis."
+    ],
+    contentHtml: `
+      <p class="text-lg text-slate-300 leading-relaxed mb-6 font-medium">Se você já edita vídeo, anima no <strong>After Effects</strong> ou trabalha com <strong>3D</strong> e quer começar a usar Inteligência Artificial sem gastar dinheiro com cinco assinaturas diferentes, este é o seu ponto de partida. Em vez de tentar substituir o que você já sabe fazer, a ideia aqui é transformar o <strong>Google Antigravity</strong> em um <strong>copiloto sentado ao lado da sua timeline</strong>.</p>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">1. A Porta de Entrada Econômica: Google AI Pro (Estudante ou Padrão)</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">Se você é estudante universitário (elegível via verificação acadêmica SheerID em <code>one.google.com/ai-student</code>), o <strong>Google AI Pro</strong> conta com planos promocionais de entrada (descontos que chegam a 75% ou períodos promocionais de teste). Mesmo na assinatura padrão, uma única conta Google já libera os três pilares do fluxo:</p>
+      <ul class="list-disc list-inside space-y-2 text-slate-300 mb-6 bg-slate-900/50 p-5 rounded-xl border border-white/5">
+        <li><strong>Google Antigravity:</strong> aplicativo de área de trabalho com agente de IA que conversa com você, instala ferramentas na máquina, analisa pastas de vídeo e opera scripts/MCP.</li>
+        <li><strong>Google Flow (<code>flow.google.com</code>):</strong> estúdio criativo com Assistente de IA integrado para gerar imagens consistentes (<em>Imagen / Nano Banana</em>) e vídeos (<em>Veo 3.1 Lite</em> / <em>Gemini Omni Flash 1.2</em>).</li>
+        <li><strong>Google Flow Music:</strong> sucessor oficial do MusicFX (baseado nos modelos <em>Lyria</em>) para gerar trilhas sonoras, ambiências e também <strong>vídeos</strong> — uma ótima forma extra de economizar créditos dentro da mesma assinatura.</li>
+      </ul>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">2. Passo 0 — Organize Suas Pastas Antes de Começar (Zero Bagunça)</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">Como você já tem seu próprio fluxo de trabalho, a regra de ouro para o Antigravity não espalhar arquivos soltos é começar com uma estrutura de pastas padronizada:</p>
+      <pre class="p-4 rounded-xl bg-black/60 border border-white/10 text-xs text-emerald-300 overflow-x-auto leading-relaxed mb-4">meu-projeto-video/
+├── 01-brutos/          # suas gravações principais (talking-head / câmera)
+├── 02-brolls/          # cenas de apoio (suas + geradas no Flow / Flow Music)
+├── 03-audio-trilhas/   # trilhas geradas no Flow Music e efeitos sonoros
+├── 04-transcricoes/    # arquivos .srt e .json gerados pelo Whisper
+├── 05-scripts-jsx/     # scripts e plugins gerados para After Effects / Premiere
+└── 06-exports/         # proxies rápidos e renders finais</pre>
+      <div class="p-4 rounded-xl bg-indigo-500/10 border border-indigo-500/30 text-sm text-indigo-200 mb-6">
+        <strong>Prompt inicial de organização:</strong> <em>"Crie essa estrutura de pastas dentro do projeto (01-brutos até 06-exports). A partir de agora, nunca salve arquivos soltos na raiz — respeite sempre cada pasta e me avise onde salvou."</em>
+      </div>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">3. Passo 1 — Instale o Antigravity e Deixe Ele Preparar Sua Máquina</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">Acesse <code>antigravity.google/download</code>, baixe o instalador para Windows, macOS ou Linux e instale como qualquer programa comum. Ao abrir, clique em <strong>Continue with Google</strong> usando a mesma conta da sua assinatura.</p>
+      <p class="text-slate-300 leading-relaxed mb-4">Você não precisa decorar comandos para instalar ferramentas gratuitas de vídeo. Abra a pasta do projeto no Antigravity e cole este pedido:</p>
+      <pre class="p-4 rounded-xl bg-black/60 border border-white/10 text-xs text-sky-300 overflow-x-auto leading-relaxed mb-6">Sou editor de vídeo e motion designer. Estou montando meu ambiente de copiloto na máquina. Verifique o que falta e instale gratuitamente Python, Node.js, FFmpeg, yt-dlp e Whisper para que eu consiga transcrever vídeos, analisar pastas de B-roll e automatizar edições.</pre>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">4. Passo 2 — Analise Uma Pasta Inteira de Brutos &amp; B-Rolls e Ilustre Cada Fala</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">Tem uma pasta cheia de arquivos sem nome? Coloque suas falas em <code>01-brutos/</code> e suas cenas de apoio em <code>02-brolls/</code> e peça ao copiloto:</p>
+      <pre class="p-4 rounded-xl bg-black/60 border border-white/10 text-xs text-sky-300 overflow-x-auto leading-relaxed mb-6">Transcreva todos os vídeos da pasta 01-brutos/ com o Whisper salvando os tempos em 04-transcricoes/. Depois, extraia quadros-chave dos arquivos em 02-brolls/, descreva o que aparece em cada um e monte um mapa dizendo qual B-roll ilustra melhor cada frase da fala principal.</pre>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">5. Passo 3 — Google Flow &amp; Flow Music Dentro do Browser Integrado do Antigravity</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">Tanto o <strong>Google Flow</strong> quanto o <strong>Flow Music</strong> contam com um <strong>Assistente de IA integrado</strong> onde você pede imagens, vídeos e trilhas em português simples, sem precisar ser especialista em prompt.</p>
+      <p class="text-slate-300 leading-relaxed mb-4"><strong>O segredo para não ficar baixando e arrastando arquivo de um lado para o outro:</strong> faça login com sua conta Google <strong>dentro do Browser integrado do próprio Antigravity</strong>. A partir daí, você pede no chat e ele mesmo comanda o navegador, gera a imagem estática ou o vídeo (inclusive pelo Flow Music para economizar créditos) e já salva tudo organizado nas pastas <code>02-brolls/</code> e <code>03-audio-trilhas/</code>.</p>
+      <pre class="p-4 rounded-xl bg-black/60 border border-white/10 text-xs text-sky-300 overflow-x-auto leading-relaxed mb-6">Abra o Google Flow no seu navegador integrado (já estou logado na minha conta Google). Gere 3 imagens estáticas de apoio para ilustrar os trechos sobre [TEMA] e anime a primeira em um vídeo de 8 segundos (ou gere pelo Flow Music para economizar créditos). Salve tudo direto na pasta 02-brolls/ com nomes organizados.</pre>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">6. Passo 4 — Controlando Premiere Pro e After Effects (MCP + Scripts .jsx)</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">Antes, automatizar a Adobe exigia escrever manualmente scripts em <strong>ExtendScript (<code>.jsx</code>)</strong>. Hoje, além de gerar esses scripts sob medida na pasta <code>05-scripts-jsx/</code>, o <strong>MCP (Model Context Protocol)</strong> funciona como uma ponte direta entre o Antigravity e os softwares abertos:</p>
+      <ul class="list-disc list-inside space-y-2 text-slate-300 mb-6 bg-slate-900/50 p-5 rounded-xl border border-white/5">
+        <li><strong>No Adobe Premiere Pro</strong> (ex.: <code>quadlzzz/premiere-mcp</code>): ler a timeline aberta, selecionar as melhores falas pela transcrição, cortar silêncios (<em>rough cut</em>), posicionar B-rolls e criar marcadores na batida.</li>
+        <li><strong>No Adobe After Effects</strong> (ex.: <code>Dakkshin/after-effects-mcp</code> e <code>ishu86/after-effects-mcp</code>): criar composições, camadas de texto/shape, aplicar keyframes, curvas no Graph Editor, templates de lower thirds e corrigir expressões.</li>
+        <li><strong>Do código para o After Effects:</strong> criou uma animação rápida em código (HyperFrames/Remotion/HTML)? Peça ao Antigravity: <em>"Converta essa animação em um script .jsx (ou envie via MCP) para abrir no meu After Effects já com a composição, camadas e keyframes prontos para editar."</em></li>
+      </ul>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">7. Boas Práticas Para Não Ficar Enrolado no Dia a Dia</h3>
+      <div class="p-5 rounded-2xl bg-amber-500/10 border border-amber-500/30 mb-6">
+        <ul class="list-disc list-inside space-y-2 text-sm text-amber-100">
+          <li><strong>Chat ficou lento ou começou a "viajar"? Abra uma nova conversa!</strong> Como todos os seus arquivos, transcrições e scripts já estão salvos na pasta, basta abrir um novo chat na mesma pasta — o Antigravity lê tudo de novo com a memória limpa e rápida.</li>
+          <li><strong>Use um diário de bordo (<code>STATUS.md</code>):</strong> antes de trocar de chat, peça: <em>"Salve o resumo do que já fizemos e o próximo passo em STATUS.md"</em>. No novo chat, diga apenas: <em>"Leia o STATUS.md e continue"</em>.</li>
+          <li><strong>Um objetivo por pedido:</strong> faça em etapas curtas (1º transcrever → 2º gerar B-rolls → 3º montar timeline/AE) em vez de pedir tudo de uma vez.</li>
+          <li><strong>Valide leve primeiro:</strong> peça proxies em 720p ou render de 1 frame antes de exportar em 4K.</li>
+        </ul>
+      </div>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">📚 Próximos Tutoriais Recomendados no Motionflix</h3>
+      <ul class="list-disc list-inside space-y-2 text-slate-300">
+        <li><a href="https://mjdanielsouza.github.io/motionflix/skills.html#/stack-video-ia-14-repositorios-claude-code-ffmpeg-motion" class="text-indigo-400 hover:underline">Stack Completa de Vídeo com IA: 14 Repositórios Open Source</a></li>
+        <li><a href="https://mjdanielsouza.github.io/motionflix/skills.html#/hyperframes-claude-code-17-efeitos" class="text-indigo-400 hover:underline">HyperFrames + IA: 17 Efeitos de Reels Feitos Só com Prompt</a></li>
+        <li><a href="https://mjdanielsouza.github.io/motionflix/skills.html#/motion-graphics-3d-claude-code-threejs" class="text-indigo-400 hover:underline">Motion Graphics 3D com Three.js Sem Assinaturas</a></li>
+        <li><a href="https://mjdanielsouza.github.io/motionflix/skills.html#/skill-watch-claude-assistir-qualquer-video" class="text-indigo-400 hover:underline">Skill Watch: Faça a IA Assistir Qualquer Vídeo com Minuto Exato</a></li>
+      </ul>
+    `,
+    relatedLinks: [
+      { label: "Google Antigravity — Download Oficial", url: "https://antigravity.google/releases" },
+      { label: "Google Flow — Estúdio Criativo", url: "https://flow.google.com/" },
+      { label: "Gemini for Students / Google AI Pro", url: "https://gemini.google/students/" },
+      { label: "After Effects MCP (Dakkshin)", url: "https://github.com/Dakkshin/after-effects-mcp" },
+      { label: "Premiere Pro MCP (quadlzzz)", url: "https://github.com/quadlzzz/premiere-mcp" }
+    ],
+    tags: ["Por Onde Começar", "Google AI Pro", "Antigravity", "Google Flow", "Flow Music", "MCP", "After Effects", "Premiere Pro"]
+  },
+  {
     id: "ins-015",
     title: "Remotion vs. HyperFrames: O Duelo dos Motores Open-Source de Vídeo por Código — Benchmarks, Tokens, Comunidade, Licenças e Comandos",
     slug: "remotion-vs-hyperframes-duelo-motores-video-codigo-benchmarks-tokens-comunidade-comandos",
@@ -251,97 +342,6 @@ claude plugin install hyperframes@hyperframes</pre>
       { label: "HeyGen Engineering: Coding Harness & Redução de Tokens (-30%)", url: "https://hyperframes.heygen.com/blog/how-we-build-our-coding-harness-for-video" }
     ],
     tags: ["Remotion", "HyperFrames", "Open Source", "Vídeo Programático", "Motion Graphics", "Tokens IA", "Claude Code", "Antigravity", "GSAP", "React"]
-  },
-  {
-    id: "ins-014",
-    title: "Por Onde Começar na IA Para Vídeo & Motion: O Manual Prático do Editor Copiloto (Google AI Pro, Antigravity, Flow e MCP)",
-    slug: "por-onde-comecar-ia-video-motion-google-ai-pro-antigravity-flow-mcp",
-    category: "Workflows & Ferramentas",
-    badgeColor: "from-sky-500 via-indigo-500 to-violet-600",
-    date: "29 de Novembro de 2026",
-    readTime: "12 min de leitura",
-    author: "Daniel Souza",
-    authorAvatar: "assets/daniel_souza.jpg",
-    authorInstagram: "https://www.instagram.com/7danielsouza/",
-    coverImage: "https://www.gstatic.com/aitestkitchen/website/flow/social/og-flow-1200x627.png",
-    summary: "Um manual passo a passo, sem jargão de programador, para quem já edita vídeo, faz motion no After Effects ou trabalha com 3D — mostrando como usar uma única assinatura (Google AI Pro) com Antigravity, Google Flow, Flow Music, browser integrado e MCP como copiloto real na ilha de edição.",
-    keyTakeaways: [
-      "Porta de entrada econômica: com a assinatura Google AI Pro (inclusive com oferta promocional de estudante), você une Antigravity, Google Flow e Flow Music em uma única conta.",
-      "Fluxo sem bagunça: comece criando uma estrutura de pastas limpa (01-brutos até 06-exports) e use o browser integrado do Antigravity para gerar imagens e vídeos direto no projeto.",
-      "Copiloto real no Premiere e After Effects: analise pastas inteiras de B-roll com Whisper, monte rough cuts, controle timelines via MCP ou converta animações em scripts .jsx editáveis."
-    ],
-    contentHtml: `
-      <p class="text-lg text-slate-300 leading-relaxed mb-6 font-medium">Se você já edita vídeo, anima no <strong>After Effects</strong> ou trabalha com <strong>3D</strong> e quer começar a usar Inteligência Artificial sem gastar dinheiro com cinco assinaturas diferentes, este é o seu ponto de partida. Em vez de tentar substituir o que você já sabe fazer, a ideia aqui é transformar o <strong>Google Antigravity</strong> em um <strong>copiloto sentado ao lado da sua timeline</strong>.</p>
-
-      <h3 class="text-xl font-bold text-white mt-8 mb-4">1. A Porta de Entrada Econômica: Google AI Pro (Estudante ou Padrão)</h3>
-      <p class="text-slate-300 leading-relaxed mb-4">Se você é estudante universitário (elegível via verificação acadêmica SheerID em <code>one.google.com/ai-student</code>), o <strong>Google AI Pro</strong> conta com planos promocionais de entrada (descontos que chegam a 75% ou períodos promocionais de teste). Mesmo na assinatura padrão, uma única conta Google já libera os três pilares do fluxo:</p>
-      <ul class="list-disc list-inside space-y-2 text-slate-300 mb-6 bg-slate-900/50 p-5 rounded-xl border border-white/5">
-        <li><strong>Google Antigravity:</strong> aplicativo de área de trabalho com agente de IA que conversa com você, instala ferramentas na máquina, analisa pastas de vídeo e opera scripts/MCP.</li>
-        <li><strong>Google Flow (<code>flow.google.com</code>):</strong> estúdio criativo com Assistente de IA integrado para gerar imagens consistentes (<em>Imagen / Nano Banana</em>) e vídeos (<em>Veo 3.1 Lite</em> / <em>Gemini Omni Flash 1.2</em>).</li>
-        <li><strong>Google Flow Music:</strong> sucessor oficial do MusicFX (baseado nos modelos <em>Lyria</em>) para gerar trilhas sonoras, ambiências e também <strong>vídeos</strong> — uma ótima forma extra de economizar créditos dentro da mesma assinatura.</li>
-      </ul>
-
-      <h3 class="text-xl font-bold text-white mt-8 mb-4">2. Passo 0 — Organize Suas Pastas Antes de Começar (Zero Bagunça)</h3>
-      <p class="text-slate-300 leading-relaxed mb-4">Como você já tem seu próprio fluxo de trabalho, a regra de ouro para o Antigravity não espalhar arquivos soltos é começar com uma estrutura de pastas padronizada:</p>
-      <pre class="p-4 rounded-xl bg-black/60 border border-white/10 text-xs text-emerald-300 overflow-x-auto leading-relaxed mb-4">meu-projeto-video/
-├── 01-brutos/          # suas gravações principais (talking-head / câmera)
-├── 02-brolls/          # cenas de apoio (suas + geradas no Flow / Flow Music)
-├── 03-audio-trilhas/   # trilhas geradas no Flow Music e efeitos sonoros
-├── 04-transcricoes/    # arquivos .srt e .json gerados pelo Whisper
-├── 05-scripts-jsx/     # scripts e plugins gerados para After Effects / Premiere
-└── 06-exports/         # proxies rápidos e renders finais</pre>
-      <div class="p-4 rounded-xl bg-indigo-500/10 border border-indigo-500/30 text-sm text-indigo-200 mb-6">
-        <strong>Prompt inicial de organização:</strong> <em>"Crie essa estrutura de pastas dentro do projeto (01-brutos até 06-exports). A partir de agora, nunca salve arquivos soltos na raiz — respeite sempre cada pasta e me avise onde salvou."</em>
-      </div>
-
-      <h3 class="text-xl font-bold text-white mt-8 mb-4">3. Passo 1 — Instale o Antigravity e Deixe Ele Preparar Sua Máquina</h3>
-      <p class="text-slate-300 leading-relaxed mb-4">Acesse <code>antigravity.google/download</code>, baixe o instalador para Windows, macOS ou Linux e instale como qualquer programa comum. Ao abrir, clique em <strong>Continue with Google</strong> usando a mesma conta da sua assinatura.</p>
-      <p class="text-slate-300 leading-relaxed mb-4">Você não precisa decorar comandos para instalar ferramentas gratuitas de vídeo. Abra a pasta do projeto no Antigravity e cole este pedido:</p>
-      <pre class="p-4 rounded-xl bg-black/60 border border-white/10 text-xs text-sky-300 overflow-x-auto leading-relaxed mb-6">Sou editor de vídeo e motion designer. Estou montando meu ambiente de copiloto na máquina. Verifique o que falta e instale gratuitamente Python, Node.js, FFmpeg, yt-dlp e Whisper para que eu consiga transcrever vídeos, analisar pastas de B-roll e automatizar edições.</pre>
-
-      <h3 class="text-xl font-bold text-white mt-8 mb-4">4. Passo 2 — Analise Uma Pasta Inteira de Brutos &amp; B-Rolls e Ilustre Cada Fala</h3>
-      <p class="text-slate-300 leading-relaxed mb-4">Tem uma pasta cheia de arquivos sem nome? Coloque suas falas em <code>01-brutos/</code> e suas cenas de apoio em <code>02-brolls/</code> e peça ao copiloto:</p>
-      <pre class="p-4 rounded-xl bg-black/60 border border-white/10 text-xs text-sky-300 overflow-x-auto leading-relaxed mb-6">Transcreva todos os vídeos da pasta 01-brutos/ com o Whisper salvando os tempos em 04-transcricoes/. Depois, extraia quadros-chave dos arquivos em 02-brolls/, descreva o que aparece em cada um e monte um mapa dizendo qual B-roll ilustra melhor cada frase da fala principal.</pre>
-
-      <h3 class="text-xl font-bold text-white mt-8 mb-4">5. Passo 3 — Google Flow &amp; Flow Music Dentro do Browser Integrado do Antigravity</h3>
-      <p class="text-slate-300 leading-relaxed mb-4">Tanto o <strong>Google Flow</strong> quanto o <strong>Flow Music</strong> contam com um <strong>Assistente de IA integrado</strong> onde você pede imagens, vídeos e trilhas em português simples, sem precisar ser especialista em prompt.</p>
-      <p class="text-slate-300 leading-relaxed mb-4"><strong>O segredo para não ficar baixando e arrastando arquivo de um lado para o outro:</strong> faça login com sua conta Google <strong>dentro do Browser integrado do próprio Antigravity</strong>. A partir daí, você pede no chat e ele mesmo comanda o navegador, gera a imagem estática ou o vídeo (inclusive pelo Flow Music para economizar créditos) e já salva tudo organizado nas pastas <code>02-brolls/</code> e <code>03-audio-trilhas/</code>.</p>
-      <pre class="p-4 rounded-xl bg-black/60 border border-white/10 text-xs text-sky-300 overflow-x-auto leading-relaxed mb-6">Abra o Google Flow no seu navegador integrado (já estou logado na minha conta Google). Gere 3 imagens estáticas de apoio para ilustrar os trechos sobre [TEMA] e anime a primeira em um vídeo de 8 segundos (ou gere pelo Flow Music para economizar créditos). Salve tudo direto na pasta 02-brolls/ com nomes organizados.</pre>
-
-      <h3 class="text-xl font-bold text-white mt-8 mb-4">6. Passo 4 — Controlando Premiere Pro e After Effects (MCP + Scripts .jsx)</h3>
-      <p class="text-slate-300 leading-relaxed mb-4">Antes, automatizar a Adobe exigia escrever manualmente scripts em <strong>ExtendScript (<code>.jsx</code>)</strong>. Hoje, além de gerar esses scripts sob medida na pasta <code>05-scripts-jsx/</code>, o <strong>MCP (Model Context Protocol)</strong> funciona como uma ponte direta entre o Antigravity e os softwares abertos:</p>
-      <ul class="list-disc list-inside space-y-2 text-slate-300 mb-6 bg-slate-900/50 p-5 rounded-xl border border-white/5">
-        <li><strong>No Adobe Premiere Pro</strong> (ex.: <code>quadlzzz/premiere-mcp</code>): ler a timeline aberta, selecionar as melhores falas pela transcrição, cortar silêncios (<em>rough cut</em>), posicionar B-rolls e criar marcadores na batida.</li>
-        <li><strong>No Adobe After Effects</strong> (ex.: <code>Dakkshin/after-effects-mcp</code> e <code>ishu86/after-effects-mcp</code>): criar composições, camadas de texto/shape, aplicar keyframes, curvas no Graph Editor, templates de lower thirds e corrigir expressões.</li>
-        <li><strong>Do código para o After Effects:</strong> criou uma animação rápida em código (HyperFrames/Remotion/HTML)? Peça ao Antigravity: <em>"Converta essa animação em um script .jsx (ou envie via MCP) para abrir no meu After Effects já com a composição, camadas e keyframes prontos para editar."</em></li>
-      </ul>
-
-      <h3 class="text-xl font-bold text-white mt-8 mb-4">7. Boas Práticas Para Não Ficar Enrolado no Dia a Dia</h3>
-      <div class="p-5 rounded-2xl bg-amber-500/10 border border-amber-500/30 mb-6">
-        <ul class="list-disc list-inside space-y-2 text-sm text-amber-100">
-          <li><strong>Chat ficou lento ou começou a "viajar"? Abra uma nova conversa!</strong> Como todos os seus arquivos, transcrições e scripts já estão salvos na pasta, basta abrir um novo chat na mesma pasta — o Antigravity lê tudo de novo com a memória limpa e rápida.</li>
-          <li><strong>Use um diário de bordo (<code>STATUS.md</code>):</strong> antes de trocar de chat, peça: <em>"Salve o resumo do que já fizemos e o próximo passo em STATUS.md"</em>. No novo chat, diga apenas: <em>"Leia o STATUS.md e continue"</em>.</li>
-          <li><strong>Um objetivo por pedido:</strong> faça em etapas curtas (1º transcrever → 2º gerar B-rolls → 3º montar timeline/AE) em vez de pedir tudo de uma vez.</li>
-          <li><strong>Valide leve primeiro:</strong> peça proxies em 720p ou render de 1 frame antes de exportar em 4K.</li>
-        </ul>
-      </div>
-
-      <h3 class="text-xl font-bold text-white mt-8 mb-4">📚 Próximos Tutoriais Recomendados no Motionflix</h3>
-      <ul class="list-disc list-inside space-y-2 text-slate-300">
-        <li><a href="https://mjdanielsouza.github.io/motionflix/skills.html#/stack-video-ia-14-repositorios-claude-code-ffmpeg-motion" class="text-indigo-400 hover:underline">Stack Completa de Vídeo com IA: 14 Repositórios Open Source</a></li>
-        <li><a href="https://mjdanielsouza.github.io/motionflix/skills.html#/hyperframes-claude-code-17-efeitos" class="text-indigo-400 hover:underline">HyperFrames + IA: 17 Efeitos de Reels Feitos Só com Prompt</a></li>
-        <li><a href="https://mjdanielsouza.github.io/motionflix/skills.html#/motion-graphics-3d-claude-code-threejs" class="text-indigo-400 hover:underline">Motion Graphics 3D com Three.js Sem Assinaturas</a></li>
-        <li><a href="https://mjdanielsouza.github.io/motionflix/skills.html#/skill-watch-claude-assistir-qualquer-video" class="text-indigo-400 hover:underline">Skill Watch: Faça a IA Assistir Qualquer Vídeo com Minuto Exato</a></li>
-      </ul>
-    `,
-    relatedLinks: [
-      { label: "Google Antigravity — Download Oficial", url: "https://antigravity.google/releases" },
-      { label: "Google Flow — Estúdio Criativo", url: "https://flow.google.com/" },
-      { label: "Gemini for Students / Google AI Pro", url: "https://gemini.google/students/" },
-      { label: "After Effects MCP (Dakkshin)", url: "https://github.com/Dakkshin/after-effects-mcp" },
-      { label: "Premiere Pro MCP (quadlzzz)", url: "https://github.com/quadlzzz/premiere-mcp" }
-    ],
-    tags: ["Por Onde Começar", "Google AI Pro", "Antigravity", "Google Flow", "Flow Music", "MCP", "After Effects", "Premiere Pro"]
   },
   {
     id: "ins-013",
