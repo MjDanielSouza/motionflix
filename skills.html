@@ -205,6 +205,23 @@
   <!-- ==================== DETAIL VIEW ==================== -->
   <div id="detail-view" class="hidden"></div>
 
+  <!-- Embedded YouTube Theater Modal -->
+  <div id="yt-modal" onclick="if(event.target===this) closeYouTubeModal()" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-md flex items-center justify-center p-3 sm:p-6">
+    <div class="relative w-full max-w-4xl bg-brand-card border border-white/15 rounded-2xl overflow-hidden shadow-2xl">
+      <div class="flex items-center justify-between gap-3 px-4 sm:px-5 py-3 border-b border-white/10 bg-black/40">
+        <div class="min-w-0 flex items-center gap-2">
+          <span class="w-2 h-2 rounded-full bg-rose-500 shrink-0"></span>
+          <h3 id="yt-modal-title" class="font-display font-bold text-white text-sm sm:text-base truncate">Referência em vídeo</h3>
+        </div>
+        <div class="flex items-center gap-2 shrink-0">
+          <a id="yt-modal-ext" href="#" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white/5 hover:bg-white/15 text-slate-300 hover:text-white text-[11px] font-semibold transition-colors">YouTube ↗</a>
+          <button onclick="closeYouTubeModal()" class="w-8 h-8 rounded-lg bg-white/10 hover:bg-rose-600 text-white flex items-center justify-center text-sm font-bold transition-colors" aria-label="Fechar vídeo">✕</button>
+        </div>
+      </div>
+      <div id="yt-modal-player" class="w-full aspect-video bg-black"></div>
+    </div>
+  </div>
+
   <!-- Copy toast -->
   <div id="toast" class="fixed bottom-20 md:bottom-8 left-1/2 -translate-x-1/2 z-50 px-4 py-2 rounded-xl bg-emerald-600 text-white text-xs font-bold shadow-2xl shadow-emerald-600/30 opacity-0 pointer-events-none transition-opacity duration-300">✓ Copiado!</div>
 
@@ -261,6 +278,78 @@
     const esc = (s) => String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
     const typeStyle = (t) => TYPE_STYLE[t] || { icon: '🔗', cls: 'bg-white/10 text-slate-300 border-white/20' };
     const igHandle = (url) => '@' + String(url || '').replace(/\/$/, '').split('/').pop();
+    const extractYouTubeId = (url) => {
+      if (!url) return null;
+      const m = String(url).match(/(?:youtube\.com\/(?:watch\?v=|embed\/|shorts\/)|youtu\.be\/)([A-Za-z0-9_-]{11})/);
+      return m ? m[1] : null;
+    };
+
+    let activeInlineSlot = null;
+
+    function renderYtThumbHtml(slotId, ytId, title, badge, numLabel) {
+      const safeTitle = esc(title || 'Vídeo de referência');
+      return `
+        <button type="button" onclick="playInlineYouTube('${slotId}', '${ytId}', decodeURIComponent('${encodeURIComponent(title || '')}'), decodeURIComponent('${encodeURIComponent(badge || '')}'), '${numLabel}')" class="relative w-full h-full block group/yt text-left focus:outline-none">
+          <img src="https://img.youtube.com/vi/${ytId}/hqdefault.jpg" alt="${safeTitle}" class="w-full h-full object-cover group-hover/yt:scale-105 transition-transform duration-500" loading="lazy">
+          <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-black/30 group-hover/yt:via-black/15 transition-colors"></div>
+          <span class="absolute top-2.5 left-2.5 px-2 py-0.5 rounded-md text-[10px] font-mono font-bold bg-black/70 text-slate-200 border border-white/15">${numLabel}</span>
+          ${badge ? `<span class="absolute top-2.5 right-2.5 text-[10px] px-2 py-0.5 rounded-full font-bold bg-black/70 text-emerald-300 border border-emerald-400/35 backdrop-blur-sm">${esc(badge)}</span>` : ''}
+          <span class="absolute inset-0 flex items-center justify-center">
+            <span class="w-12 h-12 rounded-full bg-emerald-500/95 group-hover/yt:bg-emerald-400 text-slate-950 flex items-center justify-center shadow-2xl shadow-black/60 group-hover/yt:scale-110 transition-all">
+              <svg class="w-5 h-5 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+            </span>
+          </span>
+          <span class="absolute bottom-2.5 right-2.5 px-2 py-0.5 rounded-md bg-black/75 text-[10px] font-semibold text-white/90 border border-white/10">▶ Assistir aqui</span>
+        </button>`;
+    }
+
+    function stopInlineYouTube() {
+      if (!activeInlineSlot) return;
+      const el = document.getElementById(activeInlineSlot.slotId);
+      if (el) {
+        el.innerHTML = renderYtThumbHtml(
+          activeInlineSlot.slotId,
+          activeInlineSlot.ytId,
+          activeInlineSlot.title,
+          activeInlineSlot.badge,
+          activeInlineSlot.numLabel
+        );
+      }
+      activeInlineSlot = null;
+    }
+
+    function playInlineYouTube(slotId, ytId, title, badge, numLabel) {
+      closeYouTubeModal();
+      if (activeInlineSlot && activeInlineSlot.slotId !== slotId) stopInlineYouTube();
+      const el = document.getElementById(slotId);
+      if (!el) return;
+      el.innerHTML = `<iframe class="w-full h-full" src="https://www.youtube-nocookie.com/embed/${ytId}?autoplay=1&rel=0&modestbranding=1" title="${esc(title || 'Vídeo YouTube')}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`;
+      activeInlineSlot = { slotId, ytId, title, badge, numLabel };
+    }
+
+    function openYouTubeModal(ytId, title) {
+      stopInlineYouTube();
+      const modal = document.getElementById('yt-modal');
+      const player = document.getElementById('yt-modal-player');
+      const heading = document.getElementById('yt-modal-title');
+      const ext = document.getElementById('yt-modal-ext');
+      if (!modal || !player) return;
+      heading.innerText = title || 'Referência em vídeo';
+      ext.href = `https://www.youtube.com/watch?v=${ytId}`;
+      player.innerHTML = `<iframe class="w-full h-full" src="https://www.youtube-nocookie.com/embed/${ytId}?autoplay=1&rel=0&modestbranding=1" title="${esc(title || 'Vídeo YouTube')}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>`;
+      modal.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeYouTubeModal() {
+      const modal = document.getElementById('yt-modal');
+      const player = document.getElementById('yt-modal-player');
+      if (player) player.innerHTML = '';
+      if (modal) modal.classList.add('hidden');
+      document.body.style.overflow = '';
+    }
+
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeYouTubeModal(); });
 
     document.addEventListener('DOMContentLoaded', () => {
       allTutorials = (typeof DEFAULT_SKILL_TUTORIALS !== 'undefined') ? DEFAULT_SKILL_TUTORIALS : [];
@@ -273,12 +362,16 @@
 
     // ---------- Routing (skills.html#/slug) ----------
     function route() {
+      closeYouTubeModal();
+      activeInlineSlot = null;
       const slug = decodeURIComponent(location.hash.replace(/^#\/?/, ''));
       const tut = slug && allTutorials.find(t => t.slug === slug || t.id === slug);
       if (tut) {
         showDetail(tut);
       } else {
-        document.getElementById('detail-view').classList.add('hidden');
+        const detail = document.getElementById('detail-view');
+        detail.innerHTML = '';
+        detail.classList.add('hidden');
         document.getElementById('list-view').classList.remove('hidden');
         document.title = 'MOTIONFLIX SKILLS & REPOS · Tutoriais de Ferramentas, Skills e Repositórios';
         renderList();
@@ -514,16 +607,42 @@
             <section id="sec-lib">
               <h2 class="font-display font-bold text-xl sm:text-2xl text-white mb-1 flex items-center gap-2">🗂️ ${esc(lib.title)}</h2>
               ${lib.description ? `<p class="text-sm text-slate-400 mb-5">${esc(lib.description)}</p>` : ''}
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                ${lib.items.map((it, i) => `
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                ${lib.items.map((it, i) => {
+                  const numLabel = String(i + 1).padStart(2, '0');
+                  const ytId = extractYouTubeId(it.link);
+                  if (ytId) {
+                    const slotId = `yt-slot-${i}`;
+                    const encTitle = encodeURIComponent(it.name || '');
+                    const encBadge = encodeURIComponent(it.badge || '');
+                    return `
+                <div class="rounded-xl overflow-hidden bg-brand-card border border-brand-border hover:border-emerald-500/50 transition-all flex flex-col shadow-lg">
+                  <div id="${slotId}" class="relative w-full aspect-video bg-black overflow-hidden border-b border-white/5">
+                    ${renderYtThumbHtml(slotId, ytId, it.name, it.badge, numLabel)}
+                  </div>
+                  <div class="p-4 flex-1 flex flex-col gap-2">
+                    <h4 class="font-display font-bold text-white text-sm leading-snug">${esc(it.name)}</h4>
+                    <p class="text-xs text-slate-400 leading-relaxed flex-1">${esc(it.description || '')}</p>
+                    <div class="pt-2 mt-1 border-t border-white/5 flex items-center justify-between gap-2 text-[11px]">
+                      <div class="flex items-center gap-2">
+                        <button type="button" onclick="playInlineYouTube('${slotId}', '${ytId}', decodeURIComponent('${encTitle}'), decodeURIComponent('${encBadge}'), '${numLabel}')" class="px-2.5 py-1 rounded-lg bg-emerald-600/20 hover:bg-emerald-600 text-emerald-300 hover:text-white border border-emerald-500/35 font-bold transition-colors">▶ Dar play</button>
+                        <button type="button" onclick="openYouTubeModal('${ytId}', decodeURIComponent('${encTitle}'))" class="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-white/15 text-slate-300 hover:text-white border border-white/10 font-semibold transition-colors">⛶ Ampliar</button>
+                      </div>
+                      <a href="${esc(it.link)}" target="_blank" rel="noopener noreferrer" class="text-slate-500 hover:text-slate-300 font-medium transition-colors" title="Abrir no YouTube">YouTube ↗</a>
+                    </div>
+                  </div>
+                </div>`;
+                  }
+                  return `
                 <div class="p-4 rounded-xl bg-brand-card border border-brand-border hover:border-emerald-500/40 transition-all flex flex-col gap-1.5">
                   <div class="flex items-center justify-between gap-2">
-                    <h4 class="font-display font-bold text-white text-sm"><span class="text-slate-500 font-mono text-xs mr-1">${String(i + 1).padStart(2, '0')}</span>${esc(it.name)}</h4>
+                    <h4 class="font-display font-bold text-white text-sm"><span class="text-slate-500 font-mono text-xs mr-1">${numLabel}</span>${esc(it.name)}</h4>
                     ${it.badge ? `<span class="text-[10px] px-2 py-0.5 rounded-full font-bold border ${/c[oó]digo/i.test(it.badge) ? 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30' : 'bg-violet-500/15 text-violet-300 border-violet-500/30'}">${esc(it.badge)}</span>` : ''}
                   </div>
                   <p class="text-xs text-slate-400 leading-relaxed flex-1">${esc(it.description || '')}</p>
                   ${it.link ? `<a href="${esc(it.link)}" target="_blank" rel="noopener noreferrer" class="text-[11px] text-emerald-400 hover:text-emerald-300 font-semibold self-start">Referência ↗</a>` : ''}
-                </div>`).join('')}
+                </div>`;
+                }).join('')}
               </div>
             </section>` : ''}
 
@@ -601,7 +720,9 @@
               <h3 class="font-display font-bold text-white text-sm mb-2 flex items-center gap-1.5">📲 Fonte original</h3>
               <p class="text-xs text-slate-300 leading-relaxed">Este tutorial foi escrito a partir de uma publicação ${src.platform ? `no <strong>${esc(src.platform)}</strong>` : ''}${src.creator ? ` de <strong class="text-white">${esc(src.creator)}</strong>` : ''}${src.handle ? ` (${esc(src.handle)})` : ''}. Todos os créditos da dica ao autor original.</p>
               <div class="mt-3 flex flex-wrap gap-2">
-                ${src.postUrl ? `<a href="${esc(src.postUrl)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-gradient-to-r from-pink-600 via-rose-600 to-amber-600 text-white text-[11px] font-bold hover:opacity-90">Ver post ↗</a>` : ''}
+                ${src.postUrl ? (extractYouTubeId(src.postUrl)
+                  ? `<button type="button" onclick="openYouTubeModal('${extractYouTubeId(src.postUrl)}', decodeURIComponent('${encodeURIComponent(t.title || 'Vídeo original')}'))" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-[11px] font-bold transition-colors">▶ Assistir vídeo aqui</button>`
+                  : `<a href="${esc(src.postUrl)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-gradient-to-r from-pink-600 via-rose-600 to-amber-600 text-white text-[11px] font-bold hover:opacity-90">Ver post ↗</a>`) : ''}
                 ${src.materialUrl ? `<a href="${esc(src.materialUrl)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white text-[11px] font-bold">Material do autor ↗</a>` : ''}
               </div>
             </div>` : ''}
