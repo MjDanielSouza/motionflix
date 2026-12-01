@@ -52,11 +52,11 @@ const DEFAULT_SKILL_TUTORIALS = [
     authorAvatar: "assets/daniel_souza.jpg",
     authorInstagram: "https://www.instagram.com/7danielsouza/",
     source: {
-      platform: "NotebookLM / Gemini",
-      creator: "Daniel Souza (Guia de Estudo)",
-      handle: "@7danielsouza",
-      postUrl: "https://share.gemini.google/cgwSvTMXmRNK",
-      materialUrl: "https://notebooklm.link.google/9PPYsh3tgDi9"
+      platform: "",
+      creator: "",
+      handle: "",
+      postUrl: "",
+      materialUrl: ""
     },
     requirements: [
       "Node.js 18+ (recomendado 20/22+) e FFmpeg instalados no computador",
@@ -184,7 +184,7 @@ const DEFAULT_SKILL_TUTORIALS = [
     ],
     library: {
       title: "Biblioteca de Estudo & Referências (YouTube, Instagram e Pinterest)",
-      description: "Curadoria de vídeos e termos de pesquisa do caderno no NotebookLM para estudar mecânica de movimento, textura, cortes, mapas e moodboards.",
+      description: "Curadoria editorial de vídeos e termos de pesquisa para estudar mecânica de movimento, textura, cortes, mapas e moodboards.",
       items: [
         {
           name: "I Made Vox-Style Motion Graphics Using Only Claude Code & Remotion",
