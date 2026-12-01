@@ -37,6 +37,238 @@
 
 const DEFAULT_SKILL_TUTORIALS = [
   {
+    id: "sk-1796086800000",
+    slug: "remotion-estilo-vox-motion-editorial-sem-ia-video",
+    title: "Remotion no Estilo Vox (Sem IA de Vídeo): Guia Completo de Motion Editorial em Código",
+    summary: "Monte um fluxo completo para criar vídeos editoriais estilo Vox, Johnny Harris e Cleo Abram usando Remotion + Claude Code — sem geradores de vídeo por IA. Instale as skills certas, trate recortes 2.5D, texturas e SVGs, crie seu DESIGN_SYSTEM.md e sincronize cenas e SFX pelo áudio com timeline.json.",
+    category: "Animação em Código",
+    difficulty: "Intermediário",
+    duration: "60 min",
+    date: "30 de novembro de 2026",
+    icon: "🗞️",
+    accent: "from-amber-400 via-yellow-500 to-orange-600",
+    coverImage: "assets/capa-remotion-estilo-vox.jpg",
+    author: "Daniel Souza",
+    authorAvatar: "assets/daniel_souza.jpg",
+    authorInstagram: "https://www.instagram.com/7danielsouza/",
+    source: {
+      platform: "NotebookLM / Gemini",
+      creator: "Daniel Souza (Guia de Estudo)",
+      handle: "@7danielsouza",
+      postUrl: "https://share.gemini.google/cgwSvTMXmRNK",
+      materialUrl: "https://notebooklm.link.google/9PPYsh3tgDi9"
+    },
+    requirements: [
+      "Node.js 18+ (recomendado 20/22+) e FFmpeg instalados no computador",
+      "Claude Code (ou Claude Desktop aba Code, Cursor ou Codex) para montar e revisar cenas com skills",
+      "OpenAI Whisper (ou transcritor com timestamps por palavra) para criar a régua de tempo do vídeo",
+      "Editor de imagem e vetor (Photoshop, Photopea gratuito ou Figma/Illustrator) para recortes PNG e SVGs limpos",
+      "Locução fechada (gravada ou TTS final) e 4 a 6 efeitos sonoros curtos (papel, whoosh, tick e pop)"
+    ],
+    tools: [
+      {
+        name: "Remotion",
+        type: "Ferramenta",
+        url: "https://github.com/remotion-dev/remotion",
+        description: "Motor programático que transforma React, HTML, CSS e SVG em vídeo MP4 quadro a quadro, com preview em tempo real no Remotion Studio.",
+        price: "Grátis até 3 pessoas (uso comercial incluso); empresas maiores a partir de US$ 25/mês por assento",
+        license: "Remotion License"
+      },
+      {
+        name: "Remotion Agent Skills & Claude Code Plugin",
+        type: "Skill",
+        url: "https://www.remotion.dev/docs/agents/claude-code-plugin",
+        description: "Plugin e skills oficiais da Remotion (remotion-dev/skills): /remotion-best-practices, /remotion-create, /remotion-maps, /remotion-captions, /remotion-studio e /remotion-render.",
+        price: "Grátis",
+        license: "Oficial (Remotion)"
+      },
+      {
+        name: "Claude Remotion Skill (haidrrrry)",
+        type: "Skill",
+        url: "https://github.com/haidrrrry/claude-remotion-skill",
+        description: "10 regras inegociáveis de motion design (springs, stagger, grain/vignette, Ken Burns), 17 padrões prontos e loop obrigatório de render → inspeção de frames → correção.",
+        price: "Grátis",
+        license: "MIT"
+      },
+      {
+        name: "Motion Skills (iart.ai)",
+        type: "Skill",
+        url: "https://github.com/iart-ai/motion-skills",
+        description: "56 skills em 19 pacotes modulares. Para o estilo Vox: map-animation-skills, data-animation-skills, explainer-video-skills e kinetic-typography-skills.",
+        price: "Grátis",
+        license: "MIT"
+      },
+      {
+        name: "Remotion Templates (RVE)",
+        type: "Biblioteca",
+        url: "https://github.com/reactvideoeditor/remotion-templates",
+        description: "81 componentes React prontos usando apenas hooks nativos do Remotion (gráficos de barras/linhas/rosca, stat counters, text highlight, noise grain e transições).",
+        price: "Grátis",
+        license: "Open Source"
+      },
+      {
+        name: "OpenAI Whisper",
+        type: "Ferramenta",
+        url: "https://github.com/openai/whisper",
+        description: "Transcreve sua locução localmente com o tempo exato de cada palavra para alimentar o arquivo timeline.json das cenas.",
+        price: "Grátis",
+        license: "MIT"
+      },
+      {
+        name: "Tópico remotion-skill no GitHub",
+        type: "Documentação",
+        url: "https://github.com/topics/remotion-skill",
+        description: "Diretório vivo no GitHub para garimpar skills extras de legendas, TTS local e automações (inspecione o código se quiser evitar chamadas a IA de vídeo).",
+        price: "Grátis",
+        license: "Variada"
+      }
+    ],
+    intro: "<p>Geradores de vídeo por IA até impressionam em cenas soltas, mas sofrem no estilo editorial: números \"derretem\", fontes perdem nitidez e você não consegue corrigir um gráfico sem regenerar tudo. Com o <strong>Remotion</strong> (vídeos feitos em React, HTML, CSS e SVG), o controle é <strong>100% determinístico</strong>: cada fonte, número, mapa e recorte fica nítido e editável quadro a quadro.</p><p><strong>O segredo para não parecer um PowerPoint animado</strong> não está apenas no código — está na <em>pré-produção artesanal</em> (recortes em camadas 2.5D, halftone, textura de papel global, SVGs limpos) combinada a um <em>fluxo orientado pelo áudio</em> e às skills certas no Claude Code.</p>",
+    steps: [
+      {
+        title: "Organize as pastas do projeto antes de animar",
+        body: "<p>No estilo Vox, metade do visual nasce da organização dos materiais de apoio. Crie uma estrutura fixa separando <strong>áudio</strong> (que manda no tempo), <strong>recortes em camadas</strong>, <strong>mapas SVG</strong>, <strong>texturas</strong> e <strong>dados JSON</strong>.</p>",
+        code: "meu-video-vox/\n├── DESIGN_SYSTEM.md            # Paleta, 3 fontes e física de movimento\n├── data/\n│   └── timeline.json           # Cenas com startSec, endSec, texto e dados\n├── public/\n│   ├── audio/\n│   │   └── locucao-final.mp3   # A régua absoluta da timeline\n│   ├── sfx/                    # paper.mp3, whoosh.mp3, tick.mp3, pop.mp3\n│   ├── cutouts/\n│   │   ├── cena01_bg.png       # Fundo limpo (preenchido)\n│   │   ├── cena01_mid.png      # Personagem/objeto recortado (halftone/P&B)\n│   │   └── cena01_fg.png       # Elemento frontal ou recorte de jornal\n│   ├── maps/\n│   │   └── mapa-editorial.svg  # Vetor limpo com IDs nomeados nas camadas\n│   └── textures/\n│       └── papel-grain.jpg     # Textura sutil para overlay global\n└── src/\n    └── components/             # TextureOverlay, Highlighter, StatCard, MapRoute...",
+        codeLabel: "Estrutura de Pastas",
+        tip: "Nunca jogue arquivos com nomes genéricos (img1.jpg). Nomear cada recorte por cena e plano (cena01_bg, cena01_mid, cena01_fg) permite que o Claude Code monte o paralaxe 2.5D de primeira."
+      },
+      {
+        title: "Crie o projeto Remotion já com as Skills oficiais e o Plugin do Claude Code",
+        body: "<p>O instalador oficial do Remotion já cria o projeto com as <strong>Agent Skills</strong> ativas (incluindo <code>/remotion-maps</code> para mapas editoriais e rotas animadas). No <strong>Claude Desktop (aba Code)</strong>, você também pode ir em <em>Customize → Plugins → Discover</em>, buscar <code>remotion</code> e clicar em <strong>Add</strong>.</p>",
+        code: "# 1. Criar projeto novo já com as Agent Skills oficiais do Remotion\nnpx create-video@latest meu-video-vox --skills\ncd meu-video-vox\n\n# 2. (Alternativa via terminal) Instalar o plugin oficial no Claude Code\nclaude plugin marketplace add remotion-dev/claude-code-plugin\nclaude plugin install remotion@remotion\n\n# 3. Se já tiver um projeto Remotion criado, adicione as skills com:\nnpx remotion skills add",
+        codeLabel: "Terminal",
+        tip: "Reinicie o Claude Code após instalar o plugin. Para confirmar que tudo funcionou, teste /remotion-studio ou /remotion-best-practices em uma nova sessão na pasta do projeto."
+      },
+      {
+        title: "Instale as skills editoriais e a biblioteca de 81 templates prontos",
+        body: "<p>Enquanto a skill oficial ensina a sintaxe correta do Remotion, as skills da comunidade adicionam <strong>regras de direção de arte</strong> (eliminando fades chapados e movimento linear) e <strong>componentes prontos de gráficos, mapas e texto</strong>.</p>",
+        code: "# 1. Skill de Motion Graphics + loop obrigatório de inspeção de frames (haidrrrry)\ngit clone https://github.com/haidrrrry/claude-remotion-skill.git /tmp/claude-remotion-skill\nmkdir -p ~/.claude/skills\ncp -r /tmp/claude-remotion-skill/remotion-motion-graphics ~/.claude/skills/\n\n# 2. Pacotes editoriais do iart-ai/motion-skills (instale só o que usar)\nnpx skills add iart-ai/map-animation-skills\nnpx skills add iart-ai/data-animation-skills\nnpx skills add iart-ai/explainer-video-skills\nnpx skills add iart-ai/kinetic-typography-skills\n\n# 3. Clonar os 81 templates prontos (gráficos, contadores, grain, highlight) como referência\ngit clone https://github.com/reactvideoeditor/remotion-templates.git _referencias/remotion-templates",
+        codeLabel: "Terminal",
+        tip: "Atenção ao instalar o claude-remotion-skill: copie a subpasta remotion-motion-graphics/ para dentro de ~/.claude/skills/ — o arquivo SKILL.md precisa ficar no primeiro nível da pasta da skill."
+      },
+      {
+        title: "Trate as imagens e materiais de apoio (o \"molho\" editorial tátil)",
+        body: "<p>O estilo Vox depende de <strong>textura física</strong> (papel, jornal, impressão) e <strong>profundidade real</strong>. Nunca jogue uma foto retangular crua na tela:</p><p>• <strong>Recorte 2.5D:</strong> divida fotos em 3 PNGs transparentes (<code>bg</code>, <code>mid</code>, <code>fg</code>) para animar escala e posição em velocidades diferentes.<br>• <strong>Halftone e P&amp;B contrastado:</strong> trate retratos e fotos de arquivo antes de levá-los para <code>public/cutouts/</code>.<br>• <strong>Overlay global:</strong> aplique um <code>&lt;TextureOverlay /&gt;</code> de papel/grain (10%–20% em <code>multiply</code>) no topo de todas as cenas.<br>• <strong>SVGs limpos e marca-texto:</strong> exporte mapas do Figma/Illustrator com IDs claros nas camadas para animar rotas com <code>strokeDashoffset</code>, e use um <code>&lt;Highlighter /&gt;</code> translúcido sobre manchetes.</p>",
+        code: "// Overlay tátil global que unifica fotos reais e gráficos digitais\nexport const TextureOverlay: React.FC = () => (\n  <Img\n    src={staticFile('textures/papel-grain.jpg')}\n    style={{\n      position: 'absolute', inset: 0, width: '100%', height: '100%',\n      objectFit: 'cover', mixBlendMode: 'multiply', opacity: 0.14,\n      zIndex: 999, pointerEvents: 'none',\n    }}\n  />\n);\n\n// Em public/maps/mapa-editorial.svg, nomeie IDs claros para animar no código:\n// <path id=\"estado-parana\" ... />\n// <path id=\"rota-principal\" stroke-dasharray=\"1000\" ... />",
+        codeLabel: "React / SVG",
+        tip: "Para o efeito de papel vivo estilo colagem, alterne a posição ou rotação do <TextureOverlay /> a cada 4 ou 6 frames (ritmo de stop-motion em 5–6 fps) enquanto o vídeo flui a 30 fps."
+      },
+      {
+        title: "Crie o DESIGN_SYSTEM.md (traduza referências em regras matemáticas)",
+        body: "<p>Pedir <em>\"faça parecido com a Vox\"</em> gera resultados genéricos. Crie um arquivo <code>DESIGN_SYSTEM.md</code> na raiz do projeto travando paleta, exatamente 3 fontes e curvas de física que o Claude Code deverá obedecer em todas as cenas.</p>",
+        code: "# DESIGN SYSTEM — Editorial Vox\n\n## Paleta Restrita\n- Fundo base: #F4F1EA (papel off-white) | Alternativo escuro: #1A1A1A\n- Texto principal: #141414 (sobre claro) | #F4F1EA (sobre escuro)\n- Destaque 1 (Marca-texto / Foco): #FFF200 (Amarelo Vox)\n- Destaque 2 (Alerta / Linha de dado): #E63946 (Vermelho Editorial)\n\n## Hierarquia Tipográfica (exatamente 3 fontes)\n1. Manchetes: Display / Serif de alto impacto (ex.: Newsreader / Playfair Display)\n2. Rótulos e eixos: Sans-Serif geométrica limpa (ex.: Inter / Plus Jakarta Sans)\n3. Números, datas e fontes: Monospace (ex.: JetBrains Mono / IBM Plex Mono)\n\n## Física de Movimento (PROIBIDO linear)\n- Spring padrão: { damping: 14, stiffness: 120, mass: 0.8 }\n- Curva padrão: Easing.bezier(0.22, 1, 0.36, 1) (entra rápido, freia macio)\n- Stagger entre elementos: 4 a 6 frames\n- Regra de composição: 1 foco principal + no máximo 1 apoio por cena",
+        codeLabel: "DESIGN_SYSTEM.md",
+        tip: "Organize seu banco pessoal de referências por mecânica visual ('revelar número', 'transição de mapa', 'pilha de recortes') e não pelo tema do vídeo."
+      },
+      {
+        title: "Trabalhe no fluxo Áudio-Primeiro: roteiro em 2 colunas + timeline.json",
+        body: "<p>No Remotion, <strong>a voz vem antes da animação</strong>. Divida o roteiro em 2 colunas (<em>Áudio</em> vs. <em>Visual</em>) em blocos de 3 a 8 segundos, grave a locução definitiva e extraia os timestamps com o Whisper para montar o <code>data/timeline.json</code> — assim o código calcula automaticamente o <code>from</code> e o <code>durationInFrames</code> de cada <code>&lt;Sequence&gt;</code>.</p>",
+        code: "# 1. Extrair timestamps por palavra da locução fechada\nwhisper public/audio/locucao-final.mp3 --model medium --language Portuguese --word_timestamps True --output_format json --output_dir data/\n\n# 2. Estrutura de data/timeline.json lida pelo Remotion:\n[\n  {\n    \"sceneId\": \"abertura-tese\",\n    \"startSec\": 0.0,\n    \"endSec\": 5.4,\n    \"type\": \"headline-cutout\",\n    \"text\": \"Por que os mapas distorcem o tamanho real dos países?\",\n    \"highlightWords\": [\"distorcem\", \"tamanho real\"]\n  },\n  {\n    \"sceneId\": \"dado-mercator\",\n    \"startSec\": 5.4,\n    \"endSec\": 11.2,\n    \"type\": \"bar-comparison\",\n    \"data\": { \"labelA\": \"África\", \"valueA\": 30.3, \"labelB\": \"Groenlândia\", \"valueB\": 2.1, \"unit\": \"M km²\" }\n  }\n]",
+        codeLabel: "Terminal / JSON",
+        tip: "Se você ajustar um corte na voz depois, basta atualizar os segundos em timeline.json — nenhum componente de animação precisa ser reescrito."
+      },
+      {
+        title: "Acople o Sound Design (SFX) direto dentro dos componentes",
+        body: "<p>Gráficos silenciosos parecem amadores: o sound design responde por metade da percepção de qualidade. Salve 4 efeitos sutis em <code>public/sfx/</code> (<code>whoosh.mp3</code>, <code>tick.mp3</code>, <code>paper.mp3</code>, <code>pop.mp3</code>) e vincule o <code>&lt;Audio /&gt;</code> dentro do próprio componente da cena — assim o som dispara no frame exato sempre que o elemento aparecer.</p>",
+        code: "import { Audio, staticFile } from 'remotion';\n\nexport const CutoutCard: React.FC<{ img: string }> = ({ img }) => (\n  <>\n    {/* Dispara o som de papel exatamente quando o recorte entra */}\n    <Audio src={staticFile('sfx/paper.mp3')} volume={0.35} />\n    {/* ...camadas do recorte com spring e sombra suave... */}\n  </>\n);",
+        codeLabel: "React / Remotion",
+        tip: "Mantenha os SFX discretos (volume entre 0.15 e 0.40) para dar textura tátil sem competir com a locução."
+      },
+      {
+        title: "Prototipe no Remotion Studio, inspecione frames e renderize",
+        body: "<p>Não espere o vídeo inteiro ficar pronto para descobrir um texto pequeno demais. Valide o ritmo ao vivo no <strong>Remotion Studio</strong>, renderize um trecho curto de 10 segundos, extraia frames com FFmpeg para conferir contraste e legibilidade no celular e só então rode o render completo.</p>",
+        code: "# 1. Abrir o Remotion Studio no navegador para testar ritmo e cortes\nnpm run dev\n\n# 2. Renderizar apenas os primeiros 10s (300 frames a 30fps) para inspeção\nnpx remotion render MainVideo out/teste-10s.mp4 --frames=0-300\n\n# 3. Extrair 1 frame por segundo para conferir contraste e safe area\nffmpeg -i out/teste-10s.mp4 -vf fps=1 out/check_%03d.png\n\n# 4. Tudo validado? Renderize o MP4 final\nnpx remotion render MainVideo out/video-vox-final.mp4",
+        codeLabel: "Terminal",
+        tip: "Assista ao teste de 10s simulando tela de celular: se algum número ou fonte ficar apertado, ajuste a hierarquia no DESIGN_SYSTEM.md antes do render completo."
+      }
+    ],
+    library: {
+      title: "Biblioteca de Estudo & Referências (YouTube, Instagram e Pinterest)",
+      description: "Curadoria de vídeos e termos de pesquisa do caderno no NotebookLM para estudar mecânica de movimento, textura, cortes, mapas e moodboards.",
+      items: [
+        {
+          name: "I Made Vox-Style Motion Graphics Using Only Claude Code & Remotion",
+          badge: "Remotion + Vox",
+          description: "Demonstração prática montando camadas bg/mid/fg, recortes P&B com halftone, spring/interpolate e gráficos no Remotion.",
+          link: "https://www.youtube.com/watch?v=7wuYBfE131U"
+        },
+        {
+          name: "How VOX breaks the Digital Feel with Motion Graphics",
+          badge: "Textura & Look",
+          description: "Análise de como o estilo Vox quebra o visual frio/digital usando texturas de papel, timing e unificação de imagens.",
+          link: "https://www.youtube.com/watch?v=sACZlG7z35Q"
+        },
+        {
+          name: "How does Vox make their cuts look so smooth?",
+          badge: "Transições",
+          description: "Estudo curto e direto sobre continuidade de câmera e movimento fluido entre cenas.",
+          link: "https://www.youtube.com/watch?v=KtEgj5hMEUk"
+        },
+        {
+          name: "How To Edit Viral Documentaries Like VOX",
+          badge: "Catálogo",
+          description: "Repertório amplo de cenas típicas do gênero: jornais, recortes, fotos emolduradas, marcações de investigação e ritmo documental.",
+          link: "https://www.youtube.com/watch?v=Ii3MVHwECys"
+        },
+        {
+          name: "Create a Johnny Harris Style Animated Map Montage",
+          badge: "Mapas",
+          description: "Referência forte para mapas animados e narrativa geográfica — pilar central do estilo explicativo moderno.",
+          link: "https://www.youtube.com/watch?v=wfgMiZDTvxE"
+        },
+        {
+          name: "3 Easy VOX-style effects",
+          badge: "Efeitos",
+          description: "Demonstrações rápidas de recursos clássicos do estilo editorial para traduzir em componentes React.",
+          link: "https://www.youtube.com/watch?v=ZPK_K5ep-vM"
+        },
+        {
+          name: "How Vox makes images look like videos",
+          badge: "Paralaxe 2.5D",
+          description: "Como dar vida a fotos paradas separando foreground, midground e background em planos independentes.",
+          link: "https://www.youtube.com/watch?v=KkckBGX6Yho"
+        },
+        {
+          name: "Moodboards no Pinterest & Estudos no Instagram",
+          badge: "Pesquisa",
+          description: "Pinterest: editorial map design, halftone print design, newspaper typography layout, swiss grid infographic. Instagram: vox style motion graphics, editorial motion design, map animation motion.",
+          link: "https://www.reactvideoeditor.com/remotion-templates"
+        }
+      ]
+    },
+    prompts: [
+      {
+        title: "1. Criar DESIGN_SYSTEM.md + src/theme.ts no estilo Vox",
+        description: "Trava paleta, 3 fontes e constantes de spring/easing para todo o projeto antes de criar qualquer cena.",
+        text: "Usando as skills do Remotion e o remotion-motion-graphics, crie o arquivo DESIGN_SYSTEM.md na raiz e o arquivo src/theme.ts com nossa identidade editorial estilo Vox:\n- Paleta: fundo papel #F4F1EA, escuro #1A1A1A, texto #141414, destaque amarelo #FFF200 e vermelho editorial #E63946.\n- 3 fontes via @remotion/google-fonts: Newsreader (manchetes), Inter (rótulos/gráficos) e JetBrains Mono (números/datas/fontes).\n- Presets de física: spring padrão { damping: 14, stiffness: 120, mass: 0.8 }, easing cubic-bezier(0.22, 1, 0.36, 1) e stagger de 5 frames.\n- Regra obrigatória: nenhuma animação linear e nenhuma chamada a geradores de vídeo por IA — tudo 100% determinístico em React/SVG com useCurrentFrame()."
+      },
+      {
+        title: "2. Converter transcrição do Whisper em data/timeline.json",
+        description: "Divide sua locução fechada em beats visuais de 3 a 8 segundos com tipo de cena e SFX sugerido.",
+        text: "Leia a transcrição com timestamps em data/locucao-final.json e gere o arquivo data/timeline.json dividindo a narração em beats visuais de 3 a 8 segundos.\nPara cada cena, inclua: sceneId, startSec, endSec, type (escolha entre: headline-cutout, parallax-photo, bar-chart, line-chart, map-route, document-highlight), text, highlightWords (máximo 3 palavras-chave para o marca-texto) e sfx sugerido (paper, whoosh, tick ou pop).\nRespeite a regra de 1 foco principal + no máximo 1 elemento de apoio por cena."
+      },
+      {
+        title: "3. Montar cena 2.5D com paralaxe, <Highlighter />, <TextureOverlay /> e SFX",
+        description: "Gera uma cena editorial completa usando seus recortes reais, marca-texto sincronizado e som acoplado.",
+        text: "Crie a cena \"abertura-tese\" no Remotion seguindo o DESIGN_SYSTEM.md e o tempo definido em data/timeline.json:\n1. Composição 1920x1080 (ou 1080x1920), 30fps, lendo a locução em public/audio/locucao-final.mp3.\n2. Camadas 2.5D usando public/cutouts/cena01_bg.png (zoom lento 1.0→1.04), cena01_mid.png (entra com spring padrão + leve deslocamento em X) e cena01_fg.png.\n3. Sobre o recorte de manchete, crie um componente <Highlighter /> em amarelo #FFF200 (mix-blend-mode: multiply) que risca da esquerda para a direita exatamente nos timestamps das highlightWords.\n4. Acople <Audio src={staticFile('sfx/paper.mp3')} volume={0.3} /> na entrada do recorte.\n5. Mantenha o <TextureOverlay /> global de papel/grain (opacity 0.14, multiply) por cima de tudo."
+      },
+      {
+        title: "4. Loop de revisão visual quadro a quadro (antes do render final)",
+        description: "Obriga o agente a renderizar um trecho curto, extrair frames e checar contraste, ritmo e hierarquia.",
+        text: "Renderize um teste curto dos primeiros 10 segundos (--frames=0-300), extraia 1 frame por segundo em PNG com FFmpeg e inspecione visualmente cada imagem:\n1. Alguma animação ficou linear ou seca demais?\n2. Algum texto, número ou gráfico perde contraste ou fica pequeno demais para ler no celular?\n3. Há mais de 2 elementos competindo pela atenção no mesmo quadro?\n4. O <TextureOverlay /> está integrando fotos e vetores sem sujar a leitura?\nMe devolva a lista de ajustes por frame e só faça o render completo depois da minha aprovação."
+      }
+    ],
+    checklist: [
+      "Locução gravada/fechada primeiro e convertida em data/timeline.json com timestamps exatos",
+      "Fotos tratadas em PNG recortado (bg/mid/fg) com halftone/P&B onde faz sentido; mapas e gráficos em SVG limpo (zero print pixelado)",
+      "<TextureOverlay /> global (papel/grão 10%–20%) e DESIGN_SYSTEM.md com paleta restrita e 3 fontes aplicados",
+      "Todas as entradas/saídas usando spring ou curvas bezier (zero movimento linear)",
+      "SFX sutis (paper, whoosh, tick, pop) acoplados dentro dos componentes disparando no frame exato",
+      "Trecho curto (--frames=0-300) renderizado e conferido em tamanho de tela de celular antes do render final"
+    ],
+    tags: ["Remotion", "Estilo Vox", "Motion Editorial", "Claude Code", "Skills", "React", "SVG", "Data Viz", "Paralaxe 2.5D", "Sem IA de Vídeo"]
+  },
+  {
     id: "sk-1796006400000",
     slug: "skill-watch-claude-assistir-qualquer-video",
     title: "Skill Watch: Faça o Claude Assistir Qualquer Vídeo (YouTube, Reels e TikTok) com Minuto Exato",
