@@ -320,7 +320,7 @@
   </section>
 
   <!-- ==================== MAIN CONTENT CONTAINER ==================== -->
-  <main class="max-w-[1720px] mx-auto px-3 sm:px-6 lg:px-8 pb-16">
+  <main id="main-catalog" class="max-w-[1720px] mx-auto px-3 sm:px-6 lg:px-8 pb-16">
 
     <!-- HOME VIEW: NETFLIX STREAMING CAROUSELS -->
     <div id="home-view" class="space-y-8 sm:space-y-12 transition-all duration-300">
@@ -654,33 +654,37 @@
 
   </main>
 
-  <!-- ==================== CREATOR PROFILE MODAL (DEDICATED CREATOR BIO & WORKS) ==================== -->
-  <div id="creator-profile-modal" class="fixed inset-0 z-50 flex items-stretch sm:items-center justify-center p-0 sm:p-4 md:p-6 bg-black/85 backdrop-blur-xl opacity-0 pointer-events-none transition-all duration-300">
-    <div id="creator-modal-box" class="relative bg-brand-card w-full max-w-5xl h-[100dvh] sm:h-auto sm:max-h-[90vh] rounded-none sm:rounded-3xl sm:border border-brand-border shadow-2xl overflow-hidden flex flex-col scale-95 transition-transform duration-300">
-      <!-- Top Actions: Share + Close -->
-      <div class="absolute top-3 right-3 sm:top-4 sm:right-4 z-30 flex items-center gap-2">
-        <button id="creator-share-btn" onclick="shareCurrentCreator(event)" class="h-9 sm:h-10 px-3 sm:px-3.5 rounded-full bg-brand-dark/85 hover:bg-indigo-600 text-white text-xs font-bold flex items-center gap-1.5 backdrop-blur-md border border-white/15 transition-colors shadow-lg">
-          <span>🔗</span>
-          <span>Compartilhar</span>
-        </button>
-        <button onclick="closeCreatorProfileModal()" class="w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-brand-dark/85 hover:bg-brand-red text-white flex items-center justify-center backdrop-blur-md border border-white/15 transition-colors shadow-lg">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
-        </button>
-      </div>
-
-      <!-- Creator Modal Content Injected via JS -->
-      <div id="creator-modal-content" class="overflow-y-auto flex-1 min-w-0 pb-12"></div>
-    </div>
-  </div>
-
-  <!-- ==================== NETFLIX EPISODE / MOVIE DETAIL MODAL ==================== -->
-  <div id="detail-modal" class="fixed inset-0 z-50 flex items-stretch sm:items-center justify-center p-0 sm:p-4 md:p-6 bg-black/85 backdrop-blur-xl opacity-0 pointer-events-none transition-all duration-300">
-    <div id="modal-box" class="relative bg-brand-card w-full max-w-4xl h-[100dvh] sm:h-auto sm:max-h-[92vh] rounded-none sm:rounded-2xl sm:border border-brand-border shadow-2xl overflow-hidden flex flex-col scale-95 transition-transform duration-300">
-      
-      <!-- Close Button -->
-      <button onclick="closeModal()" class="absolute top-3 right-3 sm:top-4 sm:right-4 z-30 w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-brand-dark/85 hover:bg-brand-red text-white flex items-center justify-center backdrop-blur-md border border-white/15 transition-colors shadow-lg">
-        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+  <!-- ==================== CREATOR PROFILE PAGE VIEW ==================== -->
+  <section id="creator-profile-modal" class="hidden max-w-5xl mx-auto px-3 sm:px-6 lg:px-8 pt-20 sm:pt-24 pb-12">
+    <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+      <button onclick="closeCreatorProfileModal()" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/10 text-xs sm:text-sm font-semibold transition-all">
+        <span>←</span>
+        <span>Voltar</span>
       </button>
+      <button id="creator-share-btn" onclick="shareCurrentCreator(event)" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-indigo-600/20 hover:bg-indigo-600 text-indigo-300 hover:text-white text-xs sm:text-sm font-bold border border-indigo-500/35 transition-all">
+        <span>🔗</span>
+        <span>Compartilhar criador</span>
+      </button>
+    </div>
+    <div id="creator-modal-box" class="relative bg-brand-card w-full rounded-2xl sm:rounded-3xl border border-brand-border shadow-2xl overflow-hidden">
+      <!-- Creator Content Injected via JS -->
+      <div id="creator-modal-content" class="min-w-0"></div>
+    </div>
+  </section>
+
+  <!-- ==================== REFERENCE DETAIL PAGE VIEW ==================== -->
+  <section id="detail-modal" class="hidden max-w-4xl mx-auto px-3 sm:px-6 lg:px-8 pt-20 sm:pt-24 pb-12">
+    <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+      <button onclick="closeModal()" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/10 text-xs sm:text-sm font-semibold transition-all">
+        <span>←</span>
+        <span>Voltar para o catálogo</span>
+      </button>
+      <button onclick="shareCurrentRef(event)" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-indigo-600/20 hover:bg-indigo-600 text-indigo-300 hover:text-white text-xs sm:text-sm font-bold border border-indigo-500/35 transition-all">
+        <span>🔗</span>
+        <span>Compartilhar referência</span>
+      </button>
+    </div>
+    <div id="modal-box" class="relative bg-brand-card w-full rounded-2xl sm:rounded-3xl border border-brand-border shadow-2xl overflow-hidden">
 
       <!-- Video Player / Poster Area -->
       <div class="relative w-full aspect-video bg-black flex items-center justify-center overflow-hidden border-b border-brand-border shrink-0">
@@ -800,7 +804,7 @@
       </div>
 
     </div>
-  </div>
+  </section>
 
   <!-- ==================== TOAST NOTIFICATION ==================== -->
   <div id="toast" class="fixed bottom-16 md:bottom-6 right-4 sm:right-6 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none px-4 py-3 rounded-xl bg-brand-card border border-brand-border shadow-2xl text-xs font-semibold text-white flex items-center gap-2">
@@ -1534,25 +1538,31 @@
         });
       }
 
-      modal.classList.remove('opacity-0', 'pointer-events-none');
-      box.classList.remove('scale-95');
-      box.classList.add('scale-100');
-      document.body.style.overflow = 'hidden';
+      const mainCatalog = document.getElementById('main-catalog');
+      const hero = document.getElementById('hero-section');
+      const detailView = document.getElementById('detail-modal');
+      if (mainCatalog) mainCatalog.classList.add('hidden');
+      if (hero) hero.classList.add('hidden');
+      if (detailView) detailView.classList.add('hidden');
+      modal.classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
     function closeCreatorProfileModal(updateHash = true) {
       const modal = document.getElementById('creator-profile-modal');
-      const box = document.getElementById('creator-modal-box');
-      if (!modal || !box) return;
-      modal.classList.add('opacity-0', 'pointer-events-none');
-      box.classList.add('scale-95');
-      box.classList.remove('scale-100');
-      document.body.style.overflow = '';
+      const mainCatalog = document.getElementById('main-catalog');
+      if (!modal) return;
+      modal.classList.add('hidden');
+      if (mainCatalog) mainCatalog.classList.remove('hidden');
+      const homeView = document.getElementById('home-view');
+      const hero = document.getElementById('hero-section');
+      if (hero && homeView && !homeView.classList.contains('hidden')) hero.classList.remove('hidden');
       currentCreatorModalName = null;
       document.title = DEFAULT_INDEX_TITLE;
       if (updateHash && location.hash.startsWith('#/creator/')) {
         history.pushState(null, '', location.pathname + location.search);
       }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
     function handleCreatorSearch(val) {
@@ -2158,6 +2168,18 @@
       const stylesView = document.getElementById('styles-view');
       const gridView = document.getElementById('grid-view');
       const hero = document.getElementById('hero-section');
+      const mainCatalog = document.getElementById('main-catalog');
+      const detailView = document.getElementById('detail-modal');
+      const creatorView = document.getElementById('creator-profile-modal');
+
+      if (detailView && !detailView.classList.contains('hidden')) {
+        const playerBox = document.getElementById('modal-player-container');
+        if (playerBox) playerBox.innerHTML = '';
+        detailView.classList.add('hidden');
+        currentModalItem = null;
+      }
+      if (creatorView) creatorView.classList.add('hidden');
+      if (mainCatalog) mainCatalog.classList.remove('hidden');
 
       if (homeView) homeView.classList.toggle('hidden', view !== 'home');
       if (hero) hero.classList.toggle('hidden', view !== 'home');
@@ -2314,13 +2336,16 @@
       // Action button labels
       updateModalActionButtons();
 
-      // Show Modal
+      // Show Reference Page View
       const modal = document.getElementById('detail-modal');
-      const box = document.getElementById('modal-box');
-      modal.classList.remove('opacity-0', 'pointer-events-none');
-      box.classList.remove('scale-95');
-      box.classList.add('scale-100');
-      document.body.style.overflow = 'hidden';
+      const mainCatalog = document.getElementById('main-catalog');
+      const hero = document.getElementById('hero-section');
+      const creatorView = document.getElementById('creator-profile-modal');
+      if (mainCatalog) mainCatalog.classList.add('hidden');
+      if (hero) hero.classList.add('hidden');
+      if (creatorView) creatorView.classList.add('hidden');
+      modal.classList.remove('hidden');
+      window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
     function updateModalActionButtons() {
@@ -2334,19 +2359,21 @@
 
     function closeModal(updateHash = true) {
       const modal = document.getElementById('detail-modal');
-      const box = document.getElementById('modal-box');
       const playerBox = document.getElementById('modal-player-container');
+      const mainCatalog = document.getElementById('main-catalog');
 
-      modal.classList.add('opacity-0', 'pointer-events-none');
-      box.classList.add('scale-95');
-      box.classList.remove('scale-100');
+      modal.classList.add('hidden');
+      if (mainCatalog) mainCatalog.classList.remove('hidden');
+      const homeView = document.getElementById('home-view');
+      const hero = document.getElementById('hero-section');
+      if (hero && homeView && !homeView.classList.contains('hidden')) hero.classList.remove('hidden');
       playerBox.innerHTML = '';
       currentModalItem = null;
-      document.body.style.overflow = '';
       document.title = DEFAULT_INDEX_TITLE;
       if (updateHash && location.hash.startsWith('#/ref/')) {
         history.pushState(null, '', location.pathname + location.search);
       }
+      window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
     // Save and Complete Actions
