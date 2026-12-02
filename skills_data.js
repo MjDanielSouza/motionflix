@@ -37,6 +37,181 @@
 
 const DEFAULT_SKILL_TUTORIALS = [
   {
+    id: "sk-1796240000000",
+    slug: "pipeline-edicao-claude-7-repositorios-open-source",
+    title: "Pipeline de Edição com Claude Code: Os 7 Repositórios Open Source que Substituem Cortes, Recortes e Legendas",
+    summary: "Monte uma linha de montagem completa no terminal: corte silêncios, limpe a voz, gere JSON com tempo exato por palavra, rastreie o rosto, recorte o fundo e renderize cenas em código com Remotion e OpenMontage.",
+    category: "Claude Code & Skills",
+    difficulty: "Intermediário",
+    duration: "35 min",
+    date: "2 de dezembro de 2026",
+    icon: "⚙️",
+    accent: "from-emerald-500 via-teal-500 to-cyan-500",
+    coverImage: "assets/capa-pipeline-edicao-claude-code.webp",
+    author: "Daniel Souza",
+    authorAvatar: "assets/daniel_souza.jpg",
+    authorInstagram: "https://www.instagram.com/7danielsouza/",
+    source: {
+      platform: "Instagram",
+      creator: "Eduardo Cavalcanti",
+      handle: "@eduardocavalcanti",
+      postUrl: "https://www.instagram.com/p/DgV21-Ejqo3/?img_index=9&hvrq=bzRxczY2YnowYzIz",
+      materialUrl: "https://docs.google.com/document/d/1waksbk7fQcgVWYTyHAn9mgEsX0sTrnbTWL4TeK6HIws"
+    },
+    requirements: [
+      "uv (gerenciador Python rápido para uvx / uv run)",
+      "Node.js 22+ e FFmpeg instalados",
+      "Claude Code no terminal (opcional, para orquestrar por prompt)",
+      "Um vídeo bruto de teste (take.mp4)"
+    ],
+    tools: [
+      {
+        name: "auto-editor",
+        type: "Repositório",
+        url: "https://github.com/WyattBlue/auto-editor",
+        description: "Corta silêncios e pausas mortas do take bruto em segundos com um único comando.",
+        price: "Grátis",
+        license: "Unlicense"
+      },
+      {
+        name: "Demucs",
+        type: "Repositório",
+        url: "https://github.com/adefossez/demucs",
+        description: "Separa a trilha de voz da música e do ruído de fundo (modelo htdemucs).",
+        price: "Grátis",
+        license: "MIT"
+      },
+      {
+        name: "Whisper.cpp",
+        type: "Repositório",
+        url: "https://github.com/ggml-org/whisper.cpp",
+        description: "Transcreve o áudio offline e gera JSON com timestamp exato de cada palavra.",
+        price: "Grátis",
+        license: "MIT"
+      },
+      {
+        name: "MediaPipe",
+        type: "Repositório",
+        url: "https://github.com/google-ai-edge/mediapipe",
+        description: "Rastreia 478 pontos do rosto, mãos e pose quadro a quadro para ancorar zooms e efeitos.",
+        price: "Grátis",
+        license: "Apache-2.0"
+      },
+      {
+        name: "rembg",
+        type: "Repositório",
+        url: "https://github.com/danielgatis/rembg",
+        description: "Remove o fundo de frames e imagens no terminal para compor elementos atrás da pessoa.",
+        price: "Grátis",
+        license: "MIT (código)"
+      },
+      {
+        name: "Remotion",
+        type: "Repositório",
+        url: "https://github.com/remotion-dev/remotion",
+        description: "Renderiza componentes React (legendas, cards, gráficos) direto em MP4 determinístico.",
+        price: "Grátis até 3 pessoas",
+        license: "Remotion License"
+      },
+      {
+        name: "OpenMontage",
+        type: "Repositório",
+        url: "https://github.com/OpenMontageInc/OpenMontage",
+        description: "Orquestrador com 12 linhas de produção e +100 ferramentas para agentes montarem vídeos.",
+        price: "Grátis",
+        license: "AGPL-3.0"
+      }
+    ],
+    intro: `
+      <p>O Claude não assiste a um vídeo como um editor humano: ele <strong>lê dados estruturados</strong> (áudio isolado, JSON com o milissegundo de cada palavra, coordenadas de rosto) e <strong>escreve código</strong> para renderizar o MP4 final.</p>
+      <p>Organizando estes <strong>7 repositórios open source</strong> na ordem certa de produção — da decupagem bruta até a orquestração — você monta uma linha de montagem completa no terminal sem abrir um editor tradicional.</p>
+    `,
+    steps: [
+      {
+        title: "Etapa 1 · Decupagem automática com auto-editor (A Faca)",
+        body: "<p>Antes de transcrever ou animar, corte todas as pausas mortas do vídeo bruto. Em testes reais, um take de <code>78,5 s</code> caiu para <code>43,6 s</code> em menos de 2 segundos mantendo todas as palavras faladas.</p>",
+        code: "uvx auto-editor take.mp4 --margin 0.2s",
+        codeLabel: "Terminal",
+        tip: "Ele corta silêncio, não erro de gravação: se você repetiu uma frase, as duas continuam no vídeo até a etapa da transcrição."
+      },
+      {
+        title: "Etapa 2 · Limpeza de voz e ruído com Demucs (O Filtro)",
+        body: "<p>Separe a trilha vocal da música e do ruído ambiente usando o modelo <code>htdemucs</code>. Entregar a voz isolada melhora muito a precisão da transcrição.</p>",
+        code: "demucs -d cpu --two-stems=vocals -n htdemucs clip.wav",
+        codeLabel: "Terminal",
+        tip: "No Mac, force -d cpu para evitar falhas de GPU. Use sempre o repo ativo (adefossez/demucs), pois o antigo da Meta foi arquivado."
+      },
+      {
+        title: "Etapa 3 · Timestamps por palavra com Whisper.cpp (O Ouvido)",
+        body: "<p>Transcreve sua fala offline e exporta um JSON com o tempo exato de início e fim <strong>de cada palavra</strong> (<code>-ml 1 -oj</code>). É esse arquivo que permite ao Claude saber o instante certo de cortar ou disparar um efeito.</p>",
+        code: "brew install whisper-cpp\nwhisper-cli -m ggml-small-q5_1.bin -f clip.wav -l pt -ml 1 -oj",
+        codeLabel: "Terminal",
+        tip: "Baixe o modelo ggml-small-q5_1.bin à parte antes de rodar e troque clip.wav pelo seu áudio."
+      },
+      {
+        title: "Etapa 4 · Rastreamento de rosto e mãos com MediaPipe (O Olho)",
+        body: "<p>Mapeia até <strong>478 pontos faciais</strong> (FaceMesh), além de mãos e corpo quadro a quadro. Ideal para ancorar punch-in/zoom no centro do rosto ou prender elementos à cabeça.</p>",
+        code: "uv run --with mediapipe==0.10.21 --with 'opencv-python-headless<4.11' python mp_test.py",
+        codeLabel: "Terminal",
+        tip: "No Mac, fixe a versão 0.10.21 (a 1.0 trava). Peça para o Claude gerar o script mp_test.py salvando as coordenadas em JSON."
+      },
+      {
+        title: "Etapa 5 · Recorte de fundo com rembg (A Tesoura)",
+        body: "<p>Tira o fundo de frames ou imagens em um comando para você colocar tipografia, cards ou cenários atrás da pessoa.</p>",
+        code: "uv run --with 'rembg[cpu,cli]' rembg i frame.png frame_sem_fundo.png",
+        codeLabel: "Terminal",
+        tip: "Na 1ª execução baixa ~1 GB de modelo. Atenção à licença: o modelo padrão (BRIA RMBG 2.0) exige contrato pago para uso comercial; para uso livre, teste trocar por -m u2net e confira a licença."
+      },
+      {
+        title: "Etapa 6 · Animação e render em React com Remotion (A Mão)",
+        body: "<p>Onde o código vira vídeo: o Claude escreve componentes React (legendas palavra por palavra, cards de métricas, lower thirds) sincronizados com o JSON do Whisper e o Remotion compila o MP4.</p>",
+        code: "git clone https://github.com/remotion-dev/template-helloworld\ncd template-helloworld && npm i\nnpx remotion render HelloWorld",
+        codeLabel: "Terminal",
+        tip: "Gratuito para pessoa física e empresas de até 3 pessoas; acima disso pede licença comercial."
+      },
+      {
+        title: "Etapa 7 · Orquestração completa com OpenMontage (O Estúdio)",
+        body: "<p>Reúne 12 linhas de produção e mais de 100 ferramentas integradas ao Remotion para que um agente de IA monte vídeos completos a partir de um roteiro ou briefing.</p>",
+        code: "git clone https://github.com/OpenMontageInc/OpenMontage\ncd OpenMontage/remotion-composer && npm install && cd ..\npython3 render_demo.py world-in-numbers",
+        codeLabel: "Terminal",
+        tip: "Licença AGPL-3.0: se você modificar e vender como serviço SaaS, precisa abrir o código. Pipelines de vídeo generativo pedem chave de provedor pago."
+      }
+    ],
+    prompts: [
+      {
+        title: "Rodar o pipeline completo no seu vídeo bruto",
+        description: "Cola no Claude Code dentro da pasta do vídeo para ele executar as etapas na ordem.",
+        text: `Tenho um vídeo bruto chamado [take.mp4] nesta pasta. Quero rodar um pipeline de edição automatizada em etapas:
+1. Remova silêncios com: uvx auto-editor take.mp4 --margin 0.2s
+2. Extraia o áudio em WAV e isole a voz com Demucs (htdemucs, --two-stems=vocals).
+3. Gere a transcrição com timestamps por palavra em JSON usando whisper-cli (-l pt -ml 1 -oj).
+4. Leia o JSON gerado, liste os trechos com frase repetida ou erro de fala e me pergunte quais cortes aprovo antes de renderizar.`
+      },
+      {
+        title: "Gerar legenda dinâmica no Remotion a partir do JSON do Whisper",
+        description: "Transforma o arquivo de palavras com timestamp em legenda animada palavra por palavra.",
+        text: `No meu projeto Remotion nesta pasta, leia o arquivo [clip.wav.json] gerado pelo Whisper.cpp com timestamps por palavra.
+Crie um componente de legenda vertical (1080x1920, 30 fps) que:
+1. Exiba até 3 palavras por bloco no terço médio (longe do quinto inferior do Reels).
+2. Destaque a palavra ativa no frame exato usando interpolate/spring (sem CSS transition).
+3. Renderize um preview do trecho de 0 a 10 segundos antes do render final.`
+      },
+      {
+        title: "Gerar o script FaceMesh (mp_test.py) com MediaPipe",
+        description: "Cria o extrator de coordenadas do rosto para guiar zoom ou elementos que seguem a cabeça.",
+        text: `Crie o script mp_test.py usando mediapipe==0.10.21 (FaceMesh) e opencv-python-headless para ler [take_limpo.mp4] quadro a quadro e salvar em face_track.json a posição normalizada (x, y) do centro do rosto e do topo da cabeça em cada frame.`
+      }
+    ],
+    checklist: [
+      "Silêncios cortados no take bruto com auto-editor",
+      "Voz separada com Demucs e JSON por palavra gerado no Whisper.cpp",
+      "Versão do MediaPipe fixada em 0.10.21 se estiver no Mac",
+      "Licenças conferidas (rembg/BRIA, Remotion, OpenMontage AGPL-3.0) antes de uso comercial",
+      "MP4 final assistido no celular em tela cheia"
+    ],
+    tags: ["Claude Code", "Open Source", "Whisper.cpp", "Remotion", "MediaPipe", "auto-editor", "Demucs", "rembg", "OpenMontage"]
+  },
+  {
     id: "sk-1796238000000",
     slug: "craft-anything-claude-code-analise-e-guia",
     title: "Craft Anything + Claude Code: O Que Ele Realmente Recria, Como Usar no Modo Clean Room e a Regra Atualizada da Anthropic",
