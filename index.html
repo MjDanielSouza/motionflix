@@ -339,26 +339,7 @@
         </div>
       </section>
 
-      <!-- CAROUSEL 5: SOUND DESIGN & CINEMA -->
-      <section class="space-y-2.5 sm:space-y-3" aria-label="Sound Design e Edits Cinematográficos">
-        <div class="flex items-center justify-between">
-          <div class="flex items-center gap-2">
-            <h2 class="font-display font-bold text-lg sm:text-2xl text-white flex items-center gap-1.5 sm:gap-2">
-              <span class="text-amber-400" aria-hidden="true">🎧</span> Sound Design &amp; Edits Cinematográficos
-            </h2>
-            <span class="text-[13px] px-2.5 py-0.5 rounded bg-white/10 text-slate-200 font-semibold hidden md:inline">Multiply Sound, Efeitos Tonais &amp; Foley</span>
-          </div>
-          <div class="hidden sm:flex items-center gap-2">
-            <button type="button" onclick="scrollRow('carousel-sound', -600)" aria-label="Rolar Sound Design e Edits para a esquerda" class="w-9 h-9 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">‹</button>
-            <button type="button" onclick="scrollRow('carousel-sound', 600)" aria-label="Rolar Sound Design e Edits para a direita" class="w-9 h-9 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">›</button>
-          </div>
-        </div>
-        <div id="carousel-sound" class="carousel-row flex gap-3 sm:gap-4 overflow-x-auto py-2 sm:py-3 -mx-3 px-3 sm:mx-0 sm:px-0">
-          <!-- Injected via JS -->
-        </div>
-      </section>
-
-      <!-- CAROUSEL 6: 3D & NEON DARK -->
+      <!-- CAROUSEL 5: 3D & NEON DARK -->
       <section class="space-y-2.5 sm:space-y-3" aria-label="3D, Hologramas e Escuro com Neon">
         <div class="flex items-center justify-between">
           <div class="flex items-center gap-2">
@@ -377,26 +358,7 @@
         </div>
       </section>
 
-      <!-- CAROUSEL 7: PINTEREST & BOARDS -->
-      <section class="space-y-2.5 sm:space-y-3" aria-label="Pinterest e Pranchas de Exemplos">
-        <div class="flex items-center justify-between">
-          <div class="flex items-center gap-2">
-            <h2 class="font-display font-bold text-lg sm:text-2xl text-white flex items-center gap-1.5 sm:gap-2">
-              <span class="text-rose-500" aria-hidden="true">📌</span> Pinterest &amp; Pranchas de Exemplos
-            </h2>
-            <span class="text-[13px] px-2.5 py-0.5 rounded bg-white/10 text-slate-200 font-semibold hidden md:inline">Pranchas de Referências Visuais e Microinterações</span>
-          </div>
-          <div class="hidden sm:flex items-center gap-2">
-            <button type="button" onclick="scrollRow('carousel-pinterest', -600)" aria-label="Rolar Pinterest e Pranchas para a esquerda" class="w-9 h-9 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">‹</button>
-            <button type="button" onclick="scrollRow('carousel-pinterest', 600)" aria-label="Rolar Pinterest e Pranchas para a direita" class="w-9 h-9 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">›</button>
-          </div>
-        </div>
-        <div id="carousel-pinterest" class="carousel-row flex gap-3 sm:gap-4 overflow-x-auto py-2 sm:py-3 -mx-3 px-3 sm:mx-0 sm:px-0">
-          <!-- Injected via JS -->
-        </div>
-      </section>
-
-      <!-- CAROUSEL 8: AI MOTION -->
+      <!-- CAROUSEL 6: AI MOTION -->
       <section class="space-y-2.5 sm:space-y-3" aria-label="Motion com Inteligência Artificial">
         <div class="flex items-center justify-between">
           <div class="flex items-center gap-2">
@@ -412,6 +374,20 @@
         </div>
         <div id="carousel-ia" class="carousel-row flex gap-3 sm:gap-4 overflow-x-auto py-2 sm:py-3 -mx-3 px-3 sm:mx-0 sm:px-0">
           <!-- Injected via JS -->
+        </div>
+      </section>
+
+      <!-- EXPLORAR MAIS COLEÇÕES (acesso rápido ao conteúdo completo no Showcase) -->
+      <section aria-label="Explorar mais coleções" class="rounded-2xl bg-brand-card/90 border border-brand-border p-5 sm:p-6 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+        <div class="space-y-1">
+          <h2 class="font-display font-bold text-lg sm:text-xl text-white">Quer mergulhar fundo nas 126 referências?</h2>
+          <p class="text-[13px] sm:text-sm text-slate-300">Sound Design, Pranchas Pinterest e todos os 17 estilos visuais estão organizados com filtros rápidos no Catálogo.</p>
+        </div>
+        <div class="flex flex-wrap items-center gap-2">
+          <button type="button" onclick="openShowcaseWithStyle('Sound design')" class="px-3.5 py-2 min-h-[42px] rounded-xl bg-white/5 hover:bg-white/15 border border-white/15 text-[13px] font-semibold text-slate-100 transition-colors">🎧 Sound Design</button>
+          <button type="button" onclick="filterByPlatform('Pinterest')" class="px-3.5 py-2 min-h-[42px] rounded-xl bg-rose-950/60 hover:bg-rose-900 border border-rose-700/60 text-[13px] font-semibold text-rose-100 transition-colors">📌 Pranchas Pinterest</button>
+          <button type="button" onclick="showStylesView()" class="px-3.5 py-2 min-h-[42px] rounded-xl bg-indigo-500/15 hover:bg-indigo-500/25 border border-indigo-400/35 text-[13px] font-semibold text-indigo-100 transition-colors">🎨 Todos os 17 Estilos</button>
+          <button type="button" onclick="showCatalogView()" class="px-4 py-2 min-h-[42px] rounded-xl bg-brand-red hover:bg-rose-600 text-[13px] font-bold text-white shadow-md shadow-brand-red/25 transition-colors">Explorar Catálogo (126) →</button>
         </div>
       </section>
 
@@ -512,65 +488,94 @@
     </div>
 
     <!-- ==================== GRID VIEW: GENERAL SHOWCASE CATALOG ==================== -->
-    <div id="grid-view" class="hidden space-y-6 pt-20 sm:pt-24">
+    <div id="grid-view" class="hidden space-y-5 pt-20 sm:pt-24">
       
-      <!-- Filter and View Header -->
-      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 p-4 sm:p-6 rounded-2xl bg-brand-card border border-brand-border">
-        <div>
-          <h2 id="grid-view-title" class="font-display font-bold text-xl sm:text-2xl text-white flex items-center gap-2">
-            <span>🎬</span>
-            <span>Catálogo Geral · Showcase</span>
-            <span id="grid-count-badge" class="text-xs px-2.5 py-0.5 rounded-full bg-brand-red text-white font-bold">126</span>
-          </h2>
-          <p id="grid-view-subtitle" class="text-xs text-slate-400 mt-1">Explore e filtre todas as aulas e exemplos práticos em uma única grade.</p>
+      <!-- Filter and View Header (Fase 2: Ordenação, Tipo e Estilo à vista + Mais filtros + Chips ativos) -->
+      <div class="p-4 sm:p-6 rounded-2xl bg-brand-card border border-brand-border space-y-4">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+          <div>
+            <h2 id="grid-view-title" class="font-display font-bold text-xl sm:text-2xl text-white flex items-center gap-2">
+              <span aria-hidden="true">🎬</span>
+              <span>Catálogo Geral · Explorar</span>
+              <span id="grid-count-badge" class="text-[13px] px-2.5 py-0.5 rounded-full bg-brand-red text-white font-bold">126</span>
+            </h2>
+            <p id="grid-view-subtitle" class="text-[13px] text-slate-300 mt-1">Explore e filtre todas as aulas e exemplos práticos em uma única grade.</p>
+          </div>
+
+          <div class="grid grid-cols-1 xs:grid-cols-2 md:flex flex-wrap items-center gap-2 sm:gap-2.5">
+            <!-- Sort Filter -->
+            <select id="sort-filter" aria-label="Ordenar referências" onchange="applyGridFilters()" class="w-full md:w-auto bg-brand-dark text-[13px] text-slate-100 border border-brand-border rounded-lg px-3 py-2.5 sm:py-2 focus:outline-none focus:border-brand-red font-semibold">
+              <option value="recent">⏱️ Mais Recentes</option>
+              <option value="featured">⭐ Destaques Primeiro</option>
+              <option value="title-asc">🔤 Título (A-Z)</option>
+              <option value="title-desc">🔤 Título (Z-A)</option>
+            </select>
+
+            <!-- Type Filter Dropdown -->
+            <select id="type-filter" aria-label="Filtrar por tipo" onchange="applyGridFilters()" class="w-full md:w-auto bg-brand-dark text-[13px] text-slate-100 border border-brand-border rounded-lg px-3 py-2.5 sm:py-2 focus:outline-none focus:border-brand-red">
+              <option value="all">Todos os Tipos (126)</option>
+              <option value="Tutorial">🎓 Apenas Tutoriais (44)</option>
+              <option value="Exemplo">🎬 Apenas Exemplos (76)</option>
+            </select>
+
+            <!-- Style Filter Dropdown (Dynamically populated) -->
+            <select id="style-filter" aria-label="Filtrar por estilo visual" onchange="applyGridFilters()" class="w-full md:w-auto bg-brand-dark text-[13px] text-slate-100 border border-brand-border rounded-lg px-3 py-2.5 sm:py-2 focus:outline-none focus:border-brand-red">
+              <option value="all">🎨 Todos os Estilos (17)</option>
+            </select>
+
+            <!-- More Filters Toggle Button -->
+            <button type="button" id="toggle-more-filters-btn" onclick="toggleMoreFilters()" aria-expanded="false" aria-controls="more-filters-panel" class="w-full md:w-auto justify-center px-3.5 py-2.5 sm:py-2 rounded-lg bg-white/5 hover:bg-white/10 text-[13px] text-slate-100 border border-white/15 flex items-center gap-1.5 transition-all font-semibold">
+              <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="21" y2="21"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="3" y2="3"/><circle cx="14" cy="21" r="2"/><circle cx="8" cy="12" r="2"/><circle cx="16" cy="3" r="2"/></svg>
+              <span>Mais filtros</span>
+              <span id="more-filters-count" class="hidden px-1.5 py-0.5 rounded-full bg-brand-red text-white text-[13px] font-bold">0</span>
+            </button>
+
+            <!-- Export Button -->
+            <button type="button" onclick="exportToJSON()" class="w-full md:w-auto justify-center px-3.5 py-2.5 sm:py-2 rounded-lg bg-white/5 hover:bg-white/10 text-[13px] text-slate-200 hover:text-white border border-white/15 flex items-center gap-1.5 transition-all font-semibold">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+              Exportar JSON
+            </button>
+          </div>
         </div>
 
-        <div class="grid grid-cols-1 xs:grid-cols-2 md:flex flex-wrap items-center gap-2 sm:gap-3">
-          <!-- Sort Filter -->
-          <select id="sort-filter" onchange="applyGridFilters()" class="w-full md:w-auto bg-brand-dark text-xs text-slate-200 border border-brand-border rounded-lg px-3 py-2.5 sm:py-2 focus:outline-none focus:border-brand-red font-semibold">
-            <option value="recent">⏱️ Mais Recentes</option>
-            <option value="featured">⭐ Destaques Primeiro</option>
-            <option value="title-asc">🔤 Título (A-Z)</option>
-            <option value="title-desc">🔤 Título (Z-A)</option>
-          </select>
+        <!-- Collapsible More Filters Panel -->
+        <div id="more-filters-panel" class="hidden pt-4 border-t border-white/10 grid grid-cols-1 sm:grid-cols-3 gap-3">
+          <div class="space-y-1">
+            <label for="creator-filter" class="block text-[13px] font-semibold text-slate-300">Criador</label>
+            <select id="creator-filter" onchange="applyGridFilters()" class="w-full bg-brand-dark text-[13px] text-slate-100 border border-brand-border rounded-lg px-3 py-2.5 focus:outline-none focus:border-brand-red">
+              <option value="all">👥 Todos os Criadores (50)</option>
+            </select>
+          </div>
 
-          <!-- Type Filter Dropdown -->
-          <select id="type-filter" onchange="applyGridFilters()" class="w-full md:w-auto bg-brand-dark text-xs text-slate-200 border border-brand-border rounded-lg px-3 py-2.5 sm:py-2 focus:outline-none focus:border-brand-red">
-            <option value="all">Todos os Tipos (126)</option>
-            <option value="Tutorial">🎓 Apenas Tutoriais (44)</option>
-            <option value="Exemplo">🎬 Apenas Exemplos (76)</option>
-          </select>
+          <div class="space-y-1">
+            <label for="platform-filter" class="block text-[13px] font-semibold text-slate-300">Plataforma</label>
+            <select id="platform-filter" onchange="applyGridFilters()" class="w-full bg-brand-dark text-[13px] text-slate-100 border border-brand-border rounded-lg px-3 py-2.5 focus:outline-none focus:border-brand-red">
+              <option value="all">Todas as Plataformas</option>
+              <option value="YouTube">YouTube</option>
+              <option value="Instagram">Instagram Reels</option>
+              <option value="Pinterest">Pinterest Boards</option>
+              <option value="Template">AE Templates</option>
+              <option value="TikTok">TikTok</option>
+            </select>
+          </div>
 
-          <!-- Creator Filter (Dynamically populated) -->
-          <select id="creator-filter" onchange="applyGridFilters()" class="w-full md:w-auto bg-brand-dark text-xs text-slate-200 border border-brand-border rounded-lg px-3 py-2.5 sm:py-2 focus:outline-none focus:border-brand-red">
-            <option value="all">👥 Todos os Criadores (50)</option>
-          </select>
-
-          <!-- Style Filter Dropdown (Dynamically populated) -->
-          <select id="style-filter" onchange="applyGridFilters()" class="w-full md:w-auto bg-brand-dark text-xs text-slate-200 border border-brand-border rounded-lg px-3 py-2.5 sm:py-2 focus:outline-none focus:border-brand-red">
-            <option value="all">🎨 Todos os Estilos (17)</option>
-          </select>
-
-          <!-- Platform Filter -->
-          <select id="platform-filter" onchange="applyGridFilters()" class="w-full md:w-auto bg-brand-dark text-xs text-slate-200 border border-brand-border rounded-lg px-3 py-2.5 sm:py-2 focus:outline-none focus:border-brand-red">
-            <option value="all">Todas as Plataformas</option>
-            <option value="YouTube">YouTube</option>
-            <option value="Instagram">Instagram Reels</option>
-            <option value="Pinterest">Pinterest Boards</option>
-            <option value="Template">AE Templates</option>
-            <option value="TikTok">TikTok</option>
-          </select>
-
-          <!-- Export Button -->
-          <button type="button" onclick="exportToJSON()" class="w-full md:w-auto justify-center px-3.5 py-2.5 sm:py-2 rounded-lg bg-white/5 hover:bg-white/10 text-[13px] text-slate-200 hover:text-white border border-white/15 flex items-center gap-1.5 transition-all font-semibold">
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
-            Exportar JSON
-          </button>
+          <div class="space-y-1">
+            <label for="status-filter" class="block text-[13px] font-semibold text-slate-300">Meu Progresso</label>
+            <select id="status-filter" onchange="applyGridFilters()" class="w-full bg-brand-dark text-[13px] text-slate-100 border border-brand-border rounded-lg px-3 py-2.5 focus:outline-none focus:border-brand-red">
+              <option value="all">Todos os Itens</option>
+              <option value="saved">★ Salvos na Minha Lista</option>
+              <option value="completed">✓ Marcados como Estudados</option>
+              <option value="pending">○ Ainda não estudados</option>
+            </select>
+          </div>
         </div>
+
+        <!-- Active Filter Chips Bar -->
+        <div id="active-filter-chips" class="hidden flex flex-wrap items-center gap-2 pt-3 border-t border-white/10" aria-label="Filtros ativos"></div>
       </div>
 
       <!-- Grid Cards Container (Full Responsive Width) -->
-      <div id="grid-cards-container" class="grid grid-cols-1 xs:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5 gap-3.5 sm:gap-5">
+      <div id="grid-cards-container" class="grid grid-cols-1 xs:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5 gap-4 sm:gap-5">
         <!-- Rendered via JS -->
       </div>
 
@@ -765,16 +770,24 @@
       renderCarousels();
       applyGridFilters();
 
-      // Check URL parameters for navigation (?view=creators, ?view=styles, etc.)
+      // Check URL parameters for navigation (?view=creators, ?view=styles, ?view=grid, ?view=saved)
       const urlParams = new URLSearchParams(window.location.search);
       const viewParam = urlParams.get('view');
       const creatorParam = urlParams.get('creator');
       const styleParam = urlParams.get('style');
+      const isMenuNovo = window.MotionflixChrome && window.MotionflixChrome.isNewMenuActive();
 
       if (viewParam === 'creators') {
         showCreatorsView();
       } else if (viewParam === 'styles') {
-        showStylesView();
+        if (isMenuNovo && !styleParam) {
+          // No modo ?menu=novo, "By Style" continua abrindo, agora como filtro dentro de Explorar
+          setView('grid');
+          const sf = document.getElementById('style-filter');
+          if (sf) sf.classList.add('ring-2', 'ring-indigo-400');
+        } else {
+          showStylesView();
+        }
       } else if (viewParam === 'grid') {
         setView('grid');
       } else if (viewParam === 'saved') {
@@ -785,7 +798,11 @@
         filterByCreator(creatorParam);
       }
       if (styleParam) {
-        filterByStyle(styleParam);
+        if (viewParam === 'grid' || isMenuNovo) {
+          openShowcaseWithStyle(styleParam);
+        } else {
+          filterByStyle(styleParam);
+        }
       }
 
       // Scroll listener for sticky header styling
@@ -1804,38 +1821,99 @@
       }
     }
 
-    // Responsive Poster Card Generator (adapts to carousel vs grid)
+    // Responsive Poster Card Generator (Fase 2: .card--v2 mais leve no Showcase + créditos e link direto à fonte original)
     function createCardElement(item, isGrid = false) {
-      const card = document.createElement('div');
-      
-      if (isGrid) {
-        card.className = 'group relative w-full rounded-xl bg-brand-card border border-brand-border/70 hover:border-brand-red overflow-hidden cursor-pointer transition-all duration-300 card-hover-effect flex flex-col';
-      } else {
-        card.className = 'group relative flex-none w-[230px] xs:w-[260px] sm:w-[280px] md:w-[300px] carousel-item rounded-xl bg-brand-card border border-brand-border/70 hover:border-brand-red overflow-hidden cursor-pointer transition-all duration-300 card-hover-effect flex flex-col';
-      }
-
-      card.onclick = (e) => {
-        if (!e.target.closest('.card-action-btn')) {
-          openModal(item.id);
-        }
-      };
-
+      const card = document.createElement('article');
       const isSaved = savedList.includes(item.id);
       const isCompleted = completedList.includes(item.id);
 
-      // Thumbnail Image
       let thumbUrl = item.thumbnail || '';
       if (!thumbUrl && item.youtube_id) {
         thumbUrl = `https://img.youtube.com/vi/${item.youtube_id}/mqdefault.jpg`;
       }
 
-      const styleTags = (item.styles || []).slice(0, 2).map(s => 
+      const styleTags = (item.styles || []).slice(0, 2).map(s =>
         `<span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">${s}</span>`
       ).join('');
 
       const typeBadgeClass = item.type === 'Tutorial' ? 'bg-indigo-600/95 text-white' : 'bg-amber-600/95 text-white';
       const typeLabel = item.type === 'Tutorial' ? '🎓 Tutorial' : '🎬 Exemplo';
       const safeAlt = (`Capa da referência: ${item.title || ''} por ${item.creator || 'Motionflix'}`).replace(/"/g, '&quot;');
+      const safeCreatorJs = (item.creator || '').replace(/'/g, "\\'");
+      const sourceLinkHtml = item.url
+        ? `<a href="${item.url}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation();" class="card-action-btn shrink-0 text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2 transition-colors" title="Abrir fonte original (${item.platform || 'Web'})" aria-label="Abrir fonte original de ${safeAlt}">Fonte ↗</a>`
+        : '';
+
+      card.tabIndex = 0;
+      card.setAttribute('aria-label', `${item.title} por ${item.creator}`);
+      card.onclick = (e) => {
+        if (!e.target.closest('.card-action-btn')) {
+          openModal(item.id);
+        }
+      };
+      card.onkeydown = (e) => {
+        if ((e.key === 'Enter' || e.key === ' ') && !e.target.closest('.card-action-btn')) {
+          e.preventDefault();
+          openModal(item.id);
+        }
+      };
+
+      if (isGrid) {
+        // Variante .card--v2 (Fase 2 · Showcase): menos ruído sobre a imagem, 2 tags visíveis, descrição em 2 linhas, card inteiro clicável
+        card.className = 'card--v2 group relative w-full rounded-2xl overflow-hidden cursor-pointer flex flex-col';
+        card.innerHTML = `
+          <div class="card--v2__thumb w-full flex items-center justify-center shrink-0">
+            ${thumbUrl ? `
+              <img src="${thumbUrl}" alt="${safeAlt}" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            ` : `
+              <div class="w-full h-full bg-gradient-to-br from-indigo-950 via-slate-900 to-rose-950 flex flex-col items-center justify-center p-3 text-center">
+                <span class="text-2xl mb-1" aria-hidden="true">${getPlatformIcon(item.platform)}</span>
+                <span class="text-[13px] font-bold text-slate-200 uppercase tracking-wider line-clamp-1">${item.creator}</span>
+              </div>
+            `}
+            <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+            <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full ${typeBadgeClass} text-[13px] font-bold backdrop-blur-sm shadow">${typeLabel}</span>
+            <div class="absolute top-2.5 right-2.5 flex items-center gap-1">
+              ${isCompleted ? '<span class="w-6 h-6 rounded-full bg-emerald-600 text-white flex items-center justify-center text-[13px] font-bold shadow" title="Estudada" aria-label="Referência estudada">✓</span>' : ''}
+              ${isSaved ? '<span class="w-6 h-6 rounded-full bg-brand-red text-white flex items-center justify-center text-[13px] font-bold shadow" title="Salva na Lista" aria-label="Referência salva na lista">★</span>' : ''}
+            </div>
+            <div class="absolute bottom-2 left-2.5 z-10">
+              ${getPlatformBadge(item.platform)}
+            </div>
+          </div>
+
+          <div class="p-4 flex flex-col justify-between flex-1 gap-3">
+            <div class="space-y-1.5">
+              <div class="flex items-center justify-between gap-2">
+                <button type="button" onclick="openCreatorProfileModal('${safeCreatorJs}'); event.stopPropagation();" class="card-action-btn text-[13px] font-bold text-rose-300 hover:text-white tracking-wide line-clamp-1 text-left transition-colors" title="Ver Perfil do Criador">
+                  ${item.creator}
+                </button>
+                ${sourceLinkHtml}
+              </div>
+              <h3 class="card--v2__title text-[15px] font-bold text-white group-hover:text-rose-200 transition-colors leading-snug">${item.title}</h3>
+              <p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">${item.description || item.techniques || ''}</p>
+            </div>
+
+            <div class="pt-2.5 flex items-center justify-between border-t border-white/10 gap-2">
+              <div class="flex items-center gap-1.5 overflow-hidden">
+                ${styleTags}
+              </div>
+              <div class="flex items-center gap-0.5 shrink-0">
+                <button type="button" onclick="toggleSave(${item.id}); event.stopPropagation();" class="card-action-btn p-2 rounded-lg hover:bg-white/10 text-slate-300 hover:text-white transition-colors" title="Salvar na Minha Lista" aria-label="${isSaved ? 'Remover dos salvos' : 'Salvar na Minha Lista'}">
+                  <svg class="w-4 h-4 ${isSaved ? 'text-brand-red fill-current' : ''}" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z"></path></svg>
+                </button>
+                <button type="button" onclick="toggleComplete(${item.id}); event.stopPropagation();" class="card-action-btn p-2 rounded-lg hover:bg-white/10 text-slate-300 hover:text-emerald-300 transition-colors" title="Marcar como Estudado" aria-label="${isCompleted ? 'Desmarcar como estudado' : 'Marcar como estudado'}">
+                  <svg class="w-4 h-4 ${isCompleted ? 'text-emerald-400' : ''}" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        `;
+        return card;
+      }
+
+      // Variante original nos carrosséis da Home (rodando em paralelo com .card--v2 do Showcase)
+      card.className = 'group relative flex-none w-[230px] xs:w-[260px] sm:w-[280px] md:w-[300px] carousel-item rounded-xl bg-brand-card border border-brand-border/70 hover:border-brand-red overflow-hidden cursor-pointer transition-all duration-300 card-hover-effect flex flex-col';
 
       card.innerHTML = `
         <div class="relative w-full aspect-video bg-slate-900 overflow-hidden flex items-center justify-center shrink-0">
@@ -1870,9 +1948,10 @@
         <div class="p-3.5 flex flex-col justify-between flex-1 space-y-2">
           <div class="space-y-1">
             <div class="flex items-center justify-between gap-2">
-              <button type="button" onclick="openCreatorProfileModal('${(item.creator || '').replace(/'/g, "\\'")}'); event.stopPropagation();" class="card-action-btn text-[13px] font-bold text-rose-300 hover:text-white uppercase tracking-wider flex items-center gap-1 line-clamp-1 text-left transition-colors" title="Ver Perfil do Criador">
+              <button type="button" onclick="openCreatorProfileModal('${safeCreatorJs}'); event.stopPropagation();" class="card-action-btn text-[13px] font-bold text-rose-300 hover:text-white uppercase tracking-wider flex items-center gap-1 line-clamp-1 text-left transition-colors" title="Ver Perfil do Criador">
                 <span>👤 ${item.creator}</span>
               </button>
+              ${sourceLinkHtml}
             </div>
             <h3 class="text-sm font-bold text-white group-hover:text-rose-300 transition-colors line-clamp-2 leading-snug">${item.title}</h3>
           </div>
@@ -2088,6 +2167,84 @@
       }
 
       renderGrid(filtered);
+      renderActiveFilterChips({ type, style, creator, platform, status, query });
+    }
+
+    function toggleMoreFilters() {
+      const panel = document.getElementById('more-filters-panel');
+      const btn = document.getElementById('toggle-more-filters-btn');
+      if (!panel || !btn) return;
+      const isHidden = panel.classList.toggle('hidden');
+      btn.setAttribute('aria-expanded', isHidden ? 'false' : 'true');
+    }
+
+    function openShowcaseWithStyle(styleName) {
+      setView('grid');
+      const styleEl = document.getElementById('style-filter');
+      if (styleEl) {
+        const opts = Array.from(styleEl.options);
+        const match = opts.find(o => o.value.toLowerCase() === String(styleName || '').toLowerCase()) ||
+                      opts.find(o => o.value.toLowerCase().includes(String(styleName || '').toLowerCase()));
+        if (match) styleEl.value = match.value;
+      }
+      applyGridFilters();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function clearSingleFilter(kind) {
+      if (kind === 'type' && document.getElementById('type-filter')) document.getElementById('type-filter').value = 'all';
+      if (kind === 'style' && document.getElementById('style-filter')) document.getElementById('style-filter').value = 'all';
+      if (kind === 'creator' && document.getElementById('creator-filter')) document.getElementById('creator-filter').value = 'all';
+      if (kind === 'platform' && document.getElementById('platform-filter')) document.getElementById('platform-filter').value = 'all';
+      if (kind === 'status' && document.getElementById('status-filter')) document.getElementById('status-filter').value = 'all';
+      if (kind === 'query') {
+        const s = document.getElementById('search-input');
+        if (s) s.value = '';
+        const cb = document.getElementById('clear-search-btn');
+        if (cb) cb.classList.add('hidden');
+      }
+      applyGridFilters();
+    }
+
+    function renderActiveFilterChips(state) {
+      const bar = document.getElementById('active-filter-chips');
+      const moreCountEl = document.getElementById('more-filters-count');
+      if (!bar) return;
+
+      const secondaryActive = [state.creator !== 'all', state.platform !== 'all', state.status !== 'all'].filter(Boolean).length;
+      if (moreCountEl) {
+        moreCountEl.textContent = String(secondaryActive);
+        moreCountEl.classList.toggle('hidden', secondaryActive === 0);
+      }
+
+      const statusLabels = { saved: 'Salvos na lista', completed: 'Estudados', pending: 'Não estudados' };
+      const chips = [];
+      if (state.type !== 'all') chips.push({ key: 'type', label: `Tipo: ${state.type}` });
+      if (state.style !== 'all') chips.push({ key: 'style', label: `Estilo: ${state.style}` });
+      if (state.creator !== 'all') chips.push({ key: 'creator', label: `Criador: ${state.creator}` });
+      if (state.platform !== 'all') chips.push({ key: 'platform', label: `Plataforma: ${state.platform}` });
+      if (state.status !== 'all') chips.push({ key: 'status', label: `Progresso: ${statusLabels[state.status] || state.status}` });
+      if (state.query) chips.push({ key: 'query', label: `Busca: "${state.query}"` });
+
+      if (chips.length === 0) {
+        bar.innerHTML = '';
+        bar.classList.add('hidden');
+        return;
+      }
+
+      bar.classList.remove('hidden');
+      bar.innerHTML = `
+        <span class="text-[13px] font-bold uppercase tracking-wider text-slate-300">Filtros ativos:</span>
+        ${chips.map(c => `
+          <button type="button" onclick="clearSingleFilter('${c.key}')" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-red/20 hover:bg-brand-red/35 text-rose-100 border border-brand-red/45 text-[13px] font-semibold transition-colors" aria-label="Remover filtro ${c.label}">
+            <span>${c.label}</span>
+            <span aria-hidden="true">✕</span>
+          </button>
+        `).join('')}
+        <button type="button" onclick="resetAllGridFilters()" class="ml-auto px-3 py-1 rounded-full bg-white/5 hover:bg-white/15 text-slate-200 hover:text-white border border-white/15 text-[13px] font-semibold transition-colors">
+          Limpar tudo
+        </button>
+      `;
     }
 
     // Filter by Type (Tutorial vs Exemplo)
