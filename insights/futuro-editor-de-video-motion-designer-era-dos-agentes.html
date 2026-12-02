@@ -64,6 +64,9 @@
     .toc-link.is-active { background: rgba(99, 102, 241, 0.18); color: #ffffff; font-weight: 600; border-left: 2px solid #F59E0B; }
     summary::-webkit-details-marker { display: none; }
   </style>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../assets/site-theme.css">
+  <script src="../assets/site-chrome.js"></script>
 </head>
 <body class="bg-brand-dark text-slate-100 font-sans min-h-screen antialiased selection:bg-indigo-500 selection:text-white overflow-x-hidden">
 
@@ -72,52 +75,18 @@
     <div id="top-progress" class="h-full w-0 bg-gradient-to-r from-indigo-500 via-amber-400 to-rose-500"></div>
   </div>
 
-  <!-- Unified Portuguese Header with Crisp SVG Icons -->
-  <header class="fixed top-[3px] left-0 right-0 z-40 bg-brand-dark/95 backdrop-blur-md border-b border-brand-border/70">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
-      <div class="flex items-center gap-6">
-        <a href="../insights.html" class="flex items-center gap-2 min-h-[44px] group">
-          <div class="w-8 h-8 rounded-lg bg-gradient-to-tr from-brand-red to-rose-600 flex items-center justify-center shadow-lg shadow-brand-red/30">
-            <svg class="w-4 h-4 text-white fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4l4 7-4 7H4l4-7-4-7zm12 0h4l-4 7 4 7h-4l-4-7 4-7z"/></svg>
-          </div>
-          <span class="font-display font-black text-lg sm:text-xl tracking-wider text-white">MOTION<span class="text-brand-red">FLIX</span></span>
-          <span class="hidden sm:inline-block text-[11px] uppercase font-bold tracking-widest px-2 py-0.5 rounded bg-indigo-500/20 text-indigo-200 border border-indigo-400/40">INSIGHTS</span>
-        </a>
-
-        <nav aria-label="Navegação principal" class="hidden lg:flex items-center gap-1.5 text-[13px] font-semibold text-slate-200">
-          <a href="../index.html?view=home" class="inline-flex items-center gap-1.5 px-3 py-2 min-h-[40px] rounded-full bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/10 transition-colors"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span>Início</span></a>
-          <a href="../index.html?view=creators" class="inline-flex items-center gap-1.5 px-3 py-2 min-h-[40px] rounded-full bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/10 transition-colors"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Criadores</span></a>
-          <a href="../index.html?view=styles" class="inline-flex items-center gap-1.5 px-3 py-2 min-h-[40px] rounded-full bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/10 transition-colors"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg><span>Estilos</span></a>
-          <a href="../index.html?view=grid" class="inline-flex items-center gap-1.5 px-3 py-2 min-h-[40px] rounded-full bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/10 transition-colors"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M7 3v18"/><path d="M3 7.5h4"/><path d="M3 12h18"/><path d="M3 16.5h4"/><path d="M17 3v18"/><path d="M17 7.5h4"/><path d="M17 16.5h4"/></svg><span>Catálogo</span></a>
-          <a href="../insights.html" class="inline-flex items-center gap-1.5 px-3 py-2 min-h-[40px] rounded-full bg-indigo-600/30 text-white border border-indigo-400/60 transition-colors"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg><span>Radar IA</span></a>
-          <a href="../skills.html" class="inline-flex items-center gap-1.5 px-3 py-2 min-h-[40px] rounded-full bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-200 hover:text-white border border-emerald-400/35 transition-colors"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg><span>Ferramentas</span></a>
-        </nav>
-      </div>
-
-      <div class="flex items-center gap-2">
-        <button type="button" onclick="shareArticle()" class="inline-flex items-center gap-2 px-3.5 min-h-[44px] rounded-full bg-indigo-600/20 hover:bg-indigo-600 text-indigo-200 hover:text-white border border-indigo-400/40 text-[13px] font-semibold transition-colors">
-          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg>
-          <span class="hidden sm:inline">Compartilhar</span>
-        </button>
-        <button type="button" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-nav" aria-label="Abrir menu" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full bg-white/5 hover:bg-white/10 text-slate-200 border border-white/10">
-          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
-        </button>
-      </div>
-    </div>
-
-    <!-- Mobile Navigation Drawer -->
-    <nav id="mobile-nav" aria-label="Menu móvel" class="hidden lg:hidden border-t border-white/10 bg-brand-dark/98 px-4 py-3">
-      <div class="grid grid-cols-2 gap-2 text-sm font-semibold">
-        <a href="../index.html?view=home" class="flex items-center gap-2 px-3 min-h-[44px] rounded-xl bg-white/5 text-slate-200"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span>Início</span></a>
-        <a href="../index.html?view=creators" class="flex items-center gap-2 px-3 min-h-[44px] rounded-xl bg-white/5 text-slate-200"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Criadores</span></a>
-        <a href="../index.html?view=styles" class="flex items-center gap-2 px-3 min-h-[44px] rounded-xl bg-white/5 text-slate-200"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg><span>Estilos</span></a>
-        <a href="../index.html?view=grid" class="flex items-center gap-2 px-3 min-h-[44px] rounded-xl bg-white/5 text-slate-200"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M7 3v18"/><path d="M3 7.5h4"/><path d="M3 12h18"/><path d="M3 16.5h4"/><path d="M17 3v18"/><path d="M17 7.5h4"/><path d="M17 16.5h4"/></svg><span>Catálogo</span></a>
-        <a href="../insights.html" class="flex items-center gap-2 px-3 min-h-[44px] rounded-xl bg-indigo-600/30 text-white border border-indigo-400/50"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg><span>Radar IA</span></a>
-        <a href="../skills.html" class="flex items-center gap-2 px-3 min-h-[44px] rounded-xl bg-emerald-500/15 text-emerald-200"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg><span>Ferramentas</span></a>
-      </div>
-    </nav>
-  </header>
-  <div class="h-[67px]"></div>
+  <!-- Header Compartilhado Motionflix -->
+  <div id="site-header-mount"></div>
+  <script>
+    MotionflixChrome.renderHeader({
+      page: 'article',
+      basePath: '../',
+      showShareButton: true,
+      topClass: 'top-[3px]',
+      addSpacer: true,
+      skipTarget: '#main-article'
+    });
+  </script>
 
   <!-- Editorial Hero -->
   <section class="border-b border-white/10 bg-gradient-to-b from-indigo-950/25 via-brand-dark to-brand-dark py-8 sm:py-12">
@@ -152,7 +121,7 @@
         <div class="rounded-2xl overflow-hidden border border-white/15 bg-black/50 shadow-2xl aspect-video">
           <picture>
             
-            <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=1200&amp;auto=format&amp;fit=crop&amp;q=80" width="1376" height="768" alt="Imagem de capa editorial para O Futuro do Editor de Vídeo e do Motion Designer na Era dos Agentes (2026–2027)" class="w-full h-full object-cover block" fetchpriority="high">
+            <img src="https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=1200&amp;auto=format&amp;fit=crop&amp;q=80" width="1376" height="768" alt="Imagem de capa editorial para O Futuro do Editor de Vídeo e do Motion Designer na Era dos Agentes (2026–2027)" class="w-full h-full object-cover block" fetchpriority="high" decoding="async">
           </picture>
         </div>
         <figcaption class="mt-3 text-[13px] text-slate-300 leading-relaxed">
@@ -163,7 +132,7 @@
   </section>
 
   <!-- Main Content + Sticky TOC Sidebar -->
-  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+  <main id="main-article" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 xl:gap-12 items-start">
 
       <!-- Main Reading Column (~68ch comfort width) -->
@@ -286,7 +255,7 @@
         <!-- Author Bio & CTA -->
         <section aria-label="Sobre o autor" class="mt-10 rounded-2xl border border-white/15 bg-brand-card p-6 sm:p-7 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5">
           <div class="flex items-center gap-4">
-            <img src="../assets/daniel_souza.jpg" width="64" height="64" alt="Foto de Daniel Souza" class="w-16 h-16 rounded-full object-cover border-2 border-amber-400/60 shrink-0">
+            <img src="../assets/daniel_souza.jpg" width="64" height="64" alt="Foto de Daniel Souza" class="w-16 h-16 rounded-full object-cover border-2 border-amber-400/60 shrink-0" decoding="async">
             <div>
               <div class="text-[13px] font-mono uppercase tracking-wider text-amber-300">Autor</div>
               <div class="text-lg font-bold font-display text-white">Daniel Souza</div>
@@ -317,7 +286,7 @@
             
                 <a href="./da-ilha-de-fita-a-era-da-ia-revolucao-edicao-mercado.html" class="group rounded-2xl overflow-hidden border border-white/10 hover:border-indigo-400/50 bg-brand-card flex flex-col transition-colors">
                   <div class="aspect-video w-full overflow-hidden bg-slate-900">
-                    <img src="../assets/capa-fita-para-ia.jpg" alt="Ilustração editorial evolutiva da edição de vídeo em bancada de estúdio: deck Sony Betacam SP e fitas lineares à esquerda, monitor de edição não-linear no computador ao centro e estação contemporânea com storyboard e fluxo de IA à direita." class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                    <img src="../assets/capa-fita-para-ia.jpg" alt="Ilustração editorial evolutiva da edição de vídeo em bancada de estúdio: deck Sony Betacam SP e fitas lineares à esquerda, monitor de edição não-linear no computador ao centro e estação contemporânea com storyboard e fluxo de IA à direita." class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" width="1200" height="675" decoding="async">
                   </div>
                   <div class="p-4 flex-1 flex flex-col justify-between">
                     <div>
@@ -330,7 +299,7 @@
               
                 <a href="./openai-openworks-paga-8-mil-por-mes-implementadores-ia.html" class="group rounded-2xl overflow-hidden border border-white/10 hover:border-indigo-400/50 bg-brand-card flex flex-col transition-colors">
                   <div class="aspect-video w-full overflow-hidden bg-slate-900">
-                    <img src="https://images.ctfassets.net/kftzwdyauwt9/518oqW6YzLm5PrZAZImTBE/3dd7a341190b9cc719ccd5d00f743ec7/openworks-workshop-hero.jpg?w=1600&amp;q=80" alt="OpenAI OpenWorks: Por Que a OpenAI Está Pagando Até US$ 8 Mil/Mês Para Implementadores de IA" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                    <img src="https://images.ctfassets.net/kftzwdyauwt9/518oqW6YzLm5PrZAZImTBE/3dd7a341190b9cc719ccd5d00f743ec7/openworks-workshop-hero.jpg?w=1600&amp;q=80" alt="OpenAI OpenWorks: Por Que a OpenAI Está Pagando Até US$ 8 Mil/Mês Para Implementadores de IA" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" width="1200" height="675" decoding="async">
                   </div>
                   <div class="p-4 flex-1 flex flex-col justify-between">
                     <div>
@@ -343,7 +312,7 @@
               
                 <a href="./reviravolta-nvidia-jensen-huang-volta-ceo-11-dias.html" class="group rounded-2xl overflow-hidden border border-white/10 hover:border-indigo-400/50 bg-brand-card flex flex-col transition-colors">
                   <div class="aspect-video w-full overflow-hidden bg-slate-900">
-                    <img src="https://nvidianews.nvidia.com/media/sites/219/images/social-image.jpg" alt="A Reviravolta na NVIDIA: Jensen Huang Volta ao Cargo de CEO 11 Dias Após Renunciar" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                    <img src="https://nvidianews.nvidia.com/media/sites/219/images/social-image.jpg" alt="A Reviravolta na NVIDIA: Jensen Huang Volta ao Cargo de CEO 11 Dias Após Renunciar" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" width="1200" height="675" decoding="async">
                   </div>
                   <div class="p-4 flex-1 flex flex-col justify-between">
                     <div>
@@ -409,6 +378,12 @@
       </aside>
     </div>
   </main>
+
+  <!-- Rodapé Institucional Compartilhado -->
+  <div id="site-footer-mount"></div>
+  <script>
+    MotionflixChrome.renderFooter({ basePath: '../' });
+  </script>
 
   <!-- Toast Notification -->
   <div id="toast" role="status" aria-live="polite" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-5 py-3 rounded-full bg-indigo-600 text-white text-sm font-semibold shadow-2xl opacity-0 pointer-events-none transition-opacity duration-200">

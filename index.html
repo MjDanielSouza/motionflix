@@ -2,9 +2,26 @@
 <html lang="pt-BR" class="scroll-smooth">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>MOTIONFLIX · Apenas Tutoriais & Exemplos Práticos de Motion</title>
+  <title>MOTIONFLIX · Palácio Mental do Motion Design, Referências &amp; Radar IA</title>
+  <meta name="description" content="Catálogo curado de 126 referências técnicas de Motion Design, 50 perfis de criadores, enciclopédia de 17 estilos visuais, radar semanal de IA e tutoriais práticos de ferramentas.">
+  <link rel="canonical" href="https://mjdanielsouza.github.io/motionflix/">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Motionflix">
+  <meta property="og:title" content="MOTIONFLIX · Palácio Mental do Motion Design, Referências &amp; Radar IA">
+  <meta property="og:description" content="126 referências dissecadas de Motion Design, 50 criadores, 17 estilos visuais, radar editorial de IA e tutoriais práticos de ferramentas.">
+  <meta property="og:url" content="https://mjdanielsouza.github.io/motionflix/">
+  <meta property="og:image" content="https://mjdanielsouza.github.io/motionflix/assets/capa-fita-para-ia.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="MOTIONFLIX · Palácio Mental do Motion Design &amp; IA">
+  <meta name="twitter:description" content="Referências dissecadas de Motion Design, perfis de criadores, estilos visuais, radar de IA e ferramentas práticas.">
+  <meta name="twitter:image" content="https://mjdanielsouza.github.io/motionflix/assets/capa-fita-para-ia.jpg">
+
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
@@ -42,6 +59,8 @@
       }
     }
   </script>
+  <link rel="stylesheet" href="assets/site-theme.css">
+  <script src="assets/site-chrome.js"></script>
   <style>
     /* Custom Scrollbars */
     ::-webkit-scrollbar {
@@ -115,120 +134,25 @@
     }
   </style>
 </head>
-<body class="bg-brand-dark text-slate-100 font-sans min-h-screen antialiased selection:bg-brand-red selection:text-white pb-24 lg:pb-10 overflow-x-hidden">
+<body class="bg-brand-dark text-slate-100 font-sans min-h-screen antialiased selection:bg-brand-red selection:text-white overflow-x-hidden">
 
-  <!-- ==================== HEADER NAVBAR ==================== -->
-  <header id="main-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-brand-dark/90 backdrop-blur-md border-b border-white/5">
-    
-    <!-- Protocol Warning Banner (only if file:///) -->
-    <div id="file-protocol-banner" class="hidden bg-gradient-to-r from-amber-950 via-rose-950 to-amber-950 border-b border-amber-600/40 px-3 sm:px-6 py-2 text-xs text-amber-200">
-      <div class="max-w-[1720px] mx-auto flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2">
-        <div class="flex items-center gap-2">
-          <span class="text-base shrink-0">⚠️</span>
-          <span><strong>Como evitar o "Erro 153" do YouTube:</strong> O YouTube bloqueia vídeos em páginas abertas diretamente como arquivo (<code class="bg-black/40 px-1 py-0.5 rounded text-amber-300">file:///</code>). Para assistir aqui dentro sem esse erro, dê um duplo clique no arquivo <strong>INICIAR_MOTIONFLIX.bat</strong> na pasta (ele abre com servidor local em 1 clique).</span>
-        </div>
-        <div class="flex items-center gap-2 shrink-0">
-          <button onclick="dismissProtocolBanner()" class="text-amber-400 hover:text-white px-2.5 py-1 rounded bg-white/10 text-[11px] font-semibold whitespace-nowrap">Dispensar</button>
-        </div>
-      </div>
-    </div>
-
-    <div class="max-w-[1720px] mx-auto px-3 sm:px-6 lg:px-8 py-2.5 sm:py-3.5 flex items-center justify-between gap-2 sm:gap-4">
-      
-      <!-- Brand & Desktop Nav Links -->
-      <div class="flex items-center gap-4 lg:gap-8 min-w-0">
-        <a href="#" onclick="setView('home'); return false;" class="flex items-center gap-2 group shrink-0">
-          <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-lg bg-gradient-to-tr from-brand-red to-rose-600 flex items-center justify-center font-black text-lg sm:text-xl text-white shadow-lg shadow-brand-red/30 tracking-tighter group-hover:scale-105 transition-transform">
-            M
-          </div>
-          <div class="flex flex-col">
-            <span class="font-display font-extrabold text-lg sm:text-xl tracking-wider text-white flex items-center gap-1.5">
-              MOTION<span class="text-brand-red">FLIX</span>
-              <span class="text-[9px] sm:text-[10px] font-semibold uppercase tracking-widest px-1.5 py-0.2 rounded bg-brand-red/20 text-brand-red border border-brand-red/30">PRO</span>
-            </span>
-            <span class="text-[10px] sm:text-[11px] text-slate-400 font-medium -mt-1 hidden sm:block">Tutoriais & Exemplos de Motion</span>
-          </div>
-        </a>
-
-        <!-- Desktop Navigation Tabs (Separated Views) -->
-        <nav class="hidden lg:flex items-center gap-2 text-xs sm:text-sm font-semibold text-slate-300">
-          <button onclick="setView('home')" id="tab-home" class="px-3.5 py-1.5 rounded-full bg-brand-red text-white border border-brand-red shadow-lg shadow-brand-red/25 transition-all flex items-center gap-1.5">
-            <span>🏠 Home</span>
-          </button>
-          <button onclick="showCreatorsView()" id="tab-creators" class="px-3.5 py-1.5 rounded-full bg-white/5 hover:bg-white/10 hover:text-white border border-white/10 transition-all flex items-center gap-1.5">
-            <span>👥 Creators</span>
-            <span class="text-[9px] px-1.5 py-0.5 rounded-full bg-white/10 text-slate-300 font-bold">50</span>
-          </button>
-          <button onclick="showStylesView()" id="tab-styles" class="px-3.5 py-1.5 rounded-full bg-white/5 hover:bg-white/10 hover:text-white border border-white/10 transition-all flex items-center gap-1.5">
-            <span>🎨 By Style</span>
-            <span class="text-[9px] px-1.5 py-0.5 rounded-full bg-white/10 text-slate-300 font-bold">17</span>
-          </button>
-          <button onclick="showCatalogView()" id="tab-grid" class="px-3.5 py-1.5 rounded-full bg-white/5 hover:bg-white/10 hover:text-white border border-white/10 transition-all flex items-center gap-1.5">
-            <span>🎬 Showcase</span>
-            <span id="showcase-nav-count" class="text-[9px] px-1.5 py-0.5 rounded-full bg-white/10 text-slate-300 font-bold">126</span>
-          </button>
-          <a href="insights.html" id="tab-insights" class="px-3.5 py-1.5 rounded-full bg-indigo-500/15 hover:bg-indigo-500/25 text-indigo-200 hover:text-white border border-indigo-500/30 transition-all flex items-center gap-1.5">
-            <span>⚡ AI Insights</span>
-            <span class="text-[9px] px-1.5 py-0.5 rounded-full bg-indigo-500/30 text-indigo-300 border border-indigo-500/40 font-bold uppercase">Daily</span>
-          </a>
-          <a href="skills.html" id="tab-skills" class="px-3.5 py-1.5 rounded-full bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-200 hover:text-white border border-emerald-500/30 transition-all flex items-center gap-1.5">
-            <span>🧰 Skills &amp; Repos</span>
-          </a>
-        </nav>
-      </div>
-
-      <!-- Search & Controls -->
-      <div class="flex items-center gap-2 sm:gap-3">
-        <!-- Search Box -->
-        <div class="relative flex items-center">
-          <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 text-slate-400 absolute left-3 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
-          </svg>
-          <input 
-            type="text" 
-            id="search-input" 
-            placeholder="Search creator, style, technique..."
-            class="bg-brand-card/90 text-xs sm:text-sm text-white placeholder-slate-400 pl-8 sm:pl-9 pr-7 sm:pr-8 py-1.5 sm:py-2 rounded-full w-32 sm:w-64 md:w-72 border border-brand-border focus:border-brand-red focus:w-40 sm:focus:w-72 md:focus:w-80 focus:outline-none transition-all duration-300"
-            oninput="handleSearch(this.value)"
-          >
-          <button id="clear-search-btn" onclick="clearSearch()" class="hidden absolute right-2.5 text-slate-400 hover:text-white">
-            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path>
-            </svg>
-          </button>
-        </div>
-
-      </div>
-    </div>
-  </header>
-
-  <!-- ==================== MOBILE & TABLET BOTTOM NAVBAR (STANDARDIZED) ==================== -->
-  <nav class="fixed bottom-0 left-0 right-0 z-40 bg-brand-dark/95 backdrop-blur-xl border-t border-brand-border/80 px-1 py-1.5 flex items-center justify-around lg:hidden text-[10px] font-medium text-slate-400 shadow-2xl">
-    <button onclick="setView('home')" id="mobile-nav-home" class="flex-1 min-w-0 flex flex-col items-center gap-0.5 py-1 px-1 text-brand-red transition-colors">
-      <span class="text-base sm:text-lg leading-5">🏠</span>
-      <span class="font-bold truncate">Home</span>
-    </button>
-    <button onclick="showCreatorsView()" id="mobile-nav-creators" class="flex-1 min-w-0 flex flex-col items-center gap-0.5 py-1 px-1 hover:text-white transition-colors">
-      <span class="text-base sm:text-lg leading-5">👥</span>
-      <span class="truncate">Creators</span>
-    </button>
-    <button onclick="showStylesView()" id="mobile-nav-styles" class="flex-1 min-w-0 flex flex-col items-center gap-0.5 py-1 px-1 hover:text-white transition-colors">
-      <span class="text-base sm:text-lg leading-5">🎨</span>
-      <span class="truncate">Styles</span>
-    </button>
-    <button onclick="showCatalogView()" id="mobile-nav-grid" class="flex-1 min-w-0 flex flex-col items-center gap-0.5 py-1 px-1 hover:text-white transition-colors">
-      <span class="text-base sm:text-lg leading-5">🎬</span>
-      <span class="truncate">Showcase</span>
-    </button>
-    <a href="insights.html" class="flex-1 min-w-0 flex flex-col items-center gap-0.5 py-1 px-1 text-indigo-400 hover:text-white transition-colors">
-      <span class="text-base sm:text-lg leading-5">⚡</span>
-      <span class="font-bold truncate">Insights</span>
-    </a>
-    <a href="skills.html" class="flex-1 min-w-0 flex flex-col items-center gap-0.5 py-1 px-1 text-emerald-400 hover:text-white transition-colors">
-      <span class="text-base sm:text-lg leading-5">🧰</span>
-      <span class="font-bold truncate">Skills</span>
-    </a>
-  </nav>
+  <!-- ==================== HEADER COMPARTILHADO ==================== -->
+  <div id="site-header-mount"></div>
+  <script>
+    MotionflixChrome.renderHeader({
+      page: 'index',
+      basePath: '',
+      showSearch: true,
+      searchId: 'search-input',
+      searchHandler: 'handleSearch(this.value)',
+      searchPlaceholder: 'Buscar criador, estilo ou técnica...',
+      searchAriaLabel: 'Buscar criador, estilo ou técnica no catálogo',
+      showClearBtn: true,
+      showProtocolBanner: true,
+      addSpacer: false,
+      skipTarget: '#main-catalog'
+    });
+  </script>
 
   <!-- ==================== HERO BILLBOARD (FEATURED REFERENCE) ==================== -->
   <section id="hero-section" class="relative pt-20 pb-12 sm:pt-28 sm:pb-20 lg:pt-36 lg:pb-28 overflow-hidden">
@@ -239,25 +163,25 @@
 
     <div class="relative z-10 max-w-[1720px] mx-auto px-4 sm:px-6 lg:px-8">
       <!-- Clear Site Context Strip -->
-      <div class="mb-5 sm:mb-7 inline-flex flex-wrap items-center gap-x-3 gap-y-1.5 px-3.5 py-2 rounded-2xl bg-brand-card/80 backdrop-blur-md border border-white/10 text-xs text-slate-300 shadow-lg">
-        <span class="font-bold text-white flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-brand-red"></span> Palácio Mental do Motion Design</span>
-        <span class="text-slate-600 hidden sm:inline">|</span>
-        <span class="text-slate-400">Referências dissecadas, criadores, <a href="insights.html" class="text-indigo-300 hover:text-white underline underline-offset-2">notícias de IA</a> e <a href="skills.html" class="text-emerald-300 hover:text-white underline underline-offset-2">tutoriais de ferramentas</a></span>
+      <div class="mb-5 sm:mb-7 inline-flex flex-wrap items-center gap-x-3 gap-y-1.5 px-3.5 py-2 rounded-2xl bg-brand-card/85 backdrop-blur-md border border-white/10 text-[13px] text-slate-200 shadow-lg">
+        <span class="font-bold text-white flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-brand-red" aria-hidden="true"></span> Palácio Mental do Motion Design</span>
+        <span class="text-slate-400 hidden sm:inline" aria-hidden="true">|</span>
+        <span class="text-slate-300">126 referências dissecadas, criadores, <a href="insights.html" class="text-indigo-200 hover:text-white underline underline-offset-2 font-semibold">Radar IA</a> e <a href="skills.html" class="text-emerald-200 hover:text-white underline underline-offset-2 font-semibold">Ferramentas &amp; Repos</a></span>
       </div>
 
       <div class="max-w-3xl flex flex-col items-start gap-3 sm:gap-4">
         
         <!-- Category & Badges -->
         <div class="flex flex-wrap items-center gap-1.5 sm:gap-2.5">
-          <span id="hero-type-badge" class="px-2.5 py-1 rounded bg-indigo-600 text-white font-bold text-[10px] sm:text-xs tracking-wider uppercase flex items-center gap-1 shadow-md shadow-indigo-600/40">
-            <span class="w-1.5 h-1.5 rounded-full bg-white animate-ping"></span>
-            🎓 FEATURED MASTERCLASS
+          <span id="hero-type-badge" class="px-2.5 py-1 rounded bg-indigo-600 text-white font-bold text-[13px] tracking-wider uppercase flex items-center gap-1.5 shadow-md shadow-indigo-600/40">
+            <span class="w-1.5 h-1.5 rounded-full bg-white animate-ping" aria-hidden="true"></span>
+            🎓 AULA EM DESTAQUE
           </span>
-          <span id="hero-platform" class="px-2 py-0.5 rounded bg-white/10 backdrop-blur-md text-slate-200 font-medium text-[10px] sm:text-xs border border-white/10">YouTube · 16:9</span>
-          <span id="hero-duration" class="px-2 py-0.5 rounded bg-white/10 backdrop-blur-md text-slate-200 font-medium text-[10px] sm:text-xs border border-white/10">20 min 39 s</span>
-          <span class="text-emerald-400 font-bold text-[10px] sm:text-xs flex items-center gap-1">
-            <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4 fill-current" viewBox="0 0 20 20"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
-            98% Recommended
+          <span id="hero-platform" class="px-2.5 py-0.5 rounded bg-white/10 backdrop-blur-md text-slate-100 font-medium text-[13px] border border-white/15">YouTube · 16:9</span>
+          <span id="hero-duration" class="px-2.5 py-0.5 rounded bg-white/10 backdrop-blur-md text-slate-100 font-medium text-[13px] border border-white/15">20 min 39 s</span>
+          <span class="text-emerald-300 font-bold text-[13px] flex items-center gap-1">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 20 20" aria-hidden="true"><path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"></path></svg>
+            98% Recomendado
           </span>
         </div>
 
@@ -267,49 +191,49 @@
         </h1>
 
         <!-- Creator & Styles -->
-        <div class="flex flex-wrap items-center gap-2 text-slate-300 text-xs sm:text-sm">
-          <span>Creator: <strong id="hero-creator" class="text-white font-semibold">Bart_VFX</strong></span>
-          <span>•</span>
+        <div class="flex flex-wrap items-center gap-2 text-slate-200 text-[13px] sm:text-sm">
+          <span>Criador: <strong id="hero-creator" class="text-white font-semibold">Bart_VFX</strong></span>
+          <span aria-hidden="true">•</span>
           <div id="hero-styles" class="flex flex-wrap gap-1.5">
             <!-- Badges inserted via JS -->
           </div>
         </div>
 
         <!-- Description -->
-        <p id="hero-desc" class="text-slate-300 text-xs sm:text-base leading-relaxed line-clamp-2 sm:line-clamp-3 max-w-2xl text-shadow">
+        <p id="hero-desc" class="text-slate-200 text-sm sm:text-base leading-relaxed line-clamp-2 sm:line-clamp-3 max-w-2xl text-shadow">
           Aula de After Effects em que um ponto vira botão, pílula, card de produto e pílula de status, sempre com keyframes lineares curtos e a expressão de mola inercial de Dan Ebberts. O botão atravessa todos os morphs.
         </p>
 
         <!-- Techniques Highlight Bar -->
-        <div class="p-2.5 sm:p-3.5 rounded-xl bg-brand-card/85 backdrop-blur-md border border-brand-border/60 max-w-2xl w-full">
-          <div class="text-[10px] sm:text-xs uppercase tracking-wider text-brand-red font-bold flex items-center gap-1.5 mb-1">
-            <svg class="w-3.5 h-3.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+        <div class="p-3 sm:p-3.5 rounded-xl bg-brand-card/90 backdrop-blur-md border border-brand-border/80 max-w-2xl w-full">
+          <div class="text-[13px] uppercase tracking-wider text-rose-300 font-bold flex items-center gap-1.5 mb-1">
+            <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
             Técnicas Dissecadas
           </div>
-          <p id="hero-techniques" class="text-[11px] sm:text-xs text-slate-300 leading-normal line-clamp-2 sm:line-clamp-none">
+          <p id="hero-techniques" class="text-[13px] text-slate-200 leading-relaxed line-clamp-2 sm:line-clamp-none">
             mola inercial em keyframes lineares, elemento persistente que atravessa o morph, clique 100-96-100 antes do morph, texto com mola por palavra.
           </p>
         </div>
 
         <!-- Action Buttons (Responsive Grid/Wrap) -->
         <div class="flex flex-wrap items-center gap-2 sm:gap-3.5 pt-2 w-full sm:w-auto">
-          <button id="hero-play-btn" onclick="openModal(currentHeroId)" class="w-full sm:w-auto px-5 sm:px-6 py-2.5 sm:py-3 rounded-xl bg-white hover:bg-slate-200 text-brand-dark font-extrabold text-xs sm:text-base flex items-center justify-center gap-2 shadow-xl active:scale-95 transition-all">
-            <svg class="w-4 h-4 sm:w-5 sm:h-5 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+          <button type="button" id="hero-play-btn" onclick="openModal(currentHeroId)" class="w-full sm:w-auto px-5 sm:px-6 py-3 rounded-xl bg-white hover:bg-slate-200 text-brand-dark font-extrabold text-sm sm:text-base flex items-center justify-center gap-2 shadow-xl active:scale-95 transition-all">
+            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
             <span>Assistir / Abrir Referência</span>
           </button>
 
-          <button id="hero-info-btn" onclick="openModal(currentHeroId)" class="flex-1 sm:flex-none px-4 sm:px-5 py-2.5 sm:py-3 rounded-xl bg-brand-card/90 hover:bg-brand-cardHover text-white font-semibold text-xs sm:text-base flex items-center justify-center gap-2 border border-brand-border hover:border-slate-400 transition-all">
-            <svg class="w-4 h-4 sm:w-5 sm:h-5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+          <button type="button" id="hero-info-btn" onclick="openModal(currentHeroId)" class="flex-1 sm:flex-none px-4 sm:px-5 py-3 rounded-xl bg-brand-card/90 hover:bg-brand-cardHover text-white font-semibold text-sm sm:text-base flex items-center justify-center gap-2 border border-brand-border hover:border-slate-400 transition-all">
+            <svg class="w-5 h-5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
             <span>Ficha Técnica</span>
           </button>
 
           <div class="flex items-center gap-2">
-            <button id="hero-save-btn" onclick="toggleSave(currentHeroId)" class="w-10 h-10 sm:w-12 sm:h-12 rounded-xl bg-brand-card/90 hover:bg-brand-cardHover border border-brand-border flex items-center justify-center text-slate-300 hover:text-white transition-all" title="Salvar na Minha Lista">
-              <svg id="hero-save-icon" class="w-4 h-4 sm:w-5 sm:h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"></path></svg>
+            <button type="button" id="hero-save-btn" onclick="toggleSave(currentHeroId)" class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl bg-brand-card/90 hover:bg-brand-cardHover border border-brand-border flex items-center justify-center text-slate-200 hover:text-white transition-all" title="Salvar na Minha Lista" aria-label="Salvar referência em destaque na Minha Lista">
+              <svg id="hero-save-icon" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"></path></svg>
             </button>
 
-            <button onclick="randomHero()" class="px-3 sm:px-3.5 py-2.5 sm:py-3 rounded-xl bg-white/5 hover:bg-white/10 border border-white/10 text-xs text-slate-400 hover:text-white flex items-center gap-1.5 transition-all" title="Alternar Destaque">
-              <svg class="w-3.5 h-3.5 sm:w-4 sm:h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
+            <button type="button" onclick="randomHero()" class="px-3.5 py-3 min-h-[44px] rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-[13px] text-slate-200 hover:text-white flex items-center gap-1.5 transition-all" title="Alternar Destaque" aria-label="Sortear outro destaque na vitrine">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
               <span class="hidden xs:inline">Outro</span>
             </button>
           </div>
@@ -327,30 +251,30 @@
       
       <!-- Quick Filter Pills Bar: STRICT TUTORIALS & EXAMPLES -->
       <div class="flex items-center gap-2 overflow-x-auto pb-2 pt-1 border-b border-white/5 no-scrollbar -mx-3 px-3 sm:mx-0 sm:px-0">
-        <span class="text-[10px] sm:text-xs uppercase font-bold text-slate-500 whitespace-nowrap pl-1">Filtrar:</span>
-        <button onclick="filterByType('all')" class="type-pill active px-3.5 py-1 rounded-full text-[11px] sm:text-xs font-semibold bg-brand-red text-white transition-all whitespace-nowrap">Todos (126)</button>
-        <button onclick="filterByType('Tutorial')" class="type-pill px-3.5 py-1 rounded-full text-[11px] sm:text-xs font-semibold bg-indigo-950/80 text-indigo-300 border border-indigo-700/60 hover:bg-indigo-900 transition-all whitespace-nowrap">🎓 Apenas Tutoriais (44)</button>
-        <button onclick="filterByType('Exemplo')" class="type-pill px-3.5 py-1 rounded-full text-[11px] sm:text-xs font-semibold bg-amber-950/80 text-amber-300 border border-amber-700/60 hover:bg-amber-900 transition-all whitespace-nowrap">🎬 Apenas Exemplos (76)</button>
-        <span class="text-slate-700">|</span>
-        <button onclick="filterByStyle('Apple claro')" class="style-pill px-3 py-1 rounded-full text-[11px] sm:text-xs font-semibold bg-brand-card hover:bg-brand-cardHover text-slate-300 border border-brand-border transition-all whitespace-nowrap">Estilo Apple</button>
-        <button onclick="filterByStyle('SaaS')" class="style-pill px-3 py-1 rounded-full text-[11px] sm:text-xs font-semibold bg-brand-card hover:bg-brand-cardHover text-slate-300 border border-brand-border transition-all whitespace-nowrap">SaaS</button>
-        <button onclick="filterByStyle('Sound design')" class="style-pill px-3 py-1 rounded-full text-[11px] sm:text-xs font-semibold bg-brand-card hover:bg-brand-cardHover text-slate-300 border border-brand-border transition-all whitespace-nowrap">Sound Design</button>
-        <button onclick="filterByStyle('3D')" class="style-pill px-3 py-1 rounded-full text-[11px] sm:text-xs font-semibold bg-brand-card hover:bg-brand-cardHover text-slate-300 border border-brand-border transition-all whitespace-nowrap">3D & Neon</button>
-        <button onclick="filterByPlatform('Pinterest')" class="style-pill px-3 py-1 rounded-full text-[11px] sm:text-xs font-semibold bg-rose-950/60 text-rose-300 border border-rose-800/60 hover:bg-rose-900 transition-all whitespace-nowrap">📌 Pinterest Boards</button>
+        <span class="text-[13px] uppercase font-bold text-slate-300 whitespace-nowrap pl-1">Filtrar:</span>
+        <button type="button" onclick="filterByType('all')" class="type-pill active px-3.5 py-1.5 rounded-full text-[13px] font-semibold bg-brand-red text-white transition-all whitespace-nowrap">Todos (126)</button>
+        <button type="button" onclick="filterByType('Tutorial')" class="type-pill px-3.5 py-1.5 rounded-full text-[13px] font-semibold bg-indigo-950/80 text-indigo-200 border border-indigo-600/60 hover:bg-indigo-900 transition-all whitespace-nowrap">🎓 Apenas Tutoriais (44)</button>
+        <button type="button" onclick="filterByType('Exemplo')" class="type-pill px-3.5 py-1.5 rounded-full text-[13px] font-semibold bg-amber-950/80 text-amber-200 border border-amber-600/60 hover:bg-amber-900 transition-all whitespace-nowrap">🎬 Apenas Exemplos (76)</button>
+        <span class="text-slate-500" aria-hidden="true">|</span>
+        <button type="button" onclick="filterByStyle('Apple claro')" class="style-pill px-3.5 py-1.5 rounded-full text-[13px] font-semibold bg-brand-card hover:bg-brand-cardHover text-slate-200 border border-brand-border transition-all whitespace-nowrap">Estilo Apple</button>
+        <button type="button" onclick="filterByStyle('SaaS')" class="style-pill px-3.5 py-1.5 rounded-full text-[13px] font-semibold bg-brand-card hover:bg-brand-cardHover text-slate-200 border border-brand-border transition-all whitespace-nowrap">SaaS</button>
+        <button type="button" onclick="filterByStyle('Sound design')" class="style-pill px-3.5 py-1.5 rounded-full text-[13px] font-semibold bg-brand-card hover:bg-brand-cardHover text-slate-200 border border-brand-border transition-all whitespace-nowrap">Sound Design</button>
+        <button type="button" onclick="filterByStyle('3D')" class="style-pill px-3.5 py-1.5 rounded-full text-[13px] font-semibold bg-brand-card hover:bg-brand-cardHover text-slate-200 border border-brand-border transition-all whitespace-nowrap">3D &amp; Neon</button>
+        <button type="button" onclick="filterByPlatform('Pinterest')" class="style-pill px-3.5 py-1.5 rounded-full text-[13px] font-semibold bg-rose-950/60 text-rose-200 border border-rose-700/60 hover:bg-rose-900 transition-all whitespace-nowrap">📌 Pranchas Pinterest</button>
       </div>
 
       <!-- CAROUSEL 1: MASTERCLASS TUTORIALS -->
-      <section class="space-y-2.5 sm:space-y-3">
+      <section class="space-y-2.5 sm:space-y-3" aria-label="Tutoriais e Aulas Práticas">
         <div class="flex items-center justify-between">
           <div class="flex items-center gap-2">
             <h2 class="font-display font-bold text-lg sm:text-2xl text-white flex items-center gap-1.5 sm:gap-2">
-              <span class="text-indigo-400">🎓</span> Tutoriais & Aulas Práticas
+              <span class="text-indigo-400" aria-hidden="true">🎓</span> Tutoriais &amp; Aulas Práticas
             </h2>
-            <span class="text-[10px] sm:text-xs px-2 py-0.5 rounded bg-indigo-500/20 text-indigo-300 font-semibold border border-indigo-500/30 hidden md:inline">Passo a Passo de After Effects & Técnicas</span>
+            <span class="text-[13px] px-2.5 py-0.5 rounded bg-indigo-500/20 text-indigo-200 font-semibold border border-indigo-400/35 hidden md:inline">Passo a Passo de After Effects &amp; Técnicas</span>
           </div>
           <div class="hidden sm:flex items-center gap-2">
-            <button onclick="scrollRow('carousel-tutorials', -600)" class="w-8 h-8 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">‹</button>
-            <button onclick="scrollRow('carousel-tutorials', 600)" class="w-8 h-8 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">›</button>
+            <button type="button" onclick="scrollRow('carousel-tutorials', -600)" aria-label="Rolar Tutoriais e Aulas Práticas para a esquerda" class="w-9 h-9 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">‹</button>
+            <button type="button" onclick="scrollRow('carousel-tutorials', 600)" aria-label="Rolar Tutoriais e Aulas Práticas para a direita" class="w-9 h-9 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">›</button>
           </div>
         </div>
         <div id="carousel-tutorials" class="carousel-row flex gap-3 sm:gap-4 overflow-x-auto py-2 sm:py-3 -mx-3 px-3 sm:mx-0 sm:px-0">
@@ -359,17 +283,17 @@
       </section>
 
       <!-- CAROUSEL 2: TOP MOTION EXAMPLES -->
-      <section class="space-y-2.5 sm:space-y-3">
+      <section class="space-y-2.5 sm:space-y-3" aria-label="Exemplos em Alta no Motion Design">
         <div class="flex items-center justify-between">
           <div class="flex items-center gap-2">
             <h2 class="font-display font-bold text-lg sm:text-2xl text-white flex items-center gap-1.5 sm:gap-2">
-              <span class="text-brand-red">🔥</span> Exemplos em Alta no Motion Design
+              <span class="text-brand-red" aria-hidden="true">🔥</span> Exemplos em Alta no Motion Design
             </h2>
-            <span class="text-[10px] sm:text-xs px-2 py-0.5 rounded bg-amber-500/20 text-amber-300 font-semibold border border-amber-500/30 hidden md:inline">Comerciais Reais, UI Edits & Openers</span>
+            <span class="text-[13px] px-2.5 py-0.5 rounded bg-amber-500/20 text-amber-200 font-semibold border border-amber-400/35 hidden md:inline">Comerciais Reais, UI Edits &amp; Openers</span>
           </div>
           <div class="hidden sm:flex items-center gap-2">
-            <button onclick="scrollRow('carousel-popular', -600)" class="w-8 h-8 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">‹</button>
-            <button onclick="scrollRow('carousel-popular', 600)" class="w-8 h-8 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">›</button>
+            <button type="button" onclick="scrollRow('carousel-popular', -600)" aria-label="Rolar Exemplos em Alta para a esquerda" class="w-9 h-9 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">‹</button>
+            <button type="button" onclick="scrollRow('carousel-popular', 600)" aria-label="Rolar Exemplos em Alta para a direita" class="w-9 h-9 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">›</button>
           </div>
         </div>
         <div id="carousel-popular" class="carousel-row flex gap-3 sm:gap-4 overflow-x-auto py-2 sm:py-3 -mx-3 px-3 sm:mx-0 sm:px-0">
@@ -378,17 +302,17 @@
       </section>
 
       <!-- CAROUSEL 3: APPLE LIGHT & UI MOTION -->
-      <section class="space-y-2.5 sm:space-y-3">
+      <section class="space-y-2.5 sm:space-y-3" aria-label="UI Motion e Estilo Apple">
         <div class="flex items-center justify-between">
           <div class="flex items-center gap-2">
             <h2 class="font-display font-bold text-lg sm:text-2xl text-white flex items-center gap-1.5 sm:gap-2">
-              <span class="text-cyan-400">📱</span> UI Motion & Estilo Apple
+              <span class="text-cyan-400" aria-hidden="true">📱</span> UI Motion &amp; Estilo Apple
             </h2>
-            <span class="text-[10px] sm:text-xs px-2 py-0.5 rounded bg-white/10 text-slate-300 font-semibold hidden md:inline">Dynamic Island, Vidro Líquido & Molas</span>
+            <span class="text-[13px] px-2.5 py-0.5 rounded bg-white/10 text-slate-200 font-semibold hidden md:inline">Dynamic Island, Vidro Líquido &amp; Molas</span>
           </div>
           <div class="hidden sm:flex items-center gap-2">
-            <button onclick="scrollRow('carousel-apple', -600)" class="w-8 h-8 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">‹</button>
-            <button onclick="scrollRow('carousel-apple', 600)" class="w-8 h-8 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">›</button>
+            <button type="button" onclick="scrollRow('carousel-apple', -600)" aria-label="Rolar UI Motion e Estilo Apple para a esquerda" class="w-9 h-9 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">‹</button>
+            <button type="button" onclick="scrollRow('carousel-apple', 600)" aria-label="Rolar UI Motion e Estilo Apple para a direita" class="w-9 h-9 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">›</button>
           </div>
         </div>
         <div id="carousel-apple" class="carousel-row flex gap-3 sm:gap-4 overflow-x-auto py-2 sm:py-3 -mx-3 px-3 sm:mx-0 sm:px-0">
@@ -397,17 +321,17 @@
       </section>
 
       <!-- CAROUSEL 4: SAAS & EXPLAINERS -->
-      <section class="space-y-2.5 sm:space-y-3">
+      <section class="space-y-2.5 sm:space-y-3" aria-label="SaaS e Vídeos de Produto">
         <div class="flex items-center justify-between">
           <div class="flex items-center gap-2">
             <h2 class="font-display font-bold text-lg sm:text-2xl text-white flex items-center gap-1.5 sm:gap-2">
-              <span class="text-emerald-400">⚡</span> SaaS & Vídeos de Produto
+              <span class="text-emerald-400" aria-hidden="true">⚡</span> SaaS &amp; Vídeos de Produto
             </h2>
-            <span class="text-[10px] sm:text-xs px-2 py-0.5 rounded bg-white/10 text-slate-300 font-semibold hidden md:inline">Morphings contínuos e interfaces vivas</span>
+            <span class="text-[13px] px-2.5 py-0.5 rounded bg-white/10 text-slate-200 font-semibold hidden md:inline">Morphings contínuos e interfaces vivas</span>
           </div>
           <div class="hidden sm:flex items-center gap-2">
-            <button onclick="scrollRow('carousel-saas', -600)" class="w-8 h-8 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">‹</button>
-            <button onclick="scrollRow('carousel-saas', 600)" class="w-8 h-8 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">›</button>
+            <button type="button" onclick="scrollRow('carousel-saas', -600)" aria-label="Rolar SaaS e Vídeos de Produto para a esquerda" class="w-9 h-9 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">‹</button>
+            <button type="button" onclick="scrollRow('carousel-saas', 600)" aria-label="Rolar SaaS e Vídeos de Produto para a direita" class="w-9 h-9 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">›</button>
           </div>
         </div>
         <div id="carousel-saas" class="carousel-row flex gap-3 sm:gap-4 overflow-x-auto py-2 sm:py-3 -mx-3 px-3 sm:mx-0 sm:px-0">
@@ -416,17 +340,17 @@
       </section>
 
       <!-- CAROUSEL 5: SOUND DESIGN & CINEMA -->
-      <section class="space-y-2.5 sm:space-y-3">
+      <section class="space-y-2.5 sm:space-y-3" aria-label="Sound Design e Edits Cinematográficos">
         <div class="flex items-center justify-between">
           <div class="flex items-center gap-2">
             <h2 class="font-display font-bold text-lg sm:text-2xl text-white flex items-center gap-1.5 sm:gap-2">
-              <span class="text-amber-400">🎧</span> Sound Design & Edits Cinematográficos
+              <span class="text-amber-400" aria-hidden="true">🎧</span> Sound Design &amp; Edits Cinematográficos
             </h2>
-            <span class="text-[10px] sm:text-xs px-2 py-0.5 rounded bg-white/10 text-slate-300 font-semibold hidden md:inline">Multiply Sound, Efeitos Tonais & Foley</span>
+            <span class="text-[13px] px-2.5 py-0.5 rounded bg-white/10 text-slate-200 font-semibold hidden md:inline">Multiply Sound, Efeitos Tonais &amp; Foley</span>
           </div>
           <div class="hidden sm:flex items-center gap-2">
-            <button onclick="scrollRow('carousel-sound', -600)" class="w-8 h-8 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">‹</button>
-            <button onclick="scrollRow('carousel-sound', 600)" class="w-8 h-8 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">›</button>
+            <button type="button" onclick="scrollRow('carousel-sound', -600)" aria-label="Rolar Sound Design e Edits para a esquerda" class="w-9 h-9 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">‹</button>
+            <button type="button" onclick="scrollRow('carousel-sound', 600)" aria-label="Rolar Sound Design e Edits para a direita" class="w-9 h-9 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">›</button>
           </div>
         </div>
         <div id="carousel-sound" class="carousel-row flex gap-3 sm:gap-4 overflow-x-auto py-2 sm:py-3 -mx-3 px-3 sm:mx-0 sm:px-0">
@@ -435,17 +359,17 @@
       </section>
 
       <!-- CAROUSEL 6: 3D & NEON DARK -->
-      <section class="space-y-2.5 sm:space-y-3">
+      <section class="space-y-2.5 sm:space-y-3" aria-label="3D, Hologramas e Escuro com Neon">
         <div class="flex items-center justify-between">
           <div class="flex items-center gap-2">
             <h2 class="font-display font-bold text-lg sm:text-2xl text-white flex items-center gap-1.5 sm:gap-2">
-              <span class="text-purple-400">✨</span> 3D, Hologramas & Escuro com Neon
+              <span class="text-purple-400" aria-hidden="true">✨</span> 3D, Hologramas &amp; Escuro com Neon
             </h2>
-            <span class="text-[10px] sm:text-xs px-2 py-0.5 rounded bg-white/10 text-slate-300 font-semibold hidden md:inline">Brilho volumétrico, Blender e After Effects</span>
+            <span class="text-[13px] px-2.5 py-0.5 rounded bg-white/10 text-slate-200 font-semibold hidden md:inline">Brilho volumétrico, Blender e After Effects</span>
           </div>
           <div class="hidden sm:flex items-center gap-2">
-            <button onclick="scrollRow('carousel-3d', -600)" class="w-8 h-8 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">‹</button>
-            <button onclick="scrollRow('carousel-3d', 600)" class="w-8 h-8 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">›</button>
+            <button type="button" onclick="scrollRow('carousel-3d', -600)" aria-label="Rolar 3D, Hologramas e Neon para a esquerda" class="w-9 h-9 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">‹</button>
+            <button type="button" onclick="scrollRow('carousel-3d', 600)" aria-label="Rolar 3D, Hologramas e Neon para a direita" class="w-9 h-9 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">›</button>
           </div>
         </div>
         <div id="carousel-3d" class="carousel-row flex gap-3 sm:gap-4 overflow-x-auto py-2 sm:py-3 -mx-3 px-3 sm:mx-0 sm:px-0">
@@ -454,17 +378,17 @@
       </section>
 
       <!-- CAROUSEL 7: PINTEREST & BOARDS -->
-      <section class="space-y-2.5 sm:space-y-3">
+      <section class="space-y-2.5 sm:space-y-3" aria-label="Pinterest e Pranchas de Exemplos">
         <div class="flex items-center justify-between">
           <div class="flex items-center gap-2">
             <h2 class="font-display font-bold text-lg sm:text-2xl text-white flex items-center gap-1.5 sm:gap-2">
-              <span class="text-rose-500">📌</span> Pinterest & Pranchas de Exemplos
+              <span class="text-rose-500" aria-hidden="true">📌</span> Pinterest &amp; Pranchas de Exemplos
             </h2>
-            <span class="text-[10px] sm:text-xs px-2 py-0.5 rounded bg-white/10 text-slate-300 font-semibold hidden md:inline">Boards de Referências Visuais e Microinterações</span>
+            <span class="text-[13px] px-2.5 py-0.5 rounded bg-white/10 text-slate-200 font-semibold hidden md:inline">Pranchas de Referências Visuais e Microinterações</span>
           </div>
           <div class="hidden sm:flex items-center gap-2">
-            <button onclick="scrollRow('carousel-pinterest', -600)" class="w-8 h-8 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">‹</button>
-            <button onclick="scrollRow('carousel-pinterest', 600)" class="w-8 h-8 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">›</button>
+            <button type="button" onclick="scrollRow('carousel-pinterest', -600)" aria-label="Rolar Pinterest e Pranchas para a esquerda" class="w-9 h-9 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">‹</button>
+            <button type="button" onclick="scrollRow('carousel-pinterest', 600)" aria-label="Rolar Pinterest e Pranchas para a direita" class="w-9 h-9 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">›</button>
           </div>
         </div>
         <div id="carousel-pinterest" class="carousel-row flex gap-3 sm:gap-4 overflow-x-auto py-2 sm:py-3 -mx-3 px-3 sm:mx-0 sm:px-0">
@@ -473,17 +397,17 @@
       </section>
 
       <!-- CAROUSEL 8: AI MOTION -->
-      <section class="space-y-2.5 sm:space-y-3">
+      <section class="space-y-2.5 sm:space-y-3" aria-label="Motion com Inteligência Artificial">
         <div class="flex items-center justify-between">
           <div class="flex items-center gap-2">
             <h2 class="font-display font-bold text-lg sm:text-2xl text-white flex items-center gap-1.5 sm:gap-2">
-              <span class="text-teal-400">🤖</span> Motion com Inteligência Artificial
+              <span class="text-teal-400" aria-hidden="true">🤖</span> Motion com Inteligência Artificial
             </h2>
-            <span class="text-[10px] sm:text-xs px-2 py-0.5 rounded bg-white/10 text-slate-300 font-semibold hidden md:inline">Tutoriais e Exemplos com Higgsfield, Seedance e Remotion</span>
+            <span class="text-[13px] px-2.5 py-0.5 rounded bg-white/10 text-slate-200 font-semibold hidden md:inline">Tutoriais e Exemplos com Higgsfield, Seedance e Remotion</span>
           </div>
           <div class="hidden sm:flex items-center gap-2">
-            <button onclick="scrollRow('carousel-ia', -600)" class="w-8 h-8 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">‹</button>
-            <button onclick="scrollRow('carousel-ia', 600)" class="w-8 h-8 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">›</button>
+            <button type="button" onclick="scrollRow('carousel-ia', -600)" aria-label="Rolar Motion com IA para a esquerda" class="w-9 h-9 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">‹</button>
+            <button type="button" onclick="scrollRow('carousel-ia', 600)" aria-label="Rolar Motion com IA para a direita" class="w-9 h-9 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">›</button>
           </div>
         </div>
         <div id="carousel-ia" class="carousel-row flex gap-3 sm:gap-4 overflow-x-auto py-2 sm:py-3 -mx-3 px-3 sm:mx-0 sm:px-0">
@@ -638,9 +562,9 @@
           </select>
 
           <!-- Export Button -->
-          <button onclick="exportToJSON()" class="w-full md:w-auto justify-center px-3 py-2.5 sm:py-2 rounded-lg bg-white/5 hover:bg-white/10 text-xs text-slate-300 hover:text-white border border-white/10 flex items-center gap-1.5 transition-all">
-            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
-            Export JSON
+          <button type="button" onclick="exportToJSON()" class="w-full md:w-auto justify-center px-3.5 py-2.5 sm:py-2 rounded-lg bg-white/5 hover:bg-white/10 text-[13px] text-slate-200 hover:text-white border border-white/15 flex items-center gap-1.5 transition-all font-semibold">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
+            Exportar JSON
           </button>
         </div>
       </div>
@@ -657,12 +581,12 @@
   <!-- ==================== CREATOR PROFILE PAGE VIEW ==================== -->
   <section id="creator-profile-modal" class="hidden max-w-6xl mx-auto px-3 sm:px-6 lg:px-8 pt-20 sm:pt-24 pb-12">
     <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
-      <button onclick="closeCreatorProfileModal()" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/10 text-xs sm:text-sm font-semibold transition-all">
-        <span>←</span>
+      <button type="button" onclick="closeCreatorProfileModal()" class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/10 text-[13px] sm:text-sm font-semibold transition-all">
+        <span aria-hidden="true">←</span>
         <span>Voltar</span>
       </button>
-      <button id="creator-share-btn" onclick="shareCurrentCreator(event)" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-indigo-600/20 hover:bg-indigo-600 text-indigo-300 hover:text-white text-xs sm:text-sm font-bold border border-indigo-500/35 transition-all">
-        <span>🔗</span>
+      <button type="button" id="creator-share-btn" onclick="shareCurrentCreator(event)" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-indigo-600/20 hover:bg-indigo-600 text-indigo-200 hover:text-white text-[13px] sm:text-sm font-bold border border-indigo-400/40 transition-all">
+        <span aria-hidden="true">🔗</span>
         <span>Compartilhar criador</span>
       </button>
     </div>
@@ -678,12 +602,12 @@
     <div class="pt-20 sm:pt-24 pb-8 sm:pb-12 border-b border-white/10 bg-gradient-to-br from-slate-900 via-brand-dark to-indigo-950/30">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
-          <button onclick="closeModal()" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/10 text-xs sm:text-sm font-semibold transition-all">
-            <span>←</span>
+          <button type="button" onclick="closeModal()" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/15 text-[13px] sm:text-sm font-semibold transition-all">
+            <span aria-hidden="true">←</span>
             <span>Voltar para o catálogo</span>
           </button>
-          <button id="modal-share-btn" onclick="shareCurrentRef(event)" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-indigo-600/20 hover:bg-indigo-600 text-indigo-300 hover:text-white text-xs sm:text-sm font-bold border border-indigo-500/35 transition-all">
-            <span>🔗</span>
+          <button type="button" id="modal-share-btn" onclick="shareCurrentRef(event)" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-indigo-600/20 hover:bg-indigo-600 text-indigo-200 hover:text-white text-[13px] sm:text-sm font-bold border border-indigo-400/40 transition-all">
+            <span aria-hidden="true">🔗</span>
             <span>Compartilhar referência</span>
           </button>
         </div>
@@ -691,31 +615,31 @@
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
           <!-- Left: Meta, Title & Actions -->
           <div class="lg:col-span-5 space-y-4 min-w-0">
-            <div class="flex flex-wrap items-center gap-2 text-[11px] sm:text-xs font-semibold text-slate-400">
-              <span id="modal-type-badge" class="px-2.5 py-0.5 rounded-full bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 font-bold uppercase">Tutorial</span>
-              <span id="modal-ref-id" class="px-2 py-0.5 rounded-full bg-white/10 text-slate-300 font-mono">#01</span>
+            <div class="flex flex-wrap items-center gap-2 text-[13px] font-semibold text-slate-300">
+              <span id="modal-type-badge" class="px-2.5 py-0.5 rounded-full bg-indigo-500/20 text-indigo-200 border border-indigo-400/35 font-bold uppercase">Tutorial</span>
+              <span id="modal-ref-id" class="px-2 py-0.5 rounded-full bg-white/10 text-slate-200 font-mono">#01</span>
               <span id="modal-platform">YouTube</span>
-              <span>•</span>
+              <span aria-hidden="true">•</span>
               <span id="modal-date">17/10/2026</span>
-              <span>•</span>
+              <span aria-hidden="true">•</span>
               <span id="modal-aspect">16:9</span>
-              <span>•</span>
+              <span aria-hidden="true">•</span>
               <span id="modal-duration">20 min</span>
             </div>
 
             <h1 id="modal-title" class="font-display font-black text-2xl sm:text-3xl lg:text-4xl text-white tracking-tight leading-tight break-words">Título</h1>
-            <p class="text-xs sm:text-sm text-slate-300">Creator: <strong id="modal-creator" class="text-white font-semibold">Creator</strong></p>
+            <p class="text-[13px] sm:text-sm text-slate-200">Criador: <strong id="modal-creator" class="text-white font-semibold">Criador</strong></p>
 
             <div class="flex flex-wrap items-center gap-2 pt-2">
-              <button id="modal-save-btn" onclick="toggleSaveCurrentModal()" class="px-3.5 py-2 rounded-xl bg-brand-card border border-brand-border text-xs font-semibold text-slate-200 hover:text-white hover:border-white/25 flex items-center gap-1.5 transition-all">
+              <button type="button" id="modal-save-btn" onclick="toggleSaveCurrentModal()" class="px-3.5 py-2 rounded-xl bg-brand-card border border-brand-border text-[13px] font-semibold text-slate-200 hover:text-white hover:border-white/25 flex items-center gap-1.5 transition-all">
                 <span id="modal-save-text">Salvar</span>
               </button>
-              <button id="modal-check-btn" onclick="toggleCompleteCurrentModal()" class="px-3.5 py-2 rounded-xl bg-brand-card border border-brand-border text-xs font-semibold text-slate-200 hover:text-emerald-400 hover:border-emerald-500/40 flex items-center gap-1.5 transition-all">
+              <button type="button" id="modal-check-btn" onclick="toggleCompleteCurrentModal()" class="px-3.5 py-2 rounded-xl bg-brand-card border border-brand-border text-[13px] font-semibold text-slate-200 hover:text-emerald-300 hover:border-emerald-400/40 flex items-center gap-1.5 transition-all">
                 <span id="modal-check-text">Marcar Estudada</span>
               </button>
-              <a id="modal-direct-link" href="#" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-brand-red hover:bg-rose-600 text-xs font-bold text-white flex items-center gap-1.5 shadow-md shadow-brand-red/30 transition-all">
+              <a id="modal-direct-link" href="#" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-brand-red hover:bg-rose-600 text-[13px] font-bold text-white flex items-center gap-1.5 shadow-md shadow-brand-red/30 transition-all">
                 <span>Link Original</span>
-                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
               </a>
             </div>
           </div>
@@ -726,13 +650,13 @@
               <div id="modal-player-container" class="w-full h-full"></div>
               <div id="modal-poster-fallback" class="hidden absolute inset-0 flex flex-col items-center justify-center p-4 sm:p-6 text-center bg-gradient-to-t from-brand-card via-brand-card/90 to-slate-900">
                 <div class="w-12 h-12 sm:w-16 sm:h-16 rounded-2xl bg-brand-red/20 text-brand-red flex items-center justify-center mb-2 sm:mb-3 border border-brand-red/40">
-                  <svg class="w-6 h-6 sm:w-8 sm:h-8 fill-current" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>
+                  <svg class="w-6 h-6 sm:w-8 sm:h-8 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 14.5v-9l6 4.5-6 4.5z"/></svg>
                 </div>
                 <h3 id="modal-fallback-title" class="text-base sm:text-xl font-bold text-white mb-1 sm:mb-2 max-w-xl line-clamp-2">Título da Referência</h3>
-                <p id="modal-fallback-info" class="text-[11px] sm:text-xs text-slate-400 mb-3 sm:mb-4">Disponível na plataforma original (Instagram, TikTok, Pinterest ou Template).</p>
-                <a id="modal-fallback-link" href="#" target="_blank" rel="noopener noreferrer" class="px-5 sm:px-6 py-2 sm:py-2.5 rounded-full bg-brand-red hover:bg-rose-600 text-white font-bold text-xs sm:text-sm flex items-center gap-2 shadow-lg shadow-brand-red/30 transition-transform active:scale-95">
+                <p id="modal-fallback-info" class="text-[13px] text-slate-300 mb-3 sm:mb-4">Disponível na plataforma original (Instagram, TikTok, Pinterest ou Template).</p>
+                <a id="modal-fallback-link" href="#" target="_blank" rel="noopener noreferrer" class="px-5 sm:px-6 py-2.5 rounded-full bg-brand-red hover:bg-rose-600 text-white font-bold text-[13px] sm:text-sm flex items-center gap-2 shadow-lg shadow-brand-red/30 transition-transform active:scale-95">
                   <span>Abrir na Plataforma</span>
-                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
                 </a>
               </div>
             </div>
@@ -748,43 +672,43 @@
         <div class="lg:col-span-8 space-y-6 min-w-0">
           <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
             <div class="p-5 rounded-2xl bg-brand-card border border-brand-border space-y-2">
-              <h4 class="text-xs uppercase font-bold text-brand-red tracking-wider flex items-center gap-1.5">
-                <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
-                What this Reference Teaches
+              <h4 class="text-[13px] uppercase font-bold text-rose-300 tracking-wider flex items-center gap-1.5">
+                <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+                O que esta referência ensina
               </h4>
-              <p id="modal-desc" class="text-sm text-slate-300 leading-relaxed"></p>
+              <p id="modal-desc" class="text-sm text-slate-200 leading-relaxed"></p>
             </div>
 
             <div class="p-5 rounded-2xl bg-brand-card border border-brand-border space-y-2">
-              <h4 class="text-xs uppercase font-bold text-indigo-400 tracking-wider flex items-center gap-1.5">
-                <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
-                Techniques & Keyframes
+              <h4 class="text-[13px] uppercase font-bold text-indigo-300 tracking-wider flex items-center gap-1.5">
+                <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                Técnicas e Keyframes
               </h4>
-              <p id="modal-techniques" class="text-sm text-slate-300 leading-relaxed"></p>
+              <p id="modal-techniques" class="text-sm text-slate-200 leading-relaxed"></p>
             </div>
           </div>
 
           <div class="p-5 sm:p-6 rounded-2xl bg-gradient-to-r from-purple-950/40 via-indigo-950/40 to-slate-900 border border-purple-500/30 space-y-3">
             <div class="flex flex-wrap items-center justify-between gap-2">
-              <h4 class="text-xs sm:text-sm uppercase font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-purple-400 via-pink-400 to-indigo-300 flex items-center gap-2">
-                <span>⚡</span>
-                <span>AI Prompt & Motion Recipe: Ready for Video & 3D</span>
+              <h4 class="text-[13px] sm:text-sm uppercase font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-purple-300 via-pink-300 to-indigo-200 flex items-center gap-2">
+                <span aria-hidden="true">⚡</span>
+                <span>Prompt de IA &amp; Receita de Motion: Pronto para Vídeo e 3D</span>
               </h4>
-              <span class="text-[10px] px-2 py-0.5 rounded-full bg-purple-500/20 text-purple-300 font-bold border border-purple-500/30 uppercase">Ready to Use</span>
+              <span class="text-[13px] px-2.5 py-0.5 rounded-full bg-purple-500/20 text-purple-200 font-bold border border-purple-400/35 uppercase">Pronto para usar</span>
             </div>
-            <p class="text-xs text-slate-300 leading-relaxed">
-              Use this optimized prompt in <strong>Midjourney, Runway Gen-3, Kling AI, Sora or ComfyUI</strong> to recreate the same lighting, visual motion grammar and camera pacing:
+            <p class="text-[13px] text-slate-200 leading-relaxed">
+              Use este prompt otimizado no <strong>Midjourney, Runway Gen-3, Kling AI, Sora ou ComfyUI</strong> para recriar a iluminação, a gramática visual e o ritmo de câmera:
             </p>
-            <div class="relative bg-black/60 rounded-xl p-4 border border-slate-800 text-xs font-mono text-emerald-400 selection:bg-purple-600">
+            <div class="relative bg-black/60 rounded-xl p-4 border border-slate-800 text-[13px] font-mono text-emerald-300 selection:bg-purple-600">
               <p id="modal-ai-prompt" class="leading-relaxed select-all break-words"></p>
-              <button onclick="copyAIPrompt()" class="mt-3 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs shadow-md shadow-indigo-600/30 transition-all">
-                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
-                <span id="copy-ai-prompt-btn">Copy AI Prompt</span>
+              <button type="button" onclick="copyAIPrompt()" class="mt-3 inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-[13px] shadow-md shadow-indigo-600/30 transition-all">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
+                <span id="copy-ai-prompt-btn">Copiar Prompt de IA</span>
               </button>
             </div>
-            <div class="pt-2 text-[11px] text-slate-400 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 border-t border-white/5">
-              <span>💡 <strong>Workflow Tip:</strong> Copy the prompt for your generative concept and fine-tune your curves in the Graph Editor.</span>
-              <button onclick="copyCurrentAnalysis()" class="text-indigo-400 hover:text-white font-semibold underline text-[11px] shrink-0">Copy Full Spec Breakdown</button>
+            <div class="pt-2 text-[13px] text-slate-300 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2 border-t border-white/5">
+              <span>💡 <strong>Dica de workflow:</strong> copie o prompt para seu conceito generativo e refine as curvas no Graph Editor.</span>
+              <button type="button" onclick="copyCurrentAnalysis()" class="text-indigo-300 hover:text-white font-semibold underline text-[13px] shrink-0">Copiar ficha completa</button>
             </div>
           </div>
         </div>
@@ -792,7 +716,7 @@
         <!-- Right Sidebar (4 cols) -->
         <aside class="lg:col-span-4 space-y-6 lg:sticky lg:top-24">
           <div class="p-5 rounded-2xl bg-brand-card border border-brand-border space-y-3">
-            <h4 class="text-xs uppercase font-bold text-slate-400 tracking-wider">🎨 Visual Styles & Tags</h4>
+            <h4 class="text-[13px] uppercase font-bold text-slate-200 tracking-wider">🎨 Estilos Visuais &amp; Tags</h4>
             <div id="modal-styles" class="flex flex-wrap gap-2"></div>
           </div>
         </aside>
@@ -800,8 +724,14 @@
     </div>
   </section>
 
+  <!-- ==================== RODAPÉ COMPARTILHADO ==================== -->
+  <div id="site-footer-mount"></div>
+  <script>
+    MotionflixChrome.renderFooter({ basePath: '' });
+  </script>
+
   <!-- ==================== TOAST NOTIFICATION ==================== -->
-  <div id="toast" class="fixed bottom-16 md:bottom-6 right-4 sm:right-6 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none px-4 py-3 rounded-xl bg-brand-card border border-brand-border shadow-2xl text-xs font-semibold text-white flex items-center gap-2">
+  <div id="toast" class="fixed bottom-6 right-4 sm:right-6 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none px-4 py-3 rounded-xl bg-brand-card border border-brand-border shadow-2xl text-[13px] font-semibold text-white flex items-center gap-2">
     <span id="toast-icon">✓</span>
     <span id="toast-message">Notificação</span>
   </div>
@@ -1365,9 +1295,9 @@
           <div>
             <!-- Top Profile Banner Cover (Clickable) -->
             <div onclick="openCreatorProfileModal('${safeCreatorName}')" class="cursor-pointer relative h-24 w-full bg-gradient-to-r ${grad} overflow-hidden">
-              ${coverBannerImg ? `<img src="${coverBannerImg}" alt="${c.name}" loading="lazy" class="w-full h-full object-cover opacity-45 group-hover:scale-105 transition-transform duration-500">` : ''}
+              ${coverBannerImg ? `<img src="${coverBannerImg}" alt="Banner de referência do criador ${c.name}" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover opacity-45 group-hover:scale-105 transition-transform duration-500">` : ''}
               <div class="absolute inset-0 bg-gradient-to-t from-brand-card via-brand-card/30 to-transparent"></div>
-              <span class="absolute top-2.5 right-2.5 px-2.5 py-0.5 rounded-full bg-black/70 backdrop-blur-md border border-white/15 text-[10px] font-bold text-white flex items-center gap-1">
+              <span class="absolute top-2.5 right-2.5 px-2.5 py-0.5 rounded-full bg-black/75 backdrop-blur-md border border-white/15 text-[13px] font-bold text-white flex items-center gap-1">
                 <span>${platIcon}</span>
                 <span>${c.primaryPlatform}</span>
               </span>
@@ -1376,10 +1306,10 @@
             <!-- Overlapping Profile Photo / Avatar & Identity -->
             <div onclick="openCreatorProfileModal('${safeCreatorName}')" class="cursor-pointer px-5 -mt-9 relative z-10 flex items-end justify-between gap-2">
               <div class="relative">
-                <img src="${avatarUrl}" alt="${c.name}" class="w-16 h-16 rounded-2xl object-cover border-4 border-brand-card shadow-xl bg-brand-dark">
-                <span class="absolute -bottom-1 -right-1 w-5 h-5 rounded-full bg-emerald-500 border-2 border-brand-card flex items-center justify-center text-[9px] text-white font-bold" title="Criador Verificado no Catálogo">✓</span>
+                <img src="${avatarUrl}" alt="Avatar do criador ${c.name}" width="64" height="64" loading="lazy" decoding="async" class="w-16 h-16 rounded-2xl object-cover border-4 border-brand-card shadow-xl bg-brand-dark">
+                <span class="absolute -bottom-1 -right-1 w-5 h-5 rounded-full bg-emerald-500 border-2 border-brand-card flex items-center justify-center text-[13px] text-white font-bold" title="Criador Verificado no Catálogo">✓</span>
               </div>
-              <span class="px-2.5 py-1 rounded-full bg-brand-red/15 border border-brand-red/30 text-brand-red text-[11px] font-bold">
+              <span class="px-2.5 py-1 rounded-full bg-brand-red/15 border border-brand-red/30 text-rose-200 text-[13px] font-bold">
                 ${c.count} ${c.count === 1 ? 'obra' : 'obras'}
               </span>
             </div>
@@ -1390,18 +1320,18 @@
                 <h3 class="font-display font-extrabold text-base sm:text-lg text-white group-hover:text-brand-red transition-colors flex items-center gap-1.5">
                   <span class="truncate">${c.name}</span>
                 </h3>
-                <p class="text-[11px] font-semibold text-indigo-400">${c.role}</p>
+                <p class="text-[13px] font-semibold text-indigo-300">${c.role}</p>
               </div>
 
               <!-- Quem é esse criador -->
               <div class="p-3 rounded-xl bg-brand-dark/60 border border-white/5">
-                <div class="text-[9px] uppercase font-bold text-slate-400 tracking-wider mb-1">Quem é & Identidade:</div>
-                <p class="text-xs text-slate-300 leading-relaxed line-clamp-3">${c.bio}</p>
+                <div class="text-[13px] uppercase font-bold text-slate-300 tracking-wider mb-1">Quem é &amp; Identidade:</div>
+                <p class="text-[13px] text-slate-200 leading-relaxed line-clamp-3">${c.bio}</p>
               </div>
 
               <!-- Dominant Styles -->
               <div>
-                <div class="text-[9px] uppercase font-bold text-slate-500 tracking-wider mb-1.5">Estilos Dominantes:</div>
+                <div class="text-[13px] uppercase font-bold text-slate-300 tracking-wider mb-1.5">Estilos Dominantes:</div>
                 <div class="flex flex-wrap gap-1.5">
                   ${stylePillsHtml}
                 </div>
@@ -1409,7 +1339,7 @@
 
               <!-- Mini Preview of Works -->
               <div class="space-y-1.5 pt-1">
-                <div class="text-[9px] uppercase font-bold text-slate-500 tracking-wider">Obras em Destaque:</div>
+                <div class="text-[13px] uppercase font-bold text-slate-300 tracking-wider">Obras em Destaque:</div>
                 ${sampleWorksPreview}
               </div>
             </div>
@@ -1417,9 +1347,9 @@
 
           <!-- Card Footer Actions -->
           <div class="px-5 py-3.5 bg-brand-dark/50 border-t border-white/5 flex items-center justify-between gap-2">
-            <button onclick="openCreatorProfileModal('${c.name.replace(/'/g, "\\'")}')" class="flex-1 py-2 px-3 rounded-xl bg-brand-red hover:bg-rose-600 text-white font-bold text-xs flex items-center justify-center gap-1.5 shadow-md shadow-brand-red/20 transition-all">
-              <span>Ver Perfil Completo & Obras (${c.count})</span>
-              <span>→</span>
+            <button type="button" onclick="openCreatorProfileModal('${c.name.replace(/'/g, "\\'")}')" class="flex-1 py-2 px-3 rounded-xl bg-brand-red hover:bg-rose-600 text-white font-bold text-[13px] flex items-center justify-center gap-1.5 shadow-md shadow-brand-red/20 transition-all">
+              <span>Ver Perfil Completo &amp; Obras (${c.count})</span>
+              <span aria-hidden="true">→</span>
             </button>
           </div>
         `;
@@ -1452,7 +1382,7 @@
       const platIcon = getPlatformIcon(c.primaryPlatform);
 
       const styleBadges = c.rawStyles.map(s => `
-        <button onclick="closeCreatorProfileModal(); selectStyleSection('${s}');" class="px-3 py-1 rounded-full bg-white/10 hover:bg-brand-red text-xs font-semibold text-white border border-white/10 transition-colors">
+        <button type="button" onclick="closeCreatorProfileModal(); selectStyleSection('${s}');" class="px-3 py-1 rounded-full bg-white/10 hover:bg-brand-red text-[13px] font-semibold text-white border border-white/10 transition-colors">
           🎨 ${s} (${getStyleLabelEN(s)})
         </button>
       `).join('');
@@ -1460,7 +1390,7 @@
       content.innerHTML = `
         <!-- Banner Header -->
         <div class="relative h-44 sm:h-56 w-full bg-gradient-to-r from-rose-950 via-slate-900 to-indigo-950 overflow-hidden">
-          ${coverBannerImg ? `<img src="${coverBannerImg}" alt="${c.name}" class="w-full h-full object-cover opacity-35 filter blur-[1px]">` : ''}
+          ${coverBannerImg ? `<img src="${coverBannerImg}" alt="Capa de destaque do criador ${c.name}" width="1280" height="720" loading="lazy" decoding="async" class="w-full h-full object-cover opacity-35 filter blur-[1px]">` : ''}
           <div class="absolute inset-0 bg-gradient-to-t from-brand-card via-brand-card/60 to-transparent"></div>
         </div>
 
@@ -1468,7 +1398,7 @@
         <div class="px-6 sm:px-10 -mt-14 relative z-10 pb-8">
           <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-6 border-b border-white/10">
             <div class="flex flex-col sm:flex-row sm:items-end gap-4">
-              <img src="${avatarUrl}" alt="${c.name}" class="w-24 h-24 sm:w-28 sm:h-28 rounded-3xl object-cover border-4 border-brand-card shadow-2xl bg-brand-dark">
+              <img src="${avatarUrl}" alt="Avatar do criador ${c.name}" width="112" height="112" loading="lazy" decoding="async" class="w-24 h-24 sm:w-28 sm:h-28 rounded-3xl object-cover border-4 border-brand-card shadow-2xl bg-brand-dark">
               <div class="space-y-1">
                 <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-brand-red/20 border border-brand-red/40 text-brand-red text-[11px] font-bold uppercase">
                   <span>${platIcon}</span>
@@ -1900,20 +1830,21 @@
       }
 
       const styleTags = (item.styles || []).slice(0, 2).map(s => 
-        `<span class="px-1.5 py-0.5 rounded bg-white/10 text-[9px] sm:text-[10px] text-slate-300 font-medium whitespace-nowrap">${s}</span>`
+        `<span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">${s}</span>`
       ).join('');
 
-      const typeBadgeClass = item.type === 'Tutorial' ? 'bg-indigo-600/90 text-white' : 'bg-amber-600/90 text-white';
+      const typeBadgeClass = item.type === 'Tutorial' ? 'bg-indigo-600/95 text-white' : 'bg-amber-600/95 text-white';
       const typeLabel = item.type === 'Tutorial' ? '🎓 Tutorial' : '🎬 Exemplo';
+      const safeAlt = (`Capa da referência: ${item.title || ''} por ${item.creator || 'Motionflix'}`).replace(/"/g, '&quot;');
 
       card.innerHTML = `
         <div class="relative w-full aspect-video bg-slate-900 overflow-hidden flex items-center justify-center shrink-0">
           ${thumbUrl ? `
-            <img src="${thumbUrl}" alt="${item.title}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <img src="${thumbUrl}" alt="${safeAlt}" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
           ` : `
             <div class="w-full h-full bg-gradient-to-br from-indigo-950 via-slate-900 to-rose-950 flex flex-col items-center justify-center p-3 text-center">
-              <span class="text-xl sm:text-2xl mb-1">${getPlatformIcon(item.platform)}</span>
-              <span class="text-[10px] sm:text-[11px] font-bold text-slate-300 uppercase tracking-wider line-clamp-1">${item.creator}</span>
+              <span class="text-xl sm:text-2xl mb-1" aria-hidden="true">${getPlatformIcon(item.platform)}</span>
+              <span class="text-[13px] font-bold text-slate-200 uppercase tracking-wider line-clamp-1">${item.creator}</span>
             </div>
           `}
           
@@ -1921,44 +1852,44 @@
 
           <!-- Badges on Poster -->
           <div class="absolute top-2 left-2 flex items-center gap-1 z-10">
-            <span class="px-1.5 py-0.5 rounded ${typeBadgeClass} text-[9px] font-bold uppercase tracking-wider backdrop-blur-sm shadow">${typeLabel}</span>
-            <span class="px-1.5 py-0.5 rounded bg-brand-dark/85 backdrop-blur-sm text-[9px] sm:text-[10px] font-mono font-bold text-slate-300 border border-white/10">#${item.id}</span>
+            <span class="px-2 py-0.5 rounded ${typeBadgeClass} text-[13px] font-bold uppercase tracking-wider backdrop-blur-sm shadow">${typeLabel}</span>
+            <span class="px-2 py-0.5 rounded bg-brand-dark/90 backdrop-blur-sm text-[13px] font-mono font-bold text-slate-200 border border-white/15">#${item.id}</span>
           </div>
 
           <div class="absolute top-2 right-2 flex items-center gap-1 z-10">
-            ${isCompleted ? '<span class="w-5 h-5 rounded-full bg-emerald-500 text-white flex items-center justify-center text-[10px] font-bold shadow" title="Estudada">✓</span>' : ''}
-            ${isSaved ? '<span class="w-5 h-5 rounded-full bg-brand-red text-white flex items-center justify-center text-[10px] font-bold shadow" title="Salva na Lista">★</span>' : ''}
+            ${isCompleted ? '<span class="w-6 h-6 rounded-full bg-emerald-600 text-white flex items-center justify-center text-[13px] font-bold shadow" title="Estudada" aria-label="Referência estudada">✓</span>' : ''}
+            ${isSaved ? '<span class="w-6 h-6 rounded-full bg-brand-red text-white flex items-center justify-center text-[13px] font-bold shadow" title="Salva na Lista" aria-label="Referência salva na lista">★</span>' : ''}
           </div>
 
-          <div class="absolute bottom-1.5 left-2 right-2 flex items-center justify-between text-[10px] sm:text-[11px] text-slate-300 z-10 font-medium">
+          <div class="absolute bottom-1.5 left-2 right-2 flex items-center justify-between text-[13px] text-slate-200 z-10 font-medium">
             ${getPlatformBadge(item.platform)}
-            <span class="shrink-0 text-[10px] bg-black/70 px-1.5 py-0.5 rounded backdrop-blur-sm text-slate-300 font-mono">${item.date || item.duration || item.aspect || ''}</span>
+            <span class="shrink-0 text-[13px] bg-black/80 px-2 py-0.5 rounded backdrop-blur-sm text-slate-100 font-mono">${item.date || item.duration || item.aspect || ''}</span>
           </div>
         </div>
 
-        <div class="p-3 sm:p-3.5 flex flex-col justify-between flex-1 space-y-2">
+        <div class="p-3.5 flex flex-col justify-between flex-1 space-y-2">
           <div class="space-y-1">
             <div class="flex items-center justify-between gap-2">
-              <button onclick="openCreatorProfileModal('${(item.creator || '').replace(/'/g, "\\'")}'); event.stopPropagation();" class="card-action-btn text-[10px] sm:text-[11px] font-bold text-brand-red hover:text-white uppercase tracking-wider flex items-center gap-1 line-clamp-1 text-left transition-colors" title="Ver Perfil do Criador">
+              <button type="button" onclick="openCreatorProfileModal('${(item.creator || '').replace(/'/g, "\\'")}'); event.stopPropagation();" class="card-action-btn text-[13px] font-bold text-rose-300 hover:text-white uppercase tracking-wider flex items-center gap-1 line-clamp-1 text-left transition-colors" title="Ver Perfil do Criador">
                 <span>👤 ${item.creator}</span>
               </button>
             </div>
-            <h3 class="text-xs sm:text-sm font-bold text-white group-hover:text-brand-red transition-colors line-clamp-2 leading-snug">${item.title}</h3>
+            <h3 class="text-sm font-bold text-white group-hover:text-rose-300 transition-colors line-clamp-2 leading-snug">${item.title}</h3>
           </div>
 
-          <p class="text-[10px] sm:text-[11px] text-slate-400 line-clamp-2 leading-relaxed">${item.description || item.techniques || ''}</p>
+          <p class="text-[13px] text-slate-300 line-clamp-2 leading-relaxed">${item.description || item.techniques || ''}</p>
 
-          <div class="pt-1 flex items-center justify-between border-t border-brand-border/60">
+          <div class="pt-2 flex items-center justify-between border-t border-brand-border/60 gap-2">
             <div class="flex items-center gap-1 overflow-hidden">
               ${styleTags}
             </div>
 
             <div class="flex items-center gap-0.5 sm:gap-1 shrink-0">
-              <button onclick="toggleSave(${item.id}); event.stopPropagation();" class="card-action-btn p-2 rounded-lg hover:bg-white/10 text-slate-400 hover:text-white transition-colors" title="Salvar">
-                <svg class="w-4 h-4 ${isSaved ? 'text-brand-red fill-current' : ''}" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z"></path></svg>
+              <button type="button" onclick="toggleSave(${item.id}); event.stopPropagation();" class="card-action-btn p-2 rounded-lg hover:bg-white/10 text-slate-300 hover:text-white transition-colors" title="Salvar na Minha Lista" aria-label="${isSaved ? 'Remover dos salvos' : 'Salvar na Minha Lista'}">
+                <svg class="w-4 h-4 ${isSaved ? 'text-brand-red fill-current' : ''}" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z"></path></svg>
               </button>
-              <button onclick="toggleComplete(${item.id}); event.stopPropagation();" class="card-action-btn p-2 rounded-lg hover:bg-white/10 text-slate-400 hover:text-emerald-400 transition-colors" title="Marcar como Estudado">
-                <svg class="w-4 h-4 ${isCompleted ? 'text-emerald-400' : ''}" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+              <button type="button" onclick="toggleComplete(${item.id}); event.stopPropagation();" class="card-action-btn p-2 rounded-lg hover:bg-white/10 text-slate-300 hover:text-emerald-300 transition-colors" title="Marcar como Estudado" aria-label="${isCompleted ? 'Desmarcar como estudado' : 'Marcar como estudado'}">
+                <svg class="w-4 h-4 ${isCompleted ? 'text-emerald-400' : ''}" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
               </button>
             </div>
           </div>
@@ -2237,13 +2168,13 @@
         const active = (t.key === view);
         if (el) {
           el.className = active
-            ? 'px-3.5 py-1.5 rounded-full bg-brand-red text-white border border-brand-red shadow-lg shadow-brand-red/25 transition-all flex items-center gap-1.5 font-bold'
-            : 'px-3.5 py-1.5 rounded-full bg-white/5 hover:bg-white/10 hover:text-white border border-white/10 transition-all flex items-center gap-1.5';
+            ? 'px-3.5 py-2 min-h-[40px] rounded-full text-[13px] transition-all inline-flex items-center gap-1.5 whitespace-nowrap bg-brand-red text-white border border-brand-red shadow-lg shadow-brand-red/25 font-bold'
+            : 'px-3.5 py-2 min-h-[40px] rounded-full text-[13px] font-semibold transition-all inline-flex items-center gap-1.5 whitespace-nowrap bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/10';
         }
         if (mobEl) {
           mobEl.className = active
-            ? 'flex flex-col items-center gap-0.5 py-1 px-2.5 text-brand-red font-bold transition-colors'
-            : 'flex flex-col items-center gap-0.5 py-1 px-2.5 text-slate-400 hover:text-white transition-colors';
+            ? 'flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl bg-brand-red text-white font-bold text-[13px] text-left'
+            : 'flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl bg-white/5 text-slate-200 hover:bg-white/10 font-semibold text-[13px] text-left';
         }
       });
 
@@ -2501,84 +2432,84 @@
       if (isInstagram) {
         fallbackBox.className = 'relative w-full aspect-video bg-gradient-to-br from-purple-950 via-slate-900 to-pink-950 flex flex-col items-center justify-center p-6 text-center border-b border-brand-border/80';
         fallbackBox.innerHTML = `
-          <div class="w-16 h-16 rounded-2xl bg-gradient-to-tr from-yellow-500 via-pink-600 to-purple-600 flex items-center justify-center text-3xl mb-3 shadow-2xl shadow-pink-500/20 text-white">
+          <div class="w-16 h-16 rounded-2xl bg-gradient-to-tr from-yellow-500 via-pink-600 to-purple-600 flex items-center justify-center text-3xl mb-3 shadow-2xl shadow-pink-500/20 text-white" aria-hidden="true">
             📷
           </div>
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-pink-500/20 border border-pink-500/30 text-pink-300 text-xs font-bold uppercase tracking-wider mb-2">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-pink-500/20 border border-pink-400/35 text-pink-200 text-[13px] font-bold uppercase tracking-wider mb-2">
             <span>Instagram Reel</span>
-            <span>•</span>
+            <span aria-hidden="true">•</span>
             <span>${item.creator}</span>
           </div>
           <h4 class="text-base sm:text-lg font-bold text-white mb-2 max-w-lg leading-snug">${item.title}</h4>
-          <p class="text-xs text-slate-300 mb-5 max-w-md leading-relaxed">
-            Meta DRM policies restrict embedded iframe playback. Watch this Reel directly on Instagram with full audio and maximum frame rate.
+          <p class="text-[13px] text-slate-200 mb-5 max-w-md leading-relaxed">
+            As políticas do Instagram restringem a reprodução incorporada. Assista a este Reel diretamente no Instagram com áudio original e fluidez máxima.
           </p>
           ${item.url ? `
-            <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="px-6 py-2.5 rounded-xl bg-gradient-to-r from-purple-600 via-pink-600 to-orange-500 hover:from-purple-500 hover:to-orange-400 text-white font-bold text-xs sm:text-sm flex items-center gap-2 shadow-xl shadow-pink-600/30 transition-all transform hover:-translate-y-0.5">
-              <span>▶ Watch Reel on Instagram</span>
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+            <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="px-6 py-2.5 rounded-xl bg-gradient-to-r from-purple-600 via-pink-600 to-orange-500 hover:from-purple-500 hover:to-orange-400 text-white font-bold text-[13px] sm:text-sm flex items-center gap-2 shadow-xl shadow-pink-600/30 transition-all transform hover:-translate-y-0.5">
+              <span>▶ Assistir Reel no Instagram</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
             </a>
           ` : ''}
         `;
       } else if (isPinterest) {
         fallbackBox.className = 'relative w-full aspect-video bg-gradient-to-br from-red-950 via-slate-900 to-rose-950 flex flex-col items-center justify-center p-6 text-center border-b border-brand-border/80';
         fallbackBox.innerHTML = `
-          <div class="w-16 h-16 rounded-2xl bg-red-600 flex items-center justify-center text-3xl mb-3 shadow-2xl shadow-red-600/30 text-white font-bold">
+          <div class="w-16 h-16 rounded-2xl bg-red-600 flex items-center justify-center text-3xl mb-3 shadow-2xl shadow-red-600/30 text-white font-bold" aria-hidden="true">
             📌
           </div>
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-500/20 border border-red-500/30 text-red-300 text-xs font-bold uppercase tracking-wider mb-2">
-            <span>Pinterest Board & Loops</span>
-            <span>•</span>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-500/20 border border-red-400/35 text-red-200 text-[13px] font-bold uppercase tracking-wider mb-2">
+            <span>Prancha &amp; Loops no Pinterest</span>
+            <span aria-hidden="true">•</span>
             <span>${item.creator}</span>
           </div>
           <h4 class="text-base sm:text-lg font-bold text-white mb-2 max-w-lg leading-snug">${item.title}</h4>
-          <p class="text-xs text-slate-300 mb-5 max-w-md leading-relaxed">
-            Curated motion design inspiration pin and loop board on Pinterest.
+          <p class="text-[13px] text-slate-200 mb-5 max-w-md leading-relaxed">
+            Referência curada de Motion Design e microinterações em prancha do Pinterest.
           </p>
           ${item.url ? `
-            <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="px-6 py-2.5 rounded-xl bg-red-600 hover:bg-red-500 text-white font-bold text-xs sm:text-sm flex items-center gap-2 shadow-xl shadow-red-600/30 transition-all transform hover:-translate-y-0.5">
-              <span>Open Board on Pinterest</span>
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+            <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="px-6 py-2.5 rounded-xl bg-red-600 hover:bg-red-500 text-white font-bold text-[13px] sm:text-sm flex items-center gap-2 shadow-xl shadow-red-600/30 transition-all transform hover:-translate-y-0.5">
+              <span>Abrir prancha no Pinterest</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
             </a>
           ` : ''}
         `;
       } else if (isTemplate) {
         fallbackBox.className = 'relative w-full aspect-video bg-gradient-to-br from-emerald-950 via-slate-900 to-indigo-950 flex flex-col items-center justify-center p-6 text-center border-b border-brand-border/80';
         fallbackBox.innerHTML = `
-          <div class="w-16 h-16 rounded-2xl bg-gradient-to-tr from-emerald-600 to-teal-500 flex items-center justify-center text-3xl mb-3 shadow-2xl shadow-emerald-500/20 text-white">
+          <div class="w-16 h-16 rounded-2xl bg-gradient-to-tr from-emerald-600 to-teal-500 flex items-center justify-center text-3xl mb-3 shadow-2xl shadow-emerald-500/20 text-white" aria-hidden="true">
             📦
           </div>
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-500/30 text-emerald-300 text-xs font-bold uppercase tracking-wider mb-2">
-            <span>After Effects Project Template</span>
-            <span>•</span>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/35 text-emerald-200 text-[13px] font-bold uppercase tracking-wider mb-2">
+            <span>Projeto &amp; Template After Effects</span>
+            <span aria-hidden="true">•</span>
             <span>${item.creator}</span>
           </div>
           <h4 class="text-base sm:text-lg font-bold text-white mb-2 max-w-lg leading-snug">${item.title}</h4>
-          <p class="text-xs text-slate-300 mb-5 max-w-md leading-relaxed">
-            Open project structure with pre-comps, keyframe curves and customizable expressions.
+          <p class="text-[13px] text-slate-200 mb-5 max-w-md leading-relaxed">
+            Estrutura aberta de projeto com pré-composições, curvas de keyframes e expressões editáveis.
           </p>
           ${item.url ? `
-            <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="px-6 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-xs sm:text-sm flex items-center gap-2 shadow-xl shadow-emerald-600/30 transition-all transform hover:-translate-y-0.5">
-              <span>Download / Access Template</span>
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+            <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="px-6 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-bold text-[13px] sm:text-sm flex items-center gap-2 shadow-xl shadow-emerald-600/30 transition-all transform hover:-translate-y-0.5">
+              <span>Acessar / Baixar Template</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
             </a>
           ` : ''}
         `;
       } else {
         fallbackBox.className = 'relative w-full aspect-video bg-gradient-to-br from-indigo-950 via-slate-900 to-rose-950 flex flex-col items-center justify-center p-6 text-center border-b border-brand-border/80';
         fallbackBox.innerHTML = `
-          <div class="w-16 h-16 rounded-2xl bg-white/10 border border-white/20 flex items-center justify-center text-3xl mb-3 shadow-xl text-white">🎬</div>
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-slate-300 text-xs font-bold uppercase tracking-wider mb-2">
+          <div class="w-16 h-16 rounded-2xl bg-white/10 border border-white/20 flex items-center justify-center text-3xl mb-3 shadow-xl text-white" aria-hidden="true">🎬</div>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-slate-200 text-[13px] font-bold uppercase tracking-wider mb-2">
             <span>${item.platform}</span>
-            <span>•</span>
+            <span aria-hidden="true">•</span>
             <span>${item.creator}</span>
           </div>
           <h4 class="text-base sm:text-lg font-bold text-white mb-2 max-w-md">${item.title}</h4>
-          <p class="text-xs text-slate-400 mb-4 max-w-sm">External motion reference asset.</p>
+          <p class="text-[13px] text-slate-300 mb-4 max-w-sm">Referência externa de Motion Design.</p>
           ${item.url ? `
-            <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-brand-red hover:bg-rose-600 text-white font-bold text-xs flex items-center gap-2 shadow-lg shadow-brand-red/30 transition-all">
-              <span>Open External Reference</span>
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+            <a href="${item.url}" target="_blank" rel="noopener noreferrer" class="px-5 py-2.5 rounded-xl bg-brand-red hover:bg-rose-600 text-white font-bold text-[13px] flex items-center gap-2 shadow-lg shadow-brand-red/30 transition-all">
+              <span>Abrir Referência Externa</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
             </a>
           ` : ''}
         `;

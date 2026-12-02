@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Motionflix">
+  <defs>
+    <linearGradient id="mf-grad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E50914"/>
+      <stop offset="100%" stop-color="#E11D48"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#mf-grad)"/>
+  <path d="M14 14h10l10 18-10 18H14l10-18-10-18zm26 0h10l-10 18 10 18H40L30 32l10-18z" fill="#FFFFFF"/>
+</svg>

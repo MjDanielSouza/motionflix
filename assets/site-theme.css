@@ -1,0 +1,96 @@
+/* ==========================================================================
+   MOTIONFLIX · Shared Design Tokens, Typography Floor & Accessibility (Fase 1)
+   Evolui a identidade escura e cor por seção via variáveis de CSS, sem redesenho.
+   ========================================================================== */
+
+:root {
+  --mf-bg: #0B0C10;
+  --mf-surface: #14161F;
+  --mf-surface-hover: #1B1E2B;
+  --mf-border: #272A38;
+
+  /* Contraste >= 4.5:1 sobre #0B0C10 e #14161F (WCAG AA) */
+  --mf-text-primary: #F8FAFC;
+  --mf-text-secondary: #CBD5E1; /* ~12.5:1 em #0B0C10 */
+  --mf-text-muted: #94A3B8;     /* ~6.6:1 em #14161F */
+
+  /* Cores por seção */
+  --mf-accent-brand: #E50914;
+  --mf-accent-brand-hover: #B20710;
+  --mf-accent-radar: #6366F1;
+  --mf-accent-tools: #10B981;
+  --mf-focus-ring: #38BDF8;
+
+  /* Piso mínimo legível de tipografia (13px) */
+  --mf-font-min: 0.8125rem; /* 13px */
+}
+
+/* Foco visível de alto contraste para navegação por teclado */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+summary:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--mf-focus-ring) !important;
+  outline-offset: 2px !important;
+  border-radius: 0.375rem;
+}
+
+/* Link de pular direto para o conteúdo principal */
+.mf-skip-link {
+  position: fixed;
+  top: -100px;
+  left: 1rem;
+  z-index: 100;
+  padding: 0.625rem 1rem;
+  background: var(--mf-accent-brand);
+  color: #ffffff;
+  font-size: 0.875rem;
+  font-weight: 700;
+  border-radius: 0.5rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+  transition: top 0.15s ease;
+}
+
+.mf-skip-link:focus {
+  top: 1rem;
+}
+
+/* Garantia aditiva de piso de fonte >= 13px em chips, legendas, badges e botões */
+.text-\[9px\],
+.text-\[10px\],
+.text-\[11px\],
+.text-\[12px\],
+.text-xs {
+  font-size: var(--mf-font-min) !important;
+  line-height: 1.35 !important;
+}
+
+/* Eleva contraste de textos muito apagados (slate-500 -> #94A3B8 >= 6.6:1 em dark cards) */
+.text-slate-500 {
+  color: var(--mf-text-muted) !important;
+}
+
+.text-slate-400 {
+  color: #B0BEC5 !important;
+}
+
+/* Tabelas responsivas em matérias */
+.article-table-wrap,
+.article-body table {
+  max-width: 100%;
+}
+
+/* Respeita preferência de movimento reduzido */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto !important;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
