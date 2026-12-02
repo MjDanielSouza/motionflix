@@ -370,7 +370,7 @@ const DEFAULT_INSIGHTS = [
     author: "Daniel Souza",
     authorAvatar: "assets/daniel_souza.jpg",
     authorInstagram: "https://www.instagram.com/7danielsouza/",
-    coverImage: "assets/capa-remotion-ui-motion.jpg",
+    coverImage: "assets/capa-remotion-ui-motion.webp",
     summary: "Por que a maioria das animações geradas por IA parece um slide amador enquanto vídeos de UI Motion cinematográficos hipnotizam no feed? Neste manual ilustrado, reunimos os 11 fundamentos visuais que separam o motion amador do profissional — mapeados um a um para as APIs oficiais do Remotion — e ensinamos como dar embasamento técnico e dirigir Claude Code, OpenAI Codex ou Google Antigravity com prompts de diretor de arte.",
     keyTakeaways: [
       "Vocabulário técnico vence prompt genérico: pedir 'faça um vídeo moderno' gera animações lineares. Quando você dirige o agente citando fundamentos reais (Easing, Motion Blur, Pullback, Parallax, Match Cut, Track Matte, Mask Reveal, Split Text e Grain/Glow/SFX), o resultado muda de patamar.",
@@ -456,7 +456,7 @@ npx remotion add @remotion/motion-blur @remotion/transitions @remotion/paths @re
 
       <h4 class="text-base font-bold text-white mt-6 mb-3">Bloco A — Física &amp; Espaço (O Peso do Movimento)</h4>
       <figure class="my-5 rounded-2xl overflow-hidden border border-white/10 bg-black/50 shadow-2xl">
-        <img src="assets/ilustracao-ui-motion-fisica.jpg" alt="Diagrama visual de Física e Espaço em UI Motion: Easing, Motion Blur, Pullback e Parallax" class="w-full h-auto block" loading="lazy">
+        <img src="assets/ilustracao-ui-motion-fisica.webp" alt="Diagrama visual de Física e Espaço em UI Motion: Easing, Motion Blur, Pullback e Parallax" class="w-full h-auto block" loading="lazy">
         <figcaption class="px-4 py-3 text-xs text-slate-400 border-t border-white/5 bg-slate-950/70"><strong>Bloco A — Física &amp; Espaço:</strong> curva Bezier com <em>onion skin</em> (Easing), rastro direcional com velocímetro real (Motion Blur), recuo de câmera revelando o painel (Pullback) e camadas 2.5D em velocidades distintas (Parallax).</figcaption>
       </figure>
 
@@ -469,7 +469,7 @@ npx remotion add @remotion/motion-blur @remotion/transitions @remotion/paths @re
 
       <h4 class="text-base font-bold text-white mt-6 mb-3">Blocos B &amp; C — Transições &amp; Tipografia Cinética</h4>
       <figure class="my-5 rounded-2xl overflow-hidden border border-white/10 bg-black/50 shadow-2xl">
-        <img src="assets/ilustracao-ui-motion-transicoes.jpg" alt="Diagrama visual de Transições e Tipografia Cinética: Match Cut, Track Matte, Mask Reveal e Split Text" class="w-full h-auto block" loading="lazy">
+        <img src="assets/ilustracao-ui-motion-transicoes.webp" alt="Diagrama visual de Transições e Tipografia Cinética: Match Cut, Track Matte, Mask Reveal e Split Text" class="w-full h-auto block" loading="lazy">
         <figcaption class="px-4 py-3 text-xs text-slate-400 border-t border-white/5 bg-slate-950/70"><strong>Blocos B &amp; C — Continuidade &amp; Leitura:</strong> continuidade geométrica entre cenas (Match Cut), tipografia como janela vazada (Track Matte), entrada limpa por linha-guia (Mask Reveal) e waveform sincronizada acendendo pílulas de texto (Split Text).</figcaption>
       </figure>
 
@@ -484,7 +484,7 @@ npx remotion add @remotion/motion-blur @remotion/transitions @remotion/paths @re
 
       <h4 class="text-base font-bold text-white mt-6 mb-3">Bloco D — Safe Zones 9:16 &amp; Acabamento Sensorial (O "Molho Secreto")</h4>
       <figure class="my-5 rounded-2xl overflow-hidden border border-white/10 bg-black/50 shadow-2xl">
-        <img src="assets/ilustracao-ui-motion-safezones.jpg" alt="Infográfico de Safe Zones 9:16 para Reels e pilha de acabamento sensorial: Grain, Glow e SFX" class="w-full h-auto block" loading="lazy">
+        <img src="assets/ilustracao-ui-motion-safezones.webp" alt="Infográfico de Safe Zones 9:16 para Reels e pilha de acabamento sensorial: Grain, Glow e SFX" class="w-full h-auto block" loading="lazy">
         <figcaption class="px-4 py-3 text-xs text-slate-400 border-t border-white/5 bg-slate-950/70"><strong>Bloco D — Enquadramento &amp; Polimento:</strong> gabarito vertical 9:16 respeitando margens seguras de Reels/Shorts à esquerda; pilha de acabamento com <em>Film Grain</em>, <em>Glow</em> + rabisco à mão (<code>@remotion/rough-notation</code>) e <em>Sound Design</em> sincronizado à direita.</figcaption>
       </figure>
 
@@ -683,7 +683,7 @@ Vamos criar um vídeo vertical (1080x1920, 60fps, ~45-55s) em estilo Dark Cinema
     author: "Daniel Souza",
     authorAvatar: "assets/daniel_souza.jpg",
     authorInstagram: "https://www.instagram.com/7danielsouza/",
-    coverImage: "assets/capa-remotion-vs-hyperframes.jpg",
+    coverImage: "assets/capa-remotion-vs-hyperframes.webp",
     summary: "A comunidade de vídeo programático e agentes de IA está dividida entre o veterano Remotion (React + TypeScript) e o meteórico HyperFrames da HeyGen (HTML + CSS + GSAP). Colocamos os dois no ringue com números reais de novembro de 2026: estrelas no GitHub, tempo de render, consumo de tokens na IA, pegadinhas de licença e os comandos exatos para instalar e usar cada um.",
     keyTakeaways: [
       "Arquitetura define o fluxo: o Remotion transforma componentes React/TSX em frames (ideal para devs e players embutidos), enquanto o HyperFrames renderiza HTML + CSS + GSAP puro sem build step (feito sob medida para agentes de IA e criadores visuais).",

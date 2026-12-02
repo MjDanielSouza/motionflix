@@ -1,0 +1,656 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D (3D &amp; Shaders) · Guia de Estilo &amp; Graph Editor · MOTIONFLIX</title>
+  <meta name="description" content="Volume tridimensional real ou 2.5D avançado, shaders metálicos, vidro refrativo, iluminação volumétrica e profundidade de campo (DOF). Curvas no Graph Editor, direção de arte, onde aplicar e 19 referências dissecadas de 3D.">
+  <link rel="canonical" href="https://mjdanielsouza.github.io/motionflix/estilos/3d.html">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Motionflix">
+  <meta property="og:title" content="3D (3D &amp; Shaders) · Guia de Estilo de Motion Design">
+  <meta property="og:description" content="Volume tridimensional real ou 2.5D avançado, shaders metálicos, vidro refrativo, iluminação volumétrica e profundidade de campo (DOF). Curvas no Graph Editor, direção de arte, onde aplicar e 19 referências dissecadas de 3D.">
+  <meta property="og:url" content="https://mjdanielsouza.github.io/motionflix/estilos/3d.html">
+  <meta property="og:image" content="https://mjdanielsouza.github.io/motionflix/assets/capa-fita-para-ia.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"3D (3D & Shaders) — Guia de Motion Design","description":"Volume tridimensional real ou 2.5D avançado, shaders metálicos, vidro refrativo, iluminação volumétrica e profundidade de campo (DOF). Curvas no Graph Editor, direção de arte, onde aplicar e 19 referências dissecadas de 3D.","url":"https://mjdanielsouza.github.io/motionflix/estilos/3d.html","inLanguage":"pt-BR","isPartOf":{"@type":"WebSite","name":"Motionflix","url":"https://mjdanielsouza.github.io/motionflix/"},"mainEntity":{"@type":"ItemList","numberOfItems":19,"itemListElement":[{"@type":"ListItem","position":1,"name":"Agentes trabalhando do pedido à entrega: \"Always-On Creative Crew\"","url":"https://mjdanielsouza.github.io/motionflix/index.html#/ref/15"},{"@type":"ListItem","position":2,"name":"A letra num globo depois do play no Spotify","url":"https://mjdanielsouza.github.io/motionflix/index.html#/ref/22"},{"@type":"ListItem","position":3,"name":"Cartões com sombra e objetos de massinha: Claude Code como estúdio de motion","url":"https://mjdanielsouza.github.io/motionflix/index.html#/ref/25"},{"@type":"ListItem","position":4,"name":"Apple Christmas Ad: \"introducing\" de produto em 17 s","url":"https://mjdanielsouza.github.io/motionflix/index.html#/ref/30"},{"@type":"ListItem","position":5,"name":"Conversa do iMessage num iPhone 3D","url":"https://mjdanielsouza.github.io/motionflix/index.html#/ref/53"},{"@type":"ListItem","position":6,"name":"Breakdown 3D narrado: cada frase ganha uma prova na tela","url":"https://mjdanielsouza.github.io/motionflix/index.html#/ref/62"},{"@type":"ListItem","position":7,"name":"Tipografia cinética com objetos 3D: \"Consistency is the key\"","url":"https://mjdanielsouza.github.io/motionflix/index.html#/ref/79"},{"@type":"ListItem","position":8,"name":"You Motion Designer Promo: personagem 2D riggado e objetos 3D recoloridos","url":"https://mjdanielsouza.github.io/motionflix/index.html#/ref/82"},{"@type":"ListItem","position":9,"name":"Vertical Photo Scroll Logo Reveal: feed de fotos rolando por expressão","url":"https://mjdanielsouza.github.io/motionflix/index.html#/ref/83"},{"@type":"ListItem","position":10,"name":"Scrolling Gallery Opener: carrossel 3D de fotos movido por um slider","url":"https://mjdanielsouza.github.io/motionflix/index.html#/ref/94"},{"@type":"ListItem","position":11,"name":"Meditation Space Promo: acabamento de película em roxo e creme","url":"https://mjdanielsouza.github.io/motionflix/index.html#/ref/97"},{"@type":"ListItem","position":12,"name":"Image Logo: nuvem 3D de fotos que volta para o logo","url":"https://mjdanielsouza.github.io/motionflix/index.html#/ref/100"}]}}</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              red: '#E50914',
+              hoverRed: '#B20710',
+              dark: '#0B0C10',
+              card: '#14161F',
+              cardHover: '#1B1E2B',
+              border: '#272A38',
+              accent: '#6366F1',
+              neon: '#00F2FE'
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            display: ['"Space Grotesk"', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="../assets/site-theme.css">
+  <script src="../assets/site-chrome.js"></script>
+</head>
+<body class="bg-brand-dark text-slate-100 font-sans min-h-screen antialiased selection:bg-brand-red selection:text-white overflow-x-hidden">
+
+  <div id="site-header-mount"></div>
+  <script>
+    MotionflixChrome.renderHeader({
+      page: 'styles',
+      basePath: '../',
+      showSearch: false,
+      skipTarget: '#main-style'
+    });
+  </script>
+
+  <main id="main-style" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-10">
+    <!-- Breadcrumb -->
+    <nav aria-label="Caminho de navegação" class="flex flex-wrap items-center gap-2 text-[13px] text-slate-300">
+      <a href="../index.html" class="hover:text-white transition-colors">Início</a>
+      <span aria-hidden="true">/</span>
+      <a href="../index.html?view=styles" class="hover:text-white transition-colors">Enciclopédia de Estilos</a>
+      <span aria-hidden="true">/</span>
+      <span class="text-white font-semibold">3D</span>
+    </nav>
+
+    <!-- Style Hero -->
+    <section class="relative rounded-3xl overflow-hidden border border-brand-border bg-brand-card p-6 sm:p-10 shadow-2xl">
+      <div class="absolute inset-0 bg-gradient-to-br from-violet-600 to-indigo-700 opacity-15 pointer-events-none"></div>
+      <div class="relative flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+        <div class="space-y-3 max-w-3xl">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-[13px] font-bold text-slate-100">
+            <span aria-hidden="true">🧊</span>
+            <span>Ficha Técnica de Estilo · 3D &amp; Shaders</span>
+          </div>
+          <h1 class="font-display font-black text-3xl sm:text-5xl text-white tracking-tight leading-tight">
+            3D
+          </h1>
+          <p class="text-base sm:text-lg text-slate-200 leading-relaxed">
+            Volume tridimensional real ou 2.5D avançado, shaders metálicos, vidro refrativo, iluminação volumétrica e profundidade de campo (DOF).
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3 shrink-0">
+          <div class="bg-brand-dark/80 border border-white/15 px-4 py-2.5 rounded-xl">
+            <span class="block text-2xl font-extrabold text-white font-display">19</span>
+            <span class="text-[13px] text-slate-300 uppercase tracking-wider font-medium">Referências</span>
+          </div>
+          <div class="bg-brand-dark/80 border border-white/15 px-4 py-2.5 rounded-xl">
+            <span class="block text-2xl font-extrabold text-indigo-300 font-display">7</span>
+            <span class="text-[13px] text-slate-300 uppercase tracking-wider font-medium">Tutoriais</span>
+          </div>
+          <a href="../index.html?view=grid&style=3D" class="px-5 py-3 min-h-[44px] rounded-xl bg-brand-red hover:bg-rose-600 text-white font-bold text-[14px] inline-flex items-center gap-2 shadow-lg shadow-brand-red/25 transition-colors">
+            <span>Abrir no Catálogo</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ficha Técnica: Direção de Arte, Graph Editor e Onde Aplicar -->
+    <section aria-label="Especificação técnica do estilo" class="grid grid-cols-1 md:grid-cols-3 gap-5">
+      <div class="rounded-2xl bg-brand-card border border-brand-border p-6 space-y-2.5">
+        <h2 class="text-[13px] font-bold uppercase tracking-wider text-rose-300">🎨 Direção de Arte &amp; Estética</h2>
+        <p class="text-sm sm:text-[15px] text-slate-200 leading-relaxed">Volume tridimensional real ou 2.5D avançado, shaders metálicos, vidro refrativo, iluminação volumétrica e profundidade de campo (DOF).</p>
+      </div>
+      <div class="rounded-2xl bg-brand-card border border-brand-border p-6 space-y-2.5">
+        <h2 class="text-[13px] font-bold uppercase tracking-wider text-indigo-300">📈 Curvas no Graph Editor &amp; Física</h2>
+        <p class="text-sm sm:text-[15px] text-slate-200 leading-relaxed">Câmeras com inércia física real, rotação orbital contínua e colisões ou flutuação suave com ruído procedural (noise/wiggle lento).</p>
+      </div>
+      <div class="rounded-2xl bg-brand-card border border-brand-border p-6 space-y-2.5">
+        <h2 class="text-[13px] font-bold uppercase tracking-wider text-emerald-300">🎯 Onde Aplicar</h2>
+        <p class="text-sm sm:text-[15px] text-slate-200 leading-relaxed">Reveals de hardware, ícones 3D interativos (Spline/Blender/C4D), vinhetas e hero sections.</p>
+      </div>
+    </section>
+
+    
+    <section aria-label="Criadores em destaque neste estilo" class="rounded-2xl bg-brand-card/70 border border-brand-border p-5 sm:p-6 space-y-3">
+      <h2 class="text-[13px] font-bold uppercase tracking-wider text-slate-200">Criadores de destaque em 3D</h2>
+      <div class="flex flex-wrap gap-2">
+        <a href="../index.html#/creator/YouMotion" class="px-3 py-1.5 rounded-full bg-white/5 hover:bg-brand-red/25 border border-white/15 text-[13px] font-semibold text-slate-100 hover:text-white transition-colors">YouMotion (6)</a>
+            <a href="../index.html#/creator/Pinterest%20Curadoria" class="px-3 py-1.5 rounded-full bg-white/5 hover:bg-brand-red/25 border border-white/15 text-[13px] font-semibold text-slate-100 hover:text-white transition-colors">Pinterest Curadoria (4)</a>
+            <a href="../index.html#/creator/Higgsfield%20AI" class="px-3 py-1.5 rounded-full bg-white/5 hover:bg-brand-red/25 border border-white/15 text-[13px] font-semibold text-slate-100 hover:text-white transition-colors">Higgsfield AI (1)</a>
+            <a href="../index.html#/creator/%40illdari" class="px-3 py-1.5 rounded-full bg-white/5 hover:bg-brand-red/25 border border-white/15 text-[13px] font-semibold text-slate-100 hover:text-white transition-colors">@illdari (1)</a>
+            <a href="../index.html#/creator/InsiderForce" class="px-3 py-1.5 rounded-full bg-white/5 hover:bg-brand-red/25 border border-white/15 text-[13px] font-semibold text-slate-100 hover:text-white transition-colors">InsiderForce (1)</a>
+            <a href="../index.html#/creator/Kram.Visuals" class="px-3 py-1.5 rounded-full bg-white/5 hover:bg-brand-red/25 border border-white/15 text-[13px] font-semibold text-slate-100 hover:text-white transition-colors">Kram.Visuals (1)</a>
+      </div>
+    </section>
+
+    <!-- Referências deste Estilo -->
+    <section aria-label="Referências curadas" class="space-y-5">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <h2 class="font-display font-bold text-2xl sm:text-3xl text-white">
+          Referências dissecadas de 3D <span class="text-slate-300 text-lg font-sans">(19)</span>
+        </h2>
+        <a href="../minha-lista.html" class="text-[13px] font-semibold text-indigo-300 hover:text-white underline underline-offset-2">Ver Minha Lista →</a>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
+        
+    <article class="card--v2 group relative rounded-2xl overflow-hidden flex flex-col">
+      <a href="../index.html#/ref/15" class="card--v2__thumb block w-full shrink-0" aria-label="Abrir ficha técnica de Agentes trabalhando do pedido à entrega: &quot;Always-On Creative Crew&quot;">
+        <img src="https://img.youtube.com/vi/gIsr4zNltL8/mqdefault.jpg" alt="Capa da referência: Agentes trabalhando do pedido à entrega: &quot;Always-On Creative Crew&quot; por Higgsfield AI" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-amber-600/95 text-white text-[13px] font-bold backdrop-blur-sm shadow">🎬 Exemplo</span>
+        <span class="absolute bottom-2 left-2.5 px-2 py-0.5 rounded bg-black/80 text-[13px] font-bold text-slate-100 border border-white/15">YouTube</span>
+      </a>
+      <div class="p-4 flex flex-col justify-between flex-1 gap-3">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <a href="../index.html#/creator/Higgsfield%20AI" class="text-[13px] font-bold text-rose-300 hover:text-white line-clamp-1 transition-colors">Higgsfield AI</a>
+            <a href="https://www.youtube.com/shorts/gIsr4zNltL8" target="_blank" rel="noopener noreferrer" class="shrink-0 text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2">Fonte ↗</a>
+          </div>
+          <h3 class="card--v2__title text-[15px] font-bold text-white leading-snug">
+            <a href="../index.html#/ref/15" class="hover:text-rose-200 transition-colors">Agentes trabalhando do pedido à entrega: &quot;Always-On Creative Crew&quot;</a>
+          </h3>
+          <p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">Anúncio de 60 s da parceria Dots e Higgsfield: um rapaz pede um app viral e os agentes pesquisam, analisam e publicam, cada etapa com bolha de status e card de resultado. Há um som para cada ação na tela e a música abaixa nas etiquetas da pilha 3D.</p>
+        </div>
+        <div class="pt-2.5 border-t border-white/10 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 overflow-hidden"><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Interface de produto</span><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Anúncio</span></div>
+          <a href="../index.html#/ref/15" class="shrink-0 text-[13px] font-bold text-indigo-300 hover:text-white">Ver ficha →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card--v2 group relative rounded-2xl overflow-hidden flex flex-col">
+      <a href="../index.html#/ref/22" class="card--v2__thumb block w-full shrink-0" aria-label="Abrir ficha técnica de A letra num globo depois do play no Spotify">
+        <img src="../assets/thumbs/ref_22.svg" alt="Capa da referência: A letra num globo depois do play no Spotify por @illdari" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-amber-600/95 text-white text-[13px] font-bold backdrop-blur-sm shadow">🎬 Exemplo</span>
+        <span class="absolute bottom-2 left-2.5 px-2 py-0.5 rounded bg-black/80 text-[13px] font-bold text-slate-100 border border-white/15">Instagram</span>
+      </a>
+      <div class="p-4 flex flex-col justify-between flex-1 gap-3">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <a href="../index.html#/creator/%40illdari" class="text-[13px] font-bold text-rose-300 hover:text-white line-clamp-1 transition-colors">@illdari</a>
+            <a href="https://www.instagram.com/p/DeZVKpSM6D-/" target="_blank" rel="noopener noreferrer" class="shrink-0 text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2">Fonte ↗</a>
+          </div>
+          <h3 class="card--v2__title text-[15px] font-bold text-white leading-snug">
+            <a href="../index.html#/ref/22" class="hover:text-rose-200 transition-colors">A letra num globo depois do play no Spotify</a>
+          </h3>
+          <p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">Edit de letra de 25,6 s em que um app estilo Spotify faz o play na tela (logo, busca, top 3 e clique) e a letra passa a rodar num globo 3D, com a palavra cantada acesa e a próxima apagada. A música corta no clique e volta com a letra; o fundo troca nas imagens que a letra cita, com flashes de inversão, e o vídeo fecha voltando à lista. Foi o vídeo mais visto do perfil na coleta (446 mil plays).</p>
+        </div>
+        <div class="pt-2.5 border-t border-white/10 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 overflow-hidden"><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Interface de produto</span><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Tipografia cinética</span></div>
+          <a href="../index.html#/ref/22" class="shrink-0 text-[13px] font-bold text-indigo-300 hover:text-white">Ver ficha →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card--v2 group relative rounded-2xl overflow-hidden flex flex-col">
+      <a href="../index.html#/ref/25" class="card--v2__thumb block w-full shrink-0" aria-label="Abrir ficha técnica de Cartões com sombra e objetos de massinha: Claude Code como estúdio de motion">
+        <img src="https://img.youtube.com/vi/AAtagrbBOto/mqdefault.jpg" alt="Capa da referência: Cartões com sombra e objetos de massinha: Claude Code como estúdio de motion por InsiderForce" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-amber-600/95 text-white text-[13px] font-bold backdrop-blur-sm shadow">🎬 Exemplo</span>
+        <span class="absolute bottom-2 left-2.5 px-2 py-0.5 rounded bg-black/80 text-[13px] font-bold text-slate-100 border border-white/15">YouTube</span>
+      </a>
+      <div class="p-4 flex flex-col justify-between flex-1 gap-3">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <a href="../index.html#/creator/InsiderForce" class="text-[13px] font-bold text-rose-300 hover:text-white line-clamp-1 transition-colors">InsiderForce</a>
+            <a href="https://www.youtube.com/shorts/AAtagrbBOto" target="_blank" rel="noopener noreferrer" class="shrink-0 text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2">Fonte ↗</a>
+          </div>
+          <h3 class="card--v2__title text-[15px] font-bold text-white leading-snug">
+            <a href="../index.html#/ref/25" class="hover:text-rose-200 transition-colors">Cartões com sombra e objetos de massinha: Claude Code como estúdio de motion</a>
+          </h3>
+          <p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">Short de 66 s narrado sobre fundo cinza-claro com grade pontilhada: cartões e celulares com sombra grande entram empilhados e objetos 3D de massinha giram devagar. A frase da narração se monta palavra a palavra em três pesos, e a troca de bloco usa desfoque total do quadro. Jacob Nordin</p>
+        </div>
+        <div class="pt-2.5 border-t border-white/10 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 overflow-hidden"><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Interface de produto</span><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Tipografia cinética</span></div>
+          <a href="../index.html#/ref/25" class="shrink-0 text-[13px] font-bold text-indigo-300 hover:text-white">Ver ficha →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card--v2 group relative rounded-2xl overflow-hidden flex flex-col">
+      <a href="../index.html#/ref/30" class="card--v2__thumb block w-full shrink-0" aria-label="Abrir ficha técnica de Apple Christmas Ad: &quot;introducing&quot; de produto em 17 s">
+        <img src="https://img.youtube.com/vi/BaWrJajJRjA/mqdefault.jpg" alt="Capa da referência: Apple Christmas Ad: &quot;introducing&quot; de produto em 17 s por Kram.Visuals" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-amber-600/95 text-white text-[13px] font-bold backdrop-blur-sm shadow">🎬 Exemplo</span>
+        <span class="absolute bottom-2 left-2.5 px-2 py-0.5 rounded bg-black/80 text-[13px] font-bold text-slate-100 border border-white/15">YouTube</span>
+      </a>
+      <div class="p-4 flex flex-col justify-between flex-1 gap-3">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <a href="../index.html#/creator/Kram.Visuals" class="text-[13px] font-bold text-rose-300 hover:text-white line-clamp-1 transition-colors">Kram.Visuals</a>
+            <a href="https://www.youtube.com/watch?v=BaWrJajJRjA" target="_blank" rel="noopener noreferrer" class="shrink-0 text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2">Fonte ↗</a>
+          </div>
+          <h3 class="card--v2__title text-[15px] font-bold text-white leading-snug">
+            <a href="../index.html#/ref/30" class="hover:text-rose-200 transition-colors">Apple Christmas Ad: &quot;introducing&quot; de produto em 17 s</a>
+          </h3>
+          <p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">Motion de 17 s feito só no After Effects: do iPhone na mão saltam teclas de vidro, a câmera mergulha num túnel de cards e passa por AirPods, iPhones e MacBook em whip pans até a sacola e a maçã. O drop cai no corte para o primeiro produto. MahdiEdits</p>
+        </div>
+        <div class="pt-2.5 border-t border-white/10 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 overflow-hidden"><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Anúncio</span><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Apple claro</span></div>
+          <a href="../index.html#/ref/30" class="shrink-0 text-[13px] font-bold text-indigo-300 hover:text-white">Ver ficha →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card--v2 group relative rounded-2xl overflow-hidden flex flex-col">
+      <a href="../index.html#/ref/53" class="card--v2__thumb block w-full shrink-0" aria-label="Abrir ficha técnica de Conversa do iMessage num iPhone 3D">
+        <img src="https://img.youtube.com/vi/l4YUtf3aH54/mqdefault.jpg" alt="Capa da referência: Conversa do iMessage num iPhone 3D por NaughtyyJuan" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-indigo-600/95 text-white text-[13px] font-bold backdrop-blur-sm shadow">🎓 Tutorial</span>
+        <span class="absolute bottom-2 left-2.5 px-2 py-0.5 rounded bg-black/80 text-[13px] font-bold text-slate-100 border border-white/15">YouTube</span>
+      </a>
+      <div class="p-4 flex flex-col justify-between flex-1 gap-3">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <a href="../index.html#/creator/NaughtyyJuan" class="text-[13px] font-bold text-rose-300 hover:text-white line-clamp-1 transition-colors">NaughtyyJuan</a>
+            <a href="https://www.youtube.com/watch?v=l4YUtf3aH54" target="_blank" rel="noopener noreferrer" class="shrink-0 text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2">Fonte ↗</a>
+          </div>
+          <h3 class="card--v2__title text-[15px] font-bold text-white leading-snug">
+            <a href="../index.html#/ref/53" class="hover:text-rose-200 transition-colors">Conversa do iMessage num iPhone 3D</a>
+          </h3>
+          <p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">Tutorial de 21 min que monta uma conversa do iMessage no After Effects, com o teclado transparente por cima e bolhas esticáveis por duas máscaras, todas na mesma curva com 1 a 2 quadros de defasagem. Depois coloca a tela num iPhone 3D com Element 3D e Blender.</p>
+        </div>
+        <div class="pt-2.5 border-t border-white/10 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 overflow-hidden"><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Interface de produto</span><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Apple claro</span></div>
+          <a href="../index.html#/ref/53" class="shrink-0 text-[13px] font-bold text-indigo-300 hover:text-white">Ver ficha →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card--v2 group relative rounded-2xl overflow-hidden flex flex-col">
+      <a href="../index.html#/ref/62" class="card--v2__thumb block w-full shrink-0" aria-label="Abrir ficha técnica de Breakdown 3D narrado: cada frase ganha uma prova na tela">
+        <img src="../assets/thumbs/ref_62.svg" alt="Capa da referência: Breakdown 3D narrado: cada frase ganha uma prova na tela por @pavelfucksu" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-indigo-600/95 text-white text-[13px] font-bold backdrop-blur-sm shadow">🎓 Tutorial</span>
+        <span class="absolute bottom-2 left-2.5 px-2 py-0.5 rounded bg-black/80 text-[13px] font-bold text-slate-100 border border-white/15">Instagram</span>
+      </a>
+      <div class="p-4 flex flex-col justify-between flex-1 gap-3">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <a href="../index.html#/creator/%40pavelfucksu" class="text-[13px] font-bold text-rose-300 hover:text-white line-clamp-1 transition-colors">@pavelfucksu</a>
+            <a href="https://www.instagram.com/reel/DehwanEugKd/" target="_blank" rel="noopener noreferrer" class="shrink-0 text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2">Fonte ↗</a>
+          </div>
+          <h3 class="card--v2__title text-[15px] font-bold text-white leading-snug">
+            <a href="../index.html#/ref/62" class="hover:text-rose-200 transition-colors">Breakdown 3D narrado: cada frase ganha uma prova na tela</a>
+          </h3>
+          <p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">Reel de 53 s em que um artista 3D explica como pôs um homem numa jaula de tubarões no Blender. Depois de um gancho tipográfico de 5 s, cada frase da narração ganha uma prova na tela (viewport, painel recortado, anotação neon, render em wipe); há um evento visual por segundo (mediana) e a cena troca a cada 1,7 s, quase sempre na primeira palavra da frase. Pinterest (vários criadores)</p>
+        </div>
+        <div class="pt-2.5 border-t border-white/10 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 overflow-hidden"><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Tipografia cinética</span><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Narrado</span></div>
+          <a href="../index.html#/ref/62" class="shrink-0 text-[13px] font-bold text-indigo-300 hover:text-white">Ver ficha →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card--v2 group relative rounded-2xl overflow-hidden flex flex-col">
+      <a href="../index.html#/ref/79" class="card--v2__thumb block w-full shrink-0" aria-label="Abrir ficha técnica de Tipografia cinética com objetos 3D: &quot;Consistency is the key&quot;">
+        <img src="../assets/thumbs/ref_79.svg" alt="Capa da referência: Tipografia cinética com objetos 3D: &quot;Consistency is the key&quot; por @wecreate" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-indigo-600/95 text-white text-[13px] font-bold backdrop-blur-sm shadow">🎓 Tutorial</span>
+        <span class="absolute bottom-2 left-2.5 px-2 py-0.5 rounded bg-black/80 text-[13px] font-bold text-slate-100 border border-white/15">Instagram</span>
+      </a>
+      <div class="p-4 flex flex-col justify-between flex-1 gap-3">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <a href="../index.html#/creator/%40wecreate" class="text-[13px] font-bold text-rose-300 hover:text-white line-clamp-1 transition-colors">@wecreate</a>
+            <a href="https://www.instagram.com/reel/DHm4kQcJGy2/" target="_blank" rel="noopener noreferrer" class="shrink-0 text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2">Fonte ↗</a>
+          </div>
+          <h3 class="card--v2__title text-[15px] font-bold text-white leading-snug">
+            <a href="../index.html#/ref/79" class="hover:text-rose-200 transition-colors">Tipografia cinética com objetos 3D: &quot;Consistency is the key&quot;</a>
+          </h3>
+          <p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">Reel de 27 s em que cada frase da narração vira uma palavra grande e um objeto 3D (despertador, diamante, alvo, rei de xadrez, cérebro) sobre fundo com vinheta, trocando a cada meio segundo. Foi a peça que o tutorial da Case Studio quebrou cena a cena e recriou no Omni Flash. YouMotion</p>
+        </div>
+        <div class="pt-2.5 border-t border-white/10 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 overflow-hidden"><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Tipografia cinética</span><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Narrado</span></div>
+          <a href="../index.html#/ref/79" class="shrink-0 text-[13px] font-bold text-indigo-300 hover:text-white">Ver ficha →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card--v2 group relative rounded-2xl overflow-hidden flex flex-col">
+      <a href="../index.html#/ref/82" class="card--v2__thumb block w-full shrink-0" aria-label="Abrir ficha técnica de You Motion Designer Promo: personagem 2D riggado e objetos 3D recoloridos">
+        <img src="../assets/thumbs/ref_82.jpg" alt="Capa da referência: You Motion Designer Promo: personagem 2D riggado e objetos 3D recoloridos por YouMotion" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-indigo-600/95 text-white text-[13px] font-bold backdrop-blur-sm shadow">🎓 Tutorial</span>
+        <span class="absolute bottom-2 left-2.5 px-2 py-0.5 rounded bg-black/80 text-[13px] font-bold text-slate-100 border border-white/15">Template</span>
+      </a>
+      <div class="p-4 flex flex-col justify-between flex-1 gap-3">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <a href="../index.html#/creator/YouMotion" class="text-[13px] font-bold text-rose-300 hover:text-white line-clamp-1 transition-colors">YouMotion</a>
+            <a href="https://youmotion.com/video-templates/you-motion-designer-promo-924254" target="_blank" rel="noopener noreferrer" class="shrink-0 text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2">Fonte ↗</a>
+          </div>
+          <h3 class="card--v2__title text-[15px] font-bold text-white leading-snug">
+            <a href="../index.html#/ref/82" class="hover:text-rose-200 transition-colors">You Motion Designer Promo: personagem 2D riggado e objetos 3D recoloridos</a>
+          </h3>
+          <p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">Curta vertical de personagem 2D com cara de 3D: um rapaz riggado no Limber trava no computador, é sugado para dentro do monitor e atravessa um túnel de ferramentas de edição até o logo. Ensina os cortes com velocidade casada, o tranco de câmera em cada impacto e o pipeline de objeto 3D renderizado sobre vermelho e recolorido no AE.</p>
+        </div>
+        <div class="pt-2.5 border-t border-white/10 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 overflow-hidden"><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Anúncio</span><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">3D</span></div>
+          <a href="../index.html#/ref/82" class="shrink-0 text-[13px] font-bold text-indigo-300 hover:text-white">Ver ficha →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card--v2 group relative rounded-2xl overflow-hidden flex flex-col">
+      <a href="../index.html#/ref/83" class="card--v2__thumb block w-full shrink-0" aria-label="Abrir ficha técnica de Vertical Photo Scroll Logo Reveal: feed de fotos rolando por expressão">
+        <img src="../assets/thumbs/ref_83.jpg" alt="Capa da referência: Vertical Photo Scroll Logo Reveal: feed de fotos rolando por expressão por YouMotion" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-amber-600/95 text-white text-[13px] font-bold backdrop-blur-sm shadow">🎬 Exemplo</span>
+        <span class="absolute bottom-2 left-2.5 px-2 py-0.5 rounded bg-black/80 text-[13px] font-bold text-slate-100 border border-white/15">Template</span>
+      </a>
+      <div class="p-4 flex flex-col justify-between flex-1 gap-3">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <a href="../index.html#/creator/YouMotion" class="text-[13px] font-bold text-rose-300 hover:text-white line-clamp-1 transition-colors">YouMotion</a>
+            <a href="https://youmotion.com/video-templates/vertical-photo-scroll-logo-reveal-695797" target="_blank" rel="noopener noreferrer" class="shrink-0 text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2">Fonte ↗</a>
+          </div>
+          <h3 class="card--v2__title text-[15px] font-bold text-white leading-snug">
+            <a href="../index.html#/ref/83" class="hover:text-rose-200 transition-colors">Vertical Photo Scroll Logo Reveal: feed de fotos rolando por expressão</a>
+          </h3>
+          <p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">Coluna vertical de 43 fotos em cards arredondados que rola como um feed, com a foto do centro grande e as outras encolhendo para o fundo, até recuar e revelar o logo. Todo o movimento sai de uma expressão por card ligada a sliders num null, e só o slider de rolagem é animado.</p>
+        </div>
+        <div class="pt-2.5 border-t border-white/10 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 overflow-hidden"><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Minimalista</span><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">3D</span></div>
+          <a href="../index.html#/ref/83" class="shrink-0 text-[13px] font-bold text-indigo-300 hover:text-white">Ver ficha →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card--v2 group relative rounded-2xl overflow-hidden flex flex-col">
+      <a href="../index.html#/ref/94" class="card--v2__thumb block w-full shrink-0" aria-label="Abrir ficha técnica de Scrolling Gallery Opener: carrossel 3D de fotos movido por um slider">
+        <img src="../assets/thumbs/ref_94.jpg" alt="Capa da referência: Scrolling Gallery Opener: carrossel 3D de fotos movido por um slider por YouMotion" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-amber-600/95 text-white text-[13px] font-bold backdrop-blur-sm shadow">🎬 Exemplo</span>
+        <span class="absolute bottom-2 left-2.5 px-2 py-0.5 rounded bg-black/80 text-[13px] font-bold text-slate-100 border border-white/15">Template</span>
+      </a>
+      <div class="p-4 flex flex-col justify-between flex-1 gap-3">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <a href="../index.html#/creator/YouMotion" class="text-[13px] font-bold text-rose-300 hover:text-white line-clamp-1 transition-colors">YouMotion</a>
+            <a href="https://youmotion.com/video-templates/scrolling-gallery-opener-340863" target="_blank" rel="noopener noreferrer" class="shrink-0 text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2">Fonte ↗</a>
+          </div>
+          <h3 class="card--v2__title text-[15px] font-bold text-white leading-snug">
+            <a href="../index.html#/ref/94" class="hover:text-rose-200 transition-colors">Scrolling Gallery Opener: carrossel 3D de fotos movido por um slider</a>
+          </h3>
+          <p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">Carrossel horizontal 3D com 46 fotos verticais que rola, freia e volta por 22 s, com o card em foco maior e os vizinhos afundando. Não há keyframe por card: um único null com sliders move tudo por expressão, e assim dá para trocar fotos e ritmo em minutos.</p>
+        </div>
+        <div class="pt-2.5 border-t border-white/10 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 overflow-hidden"><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Minimalista</span><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">3D</span></div>
+          <a href="../index.html#/ref/94" class="shrink-0 text-[13px] font-bold text-indigo-300 hover:text-white">Ver ficha →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card--v2 group relative rounded-2xl overflow-hidden flex flex-col">
+      <a href="../index.html#/ref/97" class="card--v2__thumb block w-full shrink-0" aria-label="Abrir ficha técnica de Meditation Space Promo: acabamento de película em roxo e creme">
+        <img src="../assets/thumbs/ref_97.jpg" alt="Capa da referência: Meditation Space Promo: acabamento de película em roxo e creme por YouMotion" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-amber-600/95 text-white text-[13px] font-bold backdrop-blur-sm shadow">🎬 Exemplo</span>
+        <span class="absolute bottom-2 left-2.5 px-2 py-0.5 rounded bg-black/80 text-[13px] font-bold text-slate-100 border border-white/15">Template</span>
+      </a>
+      <div class="p-4 flex flex-col justify-between flex-1 gap-3">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <a href="../index.html#/creator/YouMotion" class="text-[13px] font-bold text-rose-300 hover:text-white line-clamp-1 transition-colors">YouMotion</a>
+            <a href="https://youmotion.com/video-templates/meditation-space-promo-744878" target="_blank" rel="noopener noreferrer" class="shrink-0 text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2">Fonte ↗</a>
+          </div>
+          <h3 class="card--v2__title text-[15px] font-bold text-white leading-snug">
+            <a href="../index.html#/ref/97" class="hover:text-rose-200 transition-colors">Meditation Space Promo: acabamento de película em roxo e creme</a>
+          </h3>
+          <p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">Promo vertical de 30 s em roxo e creme sobre preto, com olho cósmico, cubo de vidro com o logo, flor de luz e túnel de anéis, tudo em movimento lento e contínuo. O nível vem do acabamento de filme antigo empilhado em camadas de ajuste e dos cortes de zoom escondidos num pico de desfoque.</p>
+        </div>
+        <div class="pt-2.5 border-t border-white/10 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 overflow-hidden"><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Anúncio</span><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">3D</span></div>
+          <a href="../index.html#/ref/97" class="shrink-0 text-[13px] font-bold text-indigo-300 hover:text-white">Ver ficha →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card--v2 group relative rounded-2xl overflow-hidden flex flex-col">
+      <a href="../index.html#/ref/100" class="card--v2__thumb block w-full shrink-0" aria-label="Abrir ficha técnica de Image Logo: nuvem 3D de fotos que volta para o logo">
+        <img src="../assets/thumbs/ref_100.jpg" alt="Capa da referência: Image Logo: nuvem 3D de fotos que volta para o logo por YouMotion" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-amber-600/95 text-white text-[13px] font-bold backdrop-blur-sm shadow">🎬 Exemplo</span>
+        <span class="absolute bottom-2 left-2.5 px-2 py-0.5 rounded bg-black/80 text-[13px] font-bold text-slate-100 border border-white/15">Template</span>
+      </a>
+      <div class="p-4 flex flex-col justify-between flex-1 gap-3">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <a href="../index.html#/creator/YouMotion" class="text-[13px] font-bold text-rose-300 hover:text-white line-clamp-1 transition-colors">YouMotion</a>
+            <a href="https://youmotion.com/video-templates/image-logo-858007" target="_blank" rel="noopener noreferrer" class="shrink-0 text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2">Fonte ↗</a>
+          </div>
+          <h3 class="card--v2__title text-[15px] font-bold text-white leading-snug">
+            <a href="../index.html#/ref/100" class="hover:text-rose-200 transition-colors">Image Logo: nuvem 3D de fotos que volta para o logo</a>
+          </h3>
+          <p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">Revelação de logo horizontal em que 30 fotos explodem de dentro do logo, formam uma nuvem 3D que a câmera atravessa, entre pílulas de interface, e são sugadas de volta. O destaque é o rig por expressão que espalha as fotos em profundidade a partir de sliders num null de controle.</p>
+        </div>
+        <div class="pt-2.5 border-t border-white/10 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 overflow-hidden"><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Interface de produto</span><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">3D</span></div>
+          <a href="../index.html#/ref/100" class="shrink-0 text-[13px] font-bold text-indigo-300 hover:text-white">Ver ficha →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card--v2 group relative rounded-2xl overflow-hidden flex flex-col">
+      <a href="../index.html#/ref/102" class="card--v2__thumb block w-full shrink-0" aria-label="Abrir ficha técnica de Glow And Drift: objetos holográficos com pilha de brilho">
+        <img src="../assets/thumbs/ref_102.jpg" alt="Capa da referência: Glow And Drift: objetos holográficos com pilha de brilho por YouMotion" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-indigo-600/95 text-white text-[13px] font-bold backdrop-blur-sm shadow">🎓 Tutorial</span>
+        <span class="absolute bottom-2 left-2.5 px-2 py-0.5 rounded bg-black/80 text-[13px] font-bold text-slate-100 border border-white/15">Template</span>
+      </a>
+      <div class="p-4 flex flex-col justify-between flex-1 gap-3">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <a href="../index.html#/creator/YouMotion" class="text-[13px] font-bold text-rose-300 hover:text-white line-clamp-1 transition-colors">YouMotion</a>
+            <a href="https://youmotion.com/video-templates/glow-and-drift-flow-opener-523597" target="_blank" rel="noopener noreferrer" class="shrink-0 text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2">Fonte ↗</a>
+          </div>
+          <h3 class="card--v2__title text-[15px] font-bold text-white leading-snug">
+            <a href="../index.html#/ref/102" class="hover:text-rose-200 transition-colors">Glow And Drift: objetos holográficos com pilha de brilho</a>
+          </h3>
+          <p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">Opener vertical com 17 slides curtos de objetos abstratos holográficos (pilar, prisma, olho, monitor, teclado, borboleta) em roxo, ciano e magenta, cortados na batida. Ensina a recolorir faces em degradê cinza com CC Toner e a pilha de brilho que passa o quadro inteiro por cópias desfocadas.</p>
+        </div>
+        <div class="pt-2.5 border-t border-white/10 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 overflow-hidden"><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Escuro com neon</span><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">3D</span></div>
+          <a href="../index.html#/ref/102" class="shrink-0 text-[13px] font-bold text-indigo-300 hover:text-white">Ver ficha →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card--v2 group relative rounded-2xl overflow-hidden flex flex-col">
+      <a href="../index.html#/ref/109" class="card--v2__thumb block w-full shrink-0" aria-label="Abrir ficha técnica de Anúncio estilo Apple com Apple Watch 3D: Fly Emirates">
+        <img src="https://img.youtube.com/vi/Zfx5oL3pPmk/mqdefault.jpg" alt="Capa da referência: Anúncio estilo Apple com Apple Watch 3D: Fly Emirates por Zakaria HQ" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-indigo-600/95 text-white text-[13px] font-bold backdrop-blur-sm shadow">🎓 Tutorial</span>
+        <span class="absolute bottom-2 left-2.5 px-2 py-0.5 rounded bg-black/80 text-[13px] font-bold text-slate-100 border border-white/15">YouTube</span>
+      </a>
+      <div class="p-4 flex flex-col justify-between flex-1 gap-3">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <a href="../index.html#/creator/Zakaria%20HQ" class="text-[13px] font-bold text-rose-300 hover:text-white line-clamp-1 transition-colors">Zakaria HQ</a>
+            <a href="https://www.youtube.com/watch?v=Zfx5oL3pPmk" target="_blank" rel="noopener noreferrer" class="shrink-0 text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2">Fonte ↗</a>
+          </div>
+          <h3 class="card--v2__title text-[15px] font-bold text-white leading-snug">
+            <a href="../index.html#/ref/109" class="hover:text-rose-200 transition-colors">Anúncio estilo Apple com Apple Watch 3D: Fly Emirates</a>
+          </h3>
+          <p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">Tutorial de 1h08 que recria um anúncio de 20 s com Apple Watch 3D e Fly Emirates no After Effects, sem Cinema 4D. Os widgets saem do relógio e voltam, o avião sai da tela e a maçã enche de vermelho; o doc traz o passo a passo e os equivalentes nativos dos plugins pagos. Zane Hoyer</p>
+        </div>
+        <div class="pt-2.5 border-t border-white/10 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 overflow-hidden"><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Anúncio</span><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Apple claro</span></div>
+          <a href="../index.html#/ref/109" class="shrink-0 text-[13px] font-bold text-indigo-300 hover:text-white">Ver ficha →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card--v2 group relative rounded-2xl overflow-hidden flex flex-col">
+      <a href="../index.html#/ref/115" class="card--v2__thumb block w-full shrink-0" aria-label="Abrir ficha técnica de Guia Definitivo de CC Glass &amp; Efeitos de Refração Líquida">
+        <img src="https://img.youtube.com/vi/J_gM8E6Xl5A/mqdefault.jpg" alt="Capa da referência: Guia Definitivo de CC Glass &amp; Efeitos de Refração Líquida por Jake In Motion" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-indigo-600/95 text-white text-[13px] font-bold backdrop-blur-sm shadow">🎓 Tutorial</span>
+        <span class="absolute bottom-2 left-2.5 px-2 py-0.5 rounded bg-black/80 text-[13px] font-bold text-slate-100 border border-white/15">YouTube</span>
+      </a>
+      <div class="p-4 flex flex-col justify-between flex-1 gap-3">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <a href="../index.html#/creator/Jake%20In%20Motion" class="text-[13px] font-bold text-rose-300 hover:text-white line-clamp-1 transition-colors">Jake In Motion</a>
+            <a href="https://www.youtube.com/watch?v=J_gM8E6Xl5A" target="_blank" rel="noopener noreferrer" class="shrink-0 text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2">Fonte ↗</a>
+          </div>
+          <h3 class="card--v2__title text-[15px] font-bold text-white leading-snug">
+            <a href="../index.html#/ref/115" class="hover:text-rose-200 transition-colors">Guia Definitivo de CC Glass &amp; Efeitos de Refração Líquida</a>
+          </h3>
+          <p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">Dissecação técnica aprofundada de como simular vidro fosco e líquido real (estilo iOS e visionOS) usando apenas os efeitos nativos CC Glass e Displacement Map dentro do After Effects.</p>
+        </div>
+        <div class="pt-2.5 border-t border-white/10 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 overflow-hidden"><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Apple claro</span><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">3D</span></div>
+          <a href="../index.html#/ref/115" class="shrink-0 text-[13px] font-bold text-indigo-300 hover:text-white">Ver ficha →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card--v2 group relative rounded-2xl overflow-hidden flex flex-col">
+      <a href="../index.html#/ref/116" class="card--v2__thumb block w-full shrink-0" aria-label="Abrir ficha técnica de Exemplos Visuais: Futurismo Dark, HUD Sci-Fi &amp; Neon UI">
+        <img src="../assets/thumbs/ref_116.svg" alt="Capa da referência: Exemplos Visuais: Futurismo Dark, HUD Sci-Fi &amp; Neon UI por Pinterest Curadoria" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-amber-600/95 text-white text-[13px] font-bold backdrop-blur-sm shadow">🎬 Exemplo</span>
+        <span class="absolute bottom-2 left-2.5 px-2 py-0.5 rounded bg-black/80 text-[13px] font-bold text-slate-100 border border-white/15">Pinterest</span>
+      </a>
+      <div class="p-4 flex flex-col justify-between flex-1 gap-3">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <a href="../index.html#/creator/Pinterest%20Curadoria" class="text-[13px] font-bold text-rose-300 hover:text-white line-clamp-1 transition-colors">Pinterest Curadoria</a>
+            <a href="https://br.pinterest.com/search/pins/?q=sci-fi%20hud%20ui%20motion%20design" target="_blank" rel="noopener noreferrer" class="shrink-0 text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2">Fonte ↗</a>
+          </div>
+          <h3 class="card--v2__title text-[15px] font-bold text-white leading-snug">
+            <a href="../index.html#/ref/116" class="hover:text-rose-200 transition-colors">Exemplos Visuais: Futurismo Dark, HUD Sci-Fi &amp; Neon UI</a>
+          </h3>
+          <p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">Seleção curada de 45 pranchas e exemplos práticos de interfaces futuristas, dashboards cibernéticos e elementos de HUD com iluminação volumétrica.</p>
+        </div>
+        <div class="pt-2.5 border-t border-white/10 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 overflow-hidden"><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Escuro com neon</span><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Interface de produto</span></div>
+          <a href="../index.html#/ref/116" class="shrink-0 text-[13px] font-bold text-indigo-300 hover:text-white">Ver ficha →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card--v2 group relative rounded-2xl overflow-hidden flex flex-col">
+      <a href="../index.html#/ref/121" class="card--v2__thumb block w-full shrink-0" aria-label="Abrir ficha técnica de Spatial Computing &amp; VisionOS: Telas Flutuantes em Vidro Profundo">
+        <img src="../assets/thumbs/ref_121.svg" alt="Capa da referência: Spatial Computing &amp; VisionOS: Telas Flutuantes em Vidro Profundo por Pinterest Curadoria" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-amber-600/95 text-white text-[13px] font-bold backdrop-blur-sm shadow">🎬 Exemplo</span>
+        <span class="absolute bottom-2 left-2.5 px-2 py-0.5 rounded bg-black/80 text-[13px] font-bold text-slate-100 border border-white/15">Pinterest</span>
+      </a>
+      <div class="p-4 flex flex-col justify-between flex-1 gap-3">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <a href="../index.html#/creator/Pinterest%20Curadoria" class="text-[13px] font-bold text-rose-300 hover:text-white line-clamp-1 transition-colors">Pinterest Curadoria</a>
+            <a href="https://br.pinterest.com/search/pins/?q=visionos%20spatial%20ui%20motion%20design" target="_blank" rel="noopener noreferrer" class="shrink-0 text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2">Fonte ↗</a>
+          </div>
+          <h3 class="card--v2__title text-[15px] font-bold text-white leading-snug">
+            <a href="../index.html#/ref/121" class="hover:text-rose-200 transition-colors">Spatial Computing &amp; VisionOS: Telas Flutuantes em Vidro Profundo</a>
+          </h3>
+          <p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">Pranchas e loops de interfaces espaciais inspiradas no visionOS da Apple. Estudo essencial de refração em vidros grossos, iluminação ambiente reativa e ergonomia de movimento tridimensional.</p>
+        </div>
+        <div class="pt-2.5 border-t border-white/10 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 overflow-hidden"><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Interface de produto</span><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Apple claro</span></div>
+          <a href="../index.html#/ref/121" class="shrink-0 text-[13px] font-bold text-indigo-300 hover:text-white">Ver ficha →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card--v2 group relative rounded-2xl overflow-hidden flex flex-col">
+      <a href="../index.html#/ref/124" class="card--v2__thumb block w-full shrink-0" aria-label="Abrir ficha técnica de Simulação 3D Abstrata: Tecidos Iridiscentes &amp; Cromo Líquido">
+        <img src="../assets/thumbs/ref_124.svg" alt="Capa da referência: Simulação 3D Abstrata: Tecidos Iridiscentes &amp; Cromo Líquido por Pinterest Curadoria" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-amber-600/95 text-white text-[13px] font-bold backdrop-blur-sm shadow">🎬 Exemplo</span>
+        <span class="absolute bottom-2 left-2.5 px-2 py-0.5 rounded bg-black/80 text-[13px] font-bold text-slate-100 border border-white/15">Pinterest</span>
+      </a>
+      <div class="p-4 flex flex-col justify-between flex-1 gap-3">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <a href="../index.html#/creator/Pinterest%20Curadoria" class="text-[13px] font-bold text-rose-300 hover:text-white line-clamp-1 transition-colors">Pinterest Curadoria</a>
+            <a href="https://br.pinterest.com/search/pins/?q=3d%20abstract%20cloth%20simulation%20octane%20motion" target="_blank" rel="noopener noreferrer" class="shrink-0 text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2">Fonte ↗</a>
+          </div>
+          <h3 class="card--v2__title text-[15px] font-bold text-white leading-snug">
+            <a href="../index.html#/ref/124" class="hover:text-rose-200 transition-colors">Simulação 3D Abstrata: Tecidos Iridiscentes &amp; Cromo Líquido</a>
+          </h3>
+          <p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">Estudo estético de simulações procedurais em 3D (Blender / Cinema 4D / Octane). Texturas orgânicas, reflexos metálicos e física de fluidos para intros luxuosas e aberturas cinematográficas.</p>
+        </div>
+        <div class="pt-2.5 border-t border-white/10 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 overflow-hidden"><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">3D</span><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Escuro com neon</span></div>
+          <a href="../index.html#/ref/124" class="shrink-0 text-[13px] font-bold text-indigo-300 hover:text-white">Ver ficha →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card--v2 group relative rounded-2xl overflow-hidden flex flex-col">
+      <a href="../index.html#/ref/126" class="card--v2__thumb block w-full shrink-0" aria-label="Abrir ficha técnica de Estética de IA Generativa &amp; Storyboards Cyberpunk para Vídeo">
+        <img src="../assets/thumbs/ref_126.svg" alt="Capa da referência: Estética de IA Generativa &amp; Storyboards Cyberpunk para Vídeo por Pinterest Curadoria" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-amber-600/95 text-white text-[13px] font-bold backdrop-blur-sm shadow">🎬 Exemplo</span>
+        <span class="absolute bottom-2 left-2.5 px-2 py-0.5 rounded bg-black/80 text-[13px] font-bold text-slate-100 border border-white/15">Pinterest</span>
+      </a>
+      <div class="p-4 flex flex-col justify-between flex-1 gap-3">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <a href="../index.html#/creator/Pinterest%20Curadoria" class="text-[13px] font-bold text-rose-300 hover:text-white line-clamp-1 transition-colors">Pinterest Curadoria</a>
+            <a href="https://br.pinterest.com/search/pins/?q=ai%20generated%20video%20motion%20concept%20cyberpunk" target="_blank" rel="noopener noreferrer" class="shrink-0 text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2">Fonte ↗</a>
+          </div>
+          <h3 class="card--v2__title text-[15px] font-bold text-white leading-snug">
+            <a href="../index.html#/ref/126" class="hover:text-rose-200 transition-colors">Estética de IA Generativa &amp; Storyboards Cyberpunk para Vídeo</a>
+          </h3>
+          <p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">Pranchas conceituais e estudos de direção de arte para fluxos de IA em motion. Como compor prompts de iluminação e profundidade para obter vídeos cinemáticos sem imperfeições.</p>
+        </div>
+        <div class="pt-2.5 border-t border-white/10 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 overflow-hidden"><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Escuro com neon</span><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Cinematográfico</span></div>
+          <a href="../index.html#/ref/126" class="shrink-0 text-[13px] font-bold text-indigo-300 hover:text-white">Ver ficha →</a>
+        </div>
+      </div>
+    </article>
+      </div>
+    </section>
+
+    <!-- Navegação entre todos os 17 Estilos -->
+    <section aria-label="Outros estilos de Motion Design" class="rounded-2xl bg-brand-card/60 border border-brand-border p-6 space-y-4">
+      <h2 class="font-display font-bold text-xl text-white">Explorar os outros 16 estilos</h2>
+      <div class="flex flex-wrap gap-2">
+        <a href="interface-de-produto.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">📱</span><span>Interface de produto</span><span class="text-slate-300">(80)</span></a>
+          <a href="minimalista.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">⚪</span><span>Minimalista</span><span class="text-slate-300">(37)</span></a>
+          <a href="tipografia-cinetica.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">🔤</span><span>Tipografia cinética</span><span class="text-slate-300">(30)</span></a>
+          <a href="anuncio.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">🚀</span><span>Anúncio</span><span class="text-slate-300">(25)</span></a>
+          <a href="apple-claro.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">🍎</span><span>Apple claro</span><span class="text-slate-300">(22)</span></a>
+          <a href="escuro-com-neon.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">⚡</span><span>Escuro com neon</span><span class="text-slate-300">(22)</span></a>
+          <a href="saas.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">💻</span><span>SaaS</span><span class="text-slate-300">(19)</span></a>
+          <a href="narrado.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">🎙️</span><span>Narrado</span><span class="text-slate-300">(16)</span></a>
+          <a href="edit-musical.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">🎵</span><span>Edit musical</span><span class="text-slate-300">(14)</span></a>
+          <a href="cinematografico.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">🎬</span><span>Cinematográfico</span><span class="text-slate-300">(16)</span></a>
+          <a href="sound-design.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">🎧</span><span>Sound design</span><span class="text-slate-300">(12)</span></a>
+          <a href="colagem.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">✂️</span><span>Colagem</span><span class="text-slate-300">(10)</span></a>
+          <a href="colagem-estilo-vox.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">🗞️</span><span>Colagem estilo Vox</span><span class="text-slate-300">(2)</span></a>
+          <a href="documental.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">📽️</span><span>Documental</span><span class="text-slate-300">(2)</span></a>
+          <a href="ugc.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">🤳</span><span>UGC</span><span class="text-slate-300">(2)</span></a>
+          <a href="lousa.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">✏️</span><span>Lousa</span><span class="text-slate-300">(1)</span></a>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+  <script>
+    MotionflixChrome.renderFooter({ basePath: '../' });
+  </script>
+</body>
+</html>

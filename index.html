@@ -8,6 +8,7 @@
   <meta name="description" content="Catálogo curado de 126 referências técnicas de Motion Design, 50 perfis de criadores, enciclopédia de 17 estilos visuais, radar semanal de IA e tutoriais práticos de ferramentas.">
   <link rel="canonical" href="https://mjdanielsouza.github.io/motionflix/">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Motionflix Radar IA · RSS" href="feed.xml">
 
   <!-- Open Graph / Social -->
   <meta property="og:type" content="website">
@@ -530,6 +531,12 @@
               <span id="more-filters-count" class="hidden px-1.5 py-0.5 rounded-full bg-brand-red text-white text-[13px] font-bold">0</span>
             </button>
 
+            <!-- Minha Lista Shortcut -->
+            <a href="minha-lista.html" class="w-full md:w-auto justify-center px-3.5 py-2.5 sm:py-2 rounded-lg bg-rose-500/15 hover:bg-rose-500/25 text-[13px] text-rose-100 hover:text-white border border-rose-400/35 flex items-center gap-1.5 transition-all font-semibold">
+              <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+              <span>Minha Lista</span>
+            </a>
+
             <!-- Export Button -->
             <button type="button" onclick="exportToJSON()" class="w-full md:w-auto justify-center px-3.5 py-2.5 sm:py-2 rounded-lg bg-white/5 hover:bg-white/10 text-[13px] text-slate-200 hover:text-white border border-white/15 flex items-center gap-1.5 transition-all font-semibold">
               <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path></svg>
@@ -578,6 +585,9 @@
       <div id="grid-cards-container" class="grid grid-cols-1 xs:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-5 gap-4 sm:gap-5">
         <!-- Rendered via JS -->
       </div>
+
+      <!-- Incremental Load More Bar (Fase 3 Performance) -->
+      <div id="grid-load-more-bar" class="hidden mt-8 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4"></div>
 
     </div>
 
@@ -1558,6 +1568,15 @@
         entries = entries.filter(([sName]) => sName.toLowerCase() === selectedStyle.toLowerCase());
       }
 
+      function slugifyStyle(str) {
+        return String(str || '')
+          .toLowerCase()
+          .normalize('NFD')
+          .replace(/[\u0300-\u036f]/g, '')
+          .replace(/[^a-z0-9]+/g, '-')
+          .replace(/^-+|-+$/g, '');
+      }
+
       entries.forEach(([sName, items]) => {
         const spec = STYLE_SPECIFICATIONS[sName] || {
           icon: '🎨',
@@ -1567,6 +1586,7 @@
           useCase: 'Comerciais, vídeos de produto e peças para redes sociais.'
         };
         const enLabel = getStyleLabelEN(sName);
+        const stylePageUrl = `estilos/${slugifyStyle(sName)}.html`;
 
         const section = document.createElement('section');
         section.className = 'rounded-3xl bg-brand-card/90 border border-brand-border p-5 sm:p-8 space-y-6 shadow-xl';
@@ -1588,15 +1608,21 @@
               </div>
             </div>
 
-            ${selectedStyle === 'all' ? `
-              <button onclick="selectStyleSection('${sName}')" class="self-start lg:self-center px-4 py-2 rounded-xl bg-white/5 hover:bg-indigo-600 text-slate-200 hover:text-white text-xs font-bold border border-white/10 transition-all shrink-0">
-                Focar apenas neste estilo →
-              </button>
-            ` : `
-              <button onclick="selectStyleSection('all')" class="self-start lg:self-center px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold border border-white/15 transition-all shrink-0">
-                ← Ver Todos os 17 Estilos
-              </button>
-            `}
+            <div class="flex flex-wrap items-center gap-2 self-start lg:self-center shrink-0">
+              <a href="${stylePageUrl}" class="px-4 py-2 min-h-[40px] rounded-xl bg-indigo-600/25 hover:bg-indigo-600 text-indigo-100 hover:text-white text-xs font-bold border border-indigo-400/45 transition-all inline-flex items-center gap-1.5">
+                <span>Abrir página dedicada</span>
+                <span aria-hidden="true">↗</span>
+              </a>
+              ${selectedStyle === 'all' ? `
+                <button type="button" onclick="selectStyleSection('${sName}')" class="px-4 py-2 min-h-[40px] rounded-xl bg-white/5 hover:bg-white/15 text-slate-200 hover:text-white text-xs font-bold border border-white/10 transition-all">
+                  Focar neste estilo →
+                </button>
+              ` : `
+                <button type="button" onclick="selectStyleSection('all')" class="px-4 py-2 min-h-[40px] rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-bold border border-white/15 transition-all">
+                  ← Ver Todos os 17 Estilos
+                </button>
+              `}
+            </div>
           </div>
 
           <!-- 3 Technical Specification Pillars of this Style -->
@@ -2063,13 +2089,85 @@
       }
     }
 
-    // Grid View
+    // Grid View (Fase 3 · Carregamento sob demanda de 24 em 24 preservando contagem total)
+    const SHOWCASE_PAGE_SIZE = 24;
+    let currentGridItems = [];
+    let currentGridVisibleCount = SHOWCASE_PAGE_SIZE;
+
+    function updateGridLoadMoreBar() {
+      const bar = document.getElementById('grid-load-more-bar');
+      if (!bar) return;
+      const total = currentGridItems.length;
+      if (total === 0) {
+        bar.classList.add('hidden');
+        bar.innerHTML = '';
+        return;
+      }
+      const visible = Math.min(currentGridVisibleCount, total);
+      const remaining = total - visible;
+      const nextStep = Math.min(SHOWCASE_PAGE_SIZE, remaining);
+
+      bar.classList.remove('hidden');
+      if (remaining > 0) {
+        bar.innerHTML = `
+          <p class="text-[14px] text-slate-300">
+            Exibindo <strong class="text-white">${visible}</strong> de <strong class="text-white">${total}</strong> referências
+          </p>
+          <div class="flex flex-wrap items-center gap-2.5">
+            <button type="button" id="btn-grid-load-more" onclick="loadMoreGridItems()" class="px-5 py-2.5 min-h-[44px] rounded-xl bg-brand-red hover:bg-rose-600 text-white font-bold text-[14px] shadow-lg shadow-brand-red/25 transition-colors">
+              Carregar mais (+${nextStep})
+            </button>
+            <button type="button" id="btn-grid-show-all" onclick="showAllGridItems()" class="px-4 py-2.5 min-h-[44px] rounded-xl bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/15 font-semibold text-[14px] transition-colors">
+              Ver todos (${total})
+            </button>
+          </div>
+        `;
+      } else {
+        bar.innerHTML = `
+          <p class="text-[14px] text-slate-300">
+            Todas as <strong class="text-white">${total}</strong> referências exibidas.
+          </p>
+          ${total > SHOWCASE_PAGE_SIZE ? `
+            <button type="button" onclick="window.scrollTo({ top: 0, behavior: 'smooth' })" class="px-4 py-2 min-h-[40px] rounded-xl bg-white/5 hover:bg-white/10 text-slate-200 border border-white/15 font-semibold text-[13px] transition-colors">
+              ↑ Voltar ao topo
+            </button>
+          ` : ''}
+        `;
+      }
+    }
+
+    function appendGridRange(startIdx, endIdx) {
+      const container = document.getElementById('grid-cards-container');
+      if (!container) return;
+      const frag = document.createDocumentFragment();
+      for (let i = startIdx; i < endIdx && i < currentGridItems.length; i++) {
+        frag.appendChild(createCardElement(currentGridItems[i], true));
+      }
+      container.appendChild(frag);
+    }
+
+    function loadMoreGridItems() {
+      const prev = currentGridVisibleCount;
+      currentGridVisibleCount = Math.min(currentGridItems.length, prev + SHOWCASE_PAGE_SIZE);
+      appendGridRange(prev, currentGridVisibleCount);
+      updateGridLoadMoreBar();
+    }
+
+    function showAllGridItems() {
+      const prev = currentGridVisibleCount;
+      currentGridVisibleCount = currentGridItems.length;
+      appendGridRange(prev, currentGridVisibleCount);
+      updateGridLoadMoreBar();
+    }
+
     function renderGrid(items) {
       const container = document.getElementById('grid-cards-container');
       container.innerHTML = '';
-      document.getElementById('grid-count-badge').innerText = items.length;
+      currentGridItems = items || [];
+      currentGridVisibleCount = Math.min(SHOWCASE_PAGE_SIZE, currentGridItems.length);
+      document.getElementById('grid-count-badge').innerText = currentGridItems.length;
 
-      if (items.length === 0) {
+      if (currentGridItems.length === 0) {
         container.innerHTML = `
           <div class="col-span-full py-16 text-center text-slate-400">
             <svg class="w-12 h-12 mx-auto text-slate-600 mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
@@ -2077,12 +2175,12 @@
             <p class="text-xs text-slate-500 mt-1">Tente remover filtros ou buscar por outro termo.</p>
           </div>
         `;
+        updateGridLoadMoreBar();
         return;
       }
 
-      items.forEach(item => {
-        container.appendChild(createCardElement(item, true));
-      });
+      appendGridRange(0, currentGridVisibleCount);
+      updateGridLoadMoreBar();
     }
 
     function parseDate(dateStr) {
@@ -2783,9 +2881,30 @@
       }
     }
 
+    function setupCarouselKeyboardAccess() {
+      document.querySelectorAll('.carousel-row').forEach((row) => {
+        if (!row.hasAttribute('tabindex')) row.setAttribute('tabindex', '0');
+        if (!row.hasAttribute('role')) row.setAttribute('role', 'region');
+        if (!row.hasAttribute('aria-label')) {
+          const heading = row.closest('section')?.querySelector('h2, h3');
+          row.setAttribute('aria-label', heading ? `Carrossel: ${heading.textContent.trim()}` : 'Carrossel de referências');
+        }
+        row.addEventListener('keydown', (e) => {
+          if (e.key === 'ArrowRight') {
+            e.preventDefault();
+            row.scrollBy({ left: 360, behavior: 'smooth' });
+          } else if (e.key === 'ArrowLeft') {
+            e.preventDefault();
+            row.scrollBy({ left: -360, behavior: 'smooth' });
+          }
+        });
+      });
+    }
+
     // Start
     window.addEventListener('DOMContentLoaded', () => {
       init();
+      setupCarouselKeyboardAccess();
       handleIndexHash();
     });
     window.addEventListener('hashchange', handleIndexHash);

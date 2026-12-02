@@ -77,10 +77,26 @@ summary:focus-visible,
   color: #B0BEC5 !important;
 }
 
-/* Tabelas responsivas em matérias */
-.article-table-wrap,
-.article-body table {
+/* Tabelas responsivas em matérias (rolagem horizontal segura em 360px/390px) */
+.article-table-wrap {
   max-width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.article-body table,
+#modal-html-content table {
+  max-width: 100%;
+}
+
+@media (max-width: 767px) {
+  .article-body table,
+  #modal-html-content table {
+    display: block;
+    width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
 }
 
 /* Respeita preferência de movimento reduzido */

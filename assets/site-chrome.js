@@ -122,6 +122,8 @@
     menu: '<svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>',
     share: '<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg>',
     info: '<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg>',
+    bookmark: '<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>',
+    rss: '<svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg>',
     close: '<svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>'
   };
 
@@ -131,6 +133,12 @@
     }
     if (page === 'skills') {
       return '<span class="hidden 2xl:inline-block text-[13px] uppercase font-bold tracking-wider px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-200 border border-emerald-400/40">FERRAMENTAS</span>';
+    }
+    if (page === 'styles') {
+      return '<span class="hidden 2xl:inline-block text-[13px] uppercase font-bold tracking-wider px-2 py-0.5 rounded bg-amber-500/20 text-amber-200 border border-amber-400/40">ESTILOS</span>';
+    }
+    if (page === 'mylist') {
+      return '<span class="hidden 2xl:inline-block text-[13px] uppercase font-bold tracking-wider px-2 py-0.5 rounded bg-rose-500/20 text-rose-200 border border-rose-400/40">MINHA LISTA</span>';
     }
     if (page === 'sobre') {
       return '<span class="hidden 2xl:inline-block text-[13px] uppercase font-bold tracking-wider px-2 py-0.5 rounded bg-white/10 text-slate-200 border border-white/20">SOBRE</span>';
@@ -252,8 +260,11 @@
           <a href="${withMenuParam(p + 'insights.html', true)}" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl bg-indigo-500/15 text-indigo-100 hover:bg-indigo-500/25 font-semibold text-[13px]">
             ${ICONS.radar}<span>Radar</span>
           </a>
-          <a href="${withMenuParam(p + 'sobre.html', true)}" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl bg-white/5 text-slate-200 hover:bg-white/10 font-semibold text-[13px] col-span-2">
-            ${ICONS.info}<span>Sobre, Curadoria &amp; Contato</span>
+          <a href="${withMenuParam(p + 'minha-lista.html', true)}" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl bg-rose-500/15 text-rose-100 hover:bg-rose-500/25 font-semibold text-[13px]">
+            ${ICONS.bookmark}<span>Minha Lista</span>
+          </a>
+          <a href="${withMenuParam(p + 'sobre.html', true)}" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl bg-white/5 text-slate-200 hover:bg-white/10 font-semibold text-[13px]">
+            ${ICONS.info}<span>Sobre &amp; Contato</span>
           </a>
         `
         : `
@@ -269,8 +280,11 @@
           <a href="${withMenuParam(p + 'insights.html', true)}" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl ${isRadar ? 'bg-indigo-600/35 text-white border border-indigo-400/60 font-bold' : 'bg-indigo-500/15 text-indigo-100 font-semibold'} text-[13px]">
             ${ICONS.radar}<span>Radar</span>
           </a>
-          <a href="${withMenuParam(p + 'sobre.html', true)}" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl bg-white/5 text-slate-200 hover:bg-white/10 font-semibold text-[13px] col-span-2">
-            ${ICONS.info}<span>Sobre, Curadoria &amp; Contato</span>
+          <a href="${withMenuParam(p + 'minha-lista.html', true)}" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl ${opts.page === 'mylist' ? 'bg-rose-600/35 text-white border border-rose-400/60 font-bold' : 'bg-rose-500/15 text-rose-100 hover:bg-rose-500/25 font-semibold'} text-[13px]">
+            ${ICONS.bookmark}<span>Minha Lista</span>
+          </a>
+          <a href="${withMenuParam(p + 'sobre.html', true)}" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl bg-white/5 text-slate-200 hover:bg-white/10 font-semibold text-[13px]">
+            ${ICONS.info}<span>Sobre &amp; Contato</span>
           </a>
         `;
     } else {
@@ -358,7 +372,10 @@
         <a href="${p}skills.html" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl ${isSkills ? 'bg-emerald-600/35 text-white border border-emerald-400/60 font-bold' : 'bg-emerald-500/15 text-emerald-100 hover:bg-emerald-500/25 font-semibold'} text-[13px]">
           ${ICONS.tools}<span>Ferramentas</span>
         </a>
-        <a href="${p}sobre.html" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl bg-white/5 text-slate-200 hover:bg-white/10 font-semibold text-[13px] col-span-2 sm:col-span-3">
+        <a href="${p}minha-lista.html" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl ${opts.page === 'mylist' ? 'bg-rose-600/35 text-white border border-rose-400/60 font-bold' : 'bg-rose-500/15 text-rose-100 hover:bg-rose-500/25 font-semibold'} text-[13px]">
+          ${ICONS.bookmark}<span>Minha Lista</span>
+        </a>
+        <a href="${p}sobre.html" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl bg-white/5 text-slate-200 hover:bg-white/10 font-semibold text-[13px] sm:col-span-2">
           ${ICONS.info}<span>Sobre, Curadoria &amp; Contato</span>
         </a>
       `;
@@ -518,6 +535,7 @@
               <ul class="space-y-2 text-[14px]">
                 <li><a href="${p}index.html?view=home" class="text-slate-300 hover:text-white transition-colors">Início</a></li>
                 <li><a href="${p}explorar/" class="text-slate-300 hover:text-white transition-colors">Explorar Catálogo (126)</a></li>
+                <li><a href="${p}minha-lista.html" class="text-rose-200 hover:text-white transition-colors">Minha Lista (Salvos &amp; Estudados)</a></li>
                 <li><a href="${p}criadores/" class="text-slate-300 hover:text-white transition-colors">Perfis de Criadores (50)</a></li>
                 <li><a href="${p}estilos/" class="text-slate-300 hover:text-white transition-colors">Enciclopédia de Estilos (17)</a></li>
                 <li><a href="${p}insights.html" class="text-indigo-200 hover:text-white transition-colors">Radar IA (${window.MOTIONFLIX_CONFIG.radarCadence})</a></li>
@@ -532,6 +550,7 @@
                 <li><a href="${p}sobre.html#curadoria" class="text-slate-300 hover:text-white transition-colors">Como curamos o conteúdo</a></li>
                 <li><a href="${p}sobre.html#contato" class="text-slate-300 hover:text-white transition-colors">Contato &amp; sugestões</a></li>
                 <li><a href="${p}sobre.html#remocao" class="text-rose-200 hover:text-white transition-colors">Pedido de remoção de conteúdo</a></li>
+                <li><a href="${p}feed.xml" target="_blank" rel="noopener noreferrer" class="text-amber-200 hover:text-white transition-colors">Assinar Radar IA via RSS (feed.xml)</a></li>
               </ul>
               <p class="pt-2 text-[13px] text-slate-300 leading-relaxed">
                 Todos os vídeos, reels e templates pertencem aos seus criadores originais e apontam diretamente para as fontes oficiais.
