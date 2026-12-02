@@ -127,13 +127,6 @@ const DEFAULT_INSIGHTS = [
 
         <p>A tecnologia não apaga a existência do artesanal — <strong>ela o tira da linha de produção comercial de volume</strong>. Hoje, o trabalho 100% artesanal fecha a conta como <strong>obra autoral ou boutique de alto valor agregado</strong>. Já na demanda recorrente de VTs, campanhas e redes sociais, competir no ritmo manual lento contra fluxos potencializados por IA gera exaustão e perda de espaço.</p>
 
-        <figure class="my-8">
-          <div class="rounded-2xl overflow-hidden border border-white/10 bg-black/40 shadow-xl">
-            <img src="assets/ilustracao-artesanal-escala.jpg" alt="Contraste editorial entre ferramentas manuais artesanais de fotografia e edição à esquerda e estação digital moderna com múltiplas sequências organizadas em escala à direita" class="w-full h-auto block" loading="lazy">
-          </div>
-          <figcaption class="mt-3 text-xs sm:text-[13px] text-slate-400 leading-relaxed">Do ofício solitário peça por peça à linha de produção inteligente: o mercado se dividiu entre o trabalho boutique de ateliê e o pipeline escalável.</figcaption>
-        </figure>
-
         <p>Em uma conversa recente com um amigo editor que enfrentava justamente esse gargalo em VTs manuais, chegamos a uma virada simples de mentalidade:</p>
 
         <blockquote class="border-l-2 border-orange-400 pl-5 py-1 my-7 text-lg sm:text-[19px] text-slate-100 leading-relaxed italic">
