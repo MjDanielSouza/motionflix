@@ -30,21 +30,18 @@ const DEFAULT_INSIGHTS = [
 
       <div class="my-7 rounded-2xl border border-white/10 bg-slate-950/80 p-4 md:p-5 shadow-2xl">
         <div class="flex items-center justify-between mb-3">
-          <span class="text-[11px] uppercase tracking-[0.18em] font-semibold text-amber-400">Arquivo Pessoal · 1997 → Atualidade</span>
-          <span class="text-[11px] text-slate-500">Trajetória real no audiovisual</span>
+          <span class="text-[11px] uppercase tracking-[0.18em] font-semibold text-amber-400">Arquivo Pessoal · 1998 → Anos 2000</span>
+          <span class="text-[11px] text-slate-500">Série autoral @7danielsouza</span>
         </div>
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-3">
-          <figure class="rounded-xl overflow-hidden border border-white/10 bg-black/50 flex flex-col">
-            <img src="assets/arquivo-daniel-1997-ilha.jpg" alt="Arquivo pessoal de Daniel Souza em 1997/98 operando uma ilha real de edição linear em fita com monitores CRT, decks de fita e mesa controladora" class="w-full h-56 object-cover object-center" loading="lazy">
-            <figcaption class="p-3 text-xs text-slate-400 border-t border-white/5 flex-1"><strong class="text-slate-200">1997–98 · Ilha Linear em Fita:</strong> monitores CRT, decks <em>tape-to-tape</em> e mesa controladora física — antes do computador virar padrão.</figcaption>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <figure class="rounded-xl overflow-hidden border border-white/10 bg-black/50">
+            <img src="assets/trajetoria-01-1998-ilha.jpg" alt="1998: Esse sou eu em 1998, editando em fita na ilha da TV — 28 anos depois eu faço filme com IA" class="w-full h-auto block" loading="lazy">
           </figure>
-          <figure class="rounded-xl overflow-hidden border border-white/10 bg-black/50 flex flex-col">
-            <img src="assets/arquivo-daniel-1997-camera.jpg" alt="Arquivo pessoal de Daniel Souza nos anos 90 operando câmera profissional de ombro em fita" class="w-full h-56 object-cover object-top" loading="lazy">
-            <figcaption class="p-3 text-xs text-slate-400 border-t border-white/5 flex-1"><strong class="text-slate-200">Anos 90 · Captação de Campo:</strong> câmera profissional de ombro, quando cada minuto gravado exigia fita física e precisão.</figcaption>
+          <figure class="rounded-xl overflow-hidden border border-white/10 bg-black/50">
+            <img src="assets/trajetoria-02-1998-fita.jpg" alt="1998: Era tudo em fita — sem desfazer, aprendi a pensar antes de apertar o botão" class="w-full h-auto block" loading="lazy">
           </figure>
-          <figure class="rounded-xl overflow-hidden border border-white/10 bg-black/50 flex flex-col">
-            <img src="assets/arquivo-daniel-set-producao.jpg" alt="Bastidores de produção moderna de Daniel Souza com câmera Cinema EOS, teleprompter, difusor overhead, boom e chroma key" class="w-full h-56 object-cover object-center" loading="lazy">
-            <figcaption class="p-3 text-xs text-slate-400 border-t border-white/5 flex-1"><strong class="text-slate-200">Produção Moderna · Set Digital:</strong> câmera de cinema digital, teleprompter, controle de luz e chroma key prontos para pós-produção híbrida.</figcaption>
+          <figure class="rounded-xl overflow-hidden border border-white/10 bg-black/50">
+            <img src="assets/trajetoria-03-anos-2000-nle.jpg" alt="Anos 2000: Troquei de programa umas cinco vezes — Edius, Final Cut, Premiere, After Effects, Resolve, Cinema 4D" class="w-full h-auto block" loading="lazy">
           </figure>
         </div>
       </div>
@@ -63,10 +60,21 @@ const DEFAULT_INSIGHTS = [
 
       <p class="text-slate-300 leading-relaxed mb-6">Eles falavam mal, criticavam a textura do sensor e defendiam o grão do filme fotográfico com unhas e dentes. E, olhando apenas para aquela primeira geração de câmeras digitais, parecia mesmo que tinham razão. <strong>Mas todo início é assim.</strong> Enquanto zombavam das limitações da versão 1.0, os sensores digitais deram saltos absurdos, o limite de 36 poses por rolo evaporou, o custo por clique caiu a zero e a entrega nos eventos saiu de dias de laboratório para visualização instantânea na tela. Hoje, toda vez que ouço alguém repetir <em>"a IA nunca vai funcionar, nunca vai chegar na nossa qualidade"</em>, é exatamente a mesma frase dos fotógrafos de filme nos eventos — só mudou a ferramenta.</p>
 
-      <figure class="my-6 rounded-2xl overflow-hidden border border-white/10 bg-black/50 shadow-2xl">
-        <img src="assets/ilustracao-fotografos-filme-vs-digital.jpg" alt="Fotografia editorial documental comparando uma câmera analógica SLR 35mm com rolos de filme fotográfico e mesa de luz de negativos à esquerda, e uma câmera digital moderna com foto de evento na tela LCD e cartão SD à direita" class="w-full h-auto block" loading="lazy">
-        <figcaption class="px-4 py-3 text-xs text-slate-400 border-t border-white/5 bg-slate-950/70"><strong>Do Rolo de 36 Poses ao Cartão de Memória:</strong> na cobertura de eventos, quem julgou a fotografia digital pela geração 1.0 subestimou o ritmo com que o mercado abandonaria o laboratório químico.</figcaption>
-      </figure>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6 items-start">
+        <figure class="rounded-2xl overflow-hidden border border-white/10 bg-black/50 shadow-xl">
+          <img src="assets/trajetoria-04-antes-tripe.jpg" alt="Antes: Carreguei muito tripé — cobri evento, reportagem e campanha. É assim que você aprende luz, lente e enquadramento." class="w-full h-auto block" loading="lazy">
+        </figure>
+        <div class="space-y-4">
+          <figure class="rounded-2xl overflow-hidden border border-white/10 bg-black/50 shadow-xl">
+            <img src="assets/ilustracao-fotografos-filme-vs-digital.jpg" alt="Fotografia documental comparando câmera analógica SLR 35mm com rolos de filme fotográfico e mesa de luz de negativos à esquerda, e câmera digital moderna com foto de evento na tela LCD e cartão SD à direita" class="w-full h-auto block" loading="lazy">
+            <figcaption class="px-4 py-3 text-xs text-slate-400 border-t border-white/5 bg-slate-950/70"><strong>Do Rolo de 36 Poses ao Cartão de Memória:</strong> na cobertura de eventos, quem julgou o digital pela versão 1.0 subestimou a velocidade da virada.</figcaption>
+          </figure>
+          <figure class="rounded-2xl overflow-hidden border border-white/10 bg-black/50 shadow-xl">
+            <img src="assets/arquivo-daniel-set-producao.jpg" alt="Bastidores reais de set audiovisual de Daniel Souza com câmera de cinema digital, teleprompter, difusor overhead, boom e chroma key" class="w-full max-h-72 object-cover object-center block" loading="lazy">
+            <figcaption class="px-4 py-3 text-xs text-slate-400 border-t border-white/5 bg-slate-950/70"><strong>No Set de Produção:</strong> luz, lente, enquadramento e direção aprendidos na prática de campo.</figcaption>
+          </figure>
+        </div>
+      </div>
 
       <div class="my-7 rounded-2xl border border-white/10 bg-slate-950/90 p-5 md:p-6 shadow-xl">
         <div class="flex flex-wrap items-baseline justify-between gap-2 mb-5 pb-3 border-b border-white/10">
@@ -122,9 +130,16 @@ const DEFAULT_INSIGHTS = [
       </div>
 
       <h3 class="text-xl font-bold text-white mt-8 mb-4">2. A Lei Fria da Competitividade: Por Que Nenhum Setor Fica de Fora</h3>
-      <p class="text-slate-300 leading-relaxed mb-4">Muita gente ainda pergunta: <em>"Daniel, isso vale só para edição de vídeo?"</em> A resposta curta é <strong>não</strong>. Qualquer área que dependa de <strong>trabalho cognitivo repetitivo — aquela "demanda braçal de mente"</strong> executada na frente de um computador ou celular — vai ser redesenhada pela tecnologia. Edição, motion design, redação, design gráfico, atendimento, financeiro, programação: todos estão no mesmo barco.</p>
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center my-6">
+        <div class="md:col-span-7 space-y-4">
+          <p class="text-slate-300 leading-relaxed">Muita gente ainda pergunta: <em>"Daniel, isso vale só para edição de vídeo?"</em> A resposta curta é <strong>não</strong>. Qualquer área que dependa de <strong>trabalho cognitivo repetitivo — aquela "demanda braçal de mente"</strong> executada na frente de um computador ou celular — vai ser redesenhada pela tecnologia. Edição, motion design, redação, design gráfico, atendimento, financeiro, programação: todos estão no mesmo barco.</p>
 
-      <p class="text-slate-300 leading-relaxed mb-4">O motivo não é ideológico nem modismo; é <strong>competitividade pura</strong>. É uma empresa disputando espaço com outra. Se a concorrente entrega o mesmo resultado (ou melhor) com custo menor e em menos tempo usando IA, quem ignora a tecnologia perde margem e clientes. Quem insiste em trabalhar exatamente no mesmo modelo manual de 5 anos atrás corre o risco real de ser um dos primeiros cortados em uma reestruturação.</p>
+          <p class="text-slate-300 leading-relaxed">O motivo não é ideológico nem modismo; é <strong>competitividade pura</strong>. Quem viveu 28 anos em redação e ilha de TV sabe: <em>o jornal não espera</em>. Se uma empresa consegue entregar com custo menor e em menos tempo usando IA, a concorrente não tem escolha. Quem insiste em trabalhar exatamente no mesmo modelo manual de 5 anos atrás corre o risco real de ser um dos primeiros cortados em uma reestruturação.</p>
+        </div>
+        <figure class="md:col-span-5 rounded-2xl overflow-hidden border border-white/10 bg-black/50 shadow-xl">
+          <img src="assets/trajetoria-05-tv-prazo.jpg" alt="TV: Sempre com hora pra entregar — TV Tapajós, Canal 21, Rede Massa, SECOM e RIC Record. Em 28 anos isso nunca mudou." class="w-full h-auto block" loading="lazy">
+        </figure>
+      </div>
 
       <ul class="list-disc list-inside space-y-2.5 text-slate-300 mb-6 bg-slate-900/50 p-5 rounded-xl border border-white/5">
         <li><strong>Prêmio salarial real (PwC 2026 Global AI Jobs Barometer):</strong> em mais de 1 bilhão de vagas analisadas em 27 países, posições que exigem domínio de IA oferecem um <strong>prêmio salarial médio de 62%</strong> (acima dos 56%–57% do ano anterior) e cresceram <strong>69%</strong>, contra apenas 9% do mercado geral.</li>
@@ -297,10 +312,14 @@ const DEFAULT_INSIGHTS = [
 
       <p class="text-slate-300 leading-relaxed mb-6">A resposta é direta: <strong>só vira genérico se você deixar a IA dirigir sozinha.</strong> Por natureza estatística, todo modelo de IA treinou na média da internet — se você entrega um pedido raso, ele devolve exatamente isso: <strong>a média sem alma</strong>. O que rompe essa barreira e transforma velocidade tecnológica em <strong>arte personalizada</strong> é justamente o ativo que nenhum algoritmo tem sozinho: <strong>o seu <em>know-how</em>, o seu repertório visual, a sua vivência de mercado e o seu toque humano.</strong></p>
 
-      <figure class="my-6 rounded-2xl overflow-hidden border border-white/10 bg-black/50 shadow-2xl">
-        <img src="assets/ilustracao-motorista-mentor-criativo.jpg" alt="Retrato editorial documental de Daniel Souza no estúdio analisando folhas de contato fotográficas e desenhando storyboards à mão em frente ao monitor de referência" class="w-full h-auto block" loading="lazy">
-        <figcaption class="px-4 py-3 text-xs text-slate-400 border-t border-white/5 bg-slate-950/70"><strong>O Mentor Criativo no Volante:</strong> a IA entrega potência e escala, mas o repertório acumulado, o rascunho autoral e o critério humano continuam definindo o que é arte de verdade.</figcaption>
-      </figure>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+        <figure class="rounded-2xl overflow-hidden border border-white/10 bg-black/50 shadow-2xl">
+          <img src="assets/trajetoria-06-agora-ia.jpg" alt="Agora: Hoje eu não filmo mais — eu escolho a cena, escrevo e monto. Mudou a ferramenta, não o trabalho. E quando o resultado sai errado, são os 28 anos de ilha que me avisam." class="w-full h-auto block" loading="lazy">
+        </figure>
+        <figure class="rounded-2xl overflow-hidden border border-amber-500/30 bg-black/50 shadow-2xl">
+          <img src="assets/trajetoria-07-poster-trajetoria.jpg" alt="Pôster Trajetória 1998 — 2026 de Daniel Souza: 28 anos evoluindo da ilha de TV à direção criativa com IA" class="w-full h-auto block" loading="lazy">
+        </figure>
+      </div>
 
       <p class="text-slate-300 leading-relaxed mb-4">Nessa equação, <strong>a IA é o motor; você é o motorista e o mentor criativo do processo.</strong> Veja na prática os 4 pilares para dirigir a inteligência entregando mais rápido e sendo competitivo sem abrir mão da sua assinatura artística:</p>
 
@@ -314,14 +333,19 @@ const DEFAULT_INSIGHTS = [
       <h3 class="text-xl font-bold text-white mt-8 mb-4">6. Uma Pergunta Inevitável: Quem Sou Eu Nessa Revolução Industrial das IAs?</h3>
       <p class="text-slate-300 leading-relaxed mb-4">A fita linear não desapareceu porque era ruim para a época dela; o filme fotográfico nos eventos não saiu de cena por falta de beleza. Eles foram superados porque surgiu uma forma muito mais ágil, acessível e competitiva de entregar valor.</p>
 
-      <div class="p-6 rounded-2xl bg-gradient-to-br from-amber-500/10 via-slate-900/90 to-rose-500/10 border border-amber-500/30 mb-6 space-y-3">
-        <p class="text-slate-200 font-medium">Diante dessa nova Revolução Industrial das IAs, cada profissional hoje está escolhendo — consciente ou inconscientemente — um de três papéis:</p>
-        <ul class="list-disc list-inside space-y-2 text-sm text-slate-300">
-          <li><strong class="text-slate-100">O resistente nostálgico:</strong> que olha para a versão inicial da tecnologia, repete <em>"nunca vai funcionar"</em> e acorda tarde demais em um mercado que já virou a página;</li>
-          <li><strong class="text-slate-100">O apertador de botão genérico:</strong> que deixa a máquina no piloto automático e disputa migalhas produzindo conteúdo sem vida, fácil de substituir;</li>
-          <li><strong class="text-amber-300">O Motorista e Mentor Criativo:</strong> o profissional que soma anos de <em>know-how</em>, olhar artístico e domínio de processo ao poder da IA — entregando em escala competitiva, com alma humana e alto valor real.</li>
-        </ul>
-        <p class="text-base text-white font-bold pt-2 border-t border-white/10">A tecnologia já está ligada e na pista. A pergunta que fica para cada editor, motion designer, criador e empreendedor é simples e direta: <em>quem sou eu nessa Revolução Industrial das IAs?</em></p>
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-6 items-center my-6">
+        <div class="md:col-span-7 p-6 rounded-2xl bg-gradient-to-br from-amber-500/10 via-slate-900/90 to-rose-500/10 border border-amber-500/30 space-y-3">
+          <p class="text-slate-200 font-medium">Diante dessa nova Revolução Industrial das IAs, cada profissional hoje está escolhendo — consciente ou inconscientemente — um de três papéis:</p>
+          <ul class="list-disc list-inside space-y-2 text-sm text-slate-300">
+            <li><strong class="text-slate-100">O resistente nostálgico:</strong> que olha para a versão inicial da tecnologia, repete <em>"nunca vai funcionar"</em> e acorda tarde demais em um mercado que já virou a página;</li>
+            <li><strong class="text-slate-100">O apertador de botão genérico:</strong> que deixa a máquina no piloto automático e disputa migalhas produzindo conteúdo sem vida, fácil de substituir;</li>
+            <li><strong class="text-amber-300">O Motorista e Mentor Criativo:</strong> o profissional que soma anos de <em>know-how</em>, olhar artístico e domínio de processo ao poder da IA — entregando em escala competitiva, com alma humana e alto valor real.</li>
+          </ul>
+          <p class="text-base text-white font-bold pt-2 border-t border-white/10">A tecnologia já está ligada e na pista. A pergunta que fica para cada editor, motion designer, criador e empreendedor é simples e direta: <em>quem sou eu nessa Revolução Industrial das IAs?</em></p>
+        </div>
+        <a href="https://www.instagram.com/p/De_0iEgm4CT/" target="_blank" rel="noopener noreferrer" class="md:col-span-5 block rounded-2xl overflow-hidden border border-white/15 hover:border-amber-400/60 transition-colors bg-black/50 shadow-2xl">
+          <img src="assets/trajetoria-08-autor-daniel.jpg" alt="Daniel Souza — Me segue que eu mostro como faço (@7danielsouza)" class="w-full h-auto block" loading="lazy">
+        </a>
       </div>
 
       <h3 class="text-xl font-bold text-white mt-8 mb-4">📚 Leituras Complementares no Motionflix</h3>
@@ -331,6 +355,7 @@ const DEFAULT_INSIGHTS = [
       </ul>
     `,
     relatedLinks: [
+      { label: "Instagram @7danielsouza — Série Original 'Trajetória 1998 — 2026'", url: "https://www.instagram.com/p/De_0iEgm4CT/" },
       { label: "OpenAI — Expanding Economic Opportunity with AI (Jobs Platform & Certifications)", url: "https://openai.com/index/expanding-economic-opportunity-with-ai/" },
       { label: "OpenAI — Work at the Frontier: AI's Effect on Freelance Work (Nov/2026)", url: "https://openai.com/index/ai-effect-on-freelance-work/" },
       { label: "PwC Global AI Jobs Barometer — Press Release & Benchmarks", url: "https://www.pwc.com/gx/en/news-room/press-releases/2025/ai-linked-to-a-fourfold-increase-in-productivity-growth.html" },
