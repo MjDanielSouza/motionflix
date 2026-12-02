@@ -4,6 +4,228 @@
 
 const DEFAULT_INSIGHTS = [
   {
+    id: "ins-016",
+    title: "11 Fundamentos de UI Motion em Código: Como Dirigir Claude Code, Codex ou Antigravity para Criar Animações Profissionais no Remotion",
+    slug: "guia-ui-motion-profissional-remotion-claude-code-codex-antigravity",
+    category: "Workflows & Ferramentas",
+    badgeColor: "from-red-600 via-rose-600 to-red-800",
+    date: "01 de Dezembro de 2026",
+    readTime: "14 min de leitura",
+    author: "Daniel Souza",
+    authorAvatar: "assets/daniel_souza.jpg",
+    authorInstagram: "https://www.instagram.com/7danielsouza/",
+    coverImage: "assets/capa-remotion-ui-motion.jpg",
+    summary: "Por que a maioria das animações geradas por IA parece um slide amador enquanto vídeos de UI Motion cinematográficos hipnotizam no feed? Neste manual ilustrado, reunimos os 11 fundamentos visuais que separam o motion amador do profissional — mapeados um a um para as APIs oficiais do Remotion — e ensinamos como dar embasamento técnico e dirigir Claude Code, OpenAI Codex ou Google Antigravity com prompts de diretor de arte.",
+    keyTakeaways: [
+      "Vocabulário técnico vence prompt genérico: pedir 'faça um vídeo moderno' gera animações lineares. Quando você dirige o agente citando fundamentos reais (Easing, Motion Blur, Pullback, Parallax, Match Cut, Track Matte, Mask Reveal, Split Text e Grain/Glow/SFX), o resultado muda de patamar.",
+      "Cada fundamento já tem pacote oficial no Remotion: combine @remotion/motion-blur, @remotion/transitions, @remotion/paths, @remotion/rough-notation, @remotion/captions, @remotion/media-utils, @remotion/sfx e @remotion/noise em um Motion Design System reutilizável.",
+      "Instale as Remotion Agent Skills antes do primeiro prompt: rodar npx create-video@latest --skills (ou usar os plugins oficiais de Claude Code e Codex) equipa a IA com /remotion-best-practices, evitando CSS transitions quebradas, flickering e bugs de render."
+    ],
+    contentHtml: `
+      <p class="text-lg text-slate-300 leading-relaxed mb-6 font-medium">Quem trabalha com vídeo e acompanha a onda de animações por código já percebeu um padrão claro: <strong>a mesma ferramenta (Remotion) gera resultados completamente opostos dependendo de quem escreve o prompt</strong>. Nas mãos de quem pede <em>"crie um vídeo animado explicando meu produto"</em>, a IA entrega blocos duros entrando em velocidade constante com cara de apresentação corporativa. Nas mãos de quem domina <strong>direção de arte, ritmo e terminologia de Motion Design</strong>, o mesmo agente entrega peças de <strong>UI Motion</strong> com acabamento digno de estúdio.</p>
+
+      <p class="text-slate-300 leading-relaxed mb-6">Neste guia ilustrado, abrimos a caixa-preta de como dar <strong>embasamento técnico real</strong> para agentes de código (<strong>Claude Code</strong>, <strong>OpenAI Codex</strong> e <strong>Google Antigravity</strong>) dominarem os <strong>11 movimentos e acabamentos essenciais do UI Motion moderno</strong> usando o ecossistema oficial do <strong>Remotion</strong>.</p>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">1. Referências Visuais em Ação: O Que Já Está Sendo Feito com Remotion + IA</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">Antes de entrar nos fundamentos e nos prompts, vale assistir na prática como dashboards, sliders de comparação, timelines estilizadas, gráficos animados e <em>lower thirds</em> já estão sendo construídos hoje diretamente com agentes de código + Remotion Studio:</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+        <div class="rounded-2xl overflow-hidden border border-white/10 bg-black/50 shadow-xl">
+          <div class="relative aspect-video w-full">
+            <iframe class="w-full h-full" src="https://www.youtube.com/embed/5lCoz9QSxhY" title="Create Insane Motion Graphics with Claude Code + Remotion" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <p class="px-4 py-3 text-xs text-slate-400 border-t border-white/5"><strong>SaaS UI Motion &amp; Gráficos:</strong> dashboards, comparação antes/depois e visualização de dados dirigidos no Remotion Studio.</p>
+        </div>
+        <div class="rounded-2xl overflow-hidden border border-white/10 bg-black/50 shadow-xl">
+          <div class="relative aspect-video w-full">
+            <iframe class="w-full h-full" src="https://www.youtube.com/embed/QZQqxNepbzs" title="How I Make Motion Graphics Just by Typing to Claude" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <p class="px-4 py-3 text-xs text-slate-400 border-t border-white/5"><strong>Timelines &amp; Prompts Reutilizáveis:</strong> fluxo prático criando cards de timeline, gráficos e overlays editáveis apenas conversando com o agente.</p>
+        </div>
+      </div>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">2. Setup em 3 Minutos: Claude Code vs. OpenAI Codex vs. Google Antigravity</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">O erro nº 1 de quem tenta gerar motion com IA é abrir o chat em uma pasta vazia sem instalar as <strong>Remotion Agent Skills</strong>. Sem essas regras oficiais, o modelo mistura animações CSS comuns com código React — o que quebra ou pisca no render quadro a quadro.</p>
+
+      <pre class="p-4 rounded-xl bg-black/60 border border-white/10 text-xs text-rose-200 overflow-x-auto leading-relaxed mb-6"># 1. Cria um projeto Remotion já com as Agent Skills oficiais (/remotion-best-practices, etc.)
+npx create-video@latest --skills
+
+# (Ou adicione as skills em um projeto já existente:)
+npx remotion skills add
+# Alternativa via CLI universal de skills:
+npx skills add remotion-dev/skills
+
+# 2. Instala os pacotes oficiais que cobrem os 11 fundamentos de UI Motion
+npx remotion add @remotion/motion-blur @remotion/transitions @remotion/paths @remotion/rough-notation @remotion/captions @remotion/media-utils @remotion/sfx @remotion/noise</pre>
+
+      <div class="overflow-x-auto my-6">
+        <table class="w-full text-left border-collapse border border-white/10 rounded-xl overflow-hidden bg-slate-900/60 text-sm">
+          <thead>
+            <tr class="bg-white/5 text-slate-200 border-b border-white/10">
+              <th class="p-3 font-semibold">Agente</th>
+              <th class="p-3 font-semibold">Integração Oficial com Remotion</th>
+              <th class="p-3 font-semibold">Ponto Forte no Motion</th>
+              <th class="p-3 font-semibold">Cenário Ideal</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-white/5 text-slate-300">
+            <tr>
+              <td class="p-3 font-medium text-white">Claude Code</td>
+              <td class="p-3">Plugin oficial <code>remotion-dev/claude-code-plugin</code> + slash commands (<code>/remotion-best-practices</code>, <code>/remotion-create</code>)</td>
+              <td class="p-3">Excelente arquitetura em React/TypeScript; estrutura múltiplas cenas modulares sem quebrar tipagem.</td>
+              <td class="p-3">Construir projetos completos multi-cena e refatorar <em>Motion Design Systems</em>.</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-medium text-white">OpenAI Codex</td>
+              <td class="p-3">Plugin oficial <code>remotion-dev/codex-plugin</code> (app desktop ou CLI com <code>remotion-dev/skills</code>)</td>
+              <td class="p-3">Forte em matemática de interpolação, SVG paths, manipulação de timestamps de áudio e automação em lote.</td>
+              <td class="p-3">Gerar cenas precisas a partir de specs detalhadas e pipelines em escala.</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-medium text-white">Google Antigravity</td>
+              <td class="p-3">Workspace local com <code>remotion-dev/skills</code> + <strong>Browser Integrado</strong> + visão multimodal</td>
+              <td class="p-3">Além de programar e subir o <code>Remotion Studio</code>, abre o preview no browser integrado e faz QA visual de cada frame.</td>
+              <td class="p-3">Editores e motion designers que querem ver, revisar e iterar cada frame no mesmo ambiente.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="p-4 rounded-xl bg-red-500/10 border border-red-500/30 text-sm text-rose-100 mb-6">
+        <strong>Workflow de Estúdio:</strong> mantenha sempre o <strong>Remotion Studio</strong> aberto em um terminal (<code>npx remotion studio</code>) enquanto conversa com o agente em outro. A cada bloco criado, dê play na timeline para validar ritmo e espaçamento <em>antes</em> de avançar para o próximo bloco.
+      </div>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">3. Os 11 Fundamentos do UI Motion Profissional (Mapeados para APIs do Remotion)</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">O que separa uma animação amadora de uma peça cinematográfica não é um filtro mágico, mas a <strong>combinação disciplinada de 11 fundamentos divididos em 4 pilares</strong>. Use este glossário ilustrado para dar instruções exatas ao seu agente:</p>
+
+      <h4 class="text-base font-bold text-white mt-6 mb-3">Bloco A — Física &amp; Espaço (O Peso do Movimento)</h4>
+      <figure class="my-5 rounded-2xl overflow-hidden border border-white/10 bg-black/50 shadow-2xl">
+        <img src="assets/ilustracao-ui-motion-fisica.jpg" alt="Diagrama visual de Física e Espaço em UI Motion: Easing, Motion Blur, Pullback e Parallax" class="w-full h-auto block" loading="lazy">
+        <figcaption class="px-4 py-3 text-xs text-slate-400 border-t border-white/5 bg-slate-950/70"><strong>Bloco A — Física &amp; Espaço:</strong> curva Bezier com <em>onion skin</em> (Easing), rastro direcional com velocímetro real (Motion Blur), recuo de câmera revelando o painel (Pullback) e camadas 2.5D em velocidades distintas (Parallax).</figcaption>
+      </figure>
+
+      <ul class="list-disc list-inside space-y-3 text-slate-300 mb-6 bg-slate-900/50 p-5 rounded-xl border border-white/5">
+        <li><strong>1. Easing (Curvas de Velocidade):</strong> nada no mundo real sai do zero para a velocidade máxima instantaneamente. O movimento precisa acelerar e frear com suavidade (<em>Ease In-Out</em> / <em>Ease Out Expo</em>). <strong>No Remotion:</strong> <code>interpolate()</code> com <code>Easing.bezier(0.16, 1, 0.3, 1)</code>, <code>spring({ damping: 14, stiffness: 180 })</code>, <code>evolvePath()</code> (<code>@remotion/paths</code>) para desenhar curvas e <code>&lt;Trail&gt;</code> (<code>@remotion/motion-blur</code>) para rastros estilo <em>onion skin</em>.</li>
+        <li><strong>2. Motion Blur (Rastro de Velocidade):</strong> quanto mais rápido um card cruza a tela, maior o desfoque direcional — isso elimina o aspecto "travado" de quadros secos. <strong>No Remotion:</strong> envolva o componente animado em <code>&lt;HtmlInCanvasMotionBlur&gt;</code> ou <code>&lt;CameraMotionBlur&gt;</code> (<code>@remotion/motion-blur</code>) com <code>shutterAngle={180}</code> e <code>samples={10}</code>.</li>
+        <li><strong>3. Pullback (Recuo de Câmera):</strong> começar fechado em um microdetalhe luminoso (uma barra de gráfico ou métrica-chave) e recuar a câmera até revelar o painel inteiro cria curiosidade imediata nos primeiros 2 segundos. <strong>No Remotion:</strong> interpole <code>transform: scale(4.5 → 1)</code> com <code>Easing.out(Easing.exp)</code> e <code>transformOrigin</code> ancorado no elemento focal.</li>
+        <li><strong>4. Parallax (Profundidade em Camadas):</strong> mover fundo, plano médio e primeiro plano em velocidades diferentes cria profundidade 2.5D sem render 3D pesado. <strong>No Remotion:</strong> 3 camadas com multiplicadores distintos de <code>translateX</code> (<code>0.3x</code>, <code>0.75x</code>, <code>1.25x</code>) guiados por <code>useCurrentFrame()</code>.</li>
+      </ul>
+
+      <h4 class="text-base font-bold text-white mt-6 mb-3">Blocos B &amp; C — Transições &amp; Tipografia Cinética</h4>
+      <figure class="my-5 rounded-2xl overflow-hidden border border-white/10 bg-black/50 shadow-2xl">
+        <img src="assets/ilustracao-ui-motion-transicoes.jpg" alt="Diagrama visual de Transições e Tipografia Cinética: Match Cut, Track Matte, Mask Reveal e Split Text" class="w-full h-auto block" loading="lazy">
+        <figcaption class="px-4 py-3 text-xs text-slate-400 border-t border-white/5 bg-slate-950/70"><strong>Blocos B &amp; C — Continuidade &amp; Leitura:</strong> continuidade geométrica entre cenas (Match Cut), tipografia como janela vazada (Track Matte), entrada limpa por linha-guia (Mask Reveal) e waveform sincronizada acendendo pílulas de texto (Split Text).</figcaption>
+      </figure>
+
+      <ul class="list-disc list-inside space-y-3 text-slate-300 mb-6 bg-slate-900/50 p-5 rounded-xl border border-white/5">
+        <li><strong>5. Match Cut (Continuidade de Forma):</strong> um elemento geométrico da Cena 1 (como o círculo vermelho de <code>REC</code>) mantém centro, raio e cor e se transforma organicamente no pino de um <em>toggle switch</em> na Cena 2. <strong>No Remotion:</strong> elemento âncora compartilhado entre cenas ou morphing vetorial com <code>interpolatePath()</code> (<code>@remotion/paths</code>).</li>
+        <li><strong>6. Track Matte (Tipografia como Janela):</strong> em vez de preencher letras com cor chapada, o contorno tipográfico vira uma janela recortando luz, grid ou outra cena passando por dentro. <strong>No Remotion:</strong> SVG <code>&lt;mask&gt;</code> / <code>&lt;clipPath&gt;</code> ou <code>background-clip: text</code> animado por frame.</li>
+        <li><strong>7. Wipe (Varredura Direcional):</strong> uma cena empurra ou varre fisicamente a anterior — ideal para comparações "Antes × Depois" e checklists. <strong>No Remotion:</strong> <code>&lt;TransitionSeries&gt;</code> + <code>wipe({ direction: 'from-left' })</code> ou <code>slide()</code> de <code>@remotion/transitions</code>.</li>
+        <li><strong>8. Glitch (Quebra de Ritmo Controlada):</strong> micro-cortes rápidos de 4 a 6 frames com deslocamento RGB para pontuar viradas de assunto. <strong>No Remotion:</strong> <em>nunca</em> use <code>Math.random()</code>; use <code>random("glitch-" + frame)</code> combinado com <code>clip-path: inset(...)</code> fatiado e atualização em degraus (<em>posterization</em>).</li>
+        <li><strong>9. Mask Reveal (Revelação por Fenda):</strong> a palavra desliza limpa para fora de trás de uma linha-guia fina, com precisão editorial. <strong>No Remotion:</strong> container <code>overflow: hidden</code> colado a uma linha SVG animada (<code>scaleX: 0 → 1</code>) enquanto o texto sobe via <code>translateY(115% → 0%)</code>.</li>
+        <li><strong>10. Split Text + Waveform (Sincronia com a Voz):</strong> dividir a frase palavra por palavra acendendo no tempo exato da locução — com uma <em>waveform</em> viva acompanhando o áudio — multiplica a retenção no feed vertical. <strong>No Remotion:</strong> transcrição via <code>@remotion/install-whisper-cpp</code>, blocos com <code>createTikTokStyleCaptions()</code> (<code>@remotion/captions</code>) e onda real com <code>useAudioData()</code> + <code>visualizeAudioWaveform()</code> (<code>@remotion/media-utils</code>).</li>
+      </ul>
+
+      <h4 class="text-base font-bold text-white mt-6 mb-3">Bloco D — Safe Zones 9:16 &amp; Acabamento Sensorial (O "Molho Secreto")</h4>
+      <figure class="my-5 rounded-2xl overflow-hidden border border-white/10 bg-black/50 shadow-2xl">
+        <img src="assets/ilustracao-ui-motion-safezones.jpg" alt="Infográfico de Safe Zones 9:16 para Reels e pilha de acabamento sensorial: Grain, Glow e SFX" class="w-full h-auto block" loading="lazy">
+        <figcaption class="px-4 py-3 text-xs text-slate-400 border-t border-white/5 bg-slate-950/70"><strong>Bloco D — Enquadramento &amp; Polimento:</strong> gabarito vertical 9:16 respeitando margens seguras de Reels/Shorts à esquerda; pilha de acabamento com <em>Film Grain</em>, <em>Glow</em> + rabisco à mão (<code>@remotion/rough-notation</code>) e <em>Sound Design</em> sincronizado à direita.</figcaption>
+      </figure>
+
+      <ul class="list-disc list-inside space-y-3 text-slate-300 mb-6 bg-slate-900/50 p-5 rounded-xl border border-white/5">
+        <li><strong>11. Grain, Glow, Rabiscos Orgânicos &amp; Sound Design:</strong>
+          <br>— <strong>Film Grain:</strong> ruído sutil (<code>4%</code> a <code>6%</code> de opacidade via SVG <code>&lt;feTurbulence&gt;</code> ou <code>@remotion/noise</code>) remove o aspecto plástico de vetor digital e elimina <em>color banding</em> em fundos escuros.
+          <br>— <strong>Glow Hierárquico:</strong> brilho controlado (<code>box-shadow</code> / <code>drop-shadow</code>) aplicado <em>somente</em> no ponto focal da cena.
+          <br>— <strong>Contraste Orgânico (Rabiscos à Mão):</strong> circular ou sublinhar palavras-chave com traço à mão sobre uma UI super geométrica usando <code>&lt;Circle&gt;</code> e <code>&lt;Underline&gt;</code> do pacote oficial <code>@remotion/rough-notation</code>.
+          <br>— <strong>Sound Design (SFX):</strong> use <code>&lt;Audio&gt;</code> (<code>@remotion/media</code>) com os efeitos CC0 prontos de <code>@remotion/sfx</code> (<code>whoosh</code>, <code>whip</code>, <code>mouseClick</code>, <code>ding</code>) cravados nos frames de transição e impacto.</li>
+      </ul>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">4. Como Dar Embasamento Técnico Para a IA (Os 4 Pilares do Briefing)</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">Para impedir que Claude Code, Codex ou Antigravity devolvam animações genéricas, nunca comece pelo roteiro solto. Estruture seu pedido nestes <strong>4 pilares</strong>:</p>
+      <ul class="list-disc list-inside space-y-2 text-slate-300 mb-6 bg-slate-900/50 p-5 rounded-xl border border-white/5">
+        <li><strong>1. Design Tokens + Safe Zones 9:16:</strong> entregue cores exatas em HEX, raio de borda, fonte (<code>@remotion/google-fonts</code>), grid de fundo e zonas seguras de Reels/Shorts (deixando os últimos <code>20%</code> inferiores e <code>10%</code> direitos livres dos botões do app).</li>
+        <li><strong>2. Arquitetura Modular por Cena:</strong> exija 1 arquivo por cena (<code>src/scenes/Scene01...tsx</code>) dentro de um <code>&lt;TransitionSeries&gt;</code>, com duração explícita (para vídeos didáticos de alta retenção, mire em <strong>3,5s a 4,5s por bloco</strong>).</li>
+        <li><strong>3. Transição-Assinatura:</strong> escolha uma transição recorrente conectando os blocos (ex.: <em>sweep</em> vertical de 6 frames com blur direcional + SFX <code>whip</code>) para manter unidade cinematográfica.</li>
+        <li><strong>4. Guardrails Determinísticos do Remotion:</strong> proíba CSS <code>transition</code>, <code>@keyframes</code>, <code>setTimeout</code> e <code>Math.random()</code>; tudo deve derivar de <code>useCurrentFrame()</code> e <code>random(seed)</code>. Construa em lotes de 3–4 cenas e valide no Studio antes de continuar.</li>
+      </ul>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">5. O Prompt-Mestre Pronto Para Copiar e Adaptar</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">Cole este briefing no <strong>Claude Code</strong>, <strong>OpenAI Codex</strong> ou <strong>Google Antigravity</strong> (já dentro do projeto com as skills instaladas). Ele já vem configurado na paleta cinematográfica <em>Dark Cinema + Vermelho #E50914</em> (basta trocar 1 token em <code>tokens.ts</code> se quiser adaptar para a cor da sua marca):</p>
+
+      <pre class="p-4 rounded-xl bg-black/60 border border-white/10 text-xs text-slate-200 overflow-x-auto leading-relaxed mb-6">/remotion-best-practices
+
+Atue como Diretor de Arte de UI Motion e Engenheiro Remotion Sênior.
+Vamos criar um vídeo vertical (1080x1920, 60fps, ~45-55s) em estilo Dark Cinema / UI Motion minimalista, estruturado como um Motion Design System reutilizável.
+
+1. DESIGN SYSTEM (TOKENS OBRIGATÓRIOS — crie src/design/tokens.ts)
+- Background: #0A0A0C + grid técnico sutil (48px, linhas rgba(255,255,255,0.04)) + vinheta cinematográfica.
+- Cards UI: #141418, borda 1px solid #2A2A32, borderRadius 24px, sombra profunda.
+- Cor protagonista de acento: Vermelho Cinema (#E50914) com glow focal (0 0 28px rgba(229,9,20,0.45)) + branco puro (#FFFFFF) para contraste máximo.
+- Tipografia: Inter ou Plus Jakarta Sans (@remotion/google-fonts), pesos 500, 700 e 800.
+- Safe Zones 9:16 (Reels/Shorts):
+  - Palco principal (UI demonstrativa): entre 16% e 60% da altura.
+  - Legenda cinética (Split Text): entre 64% e 80% da altura.
+  - Últimos 20% inferiores e 10% direitos livres de texto essencial.
+- Acabamento global: camada de Film Grain determinístico (opacidade 0.045) sobre toda a composição.
+
+2. COMPONENTES REUTILIZÁVEIS (src/components/)
+- UiCard: card dark fosco padronizado com entrada via spring() + glow opcional.
+- KineticCaption: legenda palavra por palavra (preparada para @remotion/captions) com destaque #E50914 na palavra-chave e suporte a &lt;Circle&gt; / &lt;Underline&gt; de @remotion/rough-notation.
+- DirectionalSweep: transição vertical rápida (6 frames) com blur direcional entre cenas.
+- SfxTrack: disparos sincronizados usando @remotion/sfx (whoosh, whip, mouseClick, ding) via &lt;Audio&gt; de @remotion/media.
+
+3. ESTRUTURA DE CENAS (src/scenes/ — 1 arquivo por bloco, ~4s cada)
+[TROQUE PELO SEU ROTEIRO DIVIDIDO EM CENAS, INDICANDO A TÉCNICA DE CADA BLOCO:]
+- Cena 01 (Gancho — 4s): Mini-timeline dark com playhead vermelho neon acendendo keyframes losango em 4 trilhas (posição, escala, opacidade, blur).
+- Cena 02 (Easing — 4s): Curva Bezier S desenhada com evolvePath() (@remotion/paths) + esfera com &lt;Trail&gt; (@remotion/motion-blur).
+- Cena 03 (Motion Blur — 4s): Card/botão deslizando com &lt;HtmlInCanvasMotionBlur&gt; (shutterAngle 180) + velocímetro calculando px/s em tempo real.
+- Cena 04 (Pullback — 4.5s): Câmera sai de scale(4.8) em uma barra vermelha luminosa até revelar um dashboard completo com Easing.out(Easing.exp).
+- Cena 05 (Parallax — 4s): 3 camadas horizontais de cards em velocidades 0.35x, 0.75x e 1.25x.
+- Cena 06 (Match Cut — 4s): Botão circular vermelho de REC mantém centro/forma e vira o pino de um toggle switch.
+- Cena 07 (Track Matte &amp; Mask Reveal — 4s): Texto vazado em SVG &lt;mask&gt; + revelação de título por fenda com linha guia vermelha.
+- Cena 08 (Wipe &amp; Glitch — 4s): Transição wipe() (@remotion/transitions) + corte glitch determinístico com random() em 5 frames.
+- Cena 09 (Split Text + Waveform — 4.5s): Waveform animada (@remotion/media-utils) com playhead acendendo pílulas sincronizadas à voz.
+- Cena 10 (Fechamento &amp; CTA — 4.5s): Convergência dos badges em resumo final + botão animado de CTA.
+
+4. GUARDRAILS OBRIGATÓRIOS
+- Zero CSS transitions, zero @keyframes, zero setTimeout: tudo 100% derivado de useCurrentFrame().
+- Zero Math.random(): use exclusivamente random(seed) do Remotion.
+- Etapa 1: crie primeiro tokens.ts, os componentes base e apenas as Cenas 01 a 04 para eu validar no Remotion Studio. Não avance para as demais cenas antes da minha revisão.</pre>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">6. Prompts de Segunda Passada: Do "Bom" ao "Impecável"</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">Assim como no After Effects, a mágica acontece no refinamento. Depois de ver o primeiro preview no <strong>Remotion Studio</strong>, aplique prompts curtos de direção:</p>
+      <div class="p-5 rounded-2xl bg-amber-500/10 border border-amber-500/30 mb-6 space-y-3 text-sm text-amber-100">
+        <p><strong>1. Ajustar física e tirar a cara de robô:</strong> <em>"As entradas da Cena 02 e Cena 04 estão lentas demais no início. Troque para <code>Easing.bezier(0.16, 1, 0.3, 1)</code>, encurte o tempo morto entre cenas para 6 frames e adicione um overshoot leve com <code>spring({ damping: 14, stiffness: 190 })</code> nos badges."</em></p>
+        <p><strong>2. Sincronizar tudo com sua voz real:</strong> <em>"Coloquei minha locução em <code>public/voz.wav</code>. Transcreva com <code>@remotion/install-whisper-cpp</code>, gere timestamps palavra por palavra com <code>createTikTokStyleCaptions()</code> e ajuste automaticamente o <code>from</code> e <code>durationInFrames</code> de cada cena para casar com a fala."</em></p>
+        <p><strong>3. QA Visual Automatizado antes do Render Final:</strong> <em>"Renderize 6 stills (<code>npx remotion still</code>) nos frames de pico das Cenas 01, 02, 04, 06, 09 e 10. Verifique legibilidade no celular e safe zones 9:16; corrija qualquer texto próximo das bordas antes de exportar o MP4 final em 1080×1920 a 60fps."</em></p>
+      </div>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">7. O Que Isso Muda no Dia a Dia do Editor de Vídeo e do Motion Designer</h3>
+      <ul class="list-disc list-inside space-y-2.5 text-slate-300 mb-6 bg-slate-900/50 p-5 rounded-xl border border-white/5">
+        <li><strong>Seu repertório de motion vale mais do que sintaxe:</strong> quem nunca editou vídeo não sabe por que um <em>Pullback</em> prende atenção ou por que <em>Film Grain</em> salva um fundo escuro. O editor e o motion designer já têm esse olhar — só precisam traduzi-lo em direção clara para o agente.</li>
+        <li><strong>Um projeto vira linha de produção:</strong> depois de aprovar seus componentes (<code>UiCard</code>, <code>KineticCaption</code>, <code>DirectionalSweep</code>, <code>SfxTrack</code>), gerar o 2º, 3º e 10º vídeo leva minutos trocando apenas o JSON de roteiro e a faixa de áudio.</li>
+        <li><strong>Ponte direta com sua ilha tradicional:</strong> quer misturar esse UI Motion com câmera real no Premiere Pro ou DaVinci Resolve? Exporte em <strong>ProRes 4444 com canal alpha</strong> (fundo transparente) ou gere uma timeline editável via <strong>OpenTimelineIO</strong> (<code>/remotion-render</code>).</li>
+      </ul>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">📚 Leituras Complementares no Motionflix</h3>
+      <ul class="list-disc list-inside space-y-2 text-slate-300">
+        <li><a href="insights.html#/remotion-vs-hyperframes-duelo-motores-video-codigo-benchmarks-tokens-comunidade-comandos" class="text-indigo-400 hover:underline">Remotion vs. HyperFrames: O Duelo dos Motores Open-Source de Vídeo por Código</a></li>
+        <li><a href="insights.html#/por-onde-comecar-ia-video-motion-google-ai-pro-antigravity-flow-mcp" class="text-indigo-400 hover:underline">Por Onde Começar na IA Para Vídeo &amp; Motion: Manual Prático do Editor Copiloto</a></li>
+      </ul>
+    `,
+    relatedLinks: [
+      { label: "YouTube — Create Insane Motion Graphics with Claude Code + Remotion", url: "https://www.youtube.com/watch?v=5lCoz9QSxhY" },
+      { label: "YouTube — How I Make Motion Graphics Just by Typing to Claude", url: "https://www.youtube.com/watch?v=QZQqxNepbzs" },
+      { label: "YouTube — Everything Claude Code + Remotion Can Do in 2026", url: "https://www.youtube.com/watch?v=OX80FZjHJ7o" },
+      { label: "GitHub — Remotion Agent Skills (remotion-dev/skills)", url: "https://github.com/remotion-dev/skills" },
+      { label: "GitHub — Remotion Claude Code Plugin", url: "https://github.com/remotion-dev/claude-code-plugin" },
+      { label: "GitHub — Remotion OpenAI Codex Plugin", url: "https://github.com/remotion-dev/codex-plugin" },
+      { label: "Remotion Docs — Motion Design Systems", url: "https://www.remotion.dev/docs/design-systems" },
+      { label: "Remotion Docs — Motion Blur (@remotion/motion-blur) & SFX (@remotion/sfx)", url: "https://www.remotion.dev/docs/motion-blur/" }
+    ],
+    tags: ["Remotion", "UI Motion", "Claude Code", "Codex", "Antigravity", "Prompt Engineering", "Motion Design System", "Reels"]
+  },
+  {
     id: "ins-014",
     title: "Por Onde Começar na IA Para Vídeo & Motion: O Manual Prático do Editor Copiloto (Google AI Pro, Antigravity, Flow e MCP)",
     slug: "por-onde-comecar-ia-video-motion-google-ai-pro-antigravity-flow-mcp",
