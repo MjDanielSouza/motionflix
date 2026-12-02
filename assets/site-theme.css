@@ -1,6 +1,7 @@
 /* ==========================================================================
-   MOTIONFLIX · Shared Design Tokens, Typography Floor & Accessibility (Fase 1)
+   MOTIONFLIX · Shared Design Tokens, Typography & Impeccable Craft Rules
    Evolui a identidade escura e cor por seção via variáveis de CSS, sem redesenho.
+   Referência: DESIGN.md & PRODUCT.md
    ========================================================================== */
 
 :root {
@@ -8,21 +9,74 @@
   --mf-surface: #14161F;
   --mf-surface-hover: #1B1E2B;
   --mf-border: #272A38;
+  --mf-hairline: rgba(255, 255, 255, 0.09);
+  --mf-hairline-strong: rgba(255, 255, 255, 0.16);
 
   /* Contraste >= 4.5:1 sobre #0B0C10 e #14161F (WCAG AA) */
   --mf-text-primary: #F8FAFC;
   --mf-text-secondary: #CBD5E1; /* ~12.5:1 em #0B0C10 */
   --mf-text-muted: #94A3B8;     /* ~6.6:1 em #14161F */
 
-  /* Cores por seção */
+  /* Cores por seção (1 acento por contexto, sem néon excessivo) */
   --mf-accent-brand: #E50914;
-  --mf-accent-brand-hover: #B20710;
-  --mf-accent-radar: #6366F1;
-  --mf-accent-tools: #10B981;
+  --mf-accent-brand-hover: #C20812;
+  --mf-accent-radar: #818CF8;
+  --mf-accent-tools: #34D399;
   --mf-focus-ring: #38BDF8;
 
   /* Piso mínimo legível de tipografia (13px) */
   --mf-font-min: 0.8125rem; /* 13px */
+
+  /* Curvas de movimento intencionais (Impeccable Motion Craft) */
+  --mf-ease-out: cubic-bezier(0.2, 0, 0, 1);
+  --mf-duration-fast: 150ms;
+  --mf-duration-base: 220ms;
+}
+
+/* ==========================================================================
+   Tipografia & Leitura (Impeccable /typeset)
+   - text-wrap: balance em títulos (elimina palavras órfãs na última linha)
+   - text-wrap: pretty em parágrafos (fluxo natural)
+   - tabular-nums em contadores, estatísticas e tabelas
+   ========================================================================== */
+h1, h2, h3 {
+  text-wrap: balance;
+}
+
+h1 {
+  letter-spacing: -0.025em;
+}
+
+h2 {
+  letter-spacing: -0.015em;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+.mf-prose {
+  max-width: 68ch;
+  line-height: 1.65;
+}
+
+.mf-tabular,
+table,
+[id*="count"],
+[id*="stat-"] {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Eyebrow editorial limpo (substitui "biscuit pills" acima de H1) */
+.mf-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: var(--mf-font-min);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 1.3;
 }
 
 /* Foco visível de alto contraste para navegação por teclado */
@@ -38,6 +92,25 @@ summary:focus-visible,
   border-radius: 0.375rem;
 }
 
+/* Feedback tátil sutil em botões (hover lift 1px + press scale .98) */
+.mf-btn-tactile {
+  transition:
+    transform var(--mf-duration-fast) var(--mf-ease-out),
+    background-color var(--mf-duration-fast) var(--mf-ease-out),
+    border-color var(--mf-duration-fast) var(--mf-ease-out),
+    color var(--mf-duration-fast) var(--mf-ease-out);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .mf-btn-tactile:hover {
+    transform: translateY(-1px);
+  }
+}
+
+.mf-btn-tactile:active {
+  transform: scale(0.98);
+}
+
 /* Link de pular direto para o conteúdo principal */
 .mf-skip-link {
   position: fixed;
@@ -51,7 +124,7 @@ summary:focus-visible,
   font-weight: 700;
   border-radius: 0.5rem;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
-  transition: top 0.15s ease;
+  transition: top var(--mf-duration-fast) var(--mf-ease-out);
 }
 
 .mf-skip-link:focus {
@@ -99,6 +172,12 @@ summary:focus-visible,
   }
 }
 
+/* Respiro nas extremidades dos carrosséis (evita cards colados na borda do scroller) */
+.carousel-row {
+  scroll-padding-inline: 1rem;
+  padding-inline: 0.25rem;
+}
+
 /* Respeita preferência de movimento reduzido */
 @media (prefers-reduced-motion: reduce) {
   html {
@@ -112,13 +191,16 @@ summary:focus-visible,
 }
 
 /* ==========================================================================
-   Fase 2 · Variante de card mais leve (.card--v2) aplicada primeiro ao Showcase
-   2 tags visíveis, descrição em 2 linhas, card inteiro clicável, sem poluição visual.
+   Variante de card refinada (.card--v2)
+   Borda hairline limpa (sem conflitar com sombra pesada), 2 tags, descrição em 2 linhas.
    ========================================================================== */
 .card--v2 {
   background: var(--mf-surface);
-  border: 1px solid rgba(39, 42, 56, 0.9);
-  transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+  border: 1px solid var(--mf-hairline);
+  transition:
+    transform var(--mf-duration-base) var(--mf-ease-out),
+    border-color var(--mf-duration-base) var(--mf-ease-out),
+    background-color var(--mf-duration-base) var(--mf-ease-out);
 }
 
 .card--v2:focus-within {
@@ -127,16 +209,16 @@ summary:focus-visible,
 
 @media (hover: hover) and (pointer: fine) {
   .card--v2:hover {
-    transform: translateY(-3px);
-    border-color: rgba(229, 9, 20, 0.75);
-    box-shadow: 0 14px 28px -10px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(229, 9, 20, 0.2);
+    transform: translateY(-2px);
+    background: var(--mf-surface-hover);
+    border-color: rgba(255, 255, 255, 0.22);
   }
 }
 
 .card--v2__thumb {
   position: relative;
   aspect-ratio: 16 / 9;
-  background: #0F172A;
+  background: #0F1118;
   overflow: hidden;
 }
 
@@ -154,3 +236,8 @@ summary:focus-visible,
   overflow: hidden;
 }
 
+/* Capas editoriais limpas para tutoriais sem imagem (substitui gradiente néon + emoji gigante) */
+.mf-editorial-cover {
+  background: linear-gradient(145deg, #161926 0%, #0F111A 100%);
+  border-bottom: 1px solid var(--mf-hairline);
+}

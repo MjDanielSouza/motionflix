@@ -90,33 +90,34 @@
   </script>
 
   <!-- ==================== SUB-HEADER / BANNER ==================== -->
-  <section id="insights-hero" class="relative overflow-hidden border-b border-white/5 bg-gradient-to-b from-indigo-950/20 via-brand-dark to-brand-dark py-8 sm:py-12 px-4 sm:px-6 lg:px-8">
+  <section id="insights-hero" class="relative border-b border-white/10 bg-brand-dark py-8 sm:py-11 px-4 sm:px-6 lg:px-8">
     <div class="max-w-7xl mx-auto">
-      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
-        <div>
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-500/15 border border-indigo-400/30 text-indigo-200 text-[13px] font-semibold mb-3">
-            <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-            <span>Radar Editorial · Notícias &amp; Tendências</span>
-          </div>
-          <h1 class="font-display font-black text-2xl sm:text-4xl lg:text-5xl tracking-tight text-white">
-            Notícias, Análises &amp; <span class="bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400 bg-clip-text text-transparent">Tendências de IA</span>
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+        <div class="max-w-2xl space-y-2.5">
+          <p class="mf-eyebrow text-indigo-300">
+            Radar Editorial · Atualização Semanal
+          </p>
+          <h1 class="font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] leading-[1.1] text-white">
+            Notícias, análises e tendências de IA
           </h1>
-          <p class="mt-2 text-sm sm:text-base text-slate-300 max-w-2xl leading-relaxed">
-            Matérias e análises técnicas com fontes verificadas sobre o que está moldando o mercado de Motion Design e IA generativa. Para tutoriais práticos com comandos e links de ferramentas, acesse <a href="skills.html" class="text-emerald-300 hover:text-emerald-200 underline underline-offset-2 font-semibold">Ferramentas &amp; Repos</a>.
+          <p class="mf-prose text-sm sm:text-base text-slate-300">
+            Matérias e análises técnicas com fontes verificadas sobre o que molda o Motion Design e a IA generativa. Para tutoriais com comandos prontos, acesse <a href="skills.html" class="text-emerald-300 hover:text-emerald-200 underline underline-offset-4 font-semibold">Ferramentas &amp; Repos</a>.
           </p>
         </div>
 
-        <!-- Quick Stats & RSS -->
-        <div class="flex flex-wrap items-center gap-3 shrink-0">
-          <div class="bg-brand-card/90 border border-brand-border px-4 py-2.5 rounded-xl">
-            <span class="block text-xl font-extrabold text-white font-display" id="total-articles-count">17</span>
-            <span class="text-[13px] text-slate-300 uppercase tracking-wider font-medium">Artigos Publicados</span>
+        <!-- Clean Inline Editorial Metadata & RSS -->
+        <div class="flex flex-wrap items-center gap-4 sm:gap-5 shrink-0 pt-2 lg:pt-0">
+          <div class="flex items-center divide-x divide-white/10 text-left">
+            <div class="pr-4 sm:pr-5">
+              <span class="block text-xl font-bold text-white font-display mf-tabular" id="total-articles-count">17</span>
+              <span class="text-[13px] text-slate-300">artigos</span>
+            </div>
+            <div class="pl-4 sm:pl-5">
+              <span class="block text-xl font-bold text-indigo-300 font-display">Semanal</span>
+              <span class="text-[13px] text-slate-300">periodicidade</span>
+            </div>
           </div>
-          <div class="bg-brand-card/90 border border-brand-border px-4 py-2.5 rounded-xl">
-            <span class="block text-xl font-extrabold text-indigo-300 font-display">Semanal</span>
-            <span class="text-[13px] text-slate-300 uppercase tracking-wider font-medium">Ritmo Editorial</span>
-          </div>
-          <a href="feed.xml" target="_blank" rel="noopener noreferrer" aria-label="Assinar o Radar IA via Feed RSS" class="inline-flex items-center gap-2 px-4 py-3 min-h-[44px] rounded-xl bg-amber-500/15 hover:bg-amber-500/25 text-amber-200 hover:text-white border border-amber-400/35 text-[13px] font-bold transition-colors">
+          <a href="feed.xml" target="_blank" rel="noopener noreferrer" aria-label="Assinar o Radar IA via Feed RSS" class="mf-btn-tactile inline-flex items-center gap-2 px-4 py-2.5 min-h-[44px] rounded-xl bg-white/5 hover:bg-white/10 text-amber-200 hover:text-white border border-white/15 text-[13px] font-semibold">
             <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg>
             <span>Assinar RSS</span>
           </a>
@@ -234,24 +235,24 @@
       <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
         <!-- Left Main Column (8 cols) -->
         <div class="lg:col-span-8 min-w-0">
-          <div class="p-5 rounded-2xl bg-indigo-950/30 border border-indigo-500/20 mb-8">
-            <h4 class="text-xs font-bold uppercase tracking-wider text-indigo-400 flex items-center gap-1.5 mb-3">
-              <span>💡</span> Principais Insights &amp; Conclusões:
-            </h4>
+          <div class="p-5 rounded-2xl bg-brand-card border border-white/10 mb-8">
+            <h2 class="mf-eyebrow text-indigo-300 mb-3">
+              Principais insights e conclusões
+            </h2>
             <ul id="modal-takeaways" class="space-y-2 text-sm text-slate-300"></ul>
           </div>
 
-          <div id="modal-html-content" class="prose prose-invert max-w-none text-slate-300 text-sm sm:text-base leading-relaxed"></div>
+          <div id="modal-html-content" class="mf-prose prose prose-invert max-w-none text-slate-300 text-sm sm:text-base leading-relaxed"></div>
 
           <div class="mt-8 pt-6 border-t border-white/10 flex flex-wrap gap-1.5" id="modal-tags"></div>
         </div>
 
         <!-- Right Sticky Sidebar (4 cols) -->
         <aside class="lg:col-span-4 space-y-6 lg:sticky lg:top-24">
-          <div id="modal-links-section" class="p-5 rounded-2xl bg-brand-card border border-brand-border">
-            <h4 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3 flex items-center gap-1.5">
-              <span>🔗</span> Links &amp; Repositórios Oficiais
-            </h4>
+          <div id="modal-links-section" class="p-5 rounded-2xl bg-brand-card border border-white/10">
+            <h2 class="mf-eyebrow text-slate-300 mb-3">
+              Links e repositórios oficiais
+            </h2>
             <div id="modal-links" class="flex flex-wrap gap-2"></div>
           </div>
 
@@ -404,27 +405,26 @@
       const coverAlt = featured.coverAlt || ('Capa da matéria: ' + featured.title);
 
       container.innerHTML = `
-        <div class="relative rounded-3xl overflow-hidden border border-brand-border hover:border-indigo-500/50 bg-gradient-to-r from-brand-card via-slate-900 to-indigo-950/40 p-6 sm:p-10 lg:p-12 shadow-2xl flex flex-col lg:flex-row items-center gap-8 group transition-all">
+        <article class="rounded-2xl overflow-hidden border border-white/10 hover:border-white/20 bg-brand-card p-6 sm:p-9 lg:p-10 flex flex-col lg:flex-row items-center gap-8 group transition-colors">
           <div class="w-full lg:w-1/2 flex flex-col justify-center">
-            <div class="flex flex-wrap items-center gap-2.5 mb-3">
-              <span class="px-3 py-1 rounded-full text-[13px] font-bold uppercase tracking-wider text-white bg-gradient-to-r ${featured.badgeColor || 'from-indigo-600 to-purple-600'}">
-                Destaque · ${featured.category}
-              </span>
-              <span class="text-[13px] text-slate-300">${featured.readTime}</span>
+            <div class="flex flex-wrap items-center gap-2.5 mb-3 text-[13px]">
+              <span class="mf-eyebrow text-indigo-300">Destaque · ${featured.category}</span>
+              <span class="text-slate-400" aria-hidden="true">·</span>
+              <span class="text-slate-300">${featured.readTime}</span>
             </div>
-            <h2 class="text-2xl sm:text-4xl font-extrabold font-display text-white tracking-tight leading-snug">
-              <a href="${href}" class="hover:text-indigo-300 transition-colors">${featured.title}</a>
+            <h2 class="text-2xl sm:text-3xl lg:text-[2.1rem] font-bold font-display text-white leading-[1.15]">
+              <a href="${href}" class="hover:text-indigo-200 transition-colors">${featured.title}</a>
             </h2>
-            <p class="mt-3 text-sm sm:text-base text-slate-300 leading-relaxed line-clamp-3">
+            <p class="mt-3 mf-prose text-sm sm:text-base text-slate-300 line-clamp-3">
               ${featured.summary}
             </p>
 
             <div class="mt-6 flex flex-wrap items-center gap-3">
-              <a href="${href}" class="px-5 min-h-[44px] rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-sm shadow-lg shadow-indigo-600/30 transition-all inline-flex items-center gap-2">
+              <a href="${href}" class="mf-btn-tactile px-5 min-h-[44px] rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-sm inline-flex items-center gap-2">
                 <span>Ler Matéria Completa</span>
                 <span aria-hidden="true">→</span>
               </a>
-              <button type="button" onclick="shareInsight('${featured.id}', event)" class="px-4 min-h-[44px] rounded-xl bg-white/5 hover:bg-white/15 text-slate-200 hover:text-white border border-white/15 font-semibold text-sm transition-all inline-flex items-center gap-2" title="Compartilhar matéria">
+              <button type="button" onclick="shareInsight('${featured.id}', event)" class="mf-btn-tactile px-4 min-h-[44px] rounded-xl bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/15 font-semibold text-sm inline-flex items-center gap-2" title="Compartilhar matéria">
                 <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg>
                 <span>Compartilhar</span>
               </button>
@@ -432,13 +432,10 @@
             </div>
           </div>
 
-          <a href="${href}" class="relative w-full lg:w-1/2 aspect-video rounded-2xl overflow-hidden border border-white/10 shrink-0 block">
-            <img src="${featured.coverImage}" alt="${coverAlt}" width="800" height="450" decoding="async" fetchpriority="high" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
-            <div class="absolute inset-0 bg-black/25 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-              <span class="px-4 py-2 rounded-full bg-indigo-600/95 text-white text-[13px] font-bold shadow-xl backdrop-blur-sm">Abrir Matéria →</span>
-            </div>
+          <a href="${href}" class="relative w-full lg:w-1/2 aspect-video rounded-xl overflow-hidden border border-white/10 shrink-0 block">
+            <img src="${featured.coverImage}" alt="${coverAlt}" width="800" height="450" decoding="async" fetchpriority="high" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500">
           </a>
-        </div>
+        </article>
       `;
     }
 
@@ -448,11 +445,11 @@
         const href = getStaticArticleHref(item);
         const coverAlt = item.coverAlt || ('Capa da matéria: ' + item.title);
         return `
-        <article class="bg-brand-card border border-brand-border hover:border-indigo-500/50 rounded-2xl overflow-hidden shadow-lg hover:shadow-indigo-500/10 transition-all flex flex-col group transform hover:-translate-y-1">
+        <article class="card--v2 rounded-2xl overflow-hidden flex flex-col group">
           <a href="${href}" class="relative aspect-video w-full overflow-hidden bg-slate-900 block">
-            <img src="${item.coverImage}" alt="${coverAlt}" width="640" height="360" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
-            <div class="absolute inset-0 bg-gradient-to-t from-brand-card via-transparent to-transparent"></div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[13px] font-bold text-white bg-black/75 backdrop-blur-md border border-white/15">
+            <img src="${item.coverImage}" alt="${coverAlt}" width="640" height="360" decoding="async" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500" loading="lazy">
+            <div class="absolute inset-0 bg-gradient-to-t from-brand-card/70 via-transparent to-transparent"></div>
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md text-[13px] font-semibold text-white bg-black/75 backdrop-blur-md border border-white/15">
               ${item.category}
             </span>
             <span class="absolute bottom-3 right-3 text-[13px] text-slate-100 font-medium bg-black/75 px-2.5 py-0.5 rounded backdrop-blur-sm">

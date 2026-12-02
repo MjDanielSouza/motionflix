@@ -95,42 +95,39 @@
   <!-- ==================== LIST VIEW ==================== -->
   <div id="list-view">
     <!-- Banner -->
-    <section class="relative overflow-hidden border-b border-white/5 bg-gradient-to-b from-emerald-950/30 via-brand-dark to-brand-dark py-8 sm:py-12 px-4 sm:px-6 lg:px-8">
-      <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full bg-emerald-500/10 blur-3xl pointer-events-none"></div>
-      <div class="absolute -bottom-32 -left-16 w-80 h-80 rounded-full bg-cyan-500/10 blur-3xl pointer-events-none"></div>
-      <div class="relative max-w-7xl mx-auto">
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
-          <div>
-            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/15 border border-emerald-400/30 text-emerald-200 text-[13px] font-semibold mb-3">
-              <span aria-hidden="true">🧰</span>
-              <span>Do Reels para o passo a passo</span>
-            </div>
-            <h1 class="font-display font-black text-2xl sm:text-4xl lg:text-5xl tracking-tight text-white">
-              Skills, Repos &amp; <span class="bg-gradient-to-r from-emerald-400 via-teal-300 to-cyan-400 bg-clip-text text-transparent">Ferramentas</span>
+    <section class="relative border-b border-white/10 bg-brand-dark py-8 sm:py-11 px-4 sm:px-6 lg:px-8">
+      <div class="max-w-7xl mx-auto">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+          <div class="max-w-2xl space-y-2.5">
+            <p class="mf-eyebrow text-emerald-300">
+              Do Reels para o passo a passo
+            </p>
+            <h1 class="font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] leading-[1.1] text-white">
+              Skills, repositórios e ferramentas
             </h1>
-            <p class="mt-2 text-sm sm:text-base text-slate-300 max-w-2xl leading-relaxed">
-              Aquela dica rápida transformada em tutorial escrito: instalação, comandos prontos para copiar, prompts testáveis e todos os links de repositórios e ferramentas em um só lugar.
+            <p class="mf-prose text-sm sm:text-base text-slate-300">
+              Dicas rápidas transformadas em guias práticos: instalação, comandos prontos para copiar, prompts testáveis e links diretos de repositórios em um só lugar.
             </p>
           </div>
 
-          <!-- Quick Stats -->
-          <div class="flex items-center gap-3 shrink-0">
-            <div class="bg-brand-card/90 border border-brand-border px-4 py-2.5 rounded-xl">
-              <span class="block text-xl font-extrabold text-white font-display" id="stat-tutorials">0</span>
-              <span class="text-[13px] text-slate-300 uppercase tracking-wider font-medium">Tutoriais</span>
+          <!-- Clean Inline Stats -->
+          <div class="flex items-center divide-x divide-white/10 shrink-0 pt-2 lg:pt-0">
+            <div class="pr-4 sm:pr-5">
+              <span class="block text-xl font-bold text-white font-display mf-tabular" id="stat-tutorials">0</span>
+              <span class="text-[13px] text-slate-300">tutoriais</span>
             </div>
-            <div class="bg-brand-card/90 border border-brand-border px-4 py-2.5 rounded-xl">
-              <span class="block text-xl font-extrabold text-emerald-300 font-display" id="stat-tools">0</span>
-              <span class="text-[13px] text-slate-300 uppercase tracking-wider font-medium">Ferramentas</span>
+            <div class="pl-4 sm:pl-5">
+              <span class="block text-xl font-bold text-emerald-300 font-display mf-tabular" id="stat-tools">0</span>
+              <span class="text-[13px] text-slate-300">ferramentas</span>
             </div>
           </div>
         </div>
 
         <!-- View switch + category pills -->
         <div class="mt-8 flex flex-col lg:flex-row gap-3 lg:items-center justify-between">
-          <div class="inline-flex p-1 rounded-xl bg-brand-card border border-brand-border self-start">
-            <button type="button" id="mode-tutorials" onclick="setMode('tutorials')" class="px-4 py-2 rounded-lg text-[13px] sm:text-sm font-bold bg-emerald-600 text-white transition-all">📘 Tutoriais</button>
-            <button type="button" id="mode-toolbox" onclick="setMode('toolbox')" class="px-4 py-2 rounded-lg text-[13px] sm:text-sm font-semibold text-slate-200 hover:text-white transition-all">🧩 Caixa de Ferramentas</button>
+          <div class="inline-flex p-1 rounded-xl bg-brand-card border border-white/10 self-start">
+            <button type="button" id="mode-tutorials" onclick="setMode('tutorials')" class="mf-btn-tactile px-4 py-2 rounded-lg text-[13px] sm:text-sm font-bold bg-emerald-600 text-white">Tutoriais</button>
+            <button type="button" id="mode-toolbox" onclick="setMode('toolbox')" class="mf-btn-tactile px-4 py-2 rounded-lg text-[13px] sm:text-sm font-semibold text-slate-200 hover:text-white">Caixa de Ferramentas</button>
           </div>
           <div class="flex items-center gap-1.5 overflow-x-auto pb-1 -mx-4 px-4 sm:mx-0 sm:px-0 scrollbar-none" id="filter-pills">
             <!-- Injected by JS -->
@@ -203,10 +200,10 @@
   <script>
     const CATEGORIES = [
       { id: 'all', label: 'Todos' },
-      { id: 'Claude Code & Skills', label: '🤖 Claude Code & Skills' },
-      { id: 'Animação em Código', label: '💻 Animação em Código' },
-      { id: 'IA Generativa', label: '✨ IA Generativa' },
-      { id: 'Automação & Workflows', label: '⚙️ Automação & Workflows' }
+      { id: 'Claude Code & Skills', label: 'Claude Code & Skills' },
+      { id: 'Animação em Código', label: 'Animação em Código' },
+      { id: 'IA Generativa', label: 'IA Generativa' },
+      { id: 'Automação & Workflows', label: 'Automação & Workflows' }
     ];
     const TOOL_TYPES = ['all', 'Repositório', 'Skill', 'Ferramenta', 'Plataforma', 'Biblioteca', 'Documentação'];
     const TYPE_STYLE = {
@@ -401,42 +398,47 @@
     function coverBlock(t, size = 'card') {
       const h = size === 'card' ? 'h-44' : 'h-full';
       if (t.coverImage) {
-        return `<img src="${esc(t.coverImage)}" alt="Capa do tutorial: ${esc(t.title)}" width="640" height="360" decoding="async" class="w-full ${h} object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">`;
+        return `<img src="${esc(t.coverImage)}" alt="Capa do tutorial: ${esc(t.title)}" width="640" height="360" decoding="async" class="w-full ${h} object-cover group-hover:scale-[1.03] transition-transform duration-500" loading="lazy">`;
       }
+      const stepsCount = (t.steps || []).length;
+      const toolsCount = (t.tools || []).length;
+      const topTools = (t.tools || []).slice(0, 2).map(x => esc(x.name)).join(' · ');
       return `
-        <div class="relative w-full ${h} bg-gradient-to-br ${t.accent || 'from-emerald-500 to-cyan-500'} flex items-center justify-center overflow-hidden">
-          <div class="absolute inset-0 opacity-20" style="background-image: radial-gradient(circle at 1px 1px, white 1px, transparent 0); background-size: 18px 18px;"></div>
-          <div class="absolute -bottom-10 -right-10 w-40 h-40 rounded-full bg-black/20 blur-2xl"></div>
-          <span class="relative ${size === 'card' ? 'text-6xl' : 'text-7xl sm:text-8xl'} drop-shadow-2xl group-hover:scale-110 transition-transform duration-500" aria-hidden="true">${t.icon || '🧰'}</span>
+        <div class="mf-editorial-cover relative w-full ${h} p-5 flex flex-col justify-end overflow-hidden">
+          <div class="space-y-1.5 relative z-10">
+            <p class="font-mono text-[13px] text-emerald-300 tracking-wide uppercase">Stack do guia</p>
+            <p class="font-display font-bold ${size === 'card' ? 'text-lg' : 'text-2xl sm:text-3xl'} text-white leading-snug line-clamp-2">${topTools || esc(t.title)}</p>
+            <p class="text-[13px] text-slate-300 mf-tabular">${stepsCount} passos práticos · ${toolsCount} links verificados</p>
+          </div>
         </div>`;
     }
 
     function tutorialCard(t) {
       const tools = t.tools || [];
       return `
-        <article onclick="openTutorial('${esc(t.slug)}')" class="cursor-pointer bg-brand-card border border-brand-border hover:border-emerald-500/50 rounded-2xl overflow-hidden shadow-lg hover:shadow-emerald-500/10 transition-all flex flex-col group transform hover:-translate-y-1 fade-in">
+        <article onclick="openTutorial('${esc(t.slug)}')" class="card--v2 cursor-pointer rounded-2xl overflow-hidden flex flex-col group fade-in">
           <div class="relative overflow-hidden">
             ${coverBlock(t)}
-            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[13px] font-bold text-white bg-black/75 backdrop-blur-md border border-white/15">${esc(t.category)}</span>
-            <span class="absolute top-3 right-3 px-2.5 py-0.5 rounded-full text-[13px] font-bold border backdrop-blur-md bg-black/70 ${DIFF_STYLE[t.difficulty] || 'text-white border-white/20'}">${esc(t.difficulty || '')}</span>
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-md text-[13px] font-semibold text-white bg-black/75 backdrop-blur-md border border-white/15">${esc(t.category)}</span>
+            <span class="absolute top-3 right-3 px-2.5 py-0.5 rounded-md text-[13px] font-semibold border backdrop-blur-md bg-black/75 ${DIFF_STYLE[t.difficulty] || 'text-white border-white/20'}">${esc(t.difficulty || '')}</span>
           </div>
           <div class="p-5 flex-1 flex flex-col">
-            <div class="flex items-center gap-2 text-[13px] text-slate-300 mb-2">
-              <span>⏱ ${esc(t.duration || '')}</span><span class="text-slate-400">•</span>
-              <span>${(t.steps || []).length} passos</span><span class="text-slate-400">•</span>
+            <div class="flex items-center gap-2 text-[13px] text-slate-300 mb-2 mf-tabular">
+              <span>${esc(t.duration || '')}</span><span class="text-slate-500" aria-hidden="true">·</span>
+              <span>${(t.steps || []).length} passos</span><span class="text-slate-500" aria-hidden="true">·</span>
               <span>${tools.length} links</span>
             </div>
             <h3 class="text-base sm:text-lg font-bold font-display text-white group-hover:text-emerald-300 transition-colors leading-snug line-clamp-2">${esc(t.title)}</h3>
             <p class="mt-2 text-[13px] sm:text-sm text-slate-300 leading-relaxed line-clamp-3">${esc(t.summary)}</p>
             <div class="mt-4 flex flex-wrap gap-1.5">
-              ${tools.slice(0, 4).map(x => `<span class="text-[13px] px-2 py-0.5 rounded-md border font-semibold ${typeStyle(x.type).cls}">${typeStyle(x.type).icon} ${esc(x.name)}</span>`).join('')}
-              ${tools.length > 4 ? `<span class="text-[13px] px-2 py-0.5 rounded-md bg-white/10 text-slate-200 font-semibold">+${tools.length - 4}</span>` : ''}
+              ${tools.slice(0, 3).map(x => `<span class="text-[13px] px-2 py-0.5 rounded-md border font-medium ${typeStyle(x.type).cls}">${esc(x.name)}</span>`).join('')}
+              ${tools.length > 3 ? `<span class="text-[13px] px-2 py-0.5 rounded-md bg-white/5 border border-white/10 text-slate-300 font-medium mf-tabular">+${tools.length - 3}</span>` : ''}
             </div>
             <div class="mt-auto pt-4 mt-5 border-t border-white/10 flex items-center justify-between gap-2 text-[13px]">
-              <span class="text-slate-300 truncate">${t.source?.creator ? `📲 Via <strong class="text-white">${esc(t.source.creator)}</strong>` : esc(t.date || '')}</span>
+              <span class="text-slate-300 truncate">${t.source?.creator ? `Via <strong class="text-white">${esc(t.source.creator)}</strong>` : esc(t.date || '')}</span>
               <div class="flex items-center gap-3 shrink-0">
-                <button type="button" onclick="shareTutorial('${esc(t.slug)}', event)" class="text-slate-300 hover:text-white font-semibold transition-colors" title="Compartilhar tutorial">🔗 Compartilhar</button>
-                <span class="text-emerald-300 font-bold group-hover:translate-x-1 transition-transform">Abrir →</span>
+                <button type="button" onclick="shareTutorial('${esc(t.slug)}', event)" class="text-slate-300 hover:text-white font-semibold transition-colors" title="Compartilhar tutorial">Compartilhar</button>
+                <span class="text-emerald-300 font-bold group-hover:translate-x-0.5 transition-transform">Abrir →</span>
               </div>
             </div>
           </div>
@@ -446,15 +448,15 @@
     function toolCard(tool) {
       const st = typeStyle(tool.type);
       return `
-        <div class="bg-brand-card border border-brand-border hover:border-emerald-500/40 rounded-2xl p-4 flex flex-col gap-2 transition-all fade-in">
+        <div class="card--v2 rounded-2xl p-4 flex flex-col gap-2.5 fade-in">
           <div class="flex items-start justify-between gap-2">
-            <span class="text-[13px] px-2 py-0.5 rounded-md border font-bold ${st.cls}">${st.icon} ${esc(tool.type || 'Link')}</span>
+            <span class="text-[13px] px-2 py-0.5 rounded-md border font-semibold ${st.cls}">${esc(tool.type || 'Link')}</span>
             ${tool.price ? `<span class="text-[13px] text-slate-300 font-semibold text-right">${esc(tool.price)}</span>` : ''}
           </div>
-          <h4 class="font-display font-bold text-white text-base leading-tight">${esc(tool.name)}</h4>
+          <h3 class="font-display font-bold text-white text-base leading-tight">${esc(tool.name)}</h3>
           <p class="text-[13px] text-slate-300 leading-relaxed flex-1">${esc(tool.description || '')}</p>
           <div class="text-[13px] text-slate-300">Citado em: ${tool.from.map(f => `<a href="#/${esc(f.slug)}" class="text-emerald-300 hover:text-emerald-200 underline underline-offset-2">${esc(f.title.length > 38 ? f.title.slice(0, 38) + '…' : f.title)}</a>`).join(', ')}</div>
-          ${tool.url ? `<a href="${esc(tool.url)}" target="_blank" rel="noopener noreferrer" class="mt-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-emerald-600/20 hover:bg-emerald-600 text-emerald-200 hover:text-white border border-emerald-400/35 text-[13px] font-bold transition-all">Abrir link ↗</a>` : ''}
+          ${tool.url ? `<a href="${esc(tool.url)}" target="_blank" rel="noopener noreferrer" class="mf-btn-tactile mt-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-white/5 hover:bg-emerald-600 text-emerald-200 hover:text-white border border-white/15 text-[13px] font-semibold">Abrir link ↗</a>` : ''}
         </div>`;
     }
 
