@@ -1,6 +1,7 @@
 # Logs e ferramentas auxiliares locais
 _tools/*
 !_tools/adicionar_insight.py
+!_tools/sync_static_insights.py
 *.pyc
 __pycache__/
 .cache/
