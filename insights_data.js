@@ -5,25 +5,31 @@
 const DEFAULT_INSIGHTS = [
   {
     id: "ins-017",
-    title: "Da Ilha de Fita à Era da IA: O Que a Transição dos Anos 90 Ensina Sobre Sobreviver (e Dirigir Arte) na Nova Revolução da Edição",
+    title: "Da Ilha de Fita à Era da IA: O Futuro do Editor Criativo",
+    subtitle: "O que a transição analógica dos anos 90 e os fotógrafos de filme nos eventos ensinam sobre sobreviver, escalar e manter autoria artística na Revolução Industrial das IAs.",
     slug: "da-ilha-de-fita-a-era-da-ia-revolucao-edicao-mercado",
     category: "Mercado & Tendências",
     badgeColor: "from-amber-500 via-orange-600 to-rose-700",
     date: "02 de Dezembro de 2026",
-    readTime: "12 min de leitura",
+    isoDate: "2026-12-02",
+    readTime: "13 min de leitura",
     author: "Daniel Souza",
     authorAvatar: "assets/daniel_souza.jpg",
     authorInstagram: "https://www.instagram.com/7danielsouza/",
     coverImage: "assets/capa-fita-para-ia.jpg",
-    summary: "Em 1997, quem sabia editar apenas em fita linear acordou para um mercado que só contratava operadores de computador. Quase trinta anos depois, a história se repete em velocidade exponencial. Conectamos a transição analógica-digital, a lição dos fotógrafos de filme nos eventos, o dilema do trabalho artesanal, a escala em VTs com IA, a profissão de Implementador de IA e o papel do criador como motorista artístico desta nova Revolução Industrial.",
+    coverWebp: "assets/capa-fita-para-ia.webp",
+    coverWidth: 1376,
+    coverHeight: 768,
+    coverAlt: "Ilustração editorial evolutiva da edição de vídeo em bancada de estúdio: deck Sony Betacam SP e fitas lineares à esquerda, monitor de edição não-linear no computador ao centro e estação contemporânea com storyboard e fluxo de IA à direita.",
+    summary: "Em 1997, quem editava apenas em fita linear acordou para um mercado que só contratava operadores de computador. Quase 30 anos depois, conectamos a transição analógica-digital, os fotógrafos de filme nos eventos, os limites reais da IA e o papel do criador como motorista artístico da nova edição.",
     keyTakeaways: [
-      "O erro histórico não é a tecnologia nascer imperfeita — é julgá-la pela versão 1.0: assim como na virada da fita para o computador e dos fotógrafos de filme nos eventos para o cartão digital, rejeitar a IA hoje ignora ciclos em que 6 meses já mudam o mercado inteiro.",
-      "O artesanal de volume deu lugar à escala híbrida: o mercado se dividiu entre peças autorais boutique e pipelines produtizados com IA (20 a 50+ VTs/mês), enquanto a nova profissão de Implementador de IA já movimenta até US$ 6.000–8.000/mês nos EUA inclusive em negócios locais.",
-      "Para fugir do conteúdo genérico sem vida, você precisa ser o motorista da inteligência: a IA é o motor de escala, mas é o seu know-how, direção de arte e curadoria humana que transformam velocidade em obra autoral competitiva."
+      "Julgar uma tecnologia pela versão 1.0 é o erro que se repete: da ilha de fita nos anos 90 aos fotógrafos de filme nos eventos, a virada chega antes do previsto — e hoje as habilidades em áreas expostas à IA mudam 66% mais rápido.",
+      "O mercado se dividiu em duas faixas: direção autoral de alto valor agregado e escala produtizada com IA em VTs (videoteipes), enquanto surge a profissão de Implementador de IA (retainers de US$ 1.500 a US$ 8.000/mês nos EUA).",
+      "A IA não resolve direitos autorais, precisão de marca nem evita a comoditização: para não gerar conteúdo sem vida, o seu know-how precisa estar no volante como mentor criativo do processo."
     ],
     contentHtml: `
-      <div class="space-y-6 text-[16px] sm:text-[17px] leading-[1.85] text-slate-300">
-        <p class="text-lg sm:text-[19px] text-slate-100 leading-[1.75] font-normal">Nós estamos vivendo uma revolução tecnológica e industrial em tempo real — e quem já atravessou grandes viradas de ferramenta no audiovisual reconhece os sinais imediatamente.</p>
+      <div class="article-prose space-y-6 text-[17px] sm:text-[18px] leading-[1.82] text-slate-200/95">
+        <p class="text-[18px] sm:text-[20px] text-white leading-[1.7] font-normal">Nós estamos vivendo uma revolução tecnológica e industrial em tempo real — e quem já atravessou grandes viradas de ferramenta no audiovisual reconhece os sinais imediatamente.</p>
 
         <p>Quando comecei a editar, entre 1997 e 1998, o meu trabalho era <strong>na fita</strong>. Era a edição linear: duas máquinas, <em>tape-to-tape</em>, rebobinar cassete, marcar entrada e saída física, sem botão de desfazer.</p>
 
@@ -31,196 +37,244 @@ const DEFAULT_INSIGHTS = [
 
         <p>Eu saí de uma empresa de edição em fita exatamente no meio dessa travessia. Quando fui me realocar no mercado, veio o choque que moldou minha visão de tecnologia para sempre: <strong>quem estava contratando não buscava mais quem editava em fita — buscava quem editava no computador.</strong> Eu dominava a fita. Não dominava o computador.</p>
 
-        <figure class="my-8">
-          <div class="rounded-2xl overflow-hidden border border-white/10 bg-black/40 shadow-xl">
-            <img src="assets/arquivo-1998-ilha-fita.jpg" alt="Registro de arquivo de 1998 em uma ilha real de edição linear em fita com monitores CRT, decks tape-to-tape e mesa controladora" class="w-full h-auto block" loading="lazy">
+        <figure class="my-10">
+          <div class="max-w-2xl mx-auto rounded-2xl border border-amber-500/25 bg-slate-900/90 p-3 sm:p-4 shadow-2xl">
+            <div class="flex items-center justify-between gap-2 pb-2.5 mb-2.5 border-b border-white/10">
+              <span class="text-[13px] font-mono font-semibold uppercase tracking-wider text-amber-300">Arquivo Real · 1998</span>
+              <span class="text-[13px] text-slate-300">Acervo pessoal de Daniel Souza</span>
+            </div>
+            <div class="rounded-xl overflow-hidden bg-black/60">
+              <picture>
+                <source srcset="assets/arquivo-1998-ilha-fita.webp" type="image/webp">
+                <img src="assets/arquivo-1998-ilha-fita.jpg" width="803" height="452" alt="Foto de arquivo real de Daniel Souza em 1998 operando uma ilha de edição linear em fita com monitores CRT, decks tape-to-tape e mesa controladora" class="w-full h-auto block" loading="lazy">
+              </picture>
+            </div>
           </div>
-          <figcaption class="mt-3 text-xs sm:text-[13px] text-slate-400 leading-relaxed">Registro de arquivo (1998): ilha linear em fita com monitores CRT, decks <em>tape-to-tape</em> e mesa controladora física — o ponto de partida antes de o computador se tornar o padrão da indústria.</figcaption>
+          <figcaption class="max-w-2xl mx-auto mt-3 text-[13px] sm:text-sm text-slate-300 leading-relaxed"><strong class="text-white">Foto de arquivo (1998):</strong> ilha linear em fita com monitores CRT, decks <em>tape-to-tape</em> e mesa controladora física — preservada na resolução original da época, antes de o computador se tornar o padrão da indústria.</figcaption>
         </figure>
 
-        <p>Quase três décadas depois, olho para o mercado de vídeo, motion design e trabalho intelectual e vejo exatamente o mesmo filme passando de novo — só que rodando em <strong>10x de velocidade</strong>.</p>
+        <p>Quase três décadas depois, olho para o mercado de vídeo, motion design e trabalho intelectual e vejo exatamente o mesmo filme passando de novo — só que rodando em uma velocidade sem precedentes.</p>
 
-        <hr class="border-white/10 my-10">
+        <hr class="border-white/10 my-12">
 
-        <div>
-          <span class="block text-xs font-mono uppercase tracking-[0.18em] text-amber-400/90 mb-2">01 · A Virada Tecnológica</span>
-          <h3 class="text-2xl font-bold text-white tracking-tight">"Todo Início É Assim": Dos Fotógrafos de Filme nos Eventos à Era da IA</h3>
-        </div>
+        <header class="mt-12 mb-6">
+          <span class="block text-[13px] font-mono font-semibold uppercase tracking-[0.16em] text-amber-300 mb-2">01 · A Virada Tecnológica</span>
+          <h2 id="sec-01" class="scroll-mt-24 text-[clamp(1.5rem,2.8vw,2.1rem)] font-bold font-display text-white tracking-tight leading-snug">"Todo Início É Assim": Dos Fotógrafos de Filme nos Eventos à Era da IA</h2>
+        </header>
 
         <p>A reação humana diante de uma tecnologia disruptiva segue quase sempre o mesmo roteiro: <strong>negação, deboche da versão inicial e, por fim, corrida tardia quando o mercado já virou</strong>.</p>
 
         <p>Isso não aconteceu apenas na ilha de edição. Eu presenciei a mesma cena de perto <strong>quando trabalhava fotografando eventos</strong>. Naquela virada da fotografia analógica para a digital, era rotina ouvir os fotógrafos veteranos de rolo de filme fotográfico olhando com desdém para as primeiras máquinas digitais de cartão de memória:</p>
 
-        <blockquote class="border-l-2 border-amber-400 pl-5 py-1 my-7 text-lg sm:text-[19px] text-slate-100 leading-relaxed italic">
+        <blockquote class="border-l-4 border-amber-400 pl-5 py-1 my-8 text-[18px] sm:text-[20px] text-white leading-relaxed italic">
           "Nunca que essa máquina de cartão vai superar a qualidade de um filme fotográfico!"
         </blockquote>
 
         <p>Eles falavam mal, criticavam a textura do sensor e defendiam o grão do filme fotográfico com unhas e dentes. Olhando apenas para aquela primeira geração de câmeras digitais, parecia mesmo que tinham razão.</p>
 
-        <p><strong>Mas todo início é assim.</strong> Enquanto zombavam da versão 1.0, os sensores deram saltos absurdos, o limite de 36 poses por rolo evaporou, o custo por clique caiu a zero e a entrega nos eventos saiu de dias de laboratório para visualização imediata na tela. Hoje, toda vez que ouço alguém dizer <em>"a IA nunca vai funcionar, nunca vai chegar na nossa qualidade"</em>, é exatamente a mesma frase dos fotógrafos de filme nos eventos — só mudou a ferramenta.</p>
+        <p><strong>Mas todo início é assim.</strong> Enquanto zombavam da versão 1.0, os sensores deram saltos enormes, o limite de 36 poses por rolo desapareceu, o custo por clique caiu a zero e a entrega nos eventos saiu de dias de laboratório para visualização imediata na tela. Hoje, toda vez que ouço alguém dizer <em>"a IA nunca vai funcionar, nunca vai chegar na nossa qualidade"</em>, é exatamente a mesma frase dos fotógrafos de filme nos eventos — só mudou a ferramenta.</p>
 
-        <figure class="my-8">
+        <figure class="my-10">
           <div class="rounded-2xl overflow-hidden border border-white/10 bg-black/40 shadow-xl">
-            <img src="assets/ilustracao-fotografos-filme-vs-digital.jpg" alt="Bancada documental contrastando uma câmera analógica 35mm com rolos de filme fotográfico e mesa de luz à esquerda, e uma câmera digital com tela LCD de evento e cartão SD à direita" class="w-full h-auto block" loading="lazy">
+            <picture>
+              <source srcset="assets/ilustracao-fotografos-filme-vs-digital.webp" type="image/webp">
+              <img src="assets/ilustracao-fotografos-filme-vs-digital.jpg" width="1376" height="768" alt="Ilustração editorial comparando uma câmera analógica 35mm com rolos de filme fotográfico e mesa de luz à esquerda, e uma câmera digital com foto de evento na tela LCD e cartão SD à direita" class="w-full h-auto block" loading="lazy">
+            </picture>
           </div>
-          <figcaption class="mt-3 text-xs sm:text-[13px] text-slate-400 leading-relaxed">Do rolo de 36 poses ao cartão de memória: na cobertura de eventos, quem julgou a fotografia digital pela geração 1.0 subestimou a rapidez com que o mercado abandonaria o laboratório químico.</figcaption>
+          <figcaption class="mt-3 text-[13px] sm:text-sm text-slate-300 leading-relaxed"><span class="inline-block px-2 py-0.5 mr-2 rounded bg-white/10 text-amber-300 font-mono text-[12px] font-semibold">ILUSTRAÇÃO EDITORIAL</span> Do rolo de 36 poses ao cartão de memória: na cobertura de eventos, quem julgou a fotografia digital pela geração 1.0 subestimou a rapidez com que o mercado abandonaria o laboratório químico.</figcaption>
         </figure>
 
-        <div class="my-8 grid grid-cols-1 sm:grid-cols-3 gap-4">
-          <div class="rounded-xl border border-white/10 bg-slate-900/50 p-5">
-            <div class="text-xs font-mono text-slate-400 mb-1">1989 – 1999 · ~10 anos</div>
+        <div class="my-9 grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div class="rounded-xl border border-white/15 bg-slate-900/60 p-5">
+            <div class="text-[13px] font-mono font-semibold text-slate-300 mb-1.5">1989 – 1999 · ~10 anos</div>
             <div class="text-base font-bold text-white mb-2">Fita Linear → NLE</div>
-            <p class="text-sm text-slate-400 leading-relaxed">Avid (1989), Premiere (1991), Oscar no Avid (1996) e virada das ilhas no Brasil entre 1997 e 1999.</p>
+            <p class="text-[14px] text-slate-300 leading-relaxed">Avid (1989), Premiere (1991), Oscar no Avid (1996) e migração acelerada das ilhas no Brasil entre 1997 e 1999.</p>
           </div>
-          <div class="rounded-xl border border-amber-500/25 bg-slate-900/50 p-5">
-            <div class="text-xs font-mono text-amber-300 mb-1">1998 – 2004 · ~6 anos</div>
+          <div class="rounded-xl border border-amber-500/30 bg-slate-900/60 p-5">
+            <div class="text-[13px] font-mono font-semibold text-amber-300 mb-1.5">1998 – 2004 · ~6 anos</div>
             <div class="text-base font-bold text-white mb-2">Filme 35mm → Digital</div>
-            <p class="text-sm text-slate-400 leading-relaxed">Vendas de digitais ultrapassam o filme em 2003–2004 (53M vs. 36M); Kodak encerra câmeras 35mm nos EUA (jan/2004).</p>
+            <p class="text-[14px] text-slate-300 leading-relaxed">Estimativas da InfoTrends apontaram virada global em 2004 (53M digitais vs. 36M filme) quando a Kodak encerrou câmeras 35mm nos EUA.<a href="#fonte-1" class="text-amber-300 hover:underline font-mono text-xs ml-1">[1]</a></p>
           </div>
-          <div class="rounded-xl border border-rose-500/35 bg-rose-950/15 p-5">
-            <div class="text-xs font-mono text-rose-300 mb-1">2023 – 2026 · Meses</div>
+          <div class="rounded-xl border border-rose-500/40 bg-rose-950/20 p-5">
+            <div class="text-[13px] font-mono font-semibold text-rose-300 mb-1.5">2023 – 2026 · Semestres</div>
             <div class="text-base font-bold text-white mb-2">Manual → Pipeline IA</div>
-            <p class="text-sm text-slate-300 leading-relaxed">IA nativa em NLEs, vídeo generativo consistente, código animado e agentes mudando o fluxo a cada semestre.</p>
+            <p class="text-[14px] text-slate-200 leading-relaxed">IA nativa em NLEs, vídeo generativo consistente, código animado e agentes renovando fluxos em ciclos de poucos meses.</p>
           </div>
         </div>
 
-        <div class="p-5 sm:p-6 rounded-2xl bg-amber-500/10 border border-amber-500/25 text-[15px] text-amber-100/95 leading-relaxed my-7">
-          <strong class="text-amber-300">O fator velocidade:</strong> nos anos 90, você ainda tinha anos para perceber que o computador estava dominando as ilhas. Hoje, ficar <strong>seis meses fora do ritmo</strong> já significa voltar para um mercado completamente diferente. Segundo o <strong>PwC Global AI Jobs Barometer</strong>, as habilidades exigidas em profissões expostas à IA estão mudando <strong>66% mais rápido</strong> do que no restante do mercado — e daqui a um ano a edição como conhecemos hoje terá mudado drasticamente.
+        <div class="p-5 sm:p-6 rounded-2xl bg-amber-500/10 border border-amber-500/30 text-[15px] sm:text-base text-amber-50 leading-relaxed my-8">
+          <strong class="text-amber-300">O fator velocidade:</strong> nos anos 90, você ainda tinha anos para perceber que o computador estava dominando as ilhas. Hoje, ficar <strong>seis meses fora do ritmo</strong> já significa voltar para um mercado muito diferente. Segundo o <strong>PwC 2025 Global AI Jobs Barometer</strong>, as habilidades exigidas pelos empregadores em profissões mais expostas à IA já mudavam <strong>66% mais rápido</strong> do que no restante do mercado.<a href="#fonte-3" class="text-amber-300 hover:underline font-mono text-xs ml-1">[3]</a> Na minha avaliação de quem atravessou a virada dos anos 90, em 12 meses o fluxo padrão de edição tende a estar profundamente transformado.
         </div>
 
-        <hr class="border-white/10 my-10">
+        <hr class="border-white/10 my-12">
 
-        <div>
-          <span class="block text-xs font-mono uppercase tracking-[0.18em] text-amber-400/90 mb-2">02 · Competitividade &amp; Mercado</span>
-          <h3 class="text-2xl font-bold text-white tracking-tight">Por Que Nenhum Setor Fica de Fora</h3>
-        </div>
+        <header class="mt-12 mb-6">
+          <span class="block text-[13px] font-mono font-semibold uppercase tracking-[0.16em] text-amber-300 mb-2">02 · Competitividade &amp; Mercado</span>
+          <h2 id="sec-02" class="scroll-mt-24 text-[clamp(1.5rem,2.8vw,2.1rem)] font-bold font-display text-white tracking-tight leading-snug">Por Que Nenhum Setor Fica de Fora</h2>
+        </header>
 
-        <p>Muita gente ainda pergunta se essa transformação vale apenas para edição de vídeo. A resposta curta é <strong>não</strong>. Qualquer profissão que dependa de <strong>trabalho cognitivo repetitivo — aquela "demanda braçal de mente"</strong> executada diante de um computador ou celular — será redesenhada.</p>
+        <p>Muita gente ainda pergunta se essa transformação vale apenas para edição de vídeo. A resposta curta é <strong>não</strong>. Qualquer profissão que dependa de <strong>trabalho cognitivo repetitivo — aquela "demanda braçal de mente"</strong> executada diante de um computador ou celular — tende a ser redesenhada.</p>
 
-        <p>O motor dessa mudança não é modismo: é <strong>competitividade pura</strong>. Uma empresa disputa espaço com a outra todos os dias. Se a concorrente entrega no mesmo nível (ou melhor) com custo menor e prazo mais curto usando IA, adotar o processo deixa de ser opcional — e quem insiste no modelo manual antigo acaba virando o primeiro alvo em uma reestruturação.</p>
+        <p>O motor dessa mudança não é modismo: é <strong>competitividade pura</strong>. Uma empresa disputa espaço com a outra todos os dias. Se a concorrente entrega no mesmo nível com custo menor e prazo mais curto usando IA, adotar novos processos deixa de ser opcional — e quem insiste no modelo manual antigo corre mais risco em qualquer reestruturação.</p>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 my-7">
-          <div class="rounded-xl border border-white/10 bg-slate-900/50 p-5">
-            <div class="text-2xl font-bold text-amber-300 mb-1">+62%</div>
-            <div class="text-sm font-semibold text-white mb-1.5">Prêmio salarial em vagas com IA</div>
-            <p class="text-sm text-slate-400 leading-relaxed">No <strong>PwC 2026 Global AI Jobs Barometer</strong> (+1 bilhão de vagas em 27 países), funções com habilidades em IA cresceram <strong>69%</strong>, contra apenas 9% do mercado geral.</p>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-8">
+          <div class="rounded-xl border border-white/15 bg-slate-900/60 p-5 sm:p-6">
+            <div class="text-3xl font-black font-display text-amber-300 mb-1">+62%</div>
+            <div class="text-base font-bold text-white mb-2">Prêmio salarial em vagas que pedem IA</div>
+            <p class="text-[14px] text-slate-300 leading-relaxed">Segundo o <strong>PwC 2026 Global AI Jobs Barometer</strong> (+1 bilhão de anúncios de vagas em 27 países), funções que exigem habilidades em IA anunciam salários em média <strong>62% mais altos</strong> do que cargos equivalentes sem IA — e o volume dessas vagas cresceu <strong>69%</strong>, contra 9% no mercado total.<a href="#fonte-2" class="text-amber-300 hover:underline font-mono text-xs ml-1">[2]</a></p>
           </div>
-          <div class="rounded-xl border border-white/10 bg-slate-900/50 p-5">
-            <div class="text-2xl font-bold text-emerald-300 mb-1">+34% / hora</div>
-            <div class="text-sm font-semibold text-white mb-1.5">Vantagem de quem une IA + repertório</div>
-            <p class="text-sm text-slate-400 leading-relaxed">No estudo <strong>OpenAI "Work at the Frontier"</strong> (Upwork, nov/2026), especialistas com IA ganham 34% mais por hora, enquanto contratos genéricos caíram <strong>13%</strong>.</p>
+          <div class="rounded-xl border border-white/15 bg-slate-900/60 p-5 sm:p-6">
+            <div class="text-3xl font-black font-display text-emerald-300 mb-1">+34% / hora</div>
+            <div class="text-base font-bold text-white mb-2">Ganho de quem une IA + repertório técnico</div>
+            <p class="text-[14px] text-slate-300 leading-relaxed">No relatório <strong>OpenAI "Work at the Frontier"</strong> com dados do Upwork (nov/2026), freelancers que combinam IA com especialização de área ganham <strong>34% mais por hora</strong>, enquanto contratos genéricos de produção criativa com IA caíram <strong>13%</strong> em valor médio por contrato.<a href="#fonte-4" class="text-amber-300 hover:underline font-mono text-xs ml-1">[4]</a></p>
           </div>
         </div>
 
-        <p>O recado dos números é direto: <strong>não basta apertar botão de IA — e muito menos recusar a IA.</strong> O valor real está em unir repertório técnico com velocidade de pipeline.</p>
+        <p>O recado dos dados primários é direto: <strong>não basta apertar botão de IA — e muito menos recusar a IA.</strong> O prêmio financeiro vai para quem soma repertório profissional com velocidade de pipeline.</p>
 
-        <hr class="border-white/10 my-10">
+        <hr class="border-white/10 my-12">
 
-        <div>
-          <span class="block text-xs font-mono uppercase tracking-[0.18em] text-amber-400/90 mb-2">03 · Artesanal vs. Escala</span>
-          <h3 class="text-2xl font-bold text-white tracking-tight">O Dilema do Trabalho Artesanal e o Volume nos VTs</h3>
-        </div>
+        <header class="mt-12 mb-6">
+          <span class="block text-[13px] font-mono font-semibold uppercase tracking-[0.16em] text-amber-300 mb-2">03 · Artesanal vs. Escala</span>
+          <h2 id="sec-03" class="scroll-mt-24 text-[clamp(1.5rem,2.8vw,2.1rem)] font-bold font-display text-white tracking-tight leading-snug">O Dilema do Trabalho Artesanal e o Volume nos VTs</h2>
+        </header>
 
-        <p>Todo trabalho artesanal tem beleza, cuidado e mérito técnico — seja revelar um rolo de filme fotográfico no laboratório, montar um VT inteiramente à mão durante horas ou lapidar cada elemento visual peça por peça.</p>
+        <p>Todo trabalho artesanal tem beleza, cuidado e mérito técnico — seja revelar um rolo de filme fotográfico no laboratório, montar um <strong>VT</strong> (<em>videoteipe</em> — comercial ou peça curta de vídeo para TV e redes sociais) inteiramente à mão durante horas ou lapidar cada gráfico peça por peça.</p>
 
-        <p>O ponto não é que o artesanal seja ruim; o ponto é <strong>a equação de tempo do mercado comercial</strong>. Quando um cliente traz uma demanda trabalhosa e manual, o profissional consome horas preciosas que o orçamento de rotina raramente consegue remunerar na mesma proporção.</p>
+        <p>O ponto não é que o artesanal seja ruim; o ponto é <strong>a equação de tempo do mercado comercial</strong>. Quando um cliente traz uma demanda trabalhosa e manual, o profissional consome horas preciosas que o orçamento recorrente raramente consegue remunerar na mesma proporção.</p>
 
         <p>A tecnologia não apaga a existência do artesanal — <strong>ela o tira da linha de produção comercial de volume</strong>. Hoje, o trabalho 100% artesanal fecha a conta como <strong>obra autoral ou boutique de alto valor agregado</strong>. Já na demanda recorrente de VTs, campanhas e redes sociais, competir no ritmo manual lento contra fluxos potencializados por IA gera exaustão e perda de espaço.</p>
 
         <p>Em uma conversa recente com um amigo editor que enfrentava justamente esse gargalo em VTs manuais, chegamos a uma virada simples de mentalidade:</p>
 
-        <blockquote class="border-l-2 border-orange-400 pl-5 py-1 my-7 text-lg sm:text-[19px] text-slate-100 leading-relaxed italic">
+        <blockquote class="border-l-4 border-orange-400 pl-5 py-1 my-8 text-[18px] sm:text-[20px] text-white leading-relaxed italic">
           "Mesmo quando o mercado pressiona o valor unitário de um VT, o jogo muda totalmente se você estruturar um fluxo com IA. Em vez de travar sua agenda em pouquíssimos clientes hiper-manuais, você entrega 20, 30 ou 50 VTs no mês com padrão consistente — e o seu lucro real por hora trabalhada é muito maior."
         </blockquote>
 
-        <p>Quem reage dizendo <em>"mas não tenho horas no dia para fazer 30 ou 50 VTs"</em> ainda está fazendo a conta no ritmo 100% manual. Quando a IA absorve o trabalho operacional pesado — decupagem por texto, variações de roteiro, locução neural, B-roll generativo, templates modulares e legendagem automática — o tempo por peça despenca e o humano concentra energia na direção final.</p>
+        <p>Quem reage dizendo <em>"mas não tenho horas no dia para fazer 30 ou 50 VTs"</em> ainda está fazendo a conta no ritmo 100% manual. Quando a IA absorve o trabalho operacional pesado — decupagem por texto, variações de roteiro, locução neural, B-roll generativo, templates modulares e legendagem automática — o tempo por peça cai drasticamente e o humano concentra energia na direção final.</p>
 
-        <div class="overflow-x-auto my-8">
-          <table class="w-full text-left border-collapse border border-white/10 rounded-xl overflow-hidden bg-slate-900/50 text-sm sm:text-[15px]">
-            <thead>
-              <tr class="bg-white/5 text-slate-100 border-b border-white/10">
-                <th class="p-4 font-semibold">Indicador</th>
-                <th class="p-4 font-semibold">100% Manual ("Artesanal Travado")</th>
-                <th class="p-4 font-semibold">Pipeline Híbrido com IA (Escala)</th>
-              </tr>
-            </thead>
-            <tbody class="divide-y divide-white/5 text-slate-300">
-              <tr>
-                <td class="p-4 font-medium text-white">Tempo médio por VT</td>
-                <td class="p-4">4h a 6h (assets, corte, áudio e grafismos do zero)</td>
-                <td class="p-4 text-emerald-300 font-medium">20 a 35 min (templates + etapas aceleradas por IA)</td>
-              </tr>
-              <tr>
-                <td class="p-4 font-medium text-white">Capacidade mensal</td>
-                <td class="p-4">Poucas entregas, agenda travada e alto desgaste</td>
-                <td class="p-4 text-emerald-300 font-medium">20, 30 até 50+ VTs/mês com previsibilidade</td>
-              </tr>
-              <tr>
-                <td class="p-4 font-medium text-white">Margem por hora</td>
-                <td class="p-4">Baixa — o trabalho braçal consome o lucro</td>
-                <td class="p-4 text-emerald-300 font-medium">Multiplicada — menos atrito operacional por entrega</td>
-              </tr>
-              <tr>
-                <td class="p-4 font-medium text-white">Papel humano</td>
-                <td class="p-4">Preso em tarefa repetitiva</td>
-                <td class="p-4 text-emerald-300 font-medium">Direção criativa, ritmo, curadoria e marca</td>
-              </tr>
-            </tbody>
-          </table>
+        <div class="my-9">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <span class="text-[13px] font-mono font-semibold uppercase tracking-wider text-amber-300">Cenário Ilustrativo · Estimativa do Autor</span>
+            <span class="text-[13px] text-slate-300">Comparação prática baseada em rotina de VTs curtos</span>
+          </div>
+
+          <!-- Desktop / Tablet Table -->
+          <div class="hidden sm:block overflow-x-auto rounded-xl border border-white/15 bg-slate-900/60">
+            <table class="w-full text-left border-collapse text-[15px]">
+              <thead>
+                <tr class="bg-white/5 text-white border-b border-white/10">
+                  <th class="p-4 font-semibold">Indicador</th>
+                  <th class="p-4 font-semibold">100% Manual ("Artesanal Travado")</th>
+                  <th class="p-4 font-semibold">Pipeline Híbrido com IA (Escala)</th>
+                </tr>
+              </thead>
+              <tbody class="divide-y divide-white/10 text-slate-200">
+                <tr>
+                  <td class="p-4 font-semibold text-white">Tempo médio por VT*</td>
+                  <td class="p-4">4h a 6h (assets, corte, áudio e grafismos do zero)</td>
+                  <td class="p-4 text-emerald-300 font-medium">20 a 35 min (templates + etapas aceleradas por IA)</td>
+                </tr>
+                <tr>
+                  <td class="p-4 font-semibold text-white">Capacidade mensal*</td>
+                  <td class="p-4">Poucas entregas, agenda travada e alto desgaste</td>
+                  <td class="p-4 text-emerald-300 font-medium">20, 30 até 50+ VTs/mês com previsibilidade</td>
+                </tr>
+                <tr>
+                  <td class="p-4 font-semibold text-white">Margem por hora</td>
+                  <td class="p-4">Baixa — o trabalho braçal consome o lucro</td>
+                  <td class="p-4 text-emerald-300 font-medium">Multiplicada — menos atrito operacional por entrega</td>
+                </tr>
+                <tr>
+                  <td class="p-4 font-semibold text-white">Papel humano</td>
+                  <td class="p-4">Preso em tarefa repetitiva</td>
+                  <td class="p-4 text-emerald-300 font-medium">Direção criativa, ritmo, curadoria e marca</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Mobile Stacked Cards (< 640px) -->
+          <div class="sm:hidden space-y-3">
+            <div class="rounded-xl border border-white/15 bg-slate-900/60 p-4 space-y-2 text-[15px]">
+              <div class="font-bold text-white">Tempo médio por VT*</div>
+              <div class="text-slate-300"><strong class="text-slate-100">Manual:</strong> 4h a 6h (do zero)</div>
+              <div class="text-emerald-300"><strong>Híbrido com IA:</strong> 20 a 35 min (templates + IA)</div>
+            </div>
+            <div class="rounded-xl border border-white/15 bg-slate-900/60 p-4 space-y-2 text-[15px]">
+              <div class="font-bold text-white">Capacidade mensal*</div>
+              <div class="text-slate-300"><strong class="text-slate-100">Manual:</strong> Poucas entregas e agenda travada</div>
+              <div class="text-emerald-300"><strong>Híbrido com IA:</strong> 20, 30 até 50+ VTs/mês</div>
+            </div>
+            <div class="rounded-xl border border-white/15 bg-slate-900/60 p-4 space-y-2 text-[15px]">
+              <div class="font-bold text-white">Margem por hora</div>
+              <div class="text-slate-300"><strong class="text-slate-100">Manual:</strong> Baixa — trabalho braçal consome o lucro</div>
+              <div class="text-emerald-300"><strong>Híbrido com IA:</strong> Multiplicada — menos atrito por entrega</div>
+            </div>
+            <div class="rounded-xl border border-white/15 bg-slate-900/60 p-4 space-y-2 text-[15px]">
+              <div class="font-bold text-white">Papel humano</div>
+              <div class="text-slate-300"><strong class="text-slate-100">Manual:</strong> Preso em tarefa repetitiva</div>
+              <div class="text-emerald-300"><strong>Híbrido com IA:</strong> Direção criativa, ritmo e curadoria</div>
+            </div>
+          </div>
+          <p class="mt-2.5 text-[13px] text-slate-400">*Números estimativos ilustrativos do autor para fins didáticos; variam conforme complexidade do roteiro, revisões e infraestrutura.</p>
         </div>
 
-        <hr class="border-white/10 my-10">
+        <hr class="border-white/10 my-12">
 
-        <div>
-          <span class="block text-xs font-mono uppercase tracking-[0.18em] text-amber-400/90 mb-2">04 · Nova Profissão</span>
-          <h3 class="text-2xl font-bold text-white tracking-tight">O Implementador de IA: Da Produtora à Padaria de Bairro</h3>
-        </div>
+        <header class="mt-12 mb-6">
+          <span class="block text-[13px] font-mono font-semibold uppercase tracking-[0.16em] text-amber-300 mb-2">04 · Nova Profissão</span>
+          <h2 id="sec-04" class="scroll-mt-24 text-[clamp(1.5rem,2.8vw,2.1rem)] font-bold font-display text-white tracking-tight leading-snug">O Implementador de IA: Da Produtora à Padaria de Bairro</h2>
+        </header>
 
-        <p>O impacto da Inteligência Artificial não para na ilha de edição. Nos Estados Unidos, uma nova profissão já se consolidou rapidamente porque as empresas perceberam um gargalo óbvio: <strong>as ferramentas já existem, mas o dono do negócio comum não sabe colocá-las na própria operação.</strong></p>
+        <p>O impacto da Inteligência Artificial não para na ilha de edição. Nos Estados Unidos, uma nova profissão se consolidou rapidamente porque as empresas perceberam um gargalo óbvio: <strong>as ferramentas já existem, mas o dono do negócio comum não sabe colocá-las na própria operação.</strong></p>
 
-        <ul class="space-y-3 my-6 pl-5 list-disc marker:text-amber-400">
-          <li><strong>OpenAI Academy &amp; Jobs Platform (set/2025):</strong> certificações oficiais com meta de formar <strong>10 milhões de trabalhadores nos EUA até 2030</strong>, conectando profissionais fluentes em IA inclusive a pequenos negócios locais.</li>
-          <li><strong>OpenAI Partner Network (jun/2026):</strong> investimento de <strong>US$ 150 milhões</strong> para treinar e habilitar <strong>300.000 consultores certificados em IA até o fim de 2026</strong>.</li>
-          <li><strong>Remuneração real nos EUA (2026):</strong> consultores de implementação de IA para PMEs cobram <em>retainers</em> de <strong>US$ 1.500 a US$ 8.000/mês</strong> (e salários fixos médios de US$ 95 mil a US$ 160 mil/ano — na faixa dos <strong>US$ 6.000 a US$ 8.000+ por mês</strong>).</li>
+        <ul class="space-y-3.5 my-6 pl-5 list-disc marker:text-amber-400">
+          <li><strong>OpenAI Academy &amp; Jobs Platform (set/2025):</strong> certificações oficiais com meta de formar <strong>10 milhões de trabalhadores nos EUA até 2030</strong>, conectando profissionais fluentes em IA tanto a grandes corporações quanto a negócios locais.<a href="#fonte-5" class="text-amber-300 hover:underline font-mono text-xs ml-1">[5]</a></li>
+          <li><strong>OpenAI Partner Network (jun/2026):</strong> investimento de <strong>US$ 150 milhões</strong> voltado a treinar e habilitar <strong>300.000 consultores certificados em IA até o fim de 2026</strong>.<a href="#fonte-6" class="text-amber-300 hover:underline font-mono text-xs ml-1">[6]</a></li>
+          <li><strong>Remuneração no mercado americano (2026):</strong> guias de preços para <strong>PMEs</strong> (pequenas e médias empresas) apontam <em>retainers</em> (contratos fixos mensais de recorrência) de <strong>US$ 1.500 a US$ 8.000/mês</strong> por cliente — enquanto consultores de IA contratados em tempo integral recebem em média de <strong>US$ 95 mil a US$ 160 mil/ano</strong> (cerca de <strong>US$ 7.900 a US$ 13.300/mês</strong>).<a href="#fonte-7" class="text-amber-300 hover:underline font-mono text-xs ml-1">[7]</a></li>
         </ul>
 
         <p>E isso não vale só para gigantes de tecnologia. Pense em um exemplo cotidiano: <strong>o dono de uma padaria de bairro</strong>. Ele não quer aprender código nem engenharia de prompt — ele quer vender mais e desperdiçar menos. Um implementador de IA consegue estruturar ali soluções imediatas:</p>
 
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 my-7">
-          <div class="rounded-xl border border-white/10 bg-slate-900/50 p-5">
-            <div class="text-xs font-mono uppercase tracking-wider text-amber-400 mb-1.5">Produtoras &amp; Agências</div>
-            <p class="text-sm text-slate-300 leading-relaxed">Padronização de pipelines de VTs, corte assistido, templates modulares e automação de formatos.</p>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 my-8">
+          <div class="rounded-xl border border-white/15 bg-slate-900/60 p-5">
+            <div class="text-[13px] font-mono font-semibold uppercase tracking-wider text-amber-300 mb-2">Produtoras &amp; Agências</div>
+            <p class="text-[15px] text-slate-200 leading-relaxed">Padronização de pipelines de VTs, corte assistido, templates modulares e automação de versões por formato.</p>
           </div>
-          <div class="rounded-xl border border-white/10 bg-slate-900/50 p-5">
-            <div class="text-xs font-mono uppercase tracking-wider text-orange-400 mb-1.5">Vitrine Local (Ex: Padaria)</div>
-            <p class="text-sm text-slate-300 leading-relaxed">Fluxo simples para transformar fornadas e produtos do dia em vídeos semanais constantes para o bairro.</p>
+          <div class="rounded-xl border border-white/15 bg-slate-900/60 p-5">
+            <div class="text-[13px] font-mono font-semibold uppercase tracking-wider text-orange-300 mb-2">Vitrine Local (Ex: Padaria)</div>
+            <p class="text-[15px] text-slate-200 leading-relaxed">Fluxo simples para transformar fornadas e produtos do dia em vídeos semanais constantes para o bairro.</p>
           </div>
-          <div class="rounded-xl border border-white/10 bg-slate-900/50 p-5">
-            <div class="text-xs font-mono uppercase tracking-wider text-indigo-400 mb-1.5">Atendimento &amp; Encomendas</div>
-            <p class="text-sm text-slate-300 leading-relaxed">Automação inteligente no WhatsApp para cardápio do dia, bolos e kits de festa sem perder o calor humano.</p>
+          <div class="rounded-xl border border-white/15 bg-slate-900/60 p-5">
+            <div class="text-[13px] font-mono font-semibold uppercase tracking-wider text-indigo-300 mb-2">Atendimento &amp; Encomendas</div>
+            <p class="text-[15px] text-slate-200 leading-relaxed">Automação inteligente no WhatsApp para cardápio do dia, bolos e kits de festa sem perder o calor humano.</p>
           </div>
-          <div class="rounded-xl border border-white/10 bg-slate-900/50 p-5">
-            <div class="text-xs font-mono uppercase tracking-wider text-emerald-400 mb-1.5">Gestão &amp; Previsão</div>
-            <p class="text-sm text-slate-300 leading-relaxed">Análise simples de vendas por dia da semana e clima para reduzir desperdício de produção e proteger margem.</p>
+          <div class="rounded-xl border border-white/15 bg-slate-900/60 p-5">
+            <div class="text-[13px] font-mono font-semibold uppercase tracking-wider text-emerald-300 mb-2">Gestão &amp; Previsão</div>
+            <p class="text-[15px] text-slate-200 leading-relaxed">Análise simples de vendas por dia da semana e clima para reduzir desperdício de produção e proteger margem.</p>
           </div>
         </div>
 
-        <hr class="border-white/10 my-10">
+        <hr class="border-white/10 my-12">
 
-        <div>
-          <span class="block text-xs font-mono uppercase tracking-[0.18em] text-amber-400/90 mb-2">05 · Direção Criativa</span>
-          <h3 class="text-2xl font-bold text-white tracking-tight">O Motorista da Inteligência: Como Criar Arte em Vez de Conteúdo Genérico</h3>
-        </div>
+        <header class="mt-12 mb-6">
+          <span class="block text-[13px] font-mono font-semibold uppercase tracking-[0.16em] text-amber-300 mb-2">05 · Direção Criativa</span>
+          <h2 id="sec-05" class="scroll-mt-24 text-[clamp(1.5rem,2.8vw,2.1rem)] font-bold font-display text-white tracking-tight leading-snug">O Motorista da Inteligência: Como Criar Arte em Vez de Conteúdo Genérico</h2>
+        </header>
 
         <p>Todo profissional experiente carrega uma dúvida legítima: <em>"Se eu incluir IA no meu processo, meu trabalho não vai virar só mais um conteúdo genérico, sem vida, baseado em treinamento padrão?"</em></p>
 
         <p>A resposta é direta: <strong>só vira genérico se você deixar a IA dirigir sozinha.</strong> Todo modelo de IA foi treinado na média da internet — se recebe um pedido raso, devolve exatamente a média sem alma. O que transforma velocidade em <strong>arte personalizada</strong> é justamente aquilo que o modelo não possui: <strong>o seu <em>know-how</em>, o seu repertório visual e o seu toque humano.</strong></p>
 
-        <figure class="my-8">
+        <figure class="my-10">
           <div class="rounded-2xl overflow-hidden border border-white/10 bg-black/40 shadow-xl">
-            <img src="assets/ilustracao-direcao-humana-arte.jpg" alt="Close editorial de mãos humanas desenhando storyboards à mão com caneta tinteiro sobre mesa de estúdio com folhas de contato fotográficas, cartelas de cor e monitor de referência ao fundo" class="w-full h-auto block" loading="lazy">
+            <picture>
+              <source srcset="assets/ilustracao-direcao-humana-arte.webp" type="image/webp">
+              <img src="assets/ilustracao-direcao-humana-arte.jpg" width="1376" height="768" alt="Ilustração editorial em close de mãos humanas desenhando storyboards à mão com caneta tinteiro sobre mesa de estúdio com folhas de contato, cartelas de cor e monitor de referência ao fundo" class="w-full h-auto block" loading="lazy">
+            </picture>
           </div>
-          <figcaption class="mt-3 text-xs sm:text-[13px] text-slate-400 leading-relaxed">A IA é o motor de escala; a mão, o olhar e o repertório humano continuam no volante definindo o que tem intenção artística e verdade.</figcaption>
+          <figcaption class="mt-3 text-[13px] sm:text-sm text-slate-300 leading-relaxed"><span class="inline-block px-2 py-0.5 mr-2 rounded bg-white/10 text-amber-300 font-mono text-[12px] font-semibold">ILUSTRAÇÃO EDITORIAL</span> A IA é o motor de escala; a mão, o olhar e o repertório humano continuam no volante definindo o que tem intenção artística e verdade.</figcaption>
         </figure>
 
         <p>Nessa equação, <strong>a IA é o motor; você é o motorista e o mentor criativo do processo.</strong> Quatro pilares sustentam esse posicionamento:</p>
@@ -232,39 +286,76 @@ const DEFAULT_INSIGHTS = [
           <li><strong>Fluxo híbrido (alma + competitividade):</strong> você soma sensibilidade humana, escuta do cliente e acabamento autoral à escala da máquina, entregando mais sem abrir mão da sua assinatura.</li>
         </ul>
 
-        <hr class="border-white/10 my-10">
+        <hr class="border-white/10 my-12">
 
-        <div>
-          <span class="block text-xs font-mono uppercase tracking-[0.18em] text-amber-400/90 mb-2">06 · Reflexão Final</span>
-          <h3 class="text-2xl font-bold text-white tracking-tight">Quem Sou Eu Nessa Revolução Industrial das IAs?</h3>
+        <header class="mt-12 mb-6">
+          <span class="block text-[13px] font-mono font-semibold uppercase tracking-[0.16em] text-rose-300 mb-2">06 · O Outro Lado</span>
+          <h2 id="sec-06" class="scroll-mt-24 text-[clamp(1.5rem,2.8vw,2.1rem)] font-bold font-display text-white tracking-tight leading-snug">O Que a IA Não Resolve: Os Riscos Reais da Transição</h2>
+        </header>
+
+        <p>Para adotar a Inteligência Artificial de forma madura, é preciso enxergar com honestidade onde ela falha ou cria novos riscos comerciais:</p>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-8">
+          <div class="rounded-xl border border-rose-500/25 bg-slate-900/60 p-5">
+            <div class="text-[15px] font-bold text-white mb-1.5">Direitos autorais e compliance</div>
+            <p class="text-[14px] text-slate-300 leading-relaxed">A legislação sobre obras geradas por IA segue em disputa em vários países. Agências e grandes anunciantes já exigem transparência sobre quais ferramentas foram usadas e modelos com indenização comercial clara.</p>
+          </div>
+          <div class="rounded-xl border border-rose-500/25 bg-slate-900/60 p-5">
+            <div class="text-[15px] font-bold text-white mb-1.5">O risco de a escala virar commodity</div>
+            <p class="text-[14px] text-slate-300 leading-relaxed">Se qualquer pessoa roda o mesmo fluxo automatizado, o preço unitário desaba — como já indica a queda de 13% em contratos genéricos no Upwork.<a href="#fonte-4" class="text-amber-300 hover:underline font-mono text-xs ml-1">[4]</a> Sem direção autoral, volume sozinho vira corrida para o fundo.</p>
+          </div>
+          <div class="rounded-xl border border-rose-500/25 bg-slate-900/60 p-5">
+            <div class="text-[15px] font-bold text-white mb-1.5">Percepção do cliente e fadiga do público</div>
+            <p class="text-[14px] text-slate-300 leading-relaxed">O público já identifica em segundos vídeos com textura artificial ou roteiros robóticos. Para marcas que vivem de confiança, publicar material "com cara de IA barata" pode desgastar a reputação em vez de gerar vendas.</p>
+          </div>
+          <div class="rounded-xl border border-rose-500/25 bg-slate-900/60 p-5">
+            <div class="text-[15px] font-bold text-white mb-1.5">Controle fino e fidelidade de produto</div>
+            <p class="text-[14px] text-slate-300 leading-relaxed">Embalagens, logotipos exatos, cor fiel e coerência de personagem entre cenas ainda sofrem com artefatos. Em entregas críticas, o olhar experiente e a pós-produção tradicional continuam insubstituíveis.</p>
+          </div>
         </div>
+
+        <hr class="border-white/10 my-12">
+
+        <header class="mt-12 mb-6">
+          <span class="block text-[13px] font-mono font-semibold uppercase tracking-[0.16em] text-amber-300 mb-2">07 · Reflexão Final</span>
+          <h2 id="sec-07" class="scroll-mt-24 text-[clamp(1.5rem,2.8vw,2.1rem)] font-bold font-display text-white tracking-tight leading-snug">Quem Sou Eu Nessa Revolução Industrial das IAs?</h2>
+        </header>
 
         <p>A fita linear não desapareceu porque era ruim para a época dela; o filme fotográfico nos eventos não saiu de cena por falta de beleza. Eles foram superados porque surgiu uma forma muito mais ágil e competitiva de entregar valor.</p>
 
-        <div class="p-6 sm:p-7 rounded-2xl bg-slate-900/70 border border-amber-500/30 my-7 space-y-4">
-          <p class="text-slate-100 font-medium">Diante desta Revolução Industrial das IAs, cada profissional está escolhendo — consciente ou inconscientemente — um de três lugares:</p>
-          <ul class="space-y-2.5 text-[15px] sm:text-base text-slate-300 pl-5 list-disc marker:text-amber-400">
+        <div class="p-6 sm:p-7 rounded-2xl bg-slate-900/80 border border-amber-500/35 my-8 space-y-4">
+          <p class="text-white font-semibold">Diante desta Revolução Industrial das IAs, cada profissional está escolhendo — consciente ou inconscientemente — um de três lugares:</p>
+          <ul class="space-y-3 text-[15px] sm:text-base text-slate-200 pl-5 list-disc marker:text-amber-400">
             <li><strong class="text-white">O resistente nostálgico:</strong> que julga a tecnologia pela versão 1.0, repete <em>"nunca vai funcionar"</em> e acorda tarde demais em um mercado que já virou a página.</li>
             <li><strong class="text-white">O apertador de botão genérico:</strong> que coloca a máquina no piloto automático e disputa espaço em um mar de conteúdo sem alma, fácil de substituir.</li>
             <li><strong class="text-amber-300">O Motorista e Mentor Criativo:</strong> que soma anos de <em>know-how</em>, sensibilidade artística e domínio de processo ao poder da IA — entregando em escala competitiva, com identidade e alto valor humano.</li>
           </ul>
-          <p class="text-base sm:text-lg text-white font-semibold pt-4 border-t border-white/10">A tecnologia já está ligada e na pista. A pergunta que fica para cada editor, motion designer e criador é simples e inevitável: <em class="text-amber-300">quem sou eu nessa Revolução Industrial das IAs?</em></p>
+          <p class="text-base sm:text-lg text-white font-semibold pt-4 border-t border-white/15">A tecnologia já está ligada e na pista. A pergunta que fica para cada editor, motion designer e criador é simples e inevitável: <em class="text-amber-300">quem sou eu nessa Revolução Industrial das IAs?</em></p>
         </div>
 
-        <div class="pt-4">
-          <h4 class="text-sm font-bold uppercase tracking-wider text-slate-400 mb-3">📚 Leituras Complementares no Motionflix</h4>
-          <ul class="space-y-2 text-[15px] pl-5 list-disc marker:text-indigo-400">
-            <li><a href="insights.html#/guia-ui-motion-profissional-remotion-claude-code-codex-antigravity" class="text-indigo-400 hover:underline">11 Fundamentos de UI Motion em Código: Como Dirigir Claude Code, Codex ou Antigravity no Remotion</a></li>
-            <li><a href="insights.html#/por-onde-comecar-ia-video-motion-google-ai-pro-antigravity-flow-mcp" class="text-indigo-400 hover:underline">Por Onde Começar na IA Para Vídeo &amp; Motion: O Manual Prático do Editor Copiloto</a></li>
-          </ul>
-        </div>
+        <hr class="border-white/10 my-12">
+
+        <section id="fontes" class="scroll-mt-24 rounded-2xl border border-white/10 bg-slate-900/50 p-5 sm:p-6">
+          <h2 class="text-lg font-bold font-display text-white mb-4">Referências &amp; Fontes Primárias</h2>
+          <ol class="space-y-2.5 text-[14px] text-slate-300 list-decimal pl-5 leading-relaxed">
+            <li id="fonte-1" class="scroll-mt-24"><strong class="text-slate-100">CNET / InfoTrends Research Group (jan/2004):</strong> <a href="https://www.cnet.com/culture/kodak-to-stop-selling-traditional-cameras-in-u-s/" target="_blank" rel="noopener noreferrer" class="text-indigo-300 hover:underline">Kodak to stop selling traditional cameras in U.S.</a> — encerramento de vendas de câmeras 35mm tradicionais nos EUA, Canadá e Europa Ocidental e projeção InfoTrends (53M digitais vs. 36M filme em 2004).</li>
+            <li id="fonte-2" class="scroll-mt-24"><strong class="text-slate-100">PwC (jun/2026):</strong> <a href="https://www.pwc.com/gx/en/news-room/press-releases/2026/pwc-2026-ai-jobs-barometer.html" target="_blank" rel="noopener noreferrer" class="text-indigo-300 hover:underline">PwC 2026 Global AI Jobs Barometer</a> — análise de +1 bilhão de vagas em 27 países (prêmio salarial médio de 62% e crescimento de 69% vs. 9%).</li>
+            <li id="fonte-3" class="scroll-mt-24"><strong class="text-slate-100">PwC (jun/2025):</strong> <a href="https://www.pwc.com/gx/en/news-room/press-releases/2025/ai-linked-to-a-fourfold-increase-in-productivity-growth.html" target="_blank" rel="noopener noreferrer" class="text-indigo-300 hover:underline">PwC 2025 Global AI Jobs Barometer</a> — habilidades em ocupações mais expostas à IA mudando 66% mais rápido.</li>
+            <li id="fonte-4" class="scroll-mt-24"><strong class="text-slate-100">OpenAI (nov/2026):</strong> <a href="https://openai.com/index/ai-effect-on-freelance-work/" target="_blank" rel="noopener noreferrer" class="text-indigo-300 hover:underline">Work at the Frontier: AI's effect on freelance work</a> — análise do mercado freelancer (Upwork: +34%/hora para especialistas com IA vs. -13% em contratos genéricos).</li>
+            <li id="fonte-5" class="scroll-mt-24"><strong class="text-slate-100">OpenAI (set/2025):</strong> <a href="https://openai.com/index/expanding-economic-opportunity-with-ai/" target="_blank" rel="noopener noreferrer" class="text-indigo-300 hover:underline">Expanding economic opportunity with AI</a> — anúncio da OpenAI Jobs Platform e certificações via OpenAI Academy (meta de 10M de trabalhadores nos EUA até 2030).</li>
+            <li id="fonte-6" class="scroll-mt-24"><strong class="text-slate-100">EdTech Innovation Hub (jun/2026):</strong> <a href="https://www.edtechinnovationhub.com/news/openai-launches-150-million-network-to-train-and-enable-300000-ai-consultants" target="_blank" rel="noopener noreferrer" class="text-indigo-300 hover:underline">OpenAI targets 300,000 consultants in AI training push</a> — investimento de US$ 150M no OpenAI Partner Network.</li>
+            <li id="fonte-7" class="scroll-mt-24"><strong class="text-slate-100">Pareto Talent / Guias de Consultoria em IA para PMEs nos EUA (out/2026):</strong> <a href="https://paretotalent.com/guides/ai-consultant-for-small-business/" target="_blank" rel="noopener noreferrer" class="text-indigo-300 hover:underline">AI Consultant for Small Business: Costs &amp; Options (2026)</a> — faixas de retainers mensais (US$ 1.500–8.000/mês) e salários anuais de consultores (US$ 95k–160k/ano).</li>
+          </ol>
+        </section>
       </div>
     `,
     relatedLinks: [
-      { label: "OpenAI — Expanding Economic Opportunity with AI (Jobs Platform & Certifications)", url: "https://openai.com/index/expanding-economic-opportunity-with-ai/" },
-      { label: "OpenAI — Work at the Frontier: AI's Effect on Freelance Work (Nov/2026)", url: "https://openai.com/index/ai-effect-on-freelance-work/" },
-      { label: "PwC Global AI Jobs Barometer — Press Release & Benchmarks", url: "https://www.pwc.com/gx/en/news-room/press-releases/2025/ai-linked-to-a-fourfold-increase-in-productivity-growth.html" },
-      { label: "EdTech Innovation Hub — OpenAI Partner Network: US$ 150M para 300 mil Consultores de IA", url: "https://www.edtechinnovationhub.com/news/openai-launches-150-million-network-to-train-and-enable-300000-ai-consultants" }
+      { label: "PwC 2026 Global AI Jobs Barometer (Press Release)", url: "https://www.pwc.com/gx/en/news-room/press-releases/2026/pwc-2026-ai-jobs-barometer.html" },
+      { label: "PwC 2025 Global AI Jobs Barometer", url: "https://www.pwc.com/gx/en/news-room/press-releases/2025/ai-linked-to-a-fourfold-increase-in-productivity-growth.html" },
+      { label: "OpenAI — Work at the Frontier: AI's Effect on Freelance Work", url: "https://openai.com/index/ai-effect-on-freelance-work/" },
+      { label: "OpenAI — Jobs Platform & Certifications", url: "https://openai.com/index/expanding-economic-opportunity-with-ai/" },
+      { label: "EdTech Innovation Hub — OpenAI Partner Network (US$ 150M)", url: "https://www.edtechinnovationhub.com/news/openai-launches-150-million-network-to-train-and-enable-300000-ai-consultants" },
+      { label: "CNET (2004) — Kodak encerra câmeras 35mm tradicionais nos EUA", url: "https://www.cnet.com/culture/kodak-to-stop-selling-traditional-cameras-in-u-s/" }
     ],
     tags: ["Mercado Audiovisual", "Carreira em Motion", "Transição Tecnológica", "Direção Criativa", "IA na Edição", "Escala com IA", "Implementador de IA", "OpenAI"]
   },

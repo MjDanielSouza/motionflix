@@ -87,29 +87,35 @@
           </div>
         </a>
 
-        <!-- Desktop Navigation Tabs (Unified across Motionflix) -->
-        <nav class="hidden lg:flex items-center gap-2 text-xs sm:text-sm font-semibold text-slate-300">
-          <a href="index.html?view=home" class="px-3.5 py-1.5 rounded-full bg-white/5 hover:bg-white/10 hover:text-white border border-white/10 transition-all flex items-center gap-1.5">
-            <span>🏠 Home</span>
+        <!-- Desktop Navigation Tabs (Unified Portuguese + SVG Icons) -->
+        <nav aria-label="Navegação principal" class="hidden lg:flex items-center gap-2 text-[13px] font-semibold text-slate-200">
+          <a href="index.html?view=home" class="px-3.5 py-2 min-h-[40px] rounded-full bg-white/5 hover:bg-white/10 hover:text-white border border-white/10 transition-all flex items-center gap-1.5">
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+            <span>Início</span>
           </a>
-          <a href="index.html?view=creators" id="tab-creators" class="px-3.5 py-1.5 rounded-full bg-white/5 hover:bg-white/10 hover:text-white border border-white/10 transition-all flex items-center gap-1.5">
-            <span>👥 Creators</span>
-            <span class="text-[9px] px-1.5 py-0.5 rounded-full bg-white/10 text-slate-400 font-bold">50</span>
+          <a href="index.html?view=creators" id="tab-creators" class="px-3.5 py-2 min-h-[40px] rounded-full bg-white/5 hover:bg-white/10 hover:text-white border border-white/10 transition-all flex items-center gap-1.5">
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            <span>Criadores</span>
+            <span class="text-[11px] px-1.5 py-0.5 rounded-full bg-white/10 text-slate-300 font-bold">50</span>
           </a>
-          <a href="index.html?view=styles" id="tab-styles" class="px-3.5 py-1.5 rounded-full bg-white/5 hover:bg-white/10 hover:text-white border border-white/10 transition-all flex items-center gap-1.5">
-            <span>🎨 By Style</span>
-            <span class="text-[9px] px-1.5 py-0.5 rounded-full bg-white/10 text-slate-400 font-bold">17</span>
+          <a href="index.html?view=styles" id="tab-styles" class="px-3.5 py-2 min-h-[40px] rounded-full bg-white/5 hover:bg-white/10 hover:text-white border border-white/10 transition-all flex items-center gap-1.5">
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg>
+            <span>Estilos</span>
+            <span class="text-[11px] px-1.5 py-0.5 rounded-full bg-white/10 text-slate-300 font-bold">17</span>
           </a>
-          <a href="index.html?view=grid" id="tab-grid" class="px-3.5 py-1.5 rounded-full bg-white/5 hover:bg-white/10 hover:text-white border border-white/10 transition-all flex items-center gap-1.5">
-            <span>🎬 Showcase</span>
-            <span class="text-[9px] px-1.5 py-0.5 rounded-full bg-white/10 text-slate-400 font-bold">126</span>
+          <a href="index.html?view=grid" id="tab-grid" class="px-3.5 py-2 min-h-[40px] rounded-full bg-white/5 hover:bg-white/10 hover:text-white border border-white/10 transition-all flex items-center gap-1.5">
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M7 3v18"/><path d="M3 7.5h4"/><path d="M3 12h18"/><path d="M3 16.5h4"/><path d="M17 3v18"/><path d="M17 7.5h4"/><path d="M17 16.5h4"/></svg>
+            <span>Catálogo</span>
+            <span class="text-[11px] px-1.5 py-0.5 rounded-full bg-white/10 text-slate-300 font-bold">126</span>
           </a>
-          <a href="insights.html" id="tab-insights" class="px-3.5 py-1.5 rounded-full bg-indigo-600/30 text-white border border-indigo-500/50 transition-all flex items-center gap-1.5 shadow-md shadow-indigo-600/20">
-            <span>⚡ AI Insights</span>
-            <span class="text-[9px] px-1.5 py-0.5 rounded-full bg-indigo-500/40 text-indigo-200 border border-indigo-400/50 font-bold uppercase">Daily</span>
+          <a href="insights.html" id="tab-insights" class="px-3.5 py-2 min-h-[40px] rounded-full bg-indigo-600/30 text-white border border-indigo-400/60 transition-all flex items-center gap-1.5 shadow-md shadow-indigo-600/20">
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            <span>Radar IA</span>
+            <span class="text-[11px] px-1.5 py-0.5 rounded-full bg-indigo-500/40 text-indigo-100 border border-indigo-400/50 font-bold uppercase">Diário</span>
           </a>
-          <a href="skills.html" id="tab-skills" class="px-3.5 py-1.5 rounded-full bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-200 hover:text-white border border-emerald-500/30 transition-all flex items-center gap-1.5">
-            <span>🧰 Skills &amp; Repos</span>
+          <a href="skills.html" id="tab-skills" class="px-3.5 py-2 min-h-[40px] rounded-full bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-200 hover:text-white border border-emerald-400/35 transition-all flex items-center gap-1.5">
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            <span>Ferramentas</span>
           </a>
         </nav>
       </div>
@@ -117,13 +123,13 @@
       <!-- Right: Search -->
       <div class="flex items-center gap-2 sm:gap-3">
         <div class="relative flex items-center">
-          <span class="absolute left-3 text-slate-400 text-xs pointer-events-none">🔍</span>
+          <svg class="w-4 h-4 absolute left-3 text-slate-400 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
           <input
             type="text"
             id="header-search-input"
             oninput="syncSearch(this.value)"
             placeholder="Buscar matéria, tag ou tema..."
-            class="bg-brand-card/90 text-xs sm:text-sm text-white placeholder-slate-400 pl-8 pr-3 py-1.5 sm:py-2 rounded-full w-40 xs:w-48 sm:w-64 md:w-80 border border-brand-border focus:border-indigo-500 focus:outline-none transition-all duration-300"
+            class="bg-brand-card/90 text-sm text-white placeholder-slate-400 pl-9 pr-3 min-h-[40px] rounded-full w-44 sm:w-64 md:w-80 border border-brand-border focus:border-indigo-500 focus:outline-none transition-all duration-300"
           >
         </div>
       </div>
@@ -137,15 +143,15 @@
     <div class="max-w-7xl mx-auto">
       <div class="flex flex-col md:flex-row md:items-end justify-between gap-6">
         <div>
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-500/10 border border-indigo-500/20 text-indigo-300 text-xs font-semibold mb-3">
-            <span>⚡</span>
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-500/15 border border-indigo-400/30 text-indigo-200 text-[13px] font-semibold mb-3">
+            <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
             <span>Radar Editorial · Notícias &amp; Tendências</span>
           </div>
           <h1 class="font-display font-black text-2xl sm:text-4xl lg:text-5xl tracking-tight text-white">
             Notícias, Análises &amp; <span class="bg-gradient-to-r from-indigo-400 via-purple-400 to-pink-400 bg-clip-text text-transparent">Tendências de IA</span>
           </h1>
-          <p class="mt-2 text-sm sm:text-base text-slate-400 max-w-2xl leading-relaxed">
-            Matérias e análises técnicas sobre o que está moldando o mercado de Motion Design e IA generativa. Para tutoriais práticos com comandos e links de ferramentas, acesse <a href="skills.html" class="text-emerald-400 hover:text-emerald-300 underline underline-offset-2 font-semibold">Skills &amp; Repos</a>.
+          <p class="mt-2 text-sm sm:text-base text-slate-300 max-w-2xl leading-relaxed">
+            Matérias e análises técnicas sobre o que está moldando o mercado de Motion Design e IA generativa. Para tutoriais práticos com comandos e links de ferramentas, acesse <a href="skills.html" class="text-emerald-300 hover:text-emerald-200 underline underline-offset-2 font-semibold">Ferramentas &amp; Repos</a>.
           </p>
         </div>
 
@@ -153,11 +159,11 @@
         <div class="flex items-center gap-3 shrink-0">
           <div class="bg-brand-card/90 border border-brand-border px-4 py-2.5 rounded-xl">
             <span class="block text-xl font-extrabold text-white font-display" id="total-articles-count">6</span>
-            <span class="text-[11px] text-slate-400 uppercase tracking-wider font-medium">Artigos Publicados</span>
+            <span class="text-[12px] text-slate-300 uppercase tracking-wider font-medium">Artigos Publicados</span>
           </div>
           <div class="bg-brand-card/90 border border-brand-border px-4 py-2.5 rounded-xl">
-            <span class="block text-xl font-extrabold text-indigo-400 font-display">Daily</span>
-            <span class="text-[11px] text-slate-400 uppercase tracking-wider font-medium">Frequência Radar</span>
+            <span class="block text-xl font-extrabold text-indigo-300 font-display">Diário</span>
+            <span class="text-[12px] text-slate-300 uppercase tracking-wider font-medium">Frequência Radar</span>
           </div>
         </div>
       </div>
@@ -166,33 +172,33 @@
       <div class="mt-8 flex flex-col md:flex-row gap-3 items-stretch md:items-center justify-between">
         
         <!-- Category Pills -->
-        <div class="flex items-center gap-1.5 overflow-x-auto pb-1 -mx-4 px-4 sm:mx-0 sm:px-0 scrollbar-none" id="category-pills">
-          <button onclick="filterCategory('all')" data-cat="all" class="cat-pill active px-3.5 py-1.5 rounded-full text-xs font-bold transition-all bg-indigo-600 text-white whitespace-nowrap">
+        <div class="flex items-center gap-2 overflow-x-auto pb-1 -mx-4 px-4 sm:mx-0 sm:px-0 scrollbar-none" id="category-pills">
+          <button onclick="filterCategory('all')" data-cat="all" class="cat-pill active px-4 min-h-[44px] rounded-full text-[13px] font-bold transition-all bg-indigo-600 text-white whitespace-nowrap">
             Todas
           </button>
-          <button onclick="filterCategory('Inteligência Artificial')" data-cat="Inteligência Artificial" class="cat-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all bg-white/5 hover:bg-white/10 text-slate-300 whitespace-nowrap">
-            🤖 Inteligência Artificial
+          <button onclick="filterCategory('Inteligência Artificial')" data-cat="Inteligência Artificial" class="cat-pill px-4 min-h-[44px] rounded-full text-[13px] font-semibold transition-all bg-white/5 hover:bg-white/10 text-slate-200 border border-white/10 whitespace-nowrap">
+            Inteligência Artificial
           </button>
-          <button onclick="filterCategory('Repositórios Open Source')" data-cat="Repositórios Open Source" class="cat-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all bg-white/5 hover:bg-white/10 text-slate-300 whitespace-nowrap">
-            📦 Repositórios Open Source
+          <button onclick="filterCategory('Repositórios Open Source')" data-cat="Repositórios Open Source" class="cat-pill px-4 min-h-[44px] rounded-full text-[13px] font-semibold transition-all bg-white/5 hover:bg-white/10 text-slate-200 border border-white/10 whitespace-nowrap">
+            Repositórios Open Source
           </button>
-          <button onclick="filterCategory('Workflows & Ferramentas')" data-cat="Workflows & Ferramentas" class="cat-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all bg-white/5 hover:bg-white/10 text-slate-300 whitespace-nowrap">
-            🛠️ Workflows & Ferramentas
+          <button onclick="filterCategory('Workflows & Ferramentas')" data-cat="Workflows & Ferramentas" class="cat-pill px-4 min-h-[44px] rounded-full text-[13px] font-semibold transition-all bg-white/5 hover:bg-white/10 text-slate-200 border border-white/10 whitespace-nowrap">
+            Workflows &amp; Ferramentas
           </button>
-          <button onclick="filterCategory('Mercado & Tendências')" data-cat="Mercado & Tendências" class="cat-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all bg-white/5 hover:bg-white/10 text-slate-300 whitespace-nowrap">
-            💡 Mercado & Tendências
+          <button onclick="filterCategory('Mercado & Tendências')" data-cat="Mercado & Tendências" class="cat-pill px-4 min-h-[44px] rounded-full text-[13px] font-semibold transition-all bg-white/5 hover:bg-white/10 text-slate-200 border border-white/10 whitespace-nowrap">
+            Mercado &amp; Tendências
           </button>
         </div>
 
         <!-- Search Input -->
         <div class="relative w-full md:w-72 shrink-0">
-          <span class="absolute inset-y-0 left-3 flex items-center text-slate-400 text-xs">🔍</span>
+          <svg class="w-4 h-4 absolute top-1/2 -translate-y-1/2 left-3 text-slate-400 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
           <input 
             type="text" 
             id="search-input" 
             oninput="handleSearch(this.value)"
             placeholder="Buscar matéria, tag ou ferramenta..." 
-            class="w-full pl-8 pr-4 py-2 bg-brand-card/90 border border-brand-border rounded-xl text-xs sm:text-sm text-slate-200 placeholder-slate-500 focus:outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 transition-all">
+            class="w-full pl-9 pr-4 min-h-[44px] bg-brand-card/90 border border-brand-border rounded-xl text-sm text-slate-100 placeholder-slate-400 focus:outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 transition-all">
         </div>
       </div>
     </div>
@@ -318,27 +324,27 @@
   <!-- Toast -->
   <div id="toast" class="fixed bottom-20 md:bottom-8 left-1/2 -translate-x-1/2 z-[60] px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-bold shadow-2xl shadow-indigo-600/30 opacity-0 pointer-events-none transition-opacity duration-300">✓ Link da matéria copiado!</div>
 
-  <!-- ==================== MOBILE & TABLET BOTTOM NAVBAR (STANDARDIZED) ==================== -->
-  <nav class="fixed bottom-0 left-0 right-0 z-40 bg-brand-dark/95 backdrop-blur-xl border-t border-brand-border/80 px-1 py-1.5 flex items-center justify-around lg:hidden text-[10px] font-medium text-slate-400 shadow-2xl">
-    <a href="insights.html" class="flex-1 min-w-0 flex flex-col items-center gap-0.5 py-1 px-1 text-indigo-400 font-bold transition-colors">
-      <span class="text-base sm:text-lg leading-5">⚡</span>
-      <span class="truncate">Insights</span>
+  <!-- ==================== MOBILE & TABLET BOTTOM NAVBAR (UNIFIED PORTUGUESE + SVG) ==================== -->
+  <nav aria-label="Navegação inferior" class="fixed bottom-0 left-0 right-0 z-40 bg-brand-dark/95 backdrop-blur-xl border-t border-brand-border/80 px-1 py-1.5 flex items-center justify-around lg:hidden text-[11px] font-medium text-slate-300 shadow-2xl">
+    <a href="insights.html" class="flex-1 min-w-0 min-h-[44px] flex flex-col items-center justify-center gap-0.5 py-1 px-1 text-indigo-300 font-bold transition-colors">
+      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+      <span class="truncate">Radar IA</span>
     </a>
-    <a href="index.html?view=creators" class="flex-1 min-w-0 flex flex-col items-center gap-0.5 py-1 px-1 hover:text-white transition-colors">
-      <span class="text-base sm:text-lg leading-5">👥</span>
-      <span class="truncate">Creators</span>
+    <a href="index.html?view=creators" class="flex-1 min-w-0 min-h-[44px] flex flex-col items-center justify-center gap-0.5 py-1 px-1 hover:text-white transition-colors">
+      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+      <span class="truncate">Criadores</span>
     </a>
-    <a href="index.html?view=styles" class="flex-1 min-w-0 flex flex-col items-center gap-0.5 py-1 px-1 hover:text-white transition-colors">
-      <span class="text-base sm:text-lg leading-5">🎨</span>
-      <span class="truncate">Styles</span>
+    <a href="index.html?view=styles" class="flex-1 min-w-0 min-h-[44px] flex flex-col items-center justify-center gap-0.5 py-1 px-1 hover:text-white transition-colors">
+      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg>
+      <span class="truncate">Estilos</span>
     </a>
-    <a href="index.html?view=grid" class="flex-1 min-w-0 flex flex-col items-center gap-0.5 py-1 px-1 hover:text-white transition-colors">
-      <span class="text-base sm:text-lg leading-5">🎬</span>
-      <span class="truncate">Showcase</span>
+    <a href="index.html?view=grid" class="flex-1 min-w-0 min-h-[44px] flex flex-col items-center justify-center gap-0.5 py-1 px-1 hover:text-white transition-colors">
+      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M7 3v18"/><path d="M3 7.5h4"/><path d="M3 12h18"/><path d="M3 16.5h4"/><path d="M17 3v18"/><path d="M17 7.5h4"/><path d="M17 16.5h4"/></svg>
+      <span class="truncate">Catálogo</span>
     </a>
-    <a href="skills.html" class="flex-1 min-w-0 flex flex-col items-center gap-0.5 py-1 px-1 text-emerald-400 hover:text-white transition-colors">
-      <span class="text-base sm:text-lg leading-5">🧰</span>
-      <span class="truncate">Skills</span>
+    <a href="skills.html" class="flex-1 min-w-0 min-h-[44px] flex flex-col items-center justify-center gap-0.5 py-1 px-1 text-emerald-300 hover:text-white transition-colors">
+      <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+      <span class="truncate">Ferramentas</span>
     </a>
   </nav>
 
@@ -350,9 +356,27 @@
     let searchQuery = '';
     let currentModalId = null;
 
+    function getStaticArticleHref(item) {
+      return 'insights/' + (item.slug || item.id) + '.html';
+    }
+
+    function getStaticArticleFullUrl(item) {
+      const base = location.origin + location.pathname.replace(/[^/]*$/, '');
+      return base + getStaticArticleHref(item);
+    }
+
     // Init
     document.addEventListener('DOMContentLoaded', () => {
       loadInsights();
+      const params = new URLSearchParams(location.search);
+      const q = params.get('q');
+      if (q) {
+        searchQuery = q.trim().toLowerCase();
+        const hi = document.getElementById('header-search-input');
+        const bi = document.getElementById('search-input');
+        if (hi) hi.value = q;
+        if (bi) bi.value = q;
+      }
       renderAll();
       openFromHash();
       window.addEventListener('hashchange', openFromHash);
@@ -366,7 +390,8 @@
       }
       const found = allInsights.find(i => i.slug === key || i.id === key);
       if (found) {
-        openReadingModal(found.id, false);
+        // Redirect legacy #/slug links directly to the SEO-ready static article page
+        location.replace(getStaticArticleHref(found));
       }
     }
 
@@ -387,23 +412,23 @@
       const igHandle = hasPersonal ? '@' + item.authorInstagram.replace(/\/$/, '').split('/').pop() : '';
       const avatar = item.authorAvatar
         ? `<img src="${item.authorAvatar}" alt="${author}" class="${compact ? 'w-5 h-5' : 'w-6 h-6'} rounded-full object-cover border border-indigo-400/50">`
-        : `<span class="${compact ? 'w-5 h-5 text-[10px]' : 'w-6 h-6 text-xs'} rounded-full bg-indigo-600/30 border border-indigo-400/40 flex items-center justify-center">⚡</span>`;
+        : `<span class="${compact ? 'w-5 h-5 text-[10px]' : 'w-6 h-6 text-xs'} rounded-full bg-indigo-600/30 border border-indigo-400/40 flex items-center justify-center font-bold text-indigo-200">MF</span>`;
 
       if (compact) {
         return `
           <div class="flex items-center gap-1.5">
             ${avatar}
             <span class="font-bold text-white">${author}</span>
-            ${hasPersonal ? `<a href="${item.authorInstagram}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation();" class="text-[10px] text-pink-400 hover:text-pink-300 font-semibold transition-colors">${igHandle} ↗</a>` : ''}
+            ${hasPersonal ? `<a href="${item.authorInstagram}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation();" class="text-[12px] text-pink-300 hover:text-pink-200 font-semibold transition-colors">${igHandle} ↗</a>` : ''}
           </div>`;
       }
       return `
-        <div class="flex flex-wrap items-center gap-2 text-xs text-slate-300 font-medium bg-white/5 px-3 py-1.5 rounded-xl border border-white/10">
+        <div class="flex flex-wrap items-center gap-2 text-[13px] text-slate-200 font-medium bg-white/5 px-3 py-1.5 rounded-xl border border-white/10">
           ${avatar}
           <span>Por <strong>${author}</strong></span>
-          ${hasPersonal ? `<a href="${item.authorInstagram}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation();" class="px-2 py-0.5 rounded-full bg-gradient-to-r from-pink-600/30 to-amber-600/30 border border-pink-500/40 text-pink-300 hover:text-white text-[10px] font-bold transition-colors flex items-center gap-1"><span>${igHandle}</span><span>↗</span></a>` : ''}
+          ${hasPersonal ? `<a href="${item.authorInstagram}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation();" class="px-2 py-0.5 rounded-full bg-gradient-to-r from-pink-600/30 to-amber-600/30 border border-pink-400/40 text-pink-200 hover:text-white text-[12px] font-bold transition-colors flex items-center gap-1"><span>${igHandle}</span><span>↗</span></a>` : ''}
           <span class="text-slate-500">•</span>
-          <span class="text-slate-400">${item.date}</span>
+          <span class="text-slate-300">${item.date}</span>
         </div>`;
     }
 
@@ -437,83 +462,84 @@
         container.innerHTML = '';
         return;
       }
+      const href = getStaticArticleHref(featured);
+      const coverAlt = featured.coverAlt || featured.title;
 
       container.innerHTML = `
-        <div onclick="openReadingModal('${featured.id}')" class="cursor-pointer relative rounded-3xl overflow-hidden border border-brand-border hover:border-indigo-500/50 bg-gradient-to-r from-brand-card via-slate-900 to-indigo-950/40 p-6 sm:p-10 lg:p-12 shadow-2xl flex flex-col lg:flex-row items-center gap-8 group transition-all">
+        <div class="relative rounded-3xl overflow-hidden border border-brand-border hover:border-indigo-500/50 bg-gradient-to-r from-brand-card via-slate-900 to-indigo-950/40 p-6 sm:p-10 lg:p-12 shadow-2xl flex flex-col lg:flex-row items-center gap-8 group transition-all">
           <div class="w-full lg:w-1/2 flex flex-col justify-center">
-            <div class="flex items-center gap-2 mb-3">
-              <span class="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider text-white bg-gradient-to-r ${featured.badgeColor || 'from-indigo-600 to-purple-600'}">
-                ⭐ Destaque do Dia · ${featured.category}
+            <div class="flex flex-wrap items-center gap-2.5 mb-3">
+              <span class="px-3 py-1 rounded-full text-[12px] font-bold uppercase tracking-wider text-white bg-gradient-to-r ${featured.badgeColor || 'from-indigo-600 to-purple-600'}">
+                Destaque · ${featured.category}
               </span>
-              <span class="text-xs text-slate-400">${featured.readTime}</span>
+              <span class="text-[13px] text-slate-300">${featured.readTime}</span>
             </div>
-            <h2 class="text-2xl sm:text-4xl font-extrabold font-display text-white tracking-tight leading-snug group-hover:text-indigo-300 transition-colors">
-              ${featured.title}
+            <h2 class="text-2xl sm:text-4xl font-extrabold font-display text-white tracking-tight leading-snug">
+              <a href="${href}" class="hover:text-indigo-300 transition-colors">${featured.title}</a>
             </h2>
             <p class="mt-3 text-sm sm:text-base text-slate-300 leading-relaxed line-clamp-3">
               ${featured.summary}
             </p>
 
             <div class="mt-6 flex flex-wrap items-center gap-3">
-              <button onclick="openReadingModal('${featured.id}'); event.stopPropagation();" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-sm shadow-lg shadow-indigo-600/30 transition-all transform hover:-translate-y-0.5 flex items-center gap-2">
+              <a href="${href}" class="px-5 min-h-[44px] rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-sm shadow-lg shadow-indigo-600/30 transition-all inline-flex items-center gap-2">
                 <span>Ler Matéria Completa</span>
-                <span>→</span>
-              </button>
-              <button onclick="shareInsight('${featured.id}', event)" class="px-4 py-2.5 rounded-xl bg-white/5 hover:bg-white/15 text-slate-200 hover:text-white border border-white/10 font-semibold text-sm transition-all flex items-center gap-1.5" title="Compartilhar matéria">
-                <span>🔗</span>
+                <span aria-hidden="true">→</span>
+              </a>
+              <button type="button" onclick="shareInsight('${featured.id}', event)" class="px-4 min-h-[44px] rounded-xl bg-white/5 hover:bg-white/15 text-slate-200 hover:text-white border border-white/15 font-semibold text-sm transition-all inline-flex items-center gap-2" title="Compartilhar matéria">
+                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg>
                 <span>Compartilhar</span>
               </button>
               ${renderAuthorChip(featured, false)}
             </div>
           </div>
 
-          <div class="relative w-full lg:w-1/2 h-56 sm:h-80 rounded-2xl overflow-hidden border border-white/10 shrink-0">
-            <img src="${featured.coverImage}" alt="${featured.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
+          <a href="${href}" class="relative w-full lg:w-1/2 aspect-video rounded-2xl overflow-hidden border border-white/10 shrink-0 block">
+            <img src="${featured.coverImage}" alt="${coverAlt}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700">
             <div class="absolute inset-0 bg-black/25 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-              <span class="px-4 py-2 rounded-full bg-indigo-600/95 text-white text-xs font-bold shadow-xl backdrop-blur-sm">📖 Abrir Matéria →</span>
+              <span class="px-4 py-2 rounded-full bg-indigo-600/95 text-white text-xs font-bold shadow-xl backdrop-blur-sm">Abrir Matéria →</span>
             </div>
-          </div>
+          </a>
         </div>
       `;
     }
 
     function renderGrid(items) {
       const grid = document.getElementById('insights-grid');
-      grid.innerHTML = items.map(item => `
-        <article onclick="openReadingModal('${item.id}')" class="cursor-pointer bg-brand-card border border-brand-border hover:border-indigo-500/50 rounded-2xl overflow-hidden shadow-lg hover:shadow-indigo-500/10 transition-all flex flex-col group transform hover:-translate-y-1">
-          <div class="relative h-48 w-full overflow-hidden bg-slate-900">
-            <img src="${item.coverImage}" alt="${item.title}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+      grid.innerHTML = items.map(item => {
+        const href = getStaticArticleHref(item);
+        const coverAlt = item.coverAlt || item.title;
+        return `
+        <article class="bg-brand-card border border-brand-border hover:border-indigo-500/50 rounded-2xl overflow-hidden shadow-lg hover:shadow-indigo-500/10 transition-all flex flex-col group transform hover:-translate-y-1">
+          <a href="${href}" class="relative aspect-video w-full overflow-hidden bg-slate-900 block">
+            <img src="${item.coverImage}" alt="${coverAlt}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
             <div class="absolute inset-0 bg-gradient-to-t from-brand-card via-transparent to-transparent"></div>
-            <div class="absolute inset-0 bg-black/30 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
-              <span class="px-3.5 py-1.5 rounded-full bg-indigo-600/95 text-white text-xs font-bold shadow-lg backdrop-blur-sm">📖 Ler Matéria →</span>
-            </div>
-            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[11px] font-bold text-white bg-black/70 backdrop-blur-md border border-white/10">
+            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full text-[12px] font-bold text-white bg-black/75 backdrop-blur-md border border-white/15">
               ${item.category}
             </span>
-            <span class="absolute bottom-3 right-3 text-[11px] text-slate-300 font-medium bg-black/60 px-2 py-0.5 rounded backdrop-blur-sm">
+            <span class="absolute bottom-3 right-3 text-[12px] text-slate-200 font-medium bg-black/70 px-2.5 py-0.5 rounded backdrop-blur-sm">
               ${item.readTime}
             </span>
-          </div>
+          </a>
 
           <div class="p-5 flex-1 flex flex-col justify-between">
             <div>
-              <div class="text-[11px] text-slate-300 mb-2 font-medium flex flex-wrap items-center justify-between gap-1.5 pb-2 border-b border-white/5">
+              <div class="text-[12px] text-slate-300 mb-2.5 font-medium flex flex-wrap items-center justify-between gap-1.5 pb-2 border-b border-white/5">
                 ${renderAuthorChip(item, true)}
-                <span class="text-[10px] text-slate-400">${item.date}</span>
+                <span class="text-[12px] text-slate-300">${item.date}</span>
               </div>
-              <h3 class="text-base sm:text-lg font-bold font-display text-white group-hover:text-indigo-300 transition-colors leading-snug line-clamp-2">
-                ${item.title}
+              <h3 class="text-base sm:text-lg font-bold font-display text-white leading-snug line-clamp-2">
+                <a href="${href}" class="hover:text-indigo-300 transition-colors">${item.title}</a>
               </h3>
-              <p class="mt-2 text-xs sm:text-sm text-slate-300 leading-relaxed line-clamp-3">
+              <p class="mt-2 text-sm text-slate-300 leading-relaxed line-clamp-3">
                 ${item.summary}
               </p>
 
-              <!-- Takeaways pills preview -->
               ${item.keyTakeaways && item.keyTakeaways.length > 0 ? `
                 <div class="mt-4 pt-3 border-t border-white/5 space-y-1.5">
-                  <div class="text-[10px] font-bold uppercase tracking-wider text-indigo-400">Pílula de Insight:</div>
-                  <div class="text-xs text-slate-300 flex items-start gap-1.5">
-                    <span class="text-indigo-400 shrink-0">▸</span>
+                  <div class="text-[12px] font-bold uppercase tracking-wider text-indigo-300">Resumo rápido:</div>
+                  <div class="text-[13px] text-slate-300 flex items-start gap-1.5">
+                    <span class="text-indigo-300 shrink-0">▸</span>
                     <span class="line-clamp-2">${item.keyTakeaways[0]}</span>
                   </div>
                 </div>
@@ -521,29 +547,29 @@
             </div>
 
             <div class="mt-6 pt-3 border-t border-white/10 flex items-center justify-between gap-2">
-              <div class="flex flex-wrap gap-1">
-                ${(item.tags || []).slice(0, 2).map(t => `<span class="text-[10px] px-2 py-0.5 rounded bg-white/5 text-slate-400 font-medium">${t}</span>`).join('')}
+              <div class="flex flex-wrap gap-1.5">
+                ${(item.tags || []).slice(0, 2).map(t => `<span class="text-[12px] px-2.5 py-0.5 rounded bg-white/5 text-slate-300 font-medium">${t}</span>`).join('')}
               </div>
               <div class="flex items-center gap-3 shrink-0">
-                <button onclick="shareInsight('${item.id}', event)" class="text-xs text-slate-400 hover:text-white font-semibold transition-colors" title="Compartilhar matéria">🔗 Compartilhar</button>
-                <button onclick="openReadingModal('${item.id}')" class="text-xs text-indigo-400 hover:text-indigo-300 font-bold inline-flex items-center gap-1 group-hover:translate-x-1 transition-transform">
+                <button type="button" onclick="shareInsight('${item.id}', event)" class="min-h-[44px] px-2 text-[13px] text-slate-300 hover:text-white font-semibold transition-colors" title="Compartilhar matéria">Compartilhar</button>
+                <a href="${href}" class="min-h-[44px] px-2 text-[13px] text-indigo-300 hover:text-indigo-200 font-bold inline-flex items-center gap-1">
                   <span>Ler</span>
-                  <span>→</span>
-                </button>
+                  <span aria-hidden="true">→</span>
+                </a>
               </div>
             </div>
           </div>
         </article>
-      `).join('');
+      `}).join('');
     }
 
     function filterCategory(cat) {
       currentCategory = cat;
       document.querySelectorAll('.cat-pill').forEach(btn => {
         if (btn.getAttribute('data-cat') === cat) {
-          btn.className = "cat-pill active px-3.5 py-1.5 rounded-full text-xs font-bold transition-all bg-indigo-600 text-white whitespace-nowrap";
+          btn.className = "cat-pill active px-4 min-h-[44px] rounded-full text-[13px] font-bold transition-all bg-indigo-600 text-white whitespace-nowrap";
         } else {
-          btn.className = "cat-pill px-3.5 py-1.5 rounded-full text-xs font-semibold transition-all bg-white/5 hover:bg-white/10 text-slate-300 whitespace-nowrap";
+          btn.className = "cat-pill px-4 min-h-[44px] rounded-full text-[13px] font-semibold transition-all bg-white/5 hover:bg-white/10 text-slate-200 border border-white/10 whitespace-nowrap";
         }
       });
       renderAll();
@@ -561,75 +587,7 @@
     function openReadingModal(id, updateHash = true) {
       const item = allInsights.find(i => i.id === id || i.slug === id);
       if (!item) return;
-      currentModalId = item.id;
-      const routeKey = item.slug || item.id;
-      if (updateHash && location.hash !== '#/' + routeKey) {
-        history.pushState(null, '', '#/' + routeKey);
-      }
-      document.title = `${item.title} · MOTIONFLIX INSIGHTS`;
-
-      document.getElementById('modal-cover').src = item.coverImage;
-      document.getElementById('modal-category').innerText = item.category;
-      document.getElementById('modal-read-time').innerText = item.readTime;
-      document.getElementById('modal-date').innerText = `${item.date} • Por ${item.author}`;
-      document.getElementById('modal-title').innerText = item.title;
-
-      const takeawaysEl = document.getElementById('modal-takeaways');
-      takeawaysEl.innerHTML = (item.keyTakeaways || []).map(t => `
-        <li class="flex items-start gap-2">
-          <span class="text-indigo-400 font-bold shrink-0">✓</span>
-          <span>${t}</span>
-        </li>
-      `).join('');
-
-      document.getElementById('modal-html-content').innerHTML = item.contentHtml || `<p>${item.summary}</p>`;
-
-      const linksSection = document.getElementById('modal-links-section');
-      const linksEl = document.getElementById('modal-links');
-      if (item.relatedLinks && item.relatedLinks.length > 0) {
-        linksSection.classList.remove('hidden');
-        linksEl.innerHTML = item.relatedLinks.map(l => `
-          <a href="${l.url}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-indigo-600/20 hover:bg-indigo-600 text-indigo-300 hover:text-white border border-indigo-500/30 text-xs font-semibold transition-all">
-            <span>🔗</span>
-            <span>${l.title || l.label || l.url}</span>
-            <span class="text-[10px] opacity-70">↗</span>
-          </a>
-        `).join('');
-      } else {
-        linksSection.classList.add('hidden');
-      }
-
-      const tagsEl = document.getElementById('modal-tags');
-      tagsEl.innerHTML = (item.tags || []).map(t => `
-        <span class="px-2.5 py-1 rounded-full text-xs bg-white/5 text-slate-400 border border-white/5 font-medium">#${t}</span>
-      `).join('');
-
-      const authorBox = document.getElementById('modal-author-box');
-      if (authorBox) {
-        authorBox.classList.remove('hidden');
-        document.getElementById('modal-author-name').innerText = item.author || 'Redação Motionflix';
-        const avatarEl = document.getElementById('modal-author-avatar');
-        if (item.authorAvatar) {
-          avatarEl.src = item.authorAvatar;
-          avatarEl.classList.remove('hidden');
-        } else {
-          avatarEl.classList.add('hidden');
-        }
-        const igEl = document.getElementById('modal-author-instagram');
-        if (item.authorInstagram) {
-          igEl.href = item.authorInstagram;
-          const igHandle = item.authorInstagram.replace(/\/$/, '').split('/').pop();
-          igEl.querySelector('span').innerText = `@${igHandle}`;
-          igEl.classList.remove('hidden');
-        } else {
-          igEl.classList.add('hidden');
-        }
-      }
-
-      document.getElementById('insights-hero').classList.add('hidden');
-      document.getElementById('insights-feed-view').classList.add('hidden');
-      document.getElementById('reading-modal').classList.remove('hidden');
-      window.scrollTo({ top: 0, behavior: 'smooth' });
+      location.href = getStaticArticleHref(item);
     }
 
     function closeReadingModal(updateHash = true) {
@@ -646,7 +604,7 @@
       if (event) event.stopPropagation();
       const item = allInsights.find(i => i.id === id);
       if (!item) return;
-      const url = location.origin + location.pathname + '#/' + (item.slug || item.id);
+      const url = getStaticArticleFullUrl(item);
       const isMobile = /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent);
       if (isMobile && navigator.share) {
         navigator.share({ title: item.title, text: item.summary, url }).catch(() => {});

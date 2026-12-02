@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>11 Fundamentos de UI Motion em Código: Como Dirigir Claude Code, Codex ou Antigravity para Criar Animações Profissionais no Remotion · Motionflix Insights</title>
+  <meta name="description" content="Por que a maioria das animações geradas por IA parece um slide amador enquanto vídeos de UI Motion cinematográficos hipnotizam no feed? Neste manual ilustrado, reunimos os 11 fundamentos visuais que separam o motion amador do profissional — mapeados um a um para as APIs oficiais do Remotion — e ensinamos como dar embasamento técnico e dirigir Claude Code, OpenAI Codex ou Google Antigravity com prompts de diretor de arte.">
+  <link rel="canonical" href="https://mjdanielsouza.github.io/motionflix/insights/guia-ui-motion-profissional-remotion-claude-code-codex-antigravity.html">
+
+  <!-- Open Graph / WhatsApp / LinkedIn / Instagram -->
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Motionflix Insights">
+  <meta property="og:title" content="11 Fundamentos de UI Motion em Código: Como Dirigir Claude Code, Codex ou Antigravity para Criar Animações Profissionais no Remotion">
+  <meta property="og:description" content="Por que a maioria das animações geradas por IA parece um slide amador enquanto vídeos de UI Motion cinematográficos hipnotizam no feed? Neste manual ilustrado, reunimos os 11 fundamentos visuais que separam o motion amador do profissional — mapeados um a um para as APIs oficiais do Remotion — e ensinamos como dar embasamento técnico e dirigir Claude Code, OpenAI Codex ou Google Antigravity com prompts de diretor de arte.">
+  <meta property="og:url" content="https://mjdanielsouza.github.io/motionflix/insights/guia-ui-motion-profissional-remotion-claude-code-codex-antigravity.html">
+  <meta property="og:image" content="https://mjdanielsouza.github.io/motionflix/assets/capa-remotion-ui-motion.jpg">
+  <meta property="og:image:width" content="1376">
+  <meta property="og:image:height" content="768">
+  <meta property="og:image:alt" content="Imagem de capa editorial para 11 Fundamentos de UI Motion em Código: Como Dirigir Claude Code, Codex ou Antigravity para Criar Animações Profissionais no Remotion">
+  <meta property="article:published_time" content="2026-12-01">
+  <meta property="article:author" content="Daniel Souza">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="11 Fundamentos de UI Motion em Código: Como Dirigir Claude Code, Codex ou Antigravity para Criar Animações Profissionais no Remotion">
+  <meta name="twitter:description" content="Por que a maioria das animações geradas por IA parece um slide amador enquanto vídeos de UI Motion cinematográficos hipnotizam no feed? Neste manual ilustrado, reunimos os 11 fundamentos visuais que separam o motion amador do profissional — mapeados um a um para as APIs oficiais do Remotion — e ensinamos como dar embasamento técnico e dirigir Claude Code, OpenAI Codex ou Google Antigravity com prompts de diretor de arte.">
+  <meta name="twitter:image" content="https://mjdanielsouza.github.io/motionflix/assets/capa-remotion-ui-motion.jpg">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"11 Fundamentos de UI Motion em Código: Como Dirigir Claude Code, Codex ou Antigravity para Criar Animações Profissionais no Remotion","description":"Por que a maioria das animações geradas por IA parece um slide amador enquanto vídeos de UI Motion cinematográficos hipnotizam no feed? Neste manual ilustrado, reunimos os 11 fundamentos visuais que separam o motion amador do profissional — mapeados um a um para as APIs oficiais do Remotion — e ensinamos como dar embasamento técnico e dirigir Claude Code, OpenAI Codex ou Google Antigravity com prompts de diretor de arte.","image":["https://mjdanielsouza.github.io/motionflix/assets/capa-remotion-ui-motion.jpg"],"datePublished":"2026-12-01","dateModified":"2026-12-01","inLanguage":"pt-BR","author":{"@type":"Person","name":"Daniel Souza","url":"https://www.instagram.com/7danielsouza/"},"publisher":{"@type":"Organization","name":"Motionflix Insights","url":"https://mjdanielsouza.github.io/motionflix/insights.html"},"mainEntityOfPage":{"@type":"WebPage","@id":"https://mjdanielsouza.github.io/motionflix/insights/guia-ui-motion-profissional-remotion-claude-code-codex-antigravity.html"}}</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Outfit:wght@700;800;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Outfit', 'sans-serif']
+          },
+          colors: {
+            brand: {
+              red: '#E50914',
+              dark: '#0A0B0E',
+              card: '#13161F',
+              border: '#232838'
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body { background: #0A0B0E; color: #E2E8F0; }
+    .article-body pre { max-width: 100%; overflow-x: auto; }
+    .article-body code, .article-body a { overflow-wrap: anywhere; word-break: break-word; }
+    .article-body img, .article-body video, .article-body iframe { max-width: 100%; }
+    .article-body h2, .article-body h3, .article-body section[id], .article-body li[id] { scroll-margin-top: 96px; }
+    .toc-link.is-active { background: rgba(99, 102, 241, 0.18); color: #ffffff; font-weight: 600; border-left: 2px solid #F59E0B; }
+    summary::-webkit-details-marker { display: none; }
+  </style>
+</head>
+<body class="bg-brand-dark text-slate-100 font-sans min-h-screen antialiased selection:bg-indigo-500 selection:text-white overflow-x-hidden">
+
+  <!-- Top Reading Progress Bar -->
+  <div class="fixed top-0 left-0 right-0 z-50 h-[3px] bg-white/5 pointer-events-none">
+    <div id="top-progress" class="h-full w-0 bg-gradient-to-r from-indigo-500 via-amber-400 to-rose-500"></div>
+  </div>
+
+  <!-- Unified Portuguese Header with Crisp SVG Icons -->
+  <header class="fixed top-[3px] left-0 right-0 z-40 bg-brand-dark/95 backdrop-blur-md border-b border-brand-border/70">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-6">
+        <a href="../insights.html" class="flex items-center gap-2 min-h-[44px] group">
+          <div class="w-8 h-8 rounded-lg bg-gradient-to-tr from-brand-red to-rose-600 flex items-center justify-center shadow-lg shadow-brand-red/30">
+            <svg class="w-4 h-4 text-white fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4l4 7-4 7H4l4-7-4-7zm12 0h4l-4 7 4 7h-4l-4-7 4-7z"/></svg>
+          </div>
+          <span class="font-display font-black text-lg sm:text-xl tracking-wider text-white">MOTION<span class="text-brand-red">FLIX</span></span>
+          <span class="hidden sm:inline-block text-[11px] uppercase font-bold tracking-widest px-2 py-0.5 rounded bg-indigo-500/20 text-indigo-200 border border-indigo-400/40">INSIGHTS</span>
+        </a>
+
+        <nav aria-label="Navegação principal" class="hidden lg:flex items-center gap-1.5 text-[13px] font-semibold text-slate-200">
+          <a href="../index.html?view=home" class="inline-flex items-center gap-1.5 px-3 py-2 min-h-[40px] rounded-full bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/10 transition-colors"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span>Início</span></a>
+          <a href="../index.html?view=creators" class="inline-flex items-center gap-1.5 px-3 py-2 min-h-[40px] rounded-full bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/10 transition-colors"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Criadores</span></a>
+          <a href="../index.html?view=styles" class="inline-flex items-center gap-1.5 px-3 py-2 min-h-[40px] rounded-full bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/10 transition-colors"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg><span>Estilos</span></a>
+          <a href="../index.html?view=grid" class="inline-flex items-center gap-1.5 px-3 py-2 min-h-[40px] rounded-full bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/10 transition-colors"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M7 3v18"/><path d="M3 7.5h4"/><path d="M3 12h18"/><path d="M3 16.5h4"/><path d="M17 3v18"/><path d="M17 7.5h4"/><path d="M17 16.5h4"/></svg><span>Catálogo</span></a>
+          <a href="../insights.html" class="inline-flex items-center gap-1.5 px-3 py-2 min-h-[40px] rounded-full bg-indigo-600/30 text-white border border-indigo-400/60 transition-colors"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg><span>Radar IA</span></a>
+          <a href="../skills.html" class="inline-flex items-center gap-1.5 px-3 py-2 min-h-[40px] rounded-full bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-200 hover:text-white border border-emerald-400/35 transition-colors"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg><span>Ferramentas</span></a>
+        </nav>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <button type="button" onclick="shareArticle()" class="inline-flex items-center gap-2 px-3.5 min-h-[44px] rounded-full bg-indigo-600/20 hover:bg-indigo-600 text-indigo-200 hover:text-white border border-indigo-400/40 text-[13px] font-semibold transition-colors">
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg>
+          <span class="hidden sm:inline">Compartilhar</span>
+        </button>
+        <button type="button" id="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-nav" aria-label="Abrir menu" class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-full bg-white/5 hover:bg-white/10 text-slate-200 border border-white/10">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav id="mobile-nav" aria-label="Menu móvel" class="hidden lg:hidden border-t border-white/10 bg-brand-dark/98 px-4 py-3">
+      <div class="grid grid-cols-2 gap-2 text-sm font-semibold">
+        <a href="../index.html?view=home" class="flex items-center gap-2 px-3 min-h-[44px] rounded-xl bg-white/5 text-slate-200"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span>Início</span></a>
+        <a href="../index.html?view=creators" class="flex items-center gap-2 px-3 min-h-[44px] rounded-xl bg-white/5 text-slate-200"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg><span>Criadores</span></a>
+        <a href="../index.html?view=styles" class="flex items-center gap-2 px-3 min-h-[44px] rounded-xl bg-white/5 text-slate-200"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg><span>Estilos</span></a>
+        <a href="../index.html?view=grid" class="flex items-center gap-2 px-3 min-h-[44px] rounded-xl bg-white/5 text-slate-200"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="18" x="3" y="3" rx="2"/><path d="M7 3v18"/><path d="M3 7.5h4"/><path d="M3 12h18"/><path d="M3 16.5h4"/><path d="M17 3v18"/><path d="M17 7.5h4"/><path d="M17 16.5h4"/></svg><span>Catálogo</span></a>
+        <a href="../insights.html" class="flex items-center gap-2 px-3 min-h-[44px] rounded-xl bg-indigo-600/30 text-white border border-indigo-400/50"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg><span>Radar IA</span></a>
+        <a href="../skills.html" class="flex items-center gap-2 px-3 min-h-[44px] rounded-xl bg-emerald-500/15 text-emerald-200"><svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg><span>Ferramentas</span></a>
+      </div>
+    </nav>
+  </header>
+  <div class="h-[67px]"></div>
+
+  <!-- Editorial Hero -->
+  <section class="border-b border-white/10 bg-gradient-to-b from-indigo-950/25 via-brand-dark to-brand-dark py-8 sm:py-12">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="mb-6">
+        <a href="../insights.html" class="inline-flex items-center gap-2 px-4 min-h-[44px] rounded-full bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/15 text-sm font-semibold transition-colors">
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+          <span>Voltar para todas as matérias</span>
+        </a>
+      </div>
+
+      <div class="max-w-4xl">
+        <div class="flex flex-wrap items-center gap-2.5 text-[13px] font-medium text-slate-300 mb-4">
+          <span class="px-3 py-1 rounded-full font-bold text-white bg-gradient-to-r from-red-600 via-rose-600 to-red-800">Workflows &amp; Ferramentas</span>
+          <span>14 min de leitura</span>
+          <span aria-hidden="true" class="text-slate-500">•</span>
+          <time datetime="2026-12-01">01 de Dezembro de 2026</time>
+          <span aria-hidden="true" class="text-slate-500">•</span>
+          <span>Por <strong class="text-white">Daniel Souza</strong></span>
+        </div>
+
+        <h1 class="font-display font-black text-[clamp(1.8rem,4vw,3.1rem)] text-white tracking-tight leading-[1.12]">
+          11 Fundamentos de UI Motion em Código: Como Dirigir Claude Code, Codex ou Antigravity para Criar Animações Profissionais no Remotion
+        </h1>
+
+        <p class="mt-4 text-[17px] sm:text-[19px] text-slate-300 leading-relaxed max-w-3xl">
+          Por que a maioria das animações geradas por IA parece um slide amador enquanto vídeos de UI Motion cinematográficos hipnotizam no feed? Neste manual ilustrado, reunimos os 11 fundamentos visuais que separam o motion amador do profissional — mapeados um a um para as APIs oficiais do Remotion — e ensinamos como dar embasamento técnico e dirigir Claude Code, OpenAI Codex ou Google Antigravity com prompts de diretor de arte.
+        </p>
+      </div>
+
+      <figure class="mt-8 max-w-4xl">
+        <div class="rounded-2xl overflow-hidden border border-white/15 bg-black/50 shadow-2xl aspect-video">
+          <picture>
+            
+            <img src="../assets/capa-remotion-ui-motion.jpg" width="1376" height="768" alt="Imagem de capa editorial para 11 Fundamentos de UI Motion em Código: Como Dirigir Claude Code, Codex ou Antigravity para Criar Animações Profissionais no Remotion" class="w-full h-full object-cover block" fetchpriority="high">
+          </picture>
+        </div>
+        <figcaption class="mt-3 text-[13px] text-slate-300 leading-relaxed">
+          Imagem de capa editorial para 11 Fundamentos de UI Motion em Código: Como Dirigir Claude Code, Codex ou Antigravity para Criar Animações Profissionais no Remotion
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Main Content + Sticky TOC Sidebar -->
+  <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 xl:gap-12 items-start">
+
+      <!-- Main Reading Column (~68ch comfort width) -->
+      <article class="lg:col-span-8 min-w-0 max-w-[68ch]">
+        
+    <details class="group my-8 rounded-2xl border border-indigo-400/30 bg-indigo-950/30 open:bg-indigo-950/40 transition-colors">
+      <summary class="list-none cursor-pointer flex items-center justify-between gap-3 px-5 py-4 min-h-[52px] text-[15px] font-bold text-indigo-200 select-none">
+        <span>Resumo em 30 segundos (3 pontos-chave)</span>
+        <svg class="w-4 h-4 shrink-0 transition-transform group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+      </summary>
+      <div class="px-5 pb-5 pt-1 border-t border-white/10">
+        <ul class="space-y-3 text-[15px] text-slate-200 leading-relaxed mt-3">
+          
+            <li class="flex items-start gap-2.5">
+              <svg class="w-4 h-4 shrink-0 text-amber-300 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Vocabulário técnico vence prompt genérico: pedir 'faça um vídeo moderno' gera animações lineares. Quando você dirige o agente citando fundamentos reais (Easing, Motion Blur, Pullback, Parallax, Match Cut, Track Matte, Mask Reveal, Split Text e Grain/Glow/SFX), o resultado muda de patamar.</span>
+            </li>
+          
+            <li class="flex items-start gap-2.5">
+              <svg class="w-4 h-4 shrink-0 text-amber-300 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Cada fundamento já tem pacote oficial no Remotion: combine @remotion/motion-blur, @remotion/transitions, @remotion/paths, @remotion/rough-notation, @remotion/captions, @remotion/media-utils, @remotion/sfx e @remotion/noise em um Motion Design System reutilizável.</span>
+            </li>
+          
+            <li class="flex items-start gap-2.5">
+              <svg class="w-4 h-4 shrink-0 text-amber-300 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <span>Instale as Remotion Agent Skills antes do primeiro prompt: rodar npx create-video@latest --skills (ou usar os plugins oficiais de Claude Code e Codex) equipa a IA com /remotion-best-practices, evitando CSS transitions quebradas, flickering e bugs de render.</span>
+            </li>
+          
+        </ul>
+      </div>
+    </details>
+  
+
+        <div class="article-body">
+          
+      <p class="text-lg text-slate-300 leading-relaxed mb-6 font-medium">Quem trabalha com vídeo e acompanha a onda de animações por código já percebeu um padrão claro: <strong>a mesma ferramenta (Remotion) gera resultados completamente opostos dependendo de quem escreve o prompt</strong>. Nas mãos de quem pede <em>"crie um vídeo animado explicando meu produto"</em>, a IA entrega blocos duros entrando em velocidade constante com cara de apresentação corporativa. Nas mãos de quem domina <strong>direção de arte, ritmo e terminologia de Motion Design</strong>, o mesmo agente entrega peças de <strong>UI Motion</strong> com acabamento digno de estúdio.</p>
+
+      <p class="text-slate-300 leading-relaxed mb-6">Neste guia ilustrado, abrimos a caixa-preta de como dar <strong>embasamento técnico real</strong> para agentes de código (<strong>Claude Code</strong>, <strong>OpenAI Codex</strong> e <strong>Google Antigravity</strong>) dominarem os <strong>11 movimentos e acabamentos essenciais do UI Motion moderno</strong> usando o ecossistema oficial do <strong>Remotion</strong>.</p>
+
+      <h3 id="1-referencias-visuais-em-acao-o-que-ja-esta-sendo-feito-com-remotion-ia" class="text-xl font-bold text-white mt-8 mb-4 scroll-mt-24">1. Referências Visuais em Ação: O Que Já Está Sendo Feito com Remotion + IA</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">Antes de entrar nos fundamentos e nos prompts, vale assistir na prática como dashboards, sliders de comparação, timelines estilizadas, gráficos animados e <em>lower thirds</em> já estão sendo construídos hoje diretamente com agentes de código + Remotion Studio:</p>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
+        <div class="rounded-2xl overflow-hidden border border-white/10 bg-black/50 shadow-xl">
+          <div class="relative aspect-video w-full">
+            <iframe class="w-full h-full" src="https://www.youtube.com/embed/5lCoz9QSxhY" title="Create Insane Motion Graphics with Claude Code + Remotion" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <p class="px-4 py-3 text-xs text-slate-400 border-t border-white/5"><strong>SaaS UI Motion &amp; Gráficos:</strong> dashboards, comparação antes/depois e visualização de dados dirigidos no Remotion Studio.</p>
+        </div>
+        <div class="rounded-2xl overflow-hidden border border-white/10 bg-black/50 shadow-xl">
+          <div class="relative aspect-video w-full">
+            <iframe class="w-full h-full" src="https://www.youtube.com/embed/QZQqxNepbzs" title="How I Make Motion Graphics Just by Typing to Claude" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+          </div>
+          <p class="px-4 py-3 text-xs text-slate-400 border-t border-white/5"><strong>Timelines &amp; Prompts Reutilizáveis:</strong> fluxo prático criando cards de timeline, gráficos e overlays editáveis apenas conversando com o agente.</p>
+        </div>
+      </div>
+
+      <h3 id="2-setup-em-3-minutos-claude-code-vs-openai-codex-vs-google-antigravity" class="text-xl font-bold text-white mt-8 mb-4 scroll-mt-24">2. Setup em 3 Minutos: Claude Code vs. OpenAI Codex vs. Google Antigravity</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">O erro nº 1 de quem tenta gerar motion com IA é abrir o chat em uma pasta vazia sem instalar as <strong>Remotion Agent Skills</strong>. Sem essas regras oficiais, o modelo mistura animações CSS comuns com código React — o que quebra ou pisca no render quadro a quadro.</p>
+
+      <pre class="p-4 rounded-xl bg-black/60 border border-white/10 text-xs text-rose-200 overflow-x-auto leading-relaxed mb-6"># 1. Cria um projeto Remotion já com as Agent Skills oficiais (/remotion-best-practices, etc.)
+npx create-video@latest --skills
+
+# (Ou adicione as skills em um projeto já existente:)
+npx remotion skills add
+# Alternativa via CLI universal de skills:
+npx skills add remotion-dev/skills
+
+# 2. Instala os pacotes oficiais que cobrem os 11 fundamentos de UI Motion
+npx remotion add @remotion/motion-blur @remotion/transitions @remotion/paths @remotion/rough-notation @remotion/captions @remotion/media-utils @remotion/sfx @remotion/noise</pre>
+
+      <div class="overflow-x-auto my-6">
+        <table class="w-full text-left border-collapse border border-white/10 rounded-xl overflow-hidden bg-slate-900/60 text-sm">
+          <thead>
+            <tr class="bg-white/5 text-slate-200 border-b border-white/10">
+              <th class="p-3 font-semibold">Agente</th>
+              <th class="p-3 font-semibold">Integração Oficial com Remotion</th>
+              <th class="p-3 font-semibold">Ponto Forte no Motion</th>
+              <th class="p-3 font-semibold">Cenário Ideal</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-white/5 text-slate-300">
+            <tr>
+              <td class="p-3 font-medium text-white">Claude Code</td>
+              <td class="p-3">Plugin oficial <code>remotion-dev/claude-code-plugin</code> + slash commands (<code>/remotion-best-practices</code>, <code>/remotion-create</code>)</td>
+              <td class="p-3">Excelente arquitetura em React/TypeScript; estrutura múltiplas cenas modulares sem quebrar tipagem.</td>
+              <td class="p-3">Construir projetos completos multi-cena e refatorar <em>Motion Design Systems</em>.</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-medium text-white">OpenAI Codex</td>
+              <td class="p-3">Plugin oficial <code>remotion-dev/codex-plugin</code> (app desktop ou CLI com <code>remotion-dev/skills</code>)</td>
+              <td class="p-3">Forte em matemática de interpolação, SVG paths, manipulação de timestamps de áudio e automação em lote.</td>
+              <td class="p-3">Gerar cenas precisas a partir de specs detalhadas e pipelines em escala.</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-medium text-white">Google Antigravity</td>
+              <td class="p-3">Workspace local com <code>remotion-dev/skills</code> + <strong>Browser Integrado</strong> + visão multimodal</td>
+              <td class="p-3">Além de programar e subir o <code>Remotion Studio</code>, abre o preview no browser integrado e faz QA visual de cada frame.</td>
+              <td class="p-3">Editores e motion designers que querem ver, revisar e iterar cada frame no mesmo ambiente.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="p-4 rounded-xl bg-red-500/10 border border-red-500/30 text-sm text-rose-100 mb-6">
+        <strong>Workflow de Estúdio:</strong> mantenha sempre o <strong>Remotion Studio</strong> aberto em um terminal (<code>npx remotion studio</code>) enquanto conversa com o agente em outro. A cada bloco criado, dê play na timeline para validar ritmo e espaçamento <em>antes</em> de avançar para o próximo bloco.
+      </div>
+
+      <h3 id="3-os-11-fundamentos-do-ui-motion-profissional-mapeados-para-apis-do-remotion" class="text-xl font-bold text-white mt-8 mb-4 scroll-mt-24">3. Os 11 Fundamentos do UI Motion Profissional (Mapeados para APIs do Remotion)</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">O que separa uma animação amadora de uma peça cinematográfica não é um filtro mágico, mas a <strong>combinação disciplinada de 11 fundamentos divididos em 4 pilares</strong>. Use este glossário ilustrado para dar instruções exatas ao seu agente:</p>
+
+      <h4 class="text-base font-bold text-white mt-6 mb-3">Bloco A — Física &amp; Espaço (O Peso do Movimento)</h4>
+      <figure class="my-5 rounded-2xl overflow-hidden border border-white/10 bg-black/50 shadow-2xl">
+        <img src="../assets/ilustracao-ui-motion-fisica.jpg" alt="Diagrama visual de Física e Espaço em UI Motion: Easing, Motion Blur, Pullback e Parallax" class="w-full h-auto block" loading="lazy">
+        <figcaption class="px-4 py-3 text-xs text-slate-400 border-t border-white/5 bg-slate-950/70"><strong>Bloco A — Física &amp; Espaço:</strong> curva Bezier com <em>onion skin</em> (Easing), rastro direcional com velocímetro real (Motion Blur), recuo de câmera revelando o painel (Pullback) e camadas 2.5D em velocidades distintas (Parallax).</figcaption>
+      </figure>
+
+      <ul class="list-disc list-inside space-y-3 text-slate-300 mb-6 bg-slate-900/50 p-5 rounded-xl border border-white/5">
+        <li><strong>1. Easing (Curvas de Velocidade):</strong> nada no mundo real sai do zero para a velocidade máxima instantaneamente. O movimento precisa acelerar e frear com suavidade (<em>Ease In-Out</em> / <em>Ease Out Expo</em>). <strong>No Remotion:</strong> <code>interpolate()</code> com <code>Easing.bezier(0.16, 1, 0.3, 1)</code>, <code>spring({ damping: 14, stiffness: 180 })</code>, <code>evolvePath()</code> (<code>@remotion/paths</code>) para desenhar curvas e <code>&lt;Trail&gt;</code> (<code>@remotion/motion-blur</code>) para rastros estilo <em>onion skin</em>.</li>
+        <li><strong>2. Motion Blur (Rastro de Velocidade):</strong> quanto mais rápido um card cruza a tela, maior o desfoque direcional — isso elimina o aspecto "travado" de quadros secos. <strong>No Remotion:</strong> envolva o componente animado em <code>&lt;HtmlInCanvasMotionBlur&gt;</code> ou <code>&lt;CameraMotionBlur&gt;</code> (<code>@remotion/motion-blur</code>) com <code>shutterAngle={180}</code> e <code>samples={10}</code>.</li>
+        <li><strong>3. Pullback (Recuo de Câmera):</strong> começar fechado em um microdetalhe luminoso (uma barra de gráfico ou métrica-chave) e recuar a câmera até revelar o painel inteiro cria curiosidade imediata nos primeiros 2 segundos. <strong>No Remotion:</strong> interpole <code>transform: scale(4.5 → 1)</code> com <code>Easing.out(Easing.exp)</code> e <code>transformOrigin</code> ancorado no elemento focal.</li>
+        <li><strong>4. Parallax (Profundidade em Camadas):</strong> mover fundo, plano médio e primeiro plano em velocidades diferentes cria profundidade 2.5D sem render 3D pesado. <strong>No Remotion:</strong> 3 camadas com multiplicadores distintos de <code>translateX</code> (<code>0.3x</code>, <code>0.75x</code>, <code>1.25x</code>) guiados por <code>useCurrentFrame()</code>.</li>
+      </ul>
+
+      <h4 class="text-base font-bold text-white mt-6 mb-3">Blocos B &amp; C — Transições &amp; Tipografia Cinética</h4>
+      <figure class="my-5 rounded-2xl overflow-hidden border border-white/10 bg-black/50 shadow-2xl">
+        <img src="../assets/ilustracao-ui-motion-transicoes.jpg" alt="Diagrama visual de Transições e Tipografia Cinética: Match Cut, Track Matte, Mask Reveal e Split Text" class="w-full h-auto block" loading="lazy">
+        <figcaption class="px-4 py-3 text-xs text-slate-400 border-t border-white/5 bg-slate-950/70"><strong>Blocos B &amp; C — Continuidade &amp; Leitura:</strong> continuidade geométrica entre cenas (Match Cut), tipografia como janela vazada (Track Matte), entrada limpa por linha-guia (Mask Reveal) e waveform sincronizada acendendo pílulas de texto (Split Text).</figcaption>
+      </figure>
+
+      <ul class="list-disc list-inside space-y-3 text-slate-300 mb-6 bg-slate-900/50 p-5 rounded-xl border border-white/5">
+        <li><strong>5. Match Cut (Continuidade de Forma):</strong> um elemento geométrico da Cena 1 (como o círculo vermelho de <code>REC</code>) mantém centro, raio e cor e se transforma organicamente no pino de um <em>toggle switch</em> na Cena 2. <strong>No Remotion:</strong> elemento âncora compartilhado entre cenas ou morphing vetorial com <code>interpolatePath()</code> (<code>@remotion/paths</code>).</li>
+        <li><strong>6. Track Matte (Tipografia como Janela):</strong> em vez de preencher letras com cor chapada, o contorno tipográfico vira uma janela recortando luz, grid ou outra cena passando por dentro. <strong>No Remotion:</strong> SVG <code>&lt;mask&gt;</code> / <code>&lt;clipPath&gt;</code> ou <code>background-clip: text</code> animado por frame.</li>
+        <li><strong>7. Wipe (Varredura Direcional):</strong> uma cena empurra ou varre fisicamente a anterior — ideal para comparações "Antes × Depois" e checklists. <strong>No Remotion:</strong> <code>&lt;TransitionSeries&gt;</code> + <code>wipe({ direction: 'from-left' })</code> ou <code>slide()</code> de <code>@remotion/transitions</code>.</li>
+        <li><strong>8. Glitch (Quebra de Ritmo Controlada):</strong> micro-cortes rápidos de 4 a 6 frames com deslocamento RGB para pontuar viradas de assunto. <strong>No Remotion:</strong> <em>nunca</em> use <code>Math.random()</code>; use <code>random("glitch-" + frame)</code> combinado com <code>clip-path: inset(...)</code> fatiado e atualização em degraus (<em>posterization</em>).</li>
+        <li><strong>9. Mask Reveal (Revelação por Fenda):</strong> a palavra desliza limpa para fora de trás de uma linha-guia fina, com precisão editorial. <strong>No Remotion:</strong> container <code>overflow: hidden</code> colado a uma linha SVG animada (<code>scaleX: 0 → 1</code>) enquanto o texto sobe via <code>translateY(115% → 0%)</code>.</li>
+        <li><strong>10. Split Text + Waveform (Sincronia com a Voz):</strong> dividir a frase palavra por palavra acendendo no tempo exato da locução — com uma <em>waveform</em> viva acompanhando o áudio — multiplica a retenção no feed vertical. <strong>No Remotion:</strong> transcrição via <code>@remotion/install-whisper-cpp</code>, blocos com <code>createTikTokStyleCaptions()</code> (<code>@remotion/captions</code>) e onda real com <code>useAudioData()</code> + <code>visualizeAudioWaveform()</code> (<code>@remotion/media-utils</code>).</li>
+      </ul>
+
+      <h4 class="text-base font-bold text-white mt-6 mb-3">Bloco D — Safe Zones 9:16 &amp; Acabamento Sensorial (O "Molho Secreto")</h4>
+      <figure class="my-5 rounded-2xl overflow-hidden border border-white/10 bg-black/50 shadow-2xl">
+        <img src="../assets/ilustracao-ui-motion-safezones.jpg" alt="Infográfico de Safe Zones 9:16 para Reels e pilha de acabamento sensorial: Grain, Glow e SFX" class="w-full h-auto block" loading="lazy">
+        <figcaption class="px-4 py-3 text-xs text-slate-400 border-t border-white/5 bg-slate-950/70"><strong>Bloco D — Enquadramento &amp; Polimento:</strong> gabarito vertical 9:16 respeitando margens seguras de Reels/Shorts à esquerda; pilha de acabamento com <em>Film Grain</em>, <em>Glow</em> + rabisco à mão (<code>@remotion/rough-notation</code>) e <em>Sound Design</em> sincronizado à direita.</figcaption>
+      </figure>
+
+      <ul class="list-disc list-inside space-y-3 text-slate-300 mb-6 bg-slate-900/50 p-5 rounded-xl border border-white/5">
+        <li><strong>11. Grain, Glow, Rabiscos Orgânicos &amp; Sound Design:</strong>
+          <br>— <strong>Film Grain:</strong> ruído sutil (<code>4%</code> a <code>6%</code> de opacidade via SVG <code>&lt;feTurbulence&gt;</code> ou <code>@remotion/noise</code>) remove o aspecto plástico de vetor digital e elimina <em>color banding</em> em fundos escuros.
+          <br>— <strong>Glow Hierárquico:</strong> brilho controlado (<code>box-shadow</code> / <code>drop-shadow</code>) aplicado <em>somente</em> no ponto focal da cena.
+          <br>— <strong>Contraste Orgânico (Rabiscos à Mão):</strong> circular ou sublinhar palavras-chave com traço à mão sobre uma UI super geométrica usando <code>&lt;Circle&gt;</code> e <code>&lt;Underline&gt;</code> do pacote oficial <code>@remotion/rough-notation</code>.
+          <br>— <strong>Sound Design (SFX):</strong> use <code>&lt;Audio&gt;</code> (<code>@remotion/media</code>) com os efeitos CC0 prontos de <code>@remotion/sfx</code> (<code>whoosh</code>, <code>whip</code>, <code>mouseClick</code>, <code>ding</code>) cravados nos frames de transição e impacto.</li>
+      </ul>
+
+      <h3 id="4-como-dar-embasamento-tecnico-para-a-ia-os-4-pilares-do-briefing" class="text-xl font-bold text-white mt-8 mb-4 scroll-mt-24">4. Como Dar Embasamento Técnico Para a IA (Os 4 Pilares do Briefing)</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">Para impedir que Claude Code, Codex ou Antigravity devolvam animações genéricas, nunca comece pelo roteiro solto. Estruture seu pedido nestes <strong>4 pilares</strong>:</p>
+      <ul class="list-disc list-inside space-y-2 text-slate-300 mb-6 bg-slate-900/50 p-5 rounded-xl border border-white/5">
+        <li><strong>1. Design Tokens + Safe Zones 9:16:</strong> entregue cores exatas em HEX, raio de borda, fonte (<code>@remotion/google-fonts</code>), grid de fundo e zonas seguras de Reels/Shorts (deixando os últimos <code>20%</code> inferiores e <code>10%</code> direitos livres dos botões do app).</li>
+        <li><strong>2. Arquitetura Modular por Cena:</strong> exija 1 arquivo por cena (<code>src/scenes/Scene01...tsx</code>) dentro de um <code>&lt;TransitionSeries&gt;</code>, com duração explícita (para vídeos didáticos de alta retenção, mire em <strong>3,5s a 4,5s por bloco</strong>).</li>
+        <li><strong>3. Transição-Assinatura:</strong> escolha uma transição recorrente conectando os blocos (ex.: <em>sweep</em> vertical de 6 frames com blur direcional + SFX <code>whip</code>) para manter unidade cinematográfica.</li>
+        <li><strong>4. Guardrails Determinísticos do Remotion:</strong> proíba CSS <code>transition</code>, <code>@keyframes</code>, <code>setTimeout</code> e <code>Math.random()</code>; tudo deve derivar de <code>useCurrentFrame()</code> e <code>random(seed)</code>. Construa em lotes de 3–4 cenas e valide no Studio antes de continuar.</li>
+      </ul>
+
+      <h3 id="5-o-prompt-mestre-pronto-para-copiar-e-adaptar" class="text-xl font-bold text-white mt-8 mb-4 scroll-mt-24">5. O Prompt-Mestre Pronto Para Copiar e Adaptar</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">Cole este briefing no <strong>Claude Code</strong>, <strong>OpenAI Codex</strong> ou <strong>Google Antigravity</strong> (já dentro do projeto com as skills instaladas). Ele já vem configurado na paleta cinematográfica <em>Dark Cinema + Vermelho #E50914</em> (basta trocar 1 token em <code>tokens.ts</code> se quiser adaptar para a cor da sua marca):</p>
+
+      <pre class="p-4 rounded-xl bg-black/60 border border-white/10 text-xs text-slate-200 overflow-x-auto leading-relaxed mb-6">/remotion-best-practices
+
+Atue como Diretor de Arte de UI Motion e Engenheiro Remotion Sênior.
+Vamos criar um vídeo vertical (1080x1920, 60fps, ~45-55s) em estilo Dark Cinema / UI Motion minimalista, estruturado como um Motion Design System reutilizável.
+
+1. DESIGN SYSTEM (TOKENS OBRIGATÓRIOS — crie src/design/tokens.ts)
+- Background: #0A0A0C + grid técnico sutil (48px, linhas rgba(255,255,255,0.04)) + vinheta cinematográfica.
+- Cards UI: #141418, borda 1px solid #2A2A32, borderRadius 24px, sombra profunda.
+- Cor protagonista de acento: Vermelho Cinema (#E50914) com glow focal (0 0 28px rgba(229,9,20,0.45)) + branco puro (#FFFFFF) para contraste máximo.
+- Tipografia: Inter ou Plus Jakarta Sans (@remotion/google-fonts), pesos 500, 700 e 800.
+- Safe Zones 9:16 (Reels/Shorts):
+  - Palco principal (UI demonstrativa): entre 16% e 60% da altura.
+  - Legenda cinética (Split Text): entre 64% e 80% da altura.
+  - Últimos 20% inferiores e 10% direitos livres de texto essencial.
+- Acabamento global: camada de Film Grain determinístico (opacidade 0.045) sobre toda a composição.
+
+2. COMPONENTES REUTILIZÁVEIS (src/components/)
+- UiCard: card dark fosco padronizado com entrada via spring() + glow opcional.
+- KineticCaption: legenda palavra por palavra (preparada para @remotion/captions) com destaque #E50914 na palavra-chave e suporte a &lt;Circle&gt; / &lt;Underline&gt; de @remotion/rough-notation.
+- DirectionalSweep: transição vertical rápida (6 frames) com blur direcional entre cenas.
+- SfxTrack: disparos sincronizados usando @remotion/sfx (whoosh, whip, mouseClick, ding) via &lt;Audio&gt; de @remotion/media.
+
+3. ESTRUTURA DE CENAS (src/scenes/ — 1 arquivo por bloco, ~4s cada)
+[TROQUE PELO SEU ROTEIRO DIVIDIDO EM CENAS, INDICANDO A TÉCNICA DE CADA BLOCO:]
+- Cena 01 (Gancho — 4s): Mini-timeline dark com playhead vermelho neon acendendo keyframes losango em 4 trilhas (posição, escala, opacidade, blur).
+- Cena 02 (Easing — 4s): Curva Bezier S desenhada com evolvePath() (@remotion/paths) + esfera com &lt;Trail&gt; (@remotion/motion-blur).
+- Cena 03 (Motion Blur — 4s): Card/botão deslizando com &lt;HtmlInCanvasMotionBlur&gt; (shutterAngle 180) + velocímetro calculando px/s em tempo real.
+- Cena 04 (Pullback — 4.5s): Câmera sai de scale(4.8) em uma barra vermelha luminosa até revelar um dashboard completo com Easing.out(Easing.exp).
+- Cena 05 (Parallax — 4s): 3 camadas horizontais de cards em velocidades 0.35x, 0.75x e 1.25x.
+- Cena 06 (Match Cut — 4s): Botão circular vermelho de REC mantém centro/forma e vira o pino de um toggle switch.
+- Cena 07 (Track Matte &amp; Mask Reveal — 4s): Texto vazado em SVG &lt;mask&gt; + revelação de título por fenda com linha guia vermelha.
+- Cena 08 (Wipe &amp; Glitch — 4s): Transição wipe() (@remotion/transitions) + corte glitch determinístico com random() em 5 frames.
+- Cena 09 (Split Text + Waveform — 4.5s): Waveform animada (@remotion/media-utils) com playhead acendendo pílulas sincronizadas à voz.
+- Cena 10 (Fechamento &amp; CTA — 4.5s): Convergência dos badges em resumo final + botão animado de CTA.
+
+4. GUARDRAILS OBRIGATÓRIOS
+- Zero CSS transitions, zero @keyframes, zero setTimeout: tudo 100% derivado de useCurrentFrame().
+- Zero Math.random(): use exclusivamente random(seed) do Remotion.
+- Etapa 1: crie primeiro tokens.ts, os componentes base e apenas as Cenas 01 a 04 para eu validar no Remotion Studio. Não avance para as demais cenas antes da minha revisão.</pre>
+
+      <h3 id="6-prompts-de-segunda-passada-do-bom-ao-impecavel" class="text-xl font-bold text-white mt-8 mb-4 scroll-mt-24">6. Prompts de Segunda Passada: Do "Bom" ao "Impecável"</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">Assim como no After Effects, a mágica acontece no refinamento. Depois de ver o primeiro preview no <strong>Remotion Studio</strong>, aplique prompts curtos de direção:</p>
+      <div class="p-5 rounded-2xl bg-amber-500/10 border border-amber-500/30 mb-6 space-y-3 text-sm text-amber-100">
+        <p><strong>1. Ajustar física e tirar a cara de robô:</strong> <em>"As entradas da Cena 02 e Cena 04 estão lentas demais no início. Troque para <code>Easing.bezier(0.16, 1, 0.3, 1)</code>, encurte o tempo morto entre cenas para 6 frames e adicione um overshoot leve com <code>spring({ damping: 14, stiffness: 190 })</code> nos badges."</em></p>
+        <p><strong>2. Sincronizar tudo com sua voz real:</strong> <em>"Coloquei minha locução em <code>public/voz.wav</code>. Transcreva com <code>@remotion/install-whisper-cpp</code>, gere timestamps palavra por palavra com <code>createTikTokStyleCaptions()</code> e ajuste automaticamente o <code>from</code> e <code>durationInFrames</code> de cada cena para casar com a fala."</em></p>
+        <p><strong>3. QA Visual Automatizado antes do Render Final:</strong> <em>"Renderize 6 stills (<code>npx remotion still</code>) nos frames de pico das Cenas 01, 02, 04, 06, 09 e 10. Verifique legibilidade no celular e safe zones 9:16; corrija qualquer texto próximo das bordas antes de exportar o MP4 final em 1080×1920 a 60fps."</em></p>
+      </div>
+
+      <h3 id="7-o-que-isso-muda-no-dia-a-dia-do-editor-de-video-e-do-motion-designer" class="text-xl font-bold text-white mt-8 mb-4 scroll-mt-24">7. O Que Isso Muda no Dia a Dia do Editor de Vídeo e do Motion Designer</h3>
+      <ul class="list-disc list-inside space-y-2.5 text-slate-300 mb-6 bg-slate-900/50 p-5 rounded-xl border border-white/5">
+        <li><strong>Seu repertório de motion vale mais do que sintaxe:</strong> quem nunca editou vídeo não sabe por que um <em>Pullback</em> prende atenção ou por que <em>Film Grain</em> salva um fundo escuro. O editor e o motion designer já têm esse olhar — só precisam traduzi-lo em direção clara para o agente.</li>
+        <li><strong>Um projeto vira linha de produção:</strong> depois de aprovar seus componentes (<code>UiCard</code>, <code>KineticCaption</code>, <code>DirectionalSweep</code>, <code>SfxTrack</code>), gerar o 2º, 3º e 10º vídeo leva minutos trocando apenas o JSON de roteiro e a faixa de áudio.</li>
+        <li><strong>Ponte direta com sua ilha tradicional:</strong> quer misturar esse UI Motion com câmera real no Premiere Pro ou DaVinci Resolve? Exporte em <strong>ProRes 4444 com canal alpha</strong> (fundo transparente) ou gere uma timeline editável via <strong>OpenTimelineIO</strong> (<code>/remotion-render</code>).</li>
+      </ul>
+
+      <h3 id="leituras-complementares-no-motionflix" class="text-xl font-bold text-white mt-8 mb-4 scroll-mt-24">📚 Leituras Complementares no Motionflix</h3>
+      <ul class="list-disc list-inside space-y-2 text-slate-300">
+        <li><a href="./remotion-vs-hyperframes-duelo-motores-video-codigo-benchmarks-tokens-comunidade-comandos.html" class="text-indigo-400 hover:underline">Remotion vs. HyperFrames: O Duelo dos Motores Open-Source de Vídeo por Código</a></li>
+        <li><a href="./por-onde-comecar-ia-video-motion-google-ai-pro-antigravity-flow-mcp.html" class="text-indigo-400 hover:underline">Por Onde Começar na IA Para Vídeo &amp; Motion: Manual Prático do Editor Copiloto</a></li>
+      </ul>
+    
+        </div>
+
+        
+    <section id="fontes" class="scroll-mt-24 mt-12 rounded-2xl border border-white/10 bg-slate-900/60 p-5 sm:p-6">
+      <h2 class="text-lg font-bold font-display text-white mb-4">Fontes &amp; Links Relacionados</h2>
+      <ul class="space-y-2.5 text-[14px] text-slate-200">
+        
+          <li>
+            <a href="https://www.youtube.com/watch?v=5lCoz9QSxhY" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-indigo-300 hover:text-white hover:underline py-1">
+              <span>YouTube — Create Insane Motion Graphics with Claude Code + Remotion</span>
+              <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+            </a>
+          </li>
+        
+          <li>
+            <a href="https://www.youtube.com/watch?v=QZQqxNepbzs" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-indigo-300 hover:text-white hover:underline py-1">
+              <span>YouTube — How I Make Motion Graphics Just by Typing to Claude</span>
+              <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+            </a>
+          </li>
+        
+          <li>
+            <a href="https://www.youtube.com/watch?v=OX80FZjHJ7o" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-indigo-300 hover:text-white hover:underline py-1">
+              <span>YouTube — Everything Claude Code + Remotion Can Do in 2026</span>
+              <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+            </a>
+          </li>
+        
+          <li>
+            <a href="https://github.com/remotion-dev/skills" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-indigo-300 hover:text-white hover:underline py-1">
+              <span>GitHub — Remotion Agent Skills (remotion-dev/skills)</span>
+              <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+            </a>
+          </li>
+        
+          <li>
+            <a href="https://github.com/remotion-dev/claude-code-plugin" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-indigo-300 hover:text-white hover:underline py-1">
+              <span>GitHub — Remotion Claude Code Plugin</span>
+              <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+            </a>
+          </li>
+        
+          <li>
+            <a href="https://github.com/remotion-dev/codex-plugin" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-indigo-300 hover:text-white hover:underline py-1">
+              <span>GitHub — Remotion OpenAI Codex Plugin</span>
+              <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+            </a>
+          </li>
+        
+          <li>
+            <a href="https://www.remotion.dev/docs/design-systems" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-indigo-300 hover:text-white hover:underline py-1">
+              <span>Remotion Docs — Motion Design Systems</span>
+              <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+            </a>
+          </li>
+        
+          <li>
+            <a href="https://www.remotion.dev/docs/motion-blur/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-indigo-300 hover:text-white hover:underline py-1">
+              <span>Remotion Docs — Motion Blur (@remotion/motion-blur) &amp; SFX (@remotion/sfx)</span>
+              <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+            </a>
+          </li>
+        
+      </ul>
+    </section>
+  
+
+        <!-- Tags -->
+        
+          <div class="mt-12 pt-8 border-t border-white/10">
+            <h2 class="text-[13px] font-mono font-semibold uppercase tracking-wider text-slate-300 mb-3">Tópicos desta matéria</h2>
+            <div class="flex flex-wrap gap-2">
+              <a href="../insights.html?q=Remotion" class="inline-flex items-center px-3.5 min-h-[40px] rounded-full text-[13px] bg-white/5 hover:bg-indigo-600/25 text-slate-200 hover:text-white border border-white/10 font-medium transition-colors">#Remotion</a><a href="../insights.html?q=UI%20Motion" class="inline-flex items-center px-3.5 min-h-[40px] rounded-full text-[13px] bg-white/5 hover:bg-indigo-600/25 text-slate-200 hover:text-white border border-white/10 font-medium transition-colors">#UI Motion</a><a href="../insights.html?q=Claude%20Code" class="inline-flex items-center px-3.5 min-h-[40px] rounded-full text-[13px] bg-white/5 hover:bg-indigo-600/25 text-slate-200 hover:text-white border border-white/10 font-medium transition-colors">#Claude Code</a><a href="../insights.html?q=Codex" class="inline-flex items-center px-3.5 min-h-[40px] rounded-full text-[13px] bg-white/5 hover:bg-indigo-600/25 text-slate-200 hover:text-white border border-white/10 font-medium transition-colors">#Codex</a><a href="../insights.html?q=Antigravity" class="inline-flex items-center px-3.5 min-h-[40px] rounded-full text-[13px] bg-white/5 hover:bg-indigo-600/25 text-slate-200 hover:text-white border border-white/10 font-medium transition-colors">#Antigravity</a><a href="../insights.html?q=Prompt%20Engineering" class="inline-flex items-center px-3.5 min-h-[40px] rounded-full text-[13px] bg-white/5 hover:bg-indigo-600/25 text-slate-200 hover:text-white border border-white/10 font-medium transition-colors">#Prompt Engineering</a><a href="../insights.html?q=Motion%20Design%20System" class="inline-flex items-center px-3.5 min-h-[40px] rounded-full text-[13px] bg-white/5 hover:bg-indigo-600/25 text-slate-200 hover:text-white border border-white/10 font-medium transition-colors">#Motion Design System</a><a href="../insights.html?q=Reels" class="inline-flex items-center px-3.5 min-h-[40px] rounded-full text-[13px] bg-white/5 hover:bg-indigo-600/25 text-slate-200 hover:text-white border border-white/10 font-medium transition-colors">#Reels</a>
+            </div>
+          </div>
+        
+
+        <!-- Author Bio & CTA -->
+        <section aria-label="Sobre o autor" class="mt-10 rounded-2xl border border-white/15 bg-brand-card p-6 sm:p-7 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5">
+          <div class="flex items-center gap-4">
+            <img src="../assets/daniel_souza.jpg" width="64" height="64" alt="Foto de Daniel Souza" class="w-16 h-16 rounded-full object-cover border-2 border-amber-400/60 shrink-0">
+            <div>
+              <div class="text-[13px] font-mono uppercase tracking-wider text-amber-300">Autor</div>
+              <div class="text-lg font-bold font-display text-white">Daniel Souza</div>
+              <p class="text-[14px] text-slate-300 mt-1 leading-relaxed">Editor de vídeo, motion designer e curador editorial do Motionflix — conectando 28 anos de ilha com os novos fluxos de IA.</p>
+            </div>
+          </div>
+          <div class="flex flex-wrap items-center gap-2.5 shrink-0 w-full sm:w-auto">
+            
+              <a href="https://www.instagram.com/7danielsouza/" target="_blank" rel="noopener noreferrer" class="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-4 min-h-[44px] rounded-xl bg-gradient-to-r from-pink-600 to-purple-600 hover:opacity-95 text-white text-sm font-bold transition-opacity">
+                <span>@7danielsouza</span>
+                <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
+              </a>
+            
+            <button type="button" onclick="shareArticle()" class="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-4 min-h-[44px] rounded-xl bg-white/10 hover:bg-white/15 text-white border border-white/15 text-sm font-semibold transition-colors">
+              <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg>
+              <span>Compartilhar</span>
+            </button>
+          </div>
+        </section>
+
+        <!-- Related Articles -->
+        <section aria-label="Matérias relacionadas" class="mt-12 pt-10 border-t border-white/10">
+          <div class="flex items-center justify-between gap-4 mb-6">
+            <h2 class="text-xl font-bold font-display text-white">Continue lendo no Motionflix</h2>
+            <a href="../insights.html" class="text-[14px] font-semibold text-indigo-300 hover:text-white hover:underline min-h-[44px] inline-flex items-center">Ver todas →</a>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            
+                <a href="./por-onde-comecar-ia-video-motion-google-ai-pro-antigravity-flow-mcp.html" class="group rounded-2xl overflow-hidden border border-white/10 hover:border-indigo-400/50 bg-brand-card flex flex-col transition-colors">
+                  <div class="aspect-video w-full overflow-hidden bg-slate-900">
+                    <img src="https://www.gstatic.com/aitestkitchen/website/flow/social/og-flow-1200x627.png" alt="Por Onde Começar na IA Para Vídeo &amp; Motion: O Manual Prático do Editor Copiloto (Google AI Pro, Antigravity, Flow e MCP)" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                  </div>
+                  <div class="p-4 flex-1 flex flex-col justify-between">
+                    <div>
+                      <span class="text-[12px] font-semibold text-indigo-300">Workflows &amp; Ferramentas</span>
+                      <h3 class="mt-1 text-[15px] font-bold text-white group-hover:text-indigo-200 leading-snug line-clamp-2">Por Onde Começar na IA Para Vídeo &amp; Motion: O Manual Prático do Editor Copiloto (Google AI Pro, Antigravity, Flow e MCP)</h3>
+                    </div>
+                    <span class="mt-3 text-[13px] text-slate-400">12 min de leitura</span>
+                  </div>
+                </a>
+              
+                <a href="./claude-apps-transformar-artifacts-em-apps-nativos-mac-windows.html" class="group rounded-2xl overflow-hidden border border-white/10 hover:border-indigo-400/50 bg-brand-card flex flex-col transition-colors">
+                  <div class="aspect-video w-full overflow-hidden bg-slate-900">
+                    <img src="https://assets.claude.com/1eec21fd9f2fe2cdc0afbb00e826d0bdccac7895.jpg?w=1200&amp;h=630&amp;fit=crop" alt="Claude Apps: Como Transformar Qualquer Artifact em Aplicativo Nativo no Mac e Windows" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                  </div>
+                  <div class="p-4 flex-1 flex flex-col justify-between">
+                    <div>
+                      <span class="text-[12px] font-semibold text-indigo-300">Workflows &amp; Ferramentas</span>
+                      <h3 class="mt-1 text-[15px] font-bold text-white group-hover:text-indigo-200 leading-snug line-clamp-2">Claude Apps: Como Transformar Qualquer Artifact em Aplicativo Nativo no Mac e Windows</h3>
+                    </div>
+                    <span class="mt-3 text-[13px] text-slate-400">5 min de leitura</span>
+                  </div>
+                </a>
+              
+                <a href="./adobe-max-2026-mcp-creative-cloud-after-effects.html" class="group rounded-2xl overflow-hidden border border-white/10 hover:border-indigo-400/50 bg-brand-card flex flex-col transition-colors">
+                  <div class="aspect-video w-full overflow-hidden bg-slate-900">
+                    <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=1200&amp;auto=format&amp;fit=crop&amp;q=80" alt="Adobe MAX 2026: O 'USB-C da IA' chega à Creative Cloud com MCP no After Effects, Premiere, Photoshop e Hub Multi-Modelo" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
+                  </div>
+                  <div class="p-4 flex-1 flex flex-col justify-between">
+                    <div>
+                      <span class="text-[12px] font-semibold text-indigo-300">Workflows &amp; Ferramentas</span>
+                      <h3 class="mt-1 text-[15px] font-bold text-white group-hover:text-indigo-200 leading-snug line-clamp-2">Adobe MAX 2026: O 'USB-C da IA' chega à Creative Cloud com MCP no After Effects, Premiere, Photoshop e Hub Multi-Modelo</h3>
+                    </div>
+                    <span class="mt-3 text-[13px] text-slate-400">8 min de leitura</span>
+                  </div>
+                </a>
+              
+          </div>
+        </section>
+      </article>
+
+      <!-- Desktop Sticky TOC & Quick Actions -->
+      <aside class="hidden lg:block lg:col-span-4 lg:sticky lg:top-24 space-y-5">
+        
+    <nav aria-label="Índice da matéria" class="rounded-2xl border border-white/10 bg-brand-card/90 p-5">
+      <div class="flex items-center justify-between gap-2 mb-3 pb-3 border-b border-white/10">
+        <span class="inline-flex items-center gap-2 text-[13px] font-bold uppercase tracking-wider text-slate-200">
+          <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="8" x2="21" y1="6" y2="6"/><line x1="8" x2="21" y1="12" y2="12"/><line x1="8" x2="21" y1="18" y2="18"/><line x1="3" x2="3.01" y1="6" y2="6"/><line x1="3" x2="3.01" y1="12" y2="12"/><line x1="3" x2="3.01" y1="18" y2="18"/></svg>
+          <span>Neste artigo</span>
+        </span>
+        <span id="reading-pct" class="text-[13px] font-mono font-semibold text-amber-300">0%</span>
+      </div>
+      <div class="h-1.5 w-full rounded-full bg-white/10 overflow-hidden mb-4">
+        <div id="sidebar-progress" class="h-full w-0 bg-gradient-to-r from-indigo-400 via-amber-400 to-rose-400 transition-all duration-150"></div>
+      </div>
+      <ol class="space-y-1.5 text-[14px]">
+        
+          <li>
+            <a href="#1-referencias-visuais-em-acao-o-que-ja-esta-sendo-feito-com-remotion-ia" data-toc-link="1-referencias-visuais-em-acao-o-que-ja-esta-sendo-feito-com-remotion-ia" class="toc-link block py-1.5 px-2.5 rounded-lg text-slate-300 hover:text-white hover:bg-white/5 transition-colors leading-snug">
+              1. Referências Visuais em Ação: O Que Já Está Sendo Feito com Remotion + IA
+            </a>
+          </li>
+        
+          <li>
+            <a href="#2-setup-em-3-minutos-claude-code-vs-openai-codex-vs-google-antigravity" data-toc-link="2-setup-em-3-minutos-claude-code-vs-openai-codex-vs-google-antigravity" class="toc-link block py-1.5 px-2.5 rounded-lg text-slate-300 hover:text-white hover:bg-white/5 transition-colors leading-snug">
+              2. Setup em 3 Minutos: Claude Code vs. OpenAI Codex vs. Google Antigravity
+            </a>
+          </li>
+        
+          <li>
+            <a href="#3-os-11-fundamentos-do-ui-motion-profissional-mapeados-para-apis-do-remotion" data-toc-link="3-os-11-fundamentos-do-ui-motion-profissional-mapeados-para-apis-do-remotion" class="toc-link block py-1.5 px-2.5 rounded-lg text-slate-300 hover:text-white hover:bg-white/5 transition-colors leading-snug">
+              3. Os 11 Fundamentos do UI Motion Profissional (Mapeados para APIs do Remotion)
+            </a>
+          </li>
+        
+          <li>
+            <a href="#4-como-dar-embasamento-tecnico-para-a-ia-os-4-pilares-do-briefing" data-toc-link="4-como-dar-embasamento-tecnico-para-a-ia-os-4-pilares-do-briefing" class="toc-link block py-1.5 px-2.5 rounded-lg text-slate-300 hover:text-white hover:bg-white/5 transition-colors leading-snug">
+              4. Como Dar Embasamento Técnico Para a IA (Os 4 Pilares do Briefing)
+            </a>
+          </li>
+        
+          <li>
+            <a href="#5-o-prompt-mestre-pronto-para-copiar-e-adaptar" data-toc-link="5-o-prompt-mestre-pronto-para-copiar-e-adaptar" class="toc-link block py-1.5 px-2.5 rounded-lg text-slate-300 hover:text-white hover:bg-white/5 transition-colors leading-snug">
+              5. O Prompt-Mestre Pronto Para Copiar e Adaptar
+            </a>
+          </li>
+        
+          <li>
+            <a href="#6-prompts-de-segunda-passada-do-bom-ao-impecavel" data-toc-link="6-prompts-de-segunda-passada-do-bom-ao-impecavel" class="toc-link block py-1.5 px-2.5 rounded-lg text-slate-300 hover:text-white hover:bg-white/5 transition-colors leading-snug">
+              6. Prompts de Segunda Passada: Do "Bom" ao "Impecável"
+            </a>
+          </li>
+        
+          <li>
+            <a href="#7-o-que-isso-muda-no-dia-a-dia-do-editor-de-video-e-do-motion-designer" data-toc-link="7-o-que-isso-muda-no-dia-a-dia-do-editor-de-video-e-do-motion-designer" class="toc-link block py-1.5 px-2.5 rounded-lg text-slate-300 hover:text-white hover:bg-white/5 transition-colors leading-snug">
+              7. O Que Isso Muda no Dia a Dia do Editor de Vídeo e do Motion Designer
+            </a>
+          </li>
+        
+          <li>
+            <a href="#leituras-complementares-no-motionflix" data-toc-link="leituras-complementares-no-motionflix" class="toc-link block py-1.5 px-2.5 rounded-lg text-slate-300 hover:text-white hover:bg-white/5 transition-colors leading-snug">
+              📚 Leituras Complementares no Motionflix
+            </a>
+          </li>
+        
+      </ol>
+    </nav>
+  
+        <div class="rounded-2xl border border-white/10 bg-brand-card/90 p-5 space-y-3">
+          <div class="text-[13px] font-bold uppercase tracking-wider text-slate-300">Ações rápidas</div>
+          <button type="button" onclick="shareArticle()" class="w-full inline-flex items-center justify-center gap-2 px-4 min-h-[44px] rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-bold transition-colors">
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg>
+            <span>Copiar link da matéria</span>
+          </button>
+          <a href="../insights.html" class="w-full inline-flex items-center justify-center gap-2 px-4 min-h-[44px] rounded-xl bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/10 text-sm font-semibold transition-colors">
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></svg>
+            <span>Todas as matérias</span>
+          </a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Toast Notification -->
+  <div id="toast" role="status" aria-live="polite" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-5 py-3 rounded-full bg-indigo-600 text-white text-sm font-semibold shadow-2xl opacity-0 pointer-events-none transition-opacity duration-200">
+    Link da matéria copiado!
+  </div>
+
+  <script>
+    const CANONICAL_URL = "https://mjdanielsouza.github.io/motionflix/insights/guia-ui-motion-profissional-remotion-claude-code-codex-antigravity.html";
+    const ARTICLE_TITLE = "11 Fundamentos de UI Motion em Código: Como Dirigir Claude Code, Codex ou Antigravity para Criar Animações Profissionais no Remotion";
+    const ARTICLE_SUMMARY = "Por que a maioria das animações geradas por IA parece um slide amador enquanto vídeos de UI Motion cinematográficos hipnotizam no feed? Neste manual ilustrado, reunimos os 11 fundamentos visuais que separam o motion amador do profissional — mapeados um a um para as APIs oficiais do Remotion — e ensinamos como dar embasamento técnico e dirigir Claude Code, OpenAI Codex ou Google Antigravity com prompts de diretor de arte.";
+
+    function shareArticle() {
+      const isMobile = /Mobi|Android|iPhone|iPad/i.test(navigator.userAgent);
+      if (isMobile && navigator.share) {
+        navigator.share({ title: ARTICLE_TITLE, text: ARTICLE_SUMMARY, url: CANONICAL_URL }).catch(() => {});
+        return;
+      }
+      const notify = () => {
+        const t = document.getElementById('toast');
+        t.style.opacity = '1';
+        setTimeout(() => { t.style.opacity = '0'; }, 2000);
+      };
+      if (navigator.clipboard && window.isSecureContext) {
+        navigator.clipboard.writeText(CANONICAL_URL).then(notify);
+      } else {
+        const ta = document.createElement('textarea');
+        ta.value = CANONICAL_URL;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand('copy');
+        ta.remove();
+        notify();
+      }
+    }
+
+    // Mobile nav drawer
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileNav = document.getElementById('mobile-nav');
+    if (menuBtn && mobileNav) {
+      menuBtn.addEventListener('click', () => {
+        const open = mobileNav.classList.toggle('hidden') === false;
+        menuBtn.setAttribute('aria-expanded', String(open));
+      });
+    }
+
+    // Reading progress bar + sticky TOC active section
+    const topBar = document.getElementById('top-progress');
+    const sideBar = document.getElementById('sidebar-progress');
+    const pctEl = document.getElementById('reading-pct');
+    function updateProgress() {
+      const docH = document.documentElement.scrollHeight - window.innerHeight;
+      const pct = docH > 0 ? Math.min(100, Math.max(0, Math.round((window.scrollY / docH) * 100))) : 0;
+      if (topBar) topBar.style.width = pct + '%';
+      if (sideBar) sideBar.style.width = pct + '%';
+      if (pctEl) pctEl.textContent = pct + '%';
+    }
+    window.addEventListener('scroll', updateProgress, { passive: true });
+    updateProgress();
+
+    const tocLinks = Array.from(document.querySelectorAll('[data-toc-link]'));
+    if (tocLinks.length > 0 && 'IntersectionObserver' in window) {
+      const targets = tocLinks
+        .map(l => document.getElementById(l.getAttribute('data-toc-link')))
+        .filter(Boolean);
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            tocLinks.forEach(l => l.classList.toggle('is-active', l.getAttribute('data-toc-link') === entry.target.id));
+          }
+        });
+      }, { rootMargin: '-96px 0px -65% 0px', threshold: 0 });
+      targets.forEach(t => observer.observe(t));
+    }
+  </script>
+</body>
+</html>
