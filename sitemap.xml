@@ -7,6 +7,24 @@
     <priority>1.0</priority>
   </url>
   <url>
+    <loc>https://mjdanielsouza.github.io/motionflix/explorar/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://mjdanielsouza.github.io/motionflix/criadores/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://mjdanielsouza.github.io/motionflix/estilos/</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://mjdanielsouza.github.io/motionflix/insights.html</loc>
     <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>

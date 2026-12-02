@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estilos de Motion Design · MOTIONFLIX</title>
+  <link rel="canonical" href="https://mjdanielsouza.github.io/motionflix/estilos/">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <meta http-equiv="refresh" content="0; url=../index.html?view=styles">
+  <script>
+    (function () {
+      var target = '../index.html?view=styles';
+      var cur = new URLSearchParams(window.location.search);
+      var hasQuery = target.indexOf('?') >= 0;
+      var base = hasQuery ? target.split('?')[0] : target;
+      var tParams = new URLSearchParams(hasQuery ? target.split('?')[1] : '');
+      cur.forEach(function (v, k) { if (!tParams.has(k)) tParams.set(k, v); });
+      var qs = tParams.toString();
+      window.location.replace(base + (qs ? '?' + qs : '') + (window.location.hash || ''));
+    })();
+  </script>
+</head>
+<body style="background:#0B0C10;color:#F8FAFC;font-family:system-ui,sans-serif;padding:2rem;text-align:center;">
+  <p>Redirecionando para <a href="../index.html?view=styles" style="color:#38BDF8;">Estilos de Motion Design · MOTIONFLIX</a>...</p>
+</body>
+</html>

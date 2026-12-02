@@ -67,18 +67,25 @@
 
 ---
 
-## 4. Páginas Institucionais & SEO Técnico (Aditivos da Fase 1)
+## 4. Páginas Institucionais, Rotas Limpas (Fase 2) & SEO Técnico
 
-| URL Pública | Função |
+| URL Pública | Destino / Função |
 | --- | --- |
-| `/sobre.html` (`#sobre`, `#curadoria`, `#contato`, `#remocao`) | Transparência editorial, contato e política de remoção |
+| `/explorar/` | Rota limpa -> Catálogo Geral / Showcase (`index.html?view=grid`) |
+| `/criadores/` | Rota limpa -> Diretório de Criadores (`index.html?view=creators`) |
+| `/estilos/` | Rota limpa -> Enciclopédia de Estilos (`index.html?view=styles`) |
+| `/radar/` | Rota limpa -> Radar IA (`insights.html`) |
+| `/aprender/` e `/ferramentas/` | Rotas limpas -> Skills & Repos (`skills.html`) |
+| `/sobre/` e `/sobre.html` (`#sobre`, `#curadoria`, `#contato`, `#remocao`) | Transparência editorial, contato e política de remoção |
+| `/404.html` | Tradutor de rotas limpas (`/insights/<slug>/`, `/radar/<slug>`, `/minha-lista`) + fallback visual |
 | `/sitemap.xml` | Mapa de URLs para Google Search Console |
 | `/robots.txt` | Diretivas de indexação apontando para `sitemap.xml` |
 | `/favicon.svg` | Ícone oficial unificado da marca |
 
 ---
 
-## 5. Chaves de `localStorage` Protegidas
+## 5. Chaves de `localStorage` e Parâmetros Protegidos
 
 - `motion_saved_items` — IDs de referências salvas pelo usuário (intocável)
 - `motion_completed_items` — IDs de aulas marcadas como estudadas (intocável)
+- `?menu=novo` / `?menu=atual` — Feature flag do menu experimental de 4 itens (Fase 2)

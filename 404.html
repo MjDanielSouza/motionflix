@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Redirecionando · MOTIONFLIX</title>
+  <meta name="robots" content="noindex">
+  <link rel="icon" type="image/svg+xml" href="/motionflix/favicon.svg">
+  <script>
+    (function () {
+      var loc = window.location;
+      var path = loc.pathname || '/';
+      var search = loc.search || '';
+      var hash = loc.hash || '';
+
+      // Detect repo base prefix (/motionflix/ on GitHub Pages, or / locally)
+      var base = path.indexOf('/motionflix/') === 0 || path === '/motionflix' ? '/motionflix/' : '/';
+      var rel = path.indexOf(base) === 0 ? path.slice(base.length) : path.replace(/^\/+/, '');
+      rel = rel.replace(/\/+$/, '');
+      var lower = rel.toLowerCase();
+
+      function mergeQuery(extraParams) {
+        var p = new URLSearchParams(search);
+        Object.keys(extraParams).forEach(function (k) {
+          if (!p.has(k)) p.set(k, extraParams[k]);
+        });
+        var qs = p.toString();
+        return qs ? ('?' + qs) : '';
+      }
+
+      var target = null;
+
+      if (lower === 'explorar' || lower === 'catalogo' || lower === 'showcase') {
+        target = base + 'index.html' + mergeQuery({ view: 'grid' }) + hash;
+      } else if (lower === 'criadores' || lower === 'creators') {
+        target = base + 'index.html' + mergeQuery({ view: 'creators' }) + hash;
+      } else if (lower === 'estilos' || lower === 'styles' || lower === 'by-style') {
+        target = base + 'index.html' + mergeQuery({ view: 'styles' }) + hash;
+      } else if (lower === 'minha-lista' || lower === 'salvos') {
+        target = base + 'index.html' + mergeQuery({ view: 'saved' }) + hash;
+      } else if (lower === 'radar' || lower === 'insights') {
+        target = base + 'insights.html' + search + hash;
+      } else if (lower === 'aprender' || lower === 'ferramentas' || lower === 'skills') {
+        target = base + 'skills.html' + search + hash;
+      } else if (lower === 'sobre' || lower === 'curadoria') {
+        target = base + 'sobre.html' + search + hash;
+      } else if (lower.indexOf('insights/') === 0 && !/\.html$/i.test(rel)) {
+        // Clean article slug: /insights/<slug>/ -> /insights/<slug>.html
+        var slug = rel.slice('insights/'.length).replace(/\/+$/, '');
+        if (slug) target = base + 'insights/' + slug + '.html' + search + hash;
+      } else if (lower.indexOf('radar/') === 0) {
+        var rSlug = rel.slice('radar/'.length).replace(/\/+$/, '').replace(/\.html$/i, '');
+        if (rSlug) target = base + 'insights/' + rSlug + '.html' + search + hash;
+      } else if (lower.indexOf('estilos/') === 0) {
+        var styleSlug = decodeURIComponent(rel.slice('estilos/'.length));
+        if (styleSlug) target = base + 'index.html' + mergeQuery({ view: 'grid', style: styleSlug });
+      }
+
+      if (target) {
+        loc.replace(target);
+      }
+    })();
+  </script>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    body { background: #0B0C10; color: #F8FAFC; font-family: system-ui, -apple-system, sans-serif; }
+  </style>
+</head>
+<body class="min-h-screen flex items-center justify-center p-6">
+  <main class="max-w-xl w-full rounded-3xl bg-[#14161F] border border-[#272A38] p-8 sm:p-10 text-center space-y-6 shadow-2xl">
+    <div class="w-14 h-14 mx-auto rounded-2xl bg-gradient-to-tr from-[#E50914] to-rose-600 flex items-center justify-center shadow-lg">
+      <svg class="w-7 h-7 text-white fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4l4 7-4 7H4l4-7-4-7zm12 0h4l-4 7 4 7h-4l-4-7 4-7z"/></svg>
+    </div>
+    <div class="space-y-2">
+      <p class="text-[13px] font-bold uppercase tracking-widest text-rose-300">Erro 404 · Página não encontrada</p>
+      <h1 class="text-2xl sm:text-3xl font-black text-white">Esse endereço mudou ou não existe</h1>
+      <p class="text-sm text-slate-300 leading-relaxed">
+        Se você veio de um link antigo do Motionflix, use um dos atalhos abaixo para continuar navegando sem perder nada.
+      </p>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
+      <a href="/motionflix/index.html" class="px-4 py-3 rounded-xl bg-[#E50914] hover:bg-rose-600 text-white font-bold text-sm transition-colors">Início</a>
+      <a href="/motionflix/index.html?view=grid" class="px-4 py-3 rounded-xl bg-white/10 hover:bg-white/15 text-white font-semibold text-sm border border-white/15 transition-colors">Explorar Catálogo (126)</a>
+      <a href="/motionflix/insights.html" class="px-4 py-3 rounded-xl bg-indigo-500/20 hover:bg-indigo-500/30 text-indigo-100 font-semibold text-sm border border-indigo-400/35 transition-colors">Radar IA</a>
+      <a href="/motionflix/skills.html" class="px-4 py-3 rounded-xl bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-100 font-semibold text-sm border border-emerald-400/35 transition-colors">Ferramentas &amp; Aprender</a>
+    </div>
+  </main>
+</body>
+</html>
