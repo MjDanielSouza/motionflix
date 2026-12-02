@@ -47,7 +47,7 @@ const DEFAULT_SKILL_TUTORIALS = [
     date: "30 de novembro de 2026",
     icon: "🗞️",
     accent: "from-amber-400 via-yellow-500 to-orange-600",
-    coverImage: "assets/capa-remotion-estilo-vox.jpg",
+    coverImage: "assets/capa-remotion-estilo-vox.webp",
     author: "Daniel Souza",
     authorAvatar: "assets/daniel_souza.jpg",
     authorInstagram: "https://www.instagram.com/7danielsouza/",

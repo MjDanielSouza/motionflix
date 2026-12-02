@@ -57,7 +57,16 @@ const creators = [...creatorMap.values()]
     url: `index.html#/creator/${encodeURIComponent(c.name)}`
   }));
 
-// 3. Estilos (agregados)
+// 3. Estilos (agregados -> landing pages dedicadas estilos/<slug>.html)
+function slugify(str) {
+  return String(str || '')
+    .toLowerCase()
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '');
+}
+
 const styleMap = new Map();
 for (const item of motionData) {
   for (const s of item.styles || []) {
@@ -75,7 +84,7 @@ const styles = [...styleMap.values()]
     subtitle: `${s.count} referências catalogadas · Ficha técnica e Graph Editor`,
     snippet: [...s.sampleTech].join(' · ').slice(0, 140),
     tags: [s.name, 'estilo', 'graph editor'],
-    url: `index.html?view=grid&style=${encodeURIComponent(s.name)}`
+    url: `estilos/${slugify(s.name)}.html`
   }));
 
 // 4. Radar IA (matérias estáticas)

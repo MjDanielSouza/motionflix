@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>MOTIONFLIX INSIGHTS · Radar Editorial de Motion Design &amp; IA</title>
+    <link>https://mjdanielsouza.github.io/motionflix/insights.html</link>
+    <description>Análises técnicas, tendências de mercado, repositórios open-source e workflows práticos sobre Motion Design e Inteligência Artificial.</description>
+    <language>pt-BR</language>
+    <lastBuildDate>Wed, 02 Dec 2026 17:02:06 GMT</lastBuildDate>
+    <atom:link href="https://mjdanielsouza.github.io/motionflix/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Da Ilha de Fita à Era da IA: O Futuro do Editor Criativo</title>
+      <link>https://mjdanielsouza.github.io/motionflix/insights/da-ilha-de-fita-a-era-da-ia-revolucao-edicao-mercado.html</link>
+      <guid isPermaLink="true">https://mjdanielsouza.github.io/motionflix/insights/da-ilha-de-fita-a-era-da-ia-revolucao-edicao-mercado.html</guid>
+      <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Mercado &amp; Tendências</category>
+      <dc:creator>Daniel Souza</dc:creator>
+      <description>Em 1997, quem editava apenas em fita linear acordou para um mercado que só contratava operadores de computador. Quase 30 anos depois, conectamos a transição analógica-digital, os fotógrafos de filme nos eventos, os limites reais da IA e o papel do criador como motorista artístico da nova edição.</description>
+    </item>
+    <item>
+      <title>11 Fundamentos de UI Motion em Código: Como Dirigir Claude Code, Codex ou Antigravity para Criar Animações Profissionais no Remotion</title>
+      <link>https://mjdanielsouza.github.io/motionflix/insights/guia-ui-motion-profissional-remotion-claude-code-codex-antigravity.html</link>
+      <guid isPermaLink="true">https://mjdanielsouza.github.io/motionflix/insights/guia-ui-motion-profissional-remotion-claude-code-codex-antigravity.html</guid>
+      <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Workflows &amp; Ferramentas</category>
+      <dc:creator>Daniel Souza</dc:creator>
+      <description>Por que a maioria das animações geradas por IA parece um slide amador enquanto vídeos de UI Motion cinematográficos hipnotizam no feed? Neste manual ilustrado, reunimos os 11 fundamentos visuais que separam o motion amador do profissional — mapeados um a um para as APIs oficiais do Remotion — e ensinamos como dar embasamento técnico e dirigir Claude Code, OpenAI Codex ou Google Antigravity com prompts de diretor de arte.</description>
+    </item>
+    <item>
+      <title>Por Onde Começar na IA Para Vídeo &amp; Motion: O Manual Prático do Editor Copiloto (Google AI Pro, Antigravity, Flow e MCP)</title>
+      <link>https://mjdanielsouza.github.io/motionflix/insights/por-onde-comecar-ia-video-motion-google-ai-pro-antigravity-flow-mcp.html</link>
+      <guid isPermaLink="true">https://mjdanielsouza.github.io/motionflix/insights/por-onde-comecar-ia-video-motion-google-ai-pro-antigravity-flow-mcp.html</guid>
+      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+      <category>Workflows &amp; Ferramentas</category>
+      <dc:creator>Daniel Souza</dc:creator>
+      <description>Um manual passo a passo, sem jargão de programador, para quem já edita vídeo, faz motion no After Effects ou trabalha com 3D — mostrando como usar uma única assinatura (Google AI Pro) com Antigravity, Google Flow, Flow Music, browser integrado e MCP como copiloto real na ilha de edição.</description>
+    </item>
+    <item>
+      <title>Remotion vs. HyperFrames: O Duelo dos Motores Open-Source de Vídeo por Código — Benchmarks, Tokens, Comunidade, Licenças e Comandos</title>
+      <link>https://mjdanielsouza.github.io/motionflix/insights/remotion-vs-hyperframes-duelo-motores-video-codigo-benchmarks-tokens-comunidade-comandos.html</link>
+      <guid isPermaLink="true">https://mjdanielsouza.github.io/motionflix/insights/remotion-vs-hyperframes-duelo-motores-video-codigo-benchmarks-tokens-comunidade-comandos.html</guid>
+      <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
+      <category>Repositórios Open Source</category>
+      <dc:creator>Daniel Souza</dc:creator>
+      <description>A comunidade de vídeo programático e agentes de IA está dividida entre o veterano Remotion (React + TypeScript) e o meteórico HyperFrames da HeyGen (HTML + CSS + GSAP). Colocamos os dois no ringue com números reais de novembro de 2026: estrelas no GitHub, tempo de render, consumo de tokens na IA, pegadinhas de licença e os comandos exatos para instalar e usar cada um.</description>
+    </item>
+    <item>
+      <title>O Futuro do Editor de Vídeo e do Motion Designer na Era dos Agentes (2026–2027)</title>
+      <link>https://mjdanielsouza.github.io/motionflix/insights/futuro-editor-de-video-motion-designer-era-dos-agentes.html</link>
+      <guid isPermaLink="true">https://mjdanielsouza.github.io/motionflix/insights/futuro-editor-de-video-motion-designer-era-dos-agentes.html</guid>
+      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+      <category>Mercado &amp; Tendências</category>
+      <dc:creator>Daniel Souza</dc:creator>
+      <description>Com modelos gerando 30 segundos em 1080p com som por US$ 2,40 (MAGI-2), agentes controlando timelines via MCP e Claude Code animando em Three.js e HyperFrames, quem apenas executa tarefas mecânicas está em risco — mas quem domina direção, ritmo e sistemas vive a maior oportunidade da década.</description>
+    </item>
+    <item>
+      <title>Claude Duet Chega ao Brasil: O Agente Proativo que Trabalha Mesmo Com o App Fechado</title>
+      <link>https://mjdanielsouza.github.io/motionflix/insights/claude-duet-chega-ao-brasil-agente-proativo-anthropic.html</link>
+      <guid isPermaLink="true">https://mjdanielsouza.github.io/motionflix/insights/claude-duet-chega-ao-brasil-agente-proativo-anthropic.html</guid>
+      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+      <category>Inteligência Artificial</category>
+      <dc:creator>Redação Motionflix</dc:creator>
+      <description>Em 25 de novembro de 2026, a Anthropic expandiu o Claude Duet para fora dos EUA pela primeira vez, liberando convites no Brasil para assinantes Pro, Max e Ultra. Diferente de um chatbot comum, o Duet monitora seus apps e executa tarefas na nuvem mesmo com seu dispositivo desligado.</description>
+    </item>
+    <item>
+      <title>MAGI-2 (Sand AI) vs. Seedance 2.5: Vídeo de 30 Segundos com Som Nativo 7,5x Mais Barato</title>
+      <link>https://mjdanielsouza.github.io/motionflix/insights/magi-2-sand-ai-vs-seedance-2-5-benchmark-preco.html</link>
+      <guid isPermaLink="true">https://mjdanielsouza.github.io/motionflix/insights/magi-2-sand-ai-vs-seedance-2-5-benchmark-preco.html</guid>
+      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+      <category>Inteligência Artificial</category>
+      <dc:creator>Redação Motionflix</dc:creator>
+      <description>Lançado em 24 de novembro pela Sand AI com 480 bilhões de parâmetros, o MAGI-2 gera clipes de até 30 segundos em 1080p com diálogo, lip-sync, foley e trilha no mesmo passe — custando até 7,5x menos que o Seedance 2.5 em testes reais de API.</description>
+    </item>
+    <item>
+      <title>Claude Apps: Como Transformar Qualquer Artifact em Aplicativo Nativo no Mac e Windows</title>
+      <link>https://mjdanielsouza.github.io/motionflix/insights/claude-apps-transformar-artifacts-em-apps-nativos-mac-windows.html</link>
+      <guid isPermaLink="true">https://mjdanielsouza.github.io/motionflix/insights/claude-apps-transformar-artifacts-em-apps-nativos-mac-windows.html</guid>
+      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+      <category>Workflows &amp; Ferramentas</category>
+      <dc:creator>Redação Motionflix</dc:creator>
+      <description>Desde 24 de novembro de 2026, qualquer ferramenta interativa criada nos Artifacts do Claude pode ser instalada com um clique como aplicativo nativo no Mac ou Windows — com ícone próprio, janela independente e notificações.</description>
+    </item>
+    <item>
+      <title>OpenAI OpenWorks: Por Que a OpenAI Está Pagando Até US$ 8 Mil/Mês Para Implementadores de IA</title>
+      <link>https://mjdanielsouza.github.io/motionflix/insights/openai-openworks-paga-8-mil-por-mes-implementadores-ia.html</link>
+      <guid isPermaLink="true">https://mjdanielsouza.github.io/motionflix/insights/openai-openworks-paga-8-mil-por-mes-implementadores-ia.html</guid>
+      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+      <category>Mercado &amp; Tendências</category>
+      <dc:creator>Redação Motionflix</dc:creator>
+      <description>Lançado em 23 de novembro de 2026 em 20 cidades dos EUA, o programa OpenWorks remunera especialistas locais em até US$ 8.000/mês para implementar IA gratuitamente em pequenas empresas — revelando onde está o verdadeiro valor da economia da IA.</description>
+    </item>
+    <item>
+      <title>A Reviravolta na NVIDIA: Jensen Huang Volta ao Cargo de CEO 11 Dias Após Renunciar</title>
+      <link>https://mjdanielsouza.github.io/motionflix/insights/reviravolta-nvidia-jensen-huang-volta-ceo-11-dias.html</link>
+      <guid isPermaLink="true">https://mjdanielsouza.github.io/motionflix/insights/reviravolta-nvidia-jensen-huang-volta-ceo-11-dias.html</guid>
+      <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
+      <category>Mercado &amp; Tendências</category>
+      <dc:creator>Redação Motionflix</dc:creator>
+      <description>Em menos de duas semanas, a gigante dos chips de IA viveu sua maior turbulência de governança: Jensen Huang renunciou em 12 de novembro e foi reintegrado pelo Conselho em 23 de novembro, em meio a questionamentos de Wall Street sobre um plano de US$ 500 bilhões.</description>
+    </item>
+    <item>
+      <title>Adobe MAX 2026: O &apos;USB-C da IA&apos; chega à Creative Cloud com MCP no After Effects, Premiere, Photoshop e Hub Multi-Modelo</title>
+      <link>https://mjdanielsouza.github.io/motionflix/insights/adobe-max-2026-mcp-creative-cloud-after-effects.html</link>
+      <guid isPermaLink="true">https://mjdanielsouza.github.io/motionflix/insights/adobe-max-2026-mcp-creative-cloud-after-effects.html</guid>
+      <pubDate>Wed, 11 Nov 2026 12:00:00 GMT</pubDate>
+      <category>Workflows &amp; Ferramentas</category>
+      <dc:creator>Redação Motionflix</dc:creator>
+      <description>Dossiê completo do Adobe MAX 2026: a chegada do Model Context Protocol (MCP) nativo, o fim das gambiarras de scripts legados, o hub multi-modelo com Kling, Runway e Google no Firefly, e como rodar agentes de IA no After Effects hoje mesmo.</description>
+    </item>
+    <item>
+      <title>Kling AI vs Runway Gen-3: Como a IA Generativa está revolucionando comerciais de Motion Design</title>
+      <link>https://mjdanielsouza.github.io/motionflix/insights/kling-vs-runway-gen3-motion-design.html</link>
+      <guid isPermaLink="true">https://mjdanielsouza.github.io/motionflix/insights/kling-vs-runway-gen3-motion-design.html</guid>
+      <pubDate>Wed, 11 Nov 2026 12:00:00 GMT</pubDate>
+      <category>Inteligência Artificial</category>
+      <dc:creator>Daniel Souza</dc:creator>
+      <description>Análise comparativa das duas principais ferramentas de vídeo generativo aplicadas ao fluxo de estúdios: consistência de câmera, controle de iluminação volumétrica e interpolação de frames.</description>
+    </item>
+    <item>
+      <title>Remotion: Criando vídeos e animações de Motion através de código React e TypeScript</title>
+      <link>https://mjdanielsouza.github.io/motionflix/insights/remotion-video-em-codigo-react.html</link>
+      <guid isPermaLink="true">https://mjdanielsouza.github.io/motionflix/insights/remotion-video-em-codigo-react.html</guid>
+      <pubDate>Tue, 10 Nov 2026 12:00:00 GMT</pubDate>
+      <category>Repositórios Open Source</category>
+      <dc:creator>Daniel Souza</dc:creator>
+      <description>Como o framework open-source Remotion permite programar vídeos dinâmicos com TailwindCSS, Three.js e dados em tempo real sem abrir um software tradicional de edição.</description>
+    </item>
+    <item>
+      <title>A Revolução do 3D Web Interativo: Spline 3D + Shaders no Motion Design Moderno</title>
+      <link>https://mjdanielsouza.github.io/motionflix/insights/spline-3d-shaders-motion-moderno.html</link>
+      <guid isPermaLink="true">https://mjdanielsouza.github.io/motionflix/insights/spline-3d-shaders-motion-moderno.html</guid>
+      <pubDate>Mon, 09 Nov 2026 12:00:00 GMT</pubDate>
+      <category>Workflows &amp; Ferramentas</category>
+      <dc:creator>Daniel Souza</dc:creator>
+      <description>O fim das animações estáticas na web. Como designers estão trocando renderizações pesadas de Cinema 4D por modelos 3D leves em tempo real no navegador.</description>
+    </item>
+    <item>
+      <title>O Retorno da Tipografia Suíça e Kinetic Type em Campanhas Digitais de 2026</title>
+      <link>https://mjdanielsouza.github.io/motionflix/insights/tipografia-suica-kinetic-type-2026.html</link>
+      <guid isPermaLink="true">https://mjdanielsouza.github.io/motionflix/insights/tipografia-suica-kinetic-type-2026.html</guid>
+      <pubDate>Sun, 08 Nov 2026 12:00:00 GMT</pubDate>
+      <category>Mercado &amp; Tendências</category>
+      <dc:creator>Daniel Souza</dc:creator>
+      <description>Grids rígidos, fontes neo-grotescas e contrastes brutais: por que o estilo minimalista internacional da Escola Suíça é a maior aposta visual de marcas como Apple e Nike.</description>
+    </item>
+    <item>
+      <title>Theatre.js: A biblioteca de animação JavaScript que traz a timeline do After Effects para o navegador</title>
+      <link>https://mjdanielsouza.github.io/motionflix/insights/theatre-js-timeline-motion-no-navegador.html</link>
+      <guid isPermaLink="true">https://mjdanielsouza.github.io/motionflix/insights/theatre-js-timeline-motion-no-navegador.html</guid>
+      <pubDate>Sat, 07 Nov 2026 12:00:00 GMT</pubDate>
+      <category>Repositórios Open Source</category>
+      <dc:creator>Daniel Souza</dc:creator>
+      <description>Se você ama o fluxo visual do After Effects mas precisa animar elementos HTML, Three.js ou React, o Theatre.js é a ferramenta definitiva.</description>
+    </item>
+    <item>
+      <title>ComfyUI para Animadores: Construindo fluxos de IA controláveis sem loteria de prompts</title>
+      <link>https://mjdanielsouza.github.io/motionflix/insights/comfyui-para-motion-designers.html</link>
+      <guid isPermaLink="true">https://mjdanielsouza.github.io/motionflix/insights/comfyui-para-motion-designers.html</guid>
+      <pubDate>Fri, 06 Nov 2026 12:00:00 GMT</pubDate>
+      <category>Inteligência Artificial</category>
+      <dc:creator>Daniel Souza</dc:creator>
+      <description>Por que artistas de computação gráfica estão adotando o ComfyUI baseado em nós para ter controle preciso de poses (ControlNet), luz e estilo visual.</description>
+    </item>
+  </channel>
+</rss>

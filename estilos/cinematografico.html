@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cinematográfico (Cinematic) · Guia de Estilo &amp; Graph Editor · MOTIONFLIX</title>
+  <meta name="description" content="Proporção widescreen, color grading dramático, granulação de película (film grain), aberração cromática sutil e composição fotográfica. Curvas no Graph Editor, direção de arte, onde aplicar e 16 referências dissecadas de Cinematográfico.">
+  <link rel="canonical" href="https://mjdanielsouza.github.io/motionflix/estilos/cinematografico.html">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Motionflix">
+  <meta property="og:title" content="Cinematográfico (Cinematic) · Guia de Estilo de Motion Design">
+  <meta property="og:description" content="Proporção widescreen, color grading dramático, granulação de película (film grain), aberração cromática sutil e composição fotográfica. Curvas no Graph Editor, direção de arte, onde aplicar e 16 referências dissecadas de Cinematográfico.">
+  <meta property="og:url" content="https://mjdanielsouza.github.io/motionflix/estilos/cinematografico.html">
+  <meta property="og:image" content="https://mjdanielsouza.github.io/motionflix/assets/capa-fita-para-ia.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Cinematográfico (Cinematic) — Guia de Motion Design","description":"Proporção widescreen, color grading dramático, granulação de película (film grain), aberração cromática sutil e composição fotográfica. Curvas no Graph Editor, direção de arte, onde aplicar e 16 referências dissecadas de Cinematográfico.","url":"https://mjdanielsouza.github.io/motionflix/estilos/cinematografico.html","inLanguage":"pt-BR","isPartOf":{"@type":"WebSite","name":"Motionflix","url":"https://mjdanielsouza.github.io/motionflix/"},"mainEntity":{"@type":"ItemList","numberOfItems":16,"itemListElement":[{"@type":"ListItem","position":1,"name":"Interface de vidro sobre a vida real: Gemini Intelligence","url":"https://mjdanielsouza.github.io/motionflix/index.html#/ref/1"},{"@type":"ListItem","position":2,"name":"Xadrez e vida em dois blocos de 10 s gerados no Omni","url":"https://mjdanielsouza.github.io/motionflix/index.html#/ref/11"},{"@type":"ListItem","position":3,"name":"Comercial gerado por IA com match cuts entre países","url":"https://mjdanielsouza.github.io/motionflix/index.html#/ref/14"},{"@type":"ListItem","position":4,"name":"Aventura na selva com ciclos de prompt e After Effects montando","url":"https://mjdanielsouza.github.io/motionflix/index.html#/ref/16"},{"@type":"ListItem","position":5,"name":"App criado por IA, do prompt ao topo da loja","url":"https://mjdanielsouza.github.io/motionflix/index.html#/ref/19"},{"@type":"ListItem","position":6,"name":"Campanha de anúncios para uma empresa de limpeza de piscina","url":"https://mjdanielsouza.github.io/motionflix/index.html#/ref/20"},{"@type":"ListItem","position":7,"name":"Camadas de som para filmagem cinematográfica","url":"https://mjdanielsouza.github.io/motionflix/index.html#/ref/26"},{"@type":"ListItem","position":8,"name":"Efeitos tonais para deixar qualquer música cinematográfica","url":"https://mjdanielsouza.github.io/motionflix/index.html#/ref/40"},{"@type":"ListItem","position":9,"name":"Intro tonal montada em camadas na timeline projetada na parede","url":"https://mjdanielsouza.github.io/motionflix/index.html#/ref/42"},{"@type":"ListItem","position":10,"name":"Por que efeito comum soa como ruído e o tonal soa como música","url":"https://mjdanielsouza.github.io/motionflix/index.html#/ref/44"},{"@type":"ListItem","position":11,"name":"Golpe tonal e drone numa intro cinematográfica","url":"https://mjdanielsouza.github.io/motionflix/index.html#/ref/45"},{"@type":"ListItem","position":12,"name":"Edit esportivo com música lenta e tonais (Tennessee dark mode)","url":"https://mjdanielsouza.github.io/motionflix/index.html#/ref/78"}]}}</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              red: '#E50914',
+              hoverRed: '#B20710',
+              dark: '#0B0C10',
+              card: '#14161F',
+              cardHover: '#1B1E2B',
+              border: '#272A38',
+              accent: '#6366F1',
+              neon: '#00F2FE'
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            display: ['"Space Grotesk"', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="../assets/site-theme.css">
+  <script src="../assets/site-chrome.js"></script>
+</head>
+<body class="bg-brand-dark text-slate-100 font-sans min-h-screen antialiased selection:bg-brand-red selection:text-white overflow-x-hidden">
+
+  <div id="site-header-mount"></div>
+  <script>
+    MotionflixChrome.renderHeader({
+      page: 'styles',
+      basePath: '../',
+      showSearch: false,
+      skipTarget: '#main-style'
+    });
+  </script>
+
+  <main id="main-style" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-10">
+    <!-- Breadcrumb -->
+    <nav aria-label="Caminho de navegação" class="flex flex-wrap items-center gap-2 text-[13px] text-slate-300">
+      <a href="../index.html" class="hover:text-white transition-colors">Início</a>
+      <span aria-hidden="true">/</span>
+      <a href="../index.html?view=styles" class="hover:text-white transition-colors">Enciclopédia de Estilos</a>
+      <span aria-hidden="true">/</span>
+      <span class="text-white font-semibold">Cinematográfico</span>
+    </nav>
+
+    <!-- Style Hero -->
+    <section class="relative rounded-3xl overflow-hidden border border-brand-border bg-brand-card p-6 sm:p-10 shadow-2xl">
+      <div class="absolute inset-0 bg-gradient-to-br from-amber-600 to-stone-800 opacity-15 pointer-events-none"></div>
+      <div class="relative flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+        <div class="space-y-3 max-w-3xl">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-[13px] font-bold text-slate-100">
+            <span aria-hidden="true">🎬</span>
+            <span>Ficha Técnica de Estilo · Cinematic</span>
+          </div>
+          <h1 class="font-display font-black text-3xl sm:text-5xl text-white tracking-tight leading-tight">
+            Cinematográfico
+          </h1>
+          <p class="text-base sm:text-lg text-slate-200 leading-relaxed">
+            Proporção widescreen, color grading dramático, granulação de película (film grain), aberração cromática sutil e composição fotográfica.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3 shrink-0">
+          <div class="bg-brand-dark/80 border border-white/15 px-4 py-2.5 rounded-xl">
+            <span class="block text-2xl font-extrabold text-white font-display">16</span>
+            <span class="text-[13px] text-slate-300 uppercase tracking-wider font-medium">Referências</span>
+          </div>
+          <div class="bg-brand-dark/80 border border-white/15 px-4 py-2.5 rounded-xl">
+            <span class="block text-2xl font-extrabold text-indigo-300 font-display">4</span>
+            <span class="text-[13px] text-slate-300 uppercase tracking-wider font-medium">Tutoriais</span>
+          </div>
+          <a href="../index.html?view=grid&style=Cinematogr%C3%A1fico" class="px-5 py-3 min-h-[44px] rounded-xl bg-brand-red hover:bg-rose-600 text-white font-bold text-[14px] inline-flex items-center gap-2 shadow-lg shadow-brand-red/25 transition-colors">
+            <span>Abrir no Catálogo</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ficha Técnica: Direção de Arte, Graph Editor e Onde Aplicar -->
+    <section aria-label="Especificação técnica do estilo" class="grid grid-cols-1 md:grid-cols-3 gap-5">
+      <div class="rounded-2xl bg-brand-card border border-brand-border p-6 space-y-2.5">
+        <h2 class="text-[13px] font-bold uppercase tracking-wider text-rose-300">🎨 Direção de Arte &amp; Estética</h2>
+        <p class="text-sm sm:text-[15px] text-slate-200 leading-relaxed">Proporção widescreen, color grading dramático, granulação de película (film grain), aberração cromática sutil e composição fotográfica.</p>
+      </div>
+      <div class="rounded-2xl bg-brand-card border border-brand-border p-6 space-y-2.5">
+        <h2 class="text-[13px] font-bold uppercase tracking-wider text-indigo-300">📈 Curvas no Graph Editor &amp; Física</h2>
+        <p class="text-sm sm:text-[15px] text-slate-200 leading-relaxed">Movimentos de câmera orgânicos (handheld sutil ou dolly lento), dissoluções atmosféricas e ritmo contemplativo alternado com clímax.</p>
+      </div>
+      <div class="rounded-2xl bg-brand-card border border-brand-border p-6 space-y-2.5">
+        <h2 class="text-[13px] font-bold uppercase tracking-wider text-emerald-300">🎯 Onde Aplicar</h2>
+        <p class="text-sm sm:text-[15px] text-slate-200 leading-relaxed">Filmes de marca (brand films), trailers, documentários e comerciais emocionais.</p>
+      </div>
+    </section>
+
+    
+    <section aria-label="Criadores em destaque neste estilo" class="rounded-2xl bg-brand-card/70 border border-brand-border p-5 sm:p-6 space-y-3">
+      <h2 class="text-[13px] font-bold uppercase tracking-wider text-slate-200">Criadores de destaque em Cinematográfico</h2>
+      <div class="flex flex-wrap gap-2">
+        <a href="../index.html#/creator/Higgsfield%20AI" class="px-3 py-1.5 rounded-full bg-white/5 hover:bg-brand-red/25 border border-white/15 text-[13px] font-semibold text-slate-100 hover:text-white transition-colors">Higgsfield AI (4)</a>
+            <a href="../index.html#/creator/Multiply%20Sound" class="px-3 py-1.5 rounded-full bg-white/5 hover:bg-brand-red/25 border border-white/15 text-[13px] font-semibold text-slate-100 hover:text-white transition-colors">Multiply Sound (4)</a>
+            <a href="../index.html#/creator/Pinterest%20Curadoria" class="px-3 py-1.5 rounded-full bg-white/5 hover:bg-brand-red/25 border border-white/15 text-[13px] font-semibold text-slate-100 hover:text-white transition-colors">Pinterest Curadoria (2)</a>
+            <a href="../index.html#/creator/Android" class="px-3 py-1.5 rounded-full bg-white/5 hover:bg-brand-red/25 border border-white/15 text-[13px] font-semibold text-slate-100 hover:text-white transition-colors">Android (1)</a>
+            <a href="../index.html#/creator/%40fernandoaraujo%20(Brabo)" class="px-3 py-1.5 rounded-full bg-white/5 hover:bg-brand-red/25 border border-white/15 text-[13px] font-semibold text-slate-100 hover:text-white transition-colors">@fernandoaraujo (Brabo) (1)</a>
+            <a href="../index.html#/creator/Jacob%20Nordin" class="px-3 py-1.5 rounded-full bg-white/5 hover:bg-brand-red/25 border border-white/15 text-[13px] font-semibold text-slate-100 hover:text-white transition-colors">Jacob Nordin (1)</a>
+      </div>
+    </section>
+
+    <!-- Referências deste Estilo -->
+    <section aria-label="Referências curadas" class="space-y-5">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <h2 class="font-display font-bold text-2xl sm:text-3xl text-white">
+          Referências dissecadas de Cinematográfico <span class="text-slate-300 text-lg font-sans">(16)</span>
+        </h2>
+        <a href="../minha-lista.html" class="text-[13px] font-semibold text-indigo-300 hover:text-white underline underline-offset-2">Ver Minha Lista →</a>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
+        
+    <article class="card--v2 group relative rounded-2xl overflow-hidden flex flex-col">
+      <a href="../index.html#/ref/1" class="card--v2__thumb block w-full shrink-0" aria-label="Abrir ficha técnica de Interface de vidro sobre a vida real: Gemini Intelligence">
+        <img src="https://img.youtube.com/vi/4f7VamjPHaM/mqdefault.jpg" alt="Capa da referência: Interface de vidro sobre a vida real: Gemini Intelligence por Android" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-amber-600/95 text-white text-[13px] font-bold backdrop-blur-sm shadow">🎬 Exemplo</span>
+        <span class="absolute bottom-2 left-2.5 px-2 py-0.5 rounded bg-black/80 text-[13px] font-bold text-slate-100 border border-white/15">YouTube</span>
+      </a>
+      <div class="p-4 flex flex-col justify-between flex-1 gap-3">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <a href="../index.html#/creator/Android" class="text-[13px] font-bold text-rose-300 hover:text-white line-clamp-1 transition-colors">Android</a>
+            <a href="https://www.youtube.com/watch?v=4f7VamjPHaM" target="_blank" rel="noopener noreferrer" class="shrink-0 text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2">Fonte ↗</a>
+          </div>
+          <h3 class="card--v2__title text-[15px] font-bold text-white leading-snug">
+            <a href="../index.html#/ref/1" class="hover:text-rose-200 transition-colors">Interface de vidro sobre a vida real: Gemini Intelligence</a>
+          </h3>
+          <p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">Filme de 59 s com pessoas reais numa cidade à noite; o assistente aparece como pílulas e bolhas de vidro sobre a filmagem, e cada ação é um estado da pílula. Quatro pedidos do dia a dia mostram o produto sem explicá-lo, até a frase final. Bart_VFX</p>
+        </div>
+        <div class="pt-2.5 border-t border-white/10 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 overflow-hidden"><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Interface de produto</span><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Anúncio</span></div>
+          <a href="../index.html#/ref/1" class="shrink-0 text-[13px] font-bold text-indigo-300 hover:text-white">Ver ficha →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card--v2 group relative rounded-2xl overflow-hidden flex flex-col">
+      <a href="../index.html#/ref/11" class="card--v2__thumb block w-full shrink-0" aria-label="Abrir ficha técnica de Xadrez e vida em dois blocos de 10 s gerados no Omni">
+        <img src="../assets/thumbs/ref_11.svg" alt="Capa da referência: Xadrez e vida em dois blocos de 10 s gerados no Omni por @fernandoaraujo (Brabo)" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-amber-600/95 text-white text-[13px] font-bold backdrop-blur-sm shadow">🎬 Exemplo</span>
+        <span class="absolute bottom-2 left-2.5 px-2 py-0.5 rounded bg-black/80 text-[13px] font-bold text-slate-100 border border-white/15">Instagram</span>
+      </a>
+      <div class="p-4 flex flex-col justify-between flex-1 gap-3">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <a href="../index.html#/creator/%40fernandoaraujo%20(Brabo)" class="text-[13px] font-bold text-rose-300 hover:text-white line-clamp-1 transition-colors">@fernandoaraujo (Brabo)</a>
+            <a href="https://www.instagram.com/p/DcCEswUyk73/" target="_blank" rel="noopener noreferrer" class="shrink-0 text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2">Fonte ↗</a>
+          </div>
+          <h3 class="card--v2__title text-[15px] font-bold text-white leading-snug">
+            <a href="../index.html#/ref/11" class="hover:text-rose-200 transition-colors">Xadrez e vida em dois blocos de 10 s gerados no Omni</a>
+          </h3>
+          <p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">Dez cenas em 18 s, em preto e branco, com uma peça de xadrez costurando o vídeo e uma frase curta por cena. O mesmo prompt foi rodado no Google Omni e no Seedance 2, lado a lado; o autor trocou a narração gerada pela própria voz.</p>
+        </div>
+        <div class="pt-2.5 border-t border-white/10 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 overflow-hidden"><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Minimalista</span><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Tipografia cinética</span></div>
+          <a href="../index.html#/ref/11" class="shrink-0 text-[13px] font-bold text-indigo-300 hover:text-white">Ver ficha →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card--v2 group relative rounded-2xl overflow-hidden flex flex-col">
+      <a href="../index.html#/ref/14" class="card--v2__thumb block w-full shrink-0" aria-label="Abrir ficha técnica de Comercial gerado por IA com match cuts entre países">
+        <img src="https://img.youtube.com/vi/kFKpcCHkuPI/mqdefault.jpg" alt="Capa da referência: Comercial gerado por IA com match cuts entre países por Higgsfield AI" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-indigo-600/95 text-white text-[13px] font-bold backdrop-blur-sm shadow">🎓 Tutorial</span>
+        <span class="absolute bottom-2 left-2.5 px-2 py-0.5 rounded bg-black/80 text-[13px] font-bold text-slate-100 border border-white/15">YouTube</span>
+      </a>
+      <div class="p-4 flex flex-col justify-between flex-1 gap-3">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <a href="../index.html#/creator/Higgsfield%20AI" class="text-[13px] font-bold text-rose-300 hover:text-white line-clamp-1 transition-colors">Higgsfield AI</a>
+            <a href="https://www.youtube.com/watch?v=kFKpcCHkuPI" target="_blank" rel="noopener noreferrer" class="shrink-0 text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2">Fonte ↗</a>
+          </div>
+          <h3 class="card--v2__title text-[15px] font-bold text-white leading-snug">
+            <a href="../index.html#/ref/14" class="hover:text-rose-200 transition-colors">Comercial gerado por IA com match cuts entre países</a>
+          </h3>
+          <p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">Tutorial da Higgsfield que faz um comercial fictício de 30 s com os mesmos personagens passando por vários países, gerado no Seedance 2.5. As trocas de lugar são match cuts na ação e wipes escondidos nas costas de um personagem, com o som do próximo lugar entrando antes da imagem.</p>
+        </div>
+        <div class="pt-2.5 border-t border-white/10 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 overflow-hidden"><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Anúncio</span><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Cinematográfico</span></div>
+          <a href="../index.html#/ref/14" class="shrink-0 text-[13px] font-bold text-indigo-300 hover:text-white">Ver ficha →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card--v2 group relative rounded-2xl overflow-hidden flex flex-col">
+      <a href="../index.html#/ref/16" class="card--v2__thumb block w-full shrink-0" aria-label="Abrir ficha técnica de Aventura na selva com ciclos de prompt e After Effects montando">
+        <img src="https://img.youtube.com/vi/9Pbg-_ptBcE/mqdefault.jpg" alt="Capa da referência: Aventura na selva com ciclos de prompt e After Effects montando por Higgsfield AI" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-amber-600/95 text-white text-[13px] font-bold backdrop-blur-sm shadow">🎬 Exemplo</span>
+        <span class="absolute bottom-2 left-2.5 px-2 py-0.5 rounded bg-black/80 text-[13px] font-bold text-slate-100 border border-white/15">YouTube</span>
+      </a>
+      <div class="p-4 flex flex-col justify-between flex-1 gap-3">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <a href="../index.html#/creator/Higgsfield%20AI" class="text-[13px] font-bold text-rose-300 hover:text-white line-clamp-1 transition-colors">Higgsfield AI</a>
+            <a href="https://www.youtube.com/shorts/9Pbg-_ptBcE" target="_blank" rel="noopener noreferrer" class="shrink-0 text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2">Fonte ↗</a>
+          </div>
+          <h3 class="card--v2__title text-[15px] font-bold text-white leading-snug">
+            <a href="../index.html#/ref/16" class="hover:text-rose-200 transition-colors">Aventura na selva com ciclos de prompt e After Effects montando</a>
+          </h3>
+          <p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">Short de 73 s em que um rapaz atravessa uma selva enquanto atende pedidos de um cliente: cada pedido vira um prompt no Claude, uma tela branca de confirmação e o After Effects montando logo, assets, mapa e marco. Fecha com o próximo pedido e humor.</p>
+        </div>
+        <div class="pt-2.5 border-t border-white/10 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 overflow-hidden"><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Interface de produto</span><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Anúncio</span></div>
+          <a href="../index.html#/ref/16" class="shrink-0 text-[13px] font-bold text-indigo-300 hover:text-white">Ver ficha →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card--v2 group relative rounded-2xl overflow-hidden flex flex-col">
+      <a href="../index.html#/ref/19" class="card--v2__thumb block w-full shrink-0" aria-label="Abrir ficha técnica de App criado por IA, do prompt ao topo da loja">
+        <img src="https://img.youtube.com/vi/RUXYWv40QTk/mqdefault.jpg" alt="Capa da referência: App criado por IA, do prompt ao topo da loja por Higgsfield AI" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-amber-600/95 text-white text-[13px] font-bold backdrop-blur-sm shadow">🎬 Exemplo</span>
+        <span class="absolute bottom-2 left-2.5 px-2 py-0.5 rounded bg-black/80 text-[13px] font-bold text-slate-100 border border-white/15">YouTube</span>
+      </a>
+      <div class="p-4 flex flex-col justify-between flex-1 gap-3">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <a href="../index.html#/creator/Higgsfield%20AI" class="text-[13px] font-bold text-rose-300 hover:text-white line-clamp-1 transition-colors">Higgsfield AI</a>
+            <a href="https://www.youtube.com/shorts/RUXYWv40QTk" target="_blank" rel="noopener noreferrer" class="shrink-0 text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2">Fonte ↗</a>
+          </div>
+          <h3 class="card--v2__title text-[15px] font-bold text-white leading-snug">
+            <a href="../index.html#/ref/19" class="hover:text-rose-200 transition-colors">App criado por IA, do prompt ao topo da loja</a>
+          </h3>
+          <p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">Short de 80 s em janela 16:9 com título fixo: um rapaz pede ideias de renda à IA, conecta a API e vê um app ser construído, publicado e subir ao primeiro lugar da loja. É o catálogo mais completo dos efeitos do canal, com um som preso a cada ação.</p>
+        </div>
+        <div class="pt-2.5 border-t border-white/10 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 overflow-hidden"><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Interface de produto</span><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Anúncio</span></div>
+          <a href="../index.html#/ref/19" class="shrink-0 text-[13px] font-bold text-indigo-300 hover:text-white">Ver ficha →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card--v2 group relative rounded-2xl overflow-hidden flex flex-col">
+      <a href="../index.html#/ref/20" class="card--v2__thumb block w-full shrink-0" aria-label="Abrir ficha técnica de Campanha de anúncios para uma empresa de limpeza de piscina">
+        <img src="https://img.youtube.com/vi/rz-9Lq4uso8/mqdefault.jpg" alt="Capa da referência: Campanha de anúncios para uma empresa de limpeza de piscina por Higgsfield AI" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-amber-600/95 text-white text-[13px] font-bold backdrop-blur-sm shadow">🎬 Exemplo</span>
+        <span class="absolute bottom-2 left-2.5 px-2 py-0.5 rounded bg-black/80 text-[13px] font-bold text-slate-100 border border-white/15">YouTube</span>
+      </a>
+      <div class="p-4 flex flex-col justify-between flex-1 gap-3">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <a href="../index.html#/creator/Higgsfield%20AI" class="text-[13px] font-bold text-rose-300 hover:text-white line-clamp-1 transition-colors">Higgsfield AI</a>
+            <a href="https://www.youtube.com/shorts/rz-9Lq4uso8" target="_blank" rel="noopener noreferrer" class="shrink-0 text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2">Fonte ↗</a>
+          </div>
+          <h3 class="card--v2__title text-[15px] font-bold text-white leading-snug">
+            <a href="../index.html#/ref/20" class="hover:text-rose-200 transition-colors">Campanha de anúncios para uma empresa de limpeza de piscina</a>
+          </h3>
+          <p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">Short de 74 s sobre a dona de uma empresa de limpeza de piscina que monta uma campanha por voz: formulário, orçamento, pesquisa de concorrentes, anúncio a partir de um vídeo dela e leads chegando enquanto descansa. Alterna filmagem ensolarada e interface branca.</p>
+        </div>
+        <div class="pt-2.5 border-t border-white/10 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 overflow-hidden"><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Interface de produto</span><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Anúncio</span></div>
+          <a href="../index.html#/ref/20" class="shrink-0 text-[13px] font-bold text-indigo-300 hover:text-white">Ver ficha →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card--v2 group relative rounded-2xl overflow-hidden flex flex-col">
+      <a href="../index.html#/ref/26" class="card--v2__thumb block w-full shrink-0" aria-label="Abrir ficha técnica de Camadas de som para filmagem cinematográfica">
+        <img src="https://img.youtube.com/vi/I66_LmOTlSk/mqdefault.jpg" alt="Capa da referência: Camadas de som para filmagem cinematográfica por Jacob Nordin" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-indigo-600/95 text-white text-[13px] font-bold backdrop-blur-sm shadow">🎓 Tutorial</span>
+        <span class="absolute bottom-2 left-2.5 px-2 py-0.5 rounded bg-black/80 text-[13px] font-bold text-slate-100 border border-white/15">YouTube</span>
+      </a>
+      <div class="p-4 flex flex-col justify-between flex-1 gap-3">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <a href="../index.html#/creator/Jacob%20Nordin" class="text-[13px] font-bold text-rose-300 hover:text-white line-clamp-1 transition-colors">Jacob Nordin</a>
+            <a href="https://www.youtube.com/watch?v=I66_LmOTlSk" target="_blank" rel="noopener noreferrer" class="shrink-0 text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2">Fonte ↗</a>
+          </div>
+          <h3 class="card--v2__title text-[15px] font-bold text-white leading-snug">
+            <a href="../index.html#/ref/26" class="hover:text-rose-200 transition-colors">Camadas de som para filmagem cinematográfica</a>
+          </h3>
+          <p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">Tutorial de 10 min sobre sound design para filmes: hierarquia entre voz, música e efeitos, ambiência que faz o lugar existir, foley para cada ação, whoosh e riser com intenção, J-cut e L-cut, reverb pelo tamanho do lugar e passa-baixa para som abafado. Tinha 1,1 milhão de views na coleta. @jordans.archivess</p>
+        </div>
+        <div class="pt-2.5 border-t border-white/10 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 overflow-hidden"><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Cinematográfico</span><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Sound design</span></div>
+          <a href="../index.html#/ref/26" class="shrink-0 text-[13px] font-bold text-indigo-300 hover:text-white">Ver ficha →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card--v2 group relative rounded-2xl overflow-hidden flex flex-col">
+      <a href="../index.html#/ref/40" class="card--v2__thumb block w-full shrink-0" aria-label="Abrir ficha técnica de Efeitos tonais para deixar qualquer música cinematográfica">
+        <img src="https://img.youtube.com/vi/7VxFhtG-UAs/mqdefault.jpg" alt="Capa da referência: Efeitos tonais para deixar qualquer música cinematográfica por Multiply Sound" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-indigo-600/95 text-white text-[13px] font-bold backdrop-blur-sm shadow">🎓 Tutorial</span>
+        <span class="absolute bottom-2 left-2.5 px-2 py-0.5 rounded bg-black/80 text-[13px] font-bold text-slate-100 border border-white/15">YouTube</span>
+      </a>
+      <div class="p-4 flex flex-col justify-between flex-1 gap-3">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <a href="../index.html#/creator/Multiply%20Sound" class="text-[13px] font-bold text-rose-300 hover:text-white line-clamp-1 transition-colors">Multiply Sound</a>
+            <a href="https://www.youtube.com/watch?v=7VxFhtG-UAs" target="_blank" rel="noopener noreferrer" class="shrink-0 text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2">Fonte ↗</a>
+          </div>
+          <h3 class="card--v2__title text-[15px] font-bold text-white leading-snug">
+            <a href="../index.html#/ref/40" class="hover:text-rose-200 transition-colors">Efeitos tonais para deixar qualquer música cinematográfica</a>
+          </h3>
+          <p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">Tutorial de 15 min que monta uma abertura cinematográfica sobre &quot;Laugh Now Cry Later&quot; empilhando efeitos tonais no tom da música, sem teoria musical. O doc cobre mais três vídeos do canal e registra a automação feita aqui (detector de tom e gerador de intro).</p>
+        </div>
+        <div class="pt-2.5 border-t border-white/10 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 overflow-hidden"><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Cinematográfico</span><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Sound design</span></div>
+          <a href="../index.html#/ref/40" class="shrink-0 text-[13px] font-bold text-indigo-300 hover:text-white">Ver ficha →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card--v2 group relative rounded-2xl overflow-hidden flex flex-col">
+      <a href="../index.html#/ref/42" class="card--v2__thumb block w-full shrink-0" aria-label="Abrir ficha técnica de Intro tonal montada em camadas na timeline projetada na parede">
+        <img src="https://img.youtube.com/vi/Iv7tMYBOREQ/mqdefault.jpg" alt="Capa da referência: Intro tonal montada em camadas na timeline projetada na parede por Multiply Sound" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-amber-600/95 text-white text-[13px] font-bold backdrop-blur-sm shadow">🎬 Exemplo</span>
+        <span class="absolute bottom-2 left-2.5 px-2 py-0.5 rounded bg-black/80 text-[13px] font-bold text-slate-100 border border-white/15">YouTube</span>
+      </a>
+      <div class="p-4 flex flex-col justify-between flex-1 gap-3">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <a href="../index.html#/creator/Multiply%20Sound" class="text-[13px] font-bold text-rose-300 hover:text-white line-clamp-1 transition-colors">Multiply Sound</a>
+            <a href="https://www.youtube.com/shorts/Iv7tMYBOREQ" target="_blank" rel="noopener noreferrer" class="shrink-0 text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2">Fonte ↗</a>
+          </div>
+          <h3 class="card--v2__title text-[15px] font-bold text-white leading-snug">
+            <a href="../index.html#/ref/42" class="hover:text-rose-200 transition-colors">Intro tonal montada em camadas na timeline projetada na parede</a>
+          </h3>
+          <p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">No short que anuncia o Film Score Collection Vol. 3, o produtor se senta no chão diante da timeline projetada na parede e monta uma introdução em camadas: hit tonal, loop rítmico, melodia e o vocal de &quot;Work Out&quot;, de J. Cole, que entra junto com acordes, hit e impacto grave; depois, dois risers levam ao segundo loop, e um novo riser leva ao drop. A análise mediu cada entrada pelo áudio: tudo cai no grid de 90 BPM, e o vocal fica no tom original (Dó maior), desacelerado de 93 para 90 BPM, sobre uma cama em Ré menor cujos acordes vêm da relativa maior.</p>
+        </div>
+        <div class="pt-2.5 border-t border-white/10 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 overflow-hidden"><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Anúncio</span><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Cinematográfico</span></div>
+          <a href="../index.html#/ref/42" class="shrink-0 text-[13px] font-bold text-indigo-300 hover:text-white">Ver ficha →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card--v2 group relative rounded-2xl overflow-hidden flex flex-col">
+      <a href="../index.html#/ref/44" class="card--v2__thumb block w-full shrink-0" aria-label="Abrir ficha técnica de Por que efeito comum soa como ruído e o tonal soa como música">
+        <img src="https://img.youtube.com/vi/eqqWMBU5y6c/mqdefault.jpg" alt="Capa da referência: Por que efeito comum soa como ruído e o tonal soa como música por Multiply Sound" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-amber-600/95 text-white text-[13px] font-bold backdrop-blur-sm shadow">🎬 Exemplo</span>
+        <span class="absolute bottom-2 left-2.5 px-2 py-0.5 rounded bg-black/80 text-[13px] font-bold text-slate-100 border border-white/15">YouTube</span>
+      </a>
+      <div class="p-4 flex flex-col justify-between flex-1 gap-3">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <a href="../index.html#/creator/Multiply%20Sound" class="text-[13px] font-bold text-rose-300 hover:text-white line-clamp-1 transition-colors">Multiply Sound</a>
+            <a href="https://www.youtube.com/watch?v=eqqWMBU5y6c" target="_blank" rel="noopener noreferrer" class="shrink-0 text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2">Fonte ↗</a>
+          </div>
+          <h3 class="card--v2__title text-[15px] font-bold text-white leading-snug">
+            <a href="../index.html#/ref/44" class="hover:text-rose-200 transition-colors">Por que efeito comum soa como ruído e o tonal soa como música</a>
+          </h3>
+          <p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">Versão longa (5:38) do argumento do Multiply Sound: em 23 s o vídeo faz ouvir três efeitos comuns e três tonais nas mesmas posições e só depois explica a diferença. Mostra a grade dos 12 tons, uma parede de clipes vermelhos para o excesso de ruído e uma timeline real em que texturas e transições tonais no tom da música constroem a introdução, a ponte e a troca de música.</p>
+        </div>
+        <div class="pt-2.5 border-t border-white/10 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 overflow-hidden"><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Cinematográfico</span><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Sound design</span></div>
+          <a href="../index.html#/ref/44" class="shrink-0 text-[13px] font-bold text-indigo-300 hover:text-white">Ver ficha →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card--v2 group relative rounded-2xl overflow-hidden flex flex-col">
+      <a href="../index.html#/ref/45" class="card--v2__thumb block w-full shrink-0" aria-label="Abrir ficha técnica de Golpe tonal e drone numa intro cinematográfica">
+        <img src="https://img.youtube.com/vi/c01Oqf69CC4/mqdefault.jpg" alt="Capa da referência: Golpe tonal e drone numa intro cinematográfica por Multiply Sound" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-amber-600/95 text-white text-[13px] font-bold backdrop-blur-sm shadow">🎬 Exemplo</span>
+        <span class="absolute bottom-2 left-2.5 px-2 py-0.5 rounded bg-black/80 text-[13px] font-bold text-slate-100 border border-white/15">YouTube</span>
+      </a>
+      <div class="p-4 flex flex-col justify-between flex-1 gap-3">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <a href="../index.html#/creator/Multiply%20Sound" class="text-[13px] font-bold text-rose-300 hover:text-white line-clamp-1 transition-colors">Multiply Sound</a>
+            <a href="https://www.youtube.com/watch?v=c01Oqf69CC4" target="_blank" rel="noopener noreferrer" class="shrink-0 text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2">Fonte ↗</a>
+          </div>
+          <h3 class="card--v2__title text-[15px] font-bold text-white leading-snug">
+            <a href="../index.html#/ref/45" class="hover:text-rose-200 transition-colors">Golpe tonal e drone numa intro cinematográfica</a>
+          </h3>
+          <p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">Vídeo do Multiply Sound que apresenta dois sons tonais grátis da CHPTRS, o golpe Ping Boom e o drone Atlantic, e monta com eles uma intro cinematográfica de 22 s antes de uma música em Dó maior. A medição mostrou o pico do golpe 1 a 2 quadros depois do corte e o drone cerca de 13 dB abaixo da voz. NaughtyyJuan</p>
+        </div>
+        <div class="pt-2.5 border-t border-white/10 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 overflow-hidden"><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Cinematográfico</span><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Sound design</span></div>
+          <a href="../index.html#/ref/45" class="shrink-0 text-[13px] font-bold text-indigo-300 hover:text-white">Ver ficha →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card--v2 group relative rounded-2xl overflow-hidden flex flex-col">
+      <a href="../index.html#/ref/78" class="card--v2__thumb block w-full shrink-0" aria-label="Abrir ficha técnica de Edit esportivo com música lenta e tonais (Tennessee dark mode)">
+        <img src="../assets/thumbs/ref_78.svg" alt="Capa da referência: Edit esportivo com música lenta e tonais (Tennessee dark mode) por @vol_football" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-amber-600/95 text-white text-[13px] font-bold backdrop-blur-sm shadow">🎬 Exemplo</span>
+        <span class="absolute bottom-2 left-2.5 px-2 py-0.5 rounded bg-black/80 text-[13px] font-bold text-slate-100 border border-white/15">TikTok</span>
+      </a>
+      <div class="p-4 flex flex-col justify-between flex-1 gap-3">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <a href="../index.html#/creator/%40vol_football" class="text-[13px] font-bold text-rose-300 hover:text-white line-clamp-1 transition-colors">@vol_football</a>
+            <a href="https://www.tiktok.com/@vol_football/video/7430799875698068779" target="_blank" rel="noopener noreferrer" class="shrink-0 text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2">Fonte ↗</a>
+          </div>
+          <h3 class="card--v2__title text-[15px] font-bold text-white leading-snug">
+            <a href="../index.html#/ref/78" class="hover:text-rose-200 transition-colors">Edit esportivo com música lenta e tonais (Tennessee dark mode)</a>
+          </h3>
+          <p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">Edit esportivo de 50 s do Tennessee em &quot;dark mode&quot;, com 28 milhões de plays: a música toca dois compassos normal e passa a 66% com reverb, cada virada cai num tempo forte com tonais no mesmo tom, e um corte seco leva a uma tela preta com respiração ofegante antes do impacto final. @wecreate</p>
+        </div>
+        <div class="pt-2.5 border-t border-white/10 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 overflow-hidden"><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Cinematográfico</span><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Edit musical</span></div>
+          <a href="../index.html#/ref/78" class="shrink-0 text-[13px] font-bold text-indigo-300 hover:text-white">Ver ficha →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card--v2 group relative rounded-2xl overflow-hidden flex flex-col">
+      <a href="../index.html#/ref/97" class="card--v2__thumb block w-full shrink-0" aria-label="Abrir ficha técnica de Meditation Space Promo: acabamento de película em roxo e creme">
+        <img src="../assets/thumbs/ref_97.jpg" alt="Capa da referência: Meditation Space Promo: acabamento de película em roxo e creme por YouMotion" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-amber-600/95 text-white text-[13px] font-bold backdrop-blur-sm shadow">🎬 Exemplo</span>
+        <span class="absolute bottom-2 left-2.5 px-2 py-0.5 rounded bg-black/80 text-[13px] font-bold text-slate-100 border border-white/15">Template</span>
+      </a>
+      <div class="p-4 flex flex-col justify-between flex-1 gap-3">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <a href="../index.html#/creator/YouMotion" class="text-[13px] font-bold text-rose-300 hover:text-white line-clamp-1 transition-colors">YouMotion</a>
+            <a href="https://youmotion.com/video-templates/meditation-space-promo-744878" target="_blank" rel="noopener noreferrer" class="shrink-0 text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2">Fonte ↗</a>
+          </div>
+          <h3 class="card--v2__title text-[15px] font-bold text-white leading-snug">
+            <a href="../index.html#/ref/97" class="hover:text-rose-200 transition-colors">Meditation Space Promo: acabamento de película em roxo e creme</a>
+          </h3>
+          <p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">Promo vertical de 30 s em roxo e creme sobre preto, com olho cósmico, cubo de vidro com o logo, flor de luz e túnel de anéis, tudo em movimento lento e contínuo. O nível vem do acabamento de filme antigo empilhado em camadas de ajuste e dos cortes de zoom escondidos num pico de desfoque.</p>
+        </div>
+        <div class="pt-2.5 border-t border-white/10 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 overflow-hidden"><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Anúncio</span><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">3D</span></div>
+          <a href="../index.html#/ref/97" class="shrink-0 text-[13px] font-bold text-indigo-300 hover:text-white">Ver ficha →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card--v2 group relative rounded-2xl overflow-hidden flex flex-col">
+      <a href="../index.html#/ref/120" class="card--v2__thumb block w-full shrink-0" aria-label="Abrir ficha técnica de Comercial Dinâmico de Produto com Match Cut e Speed Ramp">
+        <img src="https://img.youtube.com/vi/kY8E0R4W7-M/mqdefault.jpg" alt="Capa da referência: Comercial Dinâmico de Produto com Match Cut e Speed Ramp por Daniel Schiffer" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-indigo-600/95 text-white text-[13px] font-bold backdrop-blur-sm shadow">🎓 Tutorial</span>
+        <span class="absolute bottom-2 left-2.5 px-2 py-0.5 rounded bg-black/80 text-[13px] font-bold text-slate-100 border border-white/15">YouTube</span>
+      </a>
+      <div class="p-4 flex flex-col justify-between flex-1 gap-3">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <a href="../index.html#/creator/Daniel%20Schiffer" class="text-[13px] font-bold text-rose-300 hover:text-white line-clamp-1 transition-colors">Daniel Schiffer</a>
+            <a href="https://www.youtube.com/watch?v=kY8E0R4W7-M" target="_blank" rel="noopener noreferrer" class="shrink-0 text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2">Fonte ↗</a>
+          </div>
+          <h3 class="card--v2__title text-[15px] font-bold text-white leading-snug">
+            <a href="../index.html#/ref/120" class="hover:text-rose-200 transition-colors">Comercial Dinâmico de Produto com Match Cut e Speed Ramp</a>
+          </h3>
+          <p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">Tutorial prático mostrando técnicas de gravação e pós-produção para criar comerciais de alto impacto com cortes casados no movimento.</p>
+        </div>
+        <div class="pt-2.5 border-t border-white/10 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 overflow-hidden"><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Anúncio</span><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Cinematográfico</span></div>
+          <a href="../index.html#/ref/120" class="shrink-0 text-[13px] font-bold text-indigo-300 hover:text-white">Ver ficha →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card--v2 group relative rounded-2xl overflow-hidden flex flex-col">
+      <a href="../index.html#/ref/124" class="card--v2__thumb block w-full shrink-0" aria-label="Abrir ficha técnica de Simulação 3D Abstrata: Tecidos Iridiscentes &amp; Cromo Líquido">
+        <img src="../assets/thumbs/ref_124.svg" alt="Capa da referência: Simulação 3D Abstrata: Tecidos Iridiscentes &amp; Cromo Líquido por Pinterest Curadoria" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-amber-600/95 text-white text-[13px] font-bold backdrop-blur-sm shadow">🎬 Exemplo</span>
+        <span class="absolute bottom-2 left-2.5 px-2 py-0.5 rounded bg-black/80 text-[13px] font-bold text-slate-100 border border-white/15">Pinterest</span>
+      </a>
+      <div class="p-4 flex flex-col justify-between flex-1 gap-3">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <a href="../index.html#/creator/Pinterest%20Curadoria" class="text-[13px] font-bold text-rose-300 hover:text-white line-clamp-1 transition-colors">Pinterest Curadoria</a>
+            <a href="https://br.pinterest.com/search/pins/?q=3d%20abstract%20cloth%20simulation%20octane%20motion" target="_blank" rel="noopener noreferrer" class="shrink-0 text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2">Fonte ↗</a>
+          </div>
+          <h3 class="card--v2__title text-[15px] font-bold text-white leading-snug">
+            <a href="../index.html#/ref/124" class="hover:text-rose-200 transition-colors">Simulação 3D Abstrata: Tecidos Iridiscentes &amp; Cromo Líquido</a>
+          </h3>
+          <p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">Estudo estético de simulações procedurais em 3D (Blender / Cinema 4D / Octane). Texturas orgânicas, reflexos metálicos e física de fluidos para intros luxuosas e aberturas cinematográficas.</p>
+        </div>
+        <div class="pt-2.5 border-t border-white/10 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 overflow-hidden"><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">3D</span><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Escuro com neon</span></div>
+          <a href="../index.html#/ref/124" class="shrink-0 text-[13px] font-bold text-indigo-300 hover:text-white">Ver ficha →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card--v2 group relative rounded-2xl overflow-hidden flex flex-col">
+      <a href="../index.html#/ref/126" class="card--v2__thumb block w-full shrink-0" aria-label="Abrir ficha técnica de Estética de IA Generativa &amp; Storyboards Cyberpunk para Vídeo">
+        <img src="../assets/thumbs/ref_126.svg" alt="Capa da referência: Estética de IA Generativa &amp; Storyboards Cyberpunk para Vídeo por Pinterest Curadoria" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-amber-600/95 text-white text-[13px] font-bold backdrop-blur-sm shadow">🎬 Exemplo</span>
+        <span class="absolute bottom-2 left-2.5 px-2 py-0.5 rounded bg-black/80 text-[13px] font-bold text-slate-100 border border-white/15">Pinterest</span>
+      </a>
+      <div class="p-4 flex flex-col justify-between flex-1 gap-3">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <a href="../index.html#/creator/Pinterest%20Curadoria" class="text-[13px] font-bold text-rose-300 hover:text-white line-clamp-1 transition-colors">Pinterest Curadoria</a>
+            <a href="https://br.pinterest.com/search/pins/?q=ai%20generated%20video%20motion%20concept%20cyberpunk" target="_blank" rel="noopener noreferrer" class="shrink-0 text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2">Fonte ↗</a>
+          </div>
+          <h3 class="card--v2__title text-[15px] font-bold text-white leading-snug">
+            <a href="../index.html#/ref/126" class="hover:text-rose-200 transition-colors">Estética de IA Generativa &amp; Storyboards Cyberpunk para Vídeo</a>
+          </h3>
+          <p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">Pranchas conceituais e estudos de direção de arte para fluxos de IA em motion. Como compor prompts de iluminação e profundidade para obter vídeos cinemáticos sem imperfeições.</p>
+        </div>
+        <div class="pt-2.5 border-t border-white/10 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 overflow-hidden"><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Escuro com neon</span><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Cinematográfico</span></div>
+          <a href="../index.html#/ref/126" class="shrink-0 text-[13px] font-bold text-indigo-300 hover:text-white">Ver ficha →</a>
+        </div>
+      </div>
+    </article>
+      </div>
+    </section>
+
+    <!-- Navegação entre todos os 17 Estilos -->
+    <section aria-label="Outros estilos de Motion Design" class="rounded-2xl bg-brand-card/60 border border-brand-border p-6 space-y-4">
+      <h2 class="font-display font-bold text-xl text-white">Explorar os outros 16 estilos</h2>
+      <div class="flex flex-wrap gap-2">
+        <a href="interface-de-produto.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">📱</span><span>Interface de produto</span><span class="text-slate-300">(80)</span></a>
+          <a href="minimalista.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">⚪</span><span>Minimalista</span><span class="text-slate-300">(37)</span></a>
+          <a href="tipografia-cinetica.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">🔤</span><span>Tipografia cinética</span><span class="text-slate-300">(30)</span></a>
+          <a href="anuncio.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">🚀</span><span>Anúncio</span><span class="text-slate-300">(25)</span></a>
+          <a href="apple-claro.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">🍎</span><span>Apple claro</span><span class="text-slate-300">(22)</span></a>
+          <a href="escuro-com-neon.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">⚡</span><span>Escuro com neon</span><span class="text-slate-300">(22)</span></a>
+          <a href="saas.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">💻</span><span>SaaS</span><span class="text-slate-300">(19)</span></a>
+          <a href="3d.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">🧊</span><span>3D</span><span class="text-slate-300">(19)</span></a>
+          <a href="narrado.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">🎙️</span><span>Narrado</span><span class="text-slate-300">(16)</span></a>
+          <a href="edit-musical.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">🎵</span><span>Edit musical</span><span class="text-slate-300">(14)</span></a>
+          <a href="sound-design.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">🎧</span><span>Sound design</span><span class="text-slate-300">(12)</span></a>
+          <a href="colagem.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">✂️</span><span>Colagem</span><span class="text-slate-300">(10)</span></a>
+          <a href="colagem-estilo-vox.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">🗞️</span><span>Colagem estilo Vox</span><span class="text-slate-300">(2)</span></a>
+          <a href="documental.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">📽️</span><span>Documental</span><span class="text-slate-300">(2)</span></a>
+          <a href="ugc.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">🤳</span><span>UGC</span><span class="text-slate-300">(2)</span></a>
+          <a href="lousa.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">✏️</span><span>Lousa</span><span class="text-slate-300">(1)</span></a>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+  <script>
+    MotionflixChrome.renderFooter({ basePath: '../' });
+  </script>
+</body>
+</html>

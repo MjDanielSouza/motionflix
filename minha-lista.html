@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minha Lista · Salvos &amp; Aulas Estudadas · MOTIONFLIX</title>
+  <meta name="description" content="Gerencie suas referências salvas e aulas marcadas como estudadas no Motionflix, acompanhe seu progresso de estudo e exporte sua curadoria em JSON.">
+  <link rel="canonical" href="https://mjdanielsouza.github.io/motionflix/minha-lista.html">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="alternate" type="application/rss+xml" title="Motionflix Radar IA · RSS" href="feed.xml">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Motionflix">
+  <meta property="og:title" content="Minha Lista · Salvos &amp; Aulas Estudadas · MOTIONFLIX">
+  <meta property="og:description" content="Acompanhe seu progresso no catálogo de 126 referências de Motion Design e exporte sua lista pessoal em JSON.">
+  <meta property="og:url" content="https://mjdanielsouza.github.io/motionflix/minha-lista.html">
+  <meta property="og:image" content="https://mjdanielsouza.github.io/motionflix/assets/capa-fita-para-ia.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        screens: {
+          'xs': '420px',
+          'sm': '640px',
+          'md': '768px',
+          'lg': '1024px',
+          'xl': '1280px',
+          '2xl': '1536px'
+        },
+        extend: {
+          colors: {
+            brand: {
+              red: '#E50914',
+              hoverRed: '#B20710',
+              dark: '#0B0C10',
+              card: '#14161F',
+              cardHover: '#1B1E2B',
+              border: '#272A38',
+              accent: '#6366F1',
+              neon: '#00F2FE'
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            display: ['"Space Grotesk"', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="assets/site-theme.css">
+  <script src="assets/site-chrome.js"></script>
+</head>
+<body class="bg-brand-dark text-slate-100 font-sans min-h-screen antialiased selection:bg-brand-red selection:text-white overflow-x-hidden">
+
+  <!-- ==================== HEADER COMPARTILHADO ==================== -->
+  <div id="site-header-mount"></div>
+  <script>
+    MotionflixChrome.renderHeader({
+      page: 'mylist',
+      basePath: '',
+      showSearch: false,
+      skipTarget: '#main-mylist'
+    });
+  </script>
+
+  <main id="main-mylist" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-8">
+    <!-- Hero / Progresso de Estudo -->
+    <section class="relative rounded-3xl overflow-hidden border border-brand-border bg-brand-card p-6 sm:p-10 shadow-2xl space-y-6">
+      <div class="absolute inset-0 bg-gradient-to-br from-rose-600/15 via-transparent to-indigo-600/15 pointer-events-none"></div>
+      <div class="relative flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+        <div class="space-y-2.5 max-w-2xl">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-rose-500/15 border border-rose-400/35 text-rose-200 text-[13px] font-bold">
+            <span aria-hidden="true">🔖</span>
+            <span>Espaço Pessoal · Salvo no seu navegador</span>
+          </div>
+          <h1 class="font-display font-black text-3xl sm:text-5xl text-white tracking-tight leading-tight">
+            Minha Lista &amp; Progresso
+          </h1>
+          <p class="text-sm sm:text-base text-slate-300 leading-relaxed">
+            Suas referências salvas e aulas estudadas ficam sincronizadas automaticamente com os ícones dos cards do catálogo (sem precisar criar conta).
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3 shrink-0">
+          <button type="button" id="btn-export-mylist" onclick="exportMyListJSON()" class="px-4 sm:px-5 py-2.5 min-h-[44px] rounded-xl bg-brand-red hover:bg-rose-600 text-white font-bold text-[14px] inline-flex items-center gap-2 shadow-lg shadow-brand-red/25 transition-colors">
+            <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" x2="12" y1="15" y2="3"/></svg>
+            <span>Exportar Minha Lista (JSON)</span>
+          </button>
+          <a href="index.html?view=grid" class="px-4 py-2.5 min-h-[44px] rounded-xl bg-white/5 hover:bg-white/10 text-slate-100 border border-white/15 font-semibold text-[14px] inline-flex items-center gap-2 transition-colors">
+            <span>Explorar Catálogo</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Barra de Progresso -->
+      <div class="relative bg-brand-dark/70 border border-white/10 rounded-2xl p-4 sm:p-5 space-y-3">
+        <div class="flex flex-wrap items-center justify-between gap-2 text-[14px]">
+          <span class="font-semibold text-slate-200">Progresso no Catálogo de Referências</span>
+          <span id="progress-label" class="font-display font-bold text-emerald-300">0 de 126 estudadas (0%)</span>
+        </div>
+        <div class="w-full h-3 rounded-full bg-white/10 overflow-hidden" role="progressbar" id="progress-bar-wrap" aria-label="Progresso de aulas estudadas" aria-valuemin="0" aria-valuemax="126" aria-valuenow="0">
+          <div id="progress-bar-fill" class="h-full rounded-full bg-gradient-to-r from-emerald-500 via-teal-400 to-cyan-400 transition-all duration-300" style="width: 0%;"></div>
+        </div>
+      </div>
+
+      <!-- 3 Cards de Estatísticas -->
+      <div class="relative grid grid-cols-1 sm:grid-cols-3 gap-4">
+        <div class="rounded-2xl bg-brand-dark/80 border border-white/10 p-4 flex items-center justify-between">
+          <div>
+            <span class="text-[13px] uppercase tracking-wider text-slate-300 font-semibold">Salvos para estudar</span>
+            <span id="stat-saved" class="block text-3xl font-black font-display text-white mt-0.5">0</span>
+          </div>
+          <div class="w-11 h-11 rounded-xl bg-rose-500/20 border border-rose-400/35 flex items-center justify-center text-rose-200" aria-hidden="true">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M5 3a2 2 0 0 0-2 2v16l9-4 9 4V5a2 2 0 0 0-2-2H5z"/></svg>
+          </div>
+        </div>
+        <div class="rounded-2xl bg-brand-dark/80 border border-white/10 p-4 flex items-center justify-between">
+          <div>
+            <span class="text-[13px] uppercase tracking-wider text-slate-300 font-semibold">Marcados como estudados</span>
+            <span id="stat-completed" class="block text-3xl font-black font-display text-emerald-300 mt-0.5">0</span>
+          </div>
+          <div class="w-11 h-11 rounded-xl bg-emerald-500/20 border border-emerald-400/35 flex items-center justify-center text-emerald-200" aria-hidden="true">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+          </div>
+        </div>
+        <div class="rounded-2xl bg-brand-dark/80 border border-white/10 p-4 flex items-center justify-between">
+          <div>
+            <span class="text-[13px] uppercase tracking-wider text-slate-300 font-semibold">Restantes no catálogo</span>
+            <span id="stat-remaining" class="block text-3xl font-black font-display text-indigo-200 mt-0.5">126</span>
+          </div>
+          <div class="w-11 h-11 rounded-xl bg-indigo-500/20 border border-indigo-400/35 flex items-center justify-center text-indigo-200" aria-hidden="true">
+            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Abas de Filtro -->
+    <section aria-label="Itens da sua lista" class="space-y-6">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-white/10 pb-4">
+        <div role="tablist" aria-label="Filtrar itens da Minha Lista" class="flex flex-wrap items-center gap-2">
+          <button type="button" role="tab" id="tab-all" aria-selected="true" onclick="setActiveTab('all')" class="mylist-tab px-4 py-2 min-h-[44px] rounded-full text-[13px] font-bold bg-brand-red text-white border border-brand-red shadow-md transition-all">
+            Todos da Minha Lista (<span id="count-tab-all">0</span>)
+          </button>
+          <button type="button" role="tab" id="tab-saved" aria-selected="false" onclick="setActiveTab('saved')" class="mylist-tab px-4 py-2 min-h-[44px] rounded-full text-[13px] font-semibold bg-white/5 hover:bg-white/10 text-slate-200 border border-white/10 transition-all">
+            Salvos (<span id="count-tab-saved">0</span>)
+          </button>
+          <button type="button" role="tab" id="tab-completed" aria-selected="false" onclick="setActiveTab('completed')" class="mylist-tab px-4 py-2 min-h-[44px] rounded-full text-[13px] font-semibold bg-white/5 hover:bg-white/10 text-slate-200 border border-white/10 transition-all">
+            Estudados (<span id="count-tab-completed">0</span>)
+          </button>
+        </div>
+
+        <p id="mylist-status-hint" class="text-[13px] text-slate-300"></p>
+      </div>
+
+      <!-- Grade de Cards -->
+      <div id="mylist-grid" class="grid grid-cols-1 xs:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5"></div>
+
+      <!-- Estado Vazio -->
+      <div id="mylist-empty" class="hidden rounded-3xl bg-brand-card border border-brand-border p-10 sm:p-14 text-center space-y-5">
+        <div class="w-16 h-16 mx-auto rounded-2xl bg-white/5 border border-white/10 flex items-center justify-center text-3xl" aria-hidden="true">🔖</div>
+        <div class="space-y-2 max-w-lg mx-auto">
+          <h2 id="empty-title" class="font-display font-bold text-xl sm:text-2xl text-white">Sua lista ainda está vazia</h2>
+          <p id="empty-desc" class="text-sm text-slate-300 leading-relaxed">
+            Clique no ícone de salvar ou marcar como estudado em qualquer referência do catálogo para montar sua trilha de estudos pessoal.
+          </p>
+        </div>
+        <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+          <a href="index.html?view=grid" class="px-5 py-3 min-h-[44px] rounded-xl bg-brand-red hover:bg-rose-600 text-white font-bold text-[14px] transition-colors">
+            Explorar Catálogo (126 referências)
+          </a>
+          <a href="index.html?view=styles" class="px-5 py-3 min-h-[44px] rounded-xl bg-white/5 hover:bg-white/10 text-slate-100 border border-white/15 font-semibold text-[14px] transition-colors">
+            Ver Enciclopédia de Estilos
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Toast -->
+  <div id="mylist-toast" role="status" aria-live="polite" class="fixed bottom-6 right-6 z-50 hidden px-4 py-3 rounded-xl bg-brand-card border border-emerald-400/50 text-white text-sm font-semibold shadow-2xl"></div>
+
+  <!-- ==================== FOOTER COMPARTILHADO ==================== -->
+  <div id="site-footer-mount"></div>
+  <script>
+    MotionflixChrome.renderFooter({ basePath: '' });
+  </script>
+
+  <script src="motion_data.js"></script>
+  <script>
+    (function () {
+      'use strict';
+
+      var STORAGE_SAVED = 'motion_saved_items';
+      var STORAGE_COMPLETED = 'motion_completed_items';
+      var allData = Array.isArray(window.MOTION_DATA) ? window.MOTION_DATA : [];
+      var activeTab = 'all';
+      var toastTimer = null;
+
+      function readIds(key) {
+        try {
+          var raw = JSON.parse(localStorage.getItem(key) || '[]');
+          if (!Array.isArray(raw)) return [];
+          return raw.map(function (v) { return Number(v); }).filter(function (v) { return !isNaN(v); });
+        } catch (e) {
+          return [];
+        }
+      }
+
+      function writeIds(key, arr) {
+        try {
+          localStorage.setItem(key, JSON.stringify(arr));
+        } catch (e) {
+          // ignore storage quota errors
+        }
+      }
+
+      function escHtml(s) {
+        return String(s || '')
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;');
+      }
+
+      function showToast(msg) {
+        var el = document.getElementById('mylist-toast');
+        if (!el) return;
+        el.textContent = msg;
+        el.classList.remove('hidden');
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          el.classList.add('hidden');
+        }, 2600);
+      }
+
+      function getThumb(item) {
+        if (item.thumbnail) return item.thumbnail;
+        if (item.youtube_id) return 'https://img.youtube.com/vi/' + item.youtube_id + '/mqdefault.jpg';
+        return '';
+      }
+
+      function render() {
+        var savedIds = readIds(STORAGE_SAVED);
+        var completedIds = readIds(STORAGE_COMPLETED);
+        var savedSet = new Set(savedIds);
+        var completedSet = new Set(completedIds);
+
+        var savedItems = allData.filter(function (it) { return savedSet.has(Number(it.id)); });
+        var completedItems = allData.filter(function (it) { return completedSet.has(Number(it.id)); });
+        var unionItems = allData.filter(function (it) { return savedSet.has(Number(it.id)) || completedSet.has(Number(it.id)); });
+
+        var total = allData.length || 126;
+        var pct = total > 0 ? Math.round((completedItems.length / total) * 100) : 0;
+
+        document.getElementById('stat-saved').textContent = String(savedItems.length);
+        document.getElementById('stat-completed').textContent = String(completedItems.length);
+        document.getElementById('stat-remaining').textContent = String(Math.max(0, total - completedItems.length));
+
+        document.getElementById('progress-label').textContent =
+          completedItems.length + ' de ' + total + ' estudadas (' + pct + '%)';
+        document.getElementById('progress-bar-fill').style.width = pct + '%';
+        var pb = document.getElementById('progress-bar-wrap');
+        if (pb) {
+          pb.setAttribute('aria-valuemax', String(total));
+          pb.setAttribute('aria-valuenow', String(completedItems.length));
+        }
+
+        document.getElementById('count-tab-all').textContent = String(unionItems.length);
+        document.getElementById('count-tab-saved').textContent = String(savedItems.length);
+        document.getElementById('count-tab-completed').textContent = String(completedItems.length);
+
+        var itemsToShow = activeTab === 'saved' ? savedItems : (activeTab === 'completed' ? completedItems : unionItems);
+        var hintEl = document.getElementById('mylist-status-hint');
+        if (hintEl) {
+          hintEl.textContent = itemsToShow.length === 1
+            ? 'Exibindo 1 referência'
+            : 'Exibindo ' + itemsToShow.length + ' referências';
+        }
+
+        var grid = document.getElementById('mylist-grid');
+        var empty = document.getElementById('mylist-empty');
+        grid.innerHTML = '';
+
+        if (itemsToShow.length === 0) {
+          empty.classList.remove('hidden');
+          var emptyTitle = document.getElementById('empty-title');
+          var emptyDesc = document.getElementById('empty-desc');
+          if (activeTab === 'saved') {
+            emptyTitle.textContent = 'Nenhuma referência salva no momento';
+            emptyDesc.textContent = 'Use o botão de salvar (🔖) nos cards do catálogo para guardar referências e assistir depois.';
+          } else if (activeTab === 'completed') {
+            emptyTitle.textContent = 'Nenhuma aula marcada como estudada ainda';
+            emptyDesc.textContent = 'Ao concluir um tutorial ou estudo, marque o ícone de concluído (✓) para acompanhar seu progresso aqui.';
+          } else {
+            emptyTitle.textContent = 'Sua lista ainda está vazia';
+            emptyDesc.textContent = 'Clique no ícone de salvar ou marcar como estudado em qualquer referência do catálogo para montar sua trilha de estudos pessoal.';
+          }
+          return;
+        }
+
+        empty.classList.add('hidden');
+
+        itemsToShow.forEach(function (item) {
+          var id = Number(item.id);
+          var isSaved = savedSet.has(id);
+          var isCompleted = completedSet.has(id);
+          var thumb = getThumb(item);
+          var typeBadgeCls = item.type === 'Tutorial' ? 'bg-indigo-600/95 text-white' : 'bg-amber-600/95 text-white';
+          var typeLabel = item.type === 'Tutorial' ? '🎓 Tutorial' : '🎬 Exemplo';
+          var firstStyle = (item.styles && item.styles[0]) ? item.styles[0] : '';
+
+          var card = document.createElement('article');
+          card.className = 'card--v2 rounded-2xl overflow-hidden flex flex-col justify-between group';
+          card.innerHTML =
+            '<div class="card--v2__thumb">' +
+              '<a href="index.html#/ref/' + id + '" class="block w-full h-full">' +
+                (thumb
+                  ? '<img src="' + escHtml(thumb) + '" alt="' + escHtml('Capa da referência: ' + item.title + ' por ' + item.creator) + '" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">'
+                  : '<div class="w-full h-full bg-slate-900 flex items-center justify-center text-slate-300 text-sm">Sem miniatura</div>') +
+              '</a>' +
+              '<span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-md text-[13px] font-bold shadow ' + typeBadgeCls + '">' + typeLabel + '</span>' +
+              '<div class="absolute top-2.5 right-2.5 flex items-center gap-1.5">' +
+                '<button type="button" onclick="toggleMyListSave(' + id + ')" aria-pressed="' + (isSaved ? 'true' : 'false') + '" aria-label="' + (isSaved ? 'Remover dos salvos' : 'Salvar referência') + '" title="' + (isSaved ? 'Remover dos salvos' : 'Salvar referência') + '" class="w-9 h-9 rounded-full flex items-center justify-center border transition-colors ' + (isSaved ? 'bg-brand-red text-white border-rose-300/60' : 'bg-black/75 text-slate-200 border-white/20 hover:bg-black') + '">' +
+                  '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="' + (isSaved ? 'currentColor' : 'none') + '" stroke="currentColor" stroke-width="2"><path d="M5 3a2 2 0 0 0-2 2v16l9-4 9 4V5a2 2 0 0 0-2-2H5z"/></svg>' +
+                '</button>' +
+                '<button type="button" onclick="toggleMyListCompleted(' + id + ')" aria-pressed="' + (isCompleted ? 'true' : 'false') + '" aria-label="' + (isCompleted ? 'Desmarcar como estudado' : 'Marcar como estudado') + '" title="' + (isCompleted ? 'Desmarcar como estudado' : 'Marcar como estudado') + '" class="w-9 h-9 rounded-full flex items-center justify-center border transition-colors ' + (isCompleted ? 'bg-emerald-600 text-white border-emerald-300/60' : 'bg-black/75 text-slate-200 border-white/20 hover:bg-black') + '">' +
+                  '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>' +
+                '</button>' +
+              '</div>' +
+            '</div>' +
+            '<div class="p-4 flex-1 flex flex-col justify-between gap-3">' +
+              '<div class="space-y-2">' +
+                '<a href="index.html#/ref/' + id + '" class="block">' +
+                  '<h2 class="card--v2__title font-bold text-[15px] text-white group-hover:text-rose-300 transition-colors leading-snug">' + escHtml(item.title) + '</h2>' +
+                '</a>' +
+                '<p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">' + escHtml(item.description || item.techniques || '') + '</p>' +
+              '</div>' +
+              '<div class="pt-3 border-t border-white/10 flex items-center justify-between gap-2 text-[13px]">' +
+                '<div class="flex items-center gap-2 min-w-0">' +
+                  '<a href="index.html#/creator/' + encodeURIComponent(item.creator || '') + '" class="text-slate-200 hover:text-white font-semibold truncate">' + escHtml(item.creator || 'Criador') + '</a>' +
+                  (firstStyle ? '<span class="hidden sm:inline-block px-2 py-0.5 rounded bg-white/5 border border-white/10 text-slate-300 text-[13px] truncate">' + escHtml(firstStyle) + '</span>' : '') +
+                '</div>' +
+                (item.url
+                  ? '<a href="' + escHtml(item.url) + '" target="_blank" rel="noopener noreferrer" class="text-sky-300 hover:text-sky-200 font-semibold shrink-0" aria-label="Abrir fonte original de ' + escHtml(item.title) + '">Fonte ↗</a>'
+                  : '') +
+              '</div>' +
+            '</div>';
+          grid.appendChild(card);
+        });
+      }
+
+      window.setActiveTab = function (tab) {
+        activeTab = tab;
+        var tabs = ['all', 'saved', 'completed'];
+        tabs.forEach(function (t) {
+          var btn = document.getElementById('tab-' + t);
+          if (!btn) return;
+          var isSelected = t === tab;
+          btn.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+          btn.className = isSelected
+            ? 'mylist-tab px-4 py-2 min-h-[44px] rounded-full text-[13px] font-bold bg-brand-red text-white border border-brand-red shadow-md transition-all'
+            : 'mylist-tab px-4 py-2 min-h-[44px] rounded-full text-[13px] font-semibold bg-white/5 hover:bg-white/10 text-slate-200 border border-white/10 transition-all';
+        });
+        render();
+      };
+
+      window.toggleMyListSave = function (id) {
+        var list = readIds(STORAGE_SAVED);
+        var idx = list.indexOf(Number(id));
+        if (idx >= 0) {
+          list.splice(idx, 1);
+          showToast('Removido dos Salvos');
+        } else {
+          list.push(Number(id));
+          showToast('Adicionado aos Salvos!');
+        }
+        writeIds(STORAGE_SAVED, list);
+        render();
+      };
+
+      window.toggleMyListCompleted = function (id) {
+        var list = readIds(STORAGE_COMPLETED);
+        var idx = list.indexOf(Number(id));
+        if (idx >= 0) {
+          list.splice(idx, 1);
+          showToast('Desmarcado como estudado');
+        } else {
+          list.push(Number(id));
+          showToast('Marcado como estudado! ✓');
+        }
+        writeIds(STORAGE_COMPLETED, list);
+        render();
+      };
+
+      window.exportMyListJSON = function () {
+        var savedIds = readIds(STORAGE_SAVED);
+        var completedIds = readIds(STORAGE_COMPLETED);
+        var savedSet = new Set(savedIds);
+        var completedSet = new Set(completedIds);
+
+        var payload = {
+          source: 'Motionflix · Minha Lista',
+          exportedAt: new Date().toISOString(),
+          summary: {
+            totalCatalog: allData.length,
+            savedCount: savedIds.length,
+            completedCount: completedIds.length
+          },
+          savedIds: savedIds,
+          completedIds: completedIds,
+          savedItems: allData.filter(function (it) { return savedSet.has(Number(it.id)); }),
+          completedItems: allData.filter(function (it) { return completedSet.has(Number(it.id)); })
+        };
+
+        var blob = new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json;charset=utf-8' });
+        var url = URL.createObjectURL(blob);
+        var a = document.createElement('a');
+        a.href = url;
+        a.download = 'motionflix-minha-lista.json';
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+        showToast('Minha Lista exportada em JSON!');
+      };
+
+      // Permite abrir aba direta via ?tab=saved ou ?tab=completed
+      var params = new URLSearchParams(window.location.search);
+      var initialTab = params.get('tab');
+      if (initialTab === 'saved' || initialTab === 'completed') {
+        window.setActiveTab(initialTab);
+      } else {
+        render();
+      }
+
+      // Sincroniza se o usuário alterar em outra aba do navegador
+      window.addEventListener('storage', function (e) {
+        if (e.key === STORAGE_SAVED || e.key === STORAGE_COMPLETED) render();
+      });
+    })();
+  </script>
+</body>
+</html>

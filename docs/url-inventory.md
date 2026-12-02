@@ -77,10 +77,21 @@
 | `/radar/` | Rota limpa -> Radar IA (`insights.html`) |
 | `/aprender/` e `/ferramentas/` | Rotas limpas -> Skills & Repos (`skills.html`) |
 | `/sobre/` e `/sobre.html` (`#sobre`, `#curadoria`, `#contato`, `#remocao`) | Transparência editorial, contato e política de remoção |
-| `/404.html` | Tradutor de rotas limpas (`/insights/<slug>/`, `/radar/<slug>`, `/minha-lista`) + fallback visual |
-| `/sitemap.xml` | Mapa de URLs para Google Search Console |
+| `/minha-lista/` e `/minha-lista.html` | Página dedicada "Minha Lista" (lê `motion_saved_items` e `motion_completed_items`, progresso e exportação JSON) |
+| `/feed.xml` | Feed RSS 2.0 oficial do Radar IA (17 artigos, ritmo semanal) |
+| `/404.html` | Tradutor de rotas limpas (`/insights/<slug>/`, `/radar/<slug>`, `/estilos/<slug>`, `/minha-lista`) + fallback visual |
+| `/sitemap.xml` | Mapa de URLs para Google Search Console (42 URLs: principais, 17 estilos e 17 matérias) |
 | `/robots.txt` | Diretivas de indexação apontando para `sitemap.xml` |
 | `/favicon.svg` | Ícone oficial unificado da marca |
+
+---
+
+## 4.1. Landing Pages Estáticas de Estilos (Fase 3 · SEO)
+
+- `/estilos/interface-de-produto.html` · `/estilos/minimalista.html` · `/estilos/tipografia-cinetica.html` · `/estilos/anuncio.html`
+- `/estilos/apple-claro.html` · `/estilos/escuro-com-neon.html` · `/estilos/saas.html` · `/estilos/3d.html`
+- `/estilos/narrado.html` · `/estilos/edit-musical.html` · `/estilos/cinematografico.html` · `/estilos/sound-design.html`
+- `/estilos/colagem.html` · `/estilos/colagem-estilo-vox.html` · `/estilos/documental.html` · `/estilos/ugc.html` · `/estilos/lousa.html`
 
 ---
 

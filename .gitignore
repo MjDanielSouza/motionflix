@@ -3,6 +3,8 @@ _tools/*
 !_tools/adicionar_insight.py
 !_tools/sync_static_insights.py
 !_tools/build_search_index.mjs
+!_tools/build_rss_feed.mjs
+!_tools/build_style_pages.mjs
 *.pyc
 __pycache__/
 .cache/

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UGC (UGC Style) · Guia de Estilo &amp; Graph Editor · MOTIONFLIX</title>
+  <meta name="description" content="Estética nativa de redes sociais (User Generated Content) combinada com motion graphics sobrepostos, legendas dinâmicas e cards flutuantes. Curvas no Graph Editor, direção de arte, onde aplicar e 2 referências dissecadas de UGC.">
+  <link rel="canonical" href="https://mjdanielsouza.github.io/motionflix/estilos/ugc.html">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:site_name" content="Motionflix">
+  <meta property="og:title" content="UGC (UGC Style) · Guia de Estilo de Motion Design">
+  <meta property="og:description" content="Estética nativa de redes sociais (User Generated Content) combinada com motion graphics sobrepostos, legendas dinâmicas e cards flutuantes. Curvas no Graph Editor, direção de arte, onde aplicar e 2 referências dissecadas de UGC.">
+  <meta property="og:url" content="https://mjdanielsouza.github.io/motionflix/estilos/ugc.html">
+  <meta property="og:image" content="https://mjdanielsouza.github.io/motionflix/assets/capa-fita-para-ia.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"UGC (UGC Style) — Guia de Motion Design","description":"Estética nativa de redes sociais (User Generated Content) combinada com motion graphics sobrepostos, legendas dinâmicas e cards flutuantes. Curvas no Graph Editor, direção de arte, onde aplicar e 2 referências dissecadas de UGC.","url":"https://mjdanielsouza.github.io/motionflix/estilos/ugc.html","inLanguage":"pt-BR","isPartOf":{"@type":"WebSite","name":"Motionflix","url":"https://mjdanielsouza.github.io/motionflix/"},"mainEntity":{"@type":"ItemList","numberOfItems":2,"itemListElement":[{"@type":"ListItem","position":1,"name":"Tênis que surgem de um gesto na batida","url":"https://mjdanielsouza.github.io/motionflix/index.html#/ref/57"},{"@type":"ListItem","position":2,"name":"Celular na mão em plano-sequência, base para troca de tela","url":"https://mjdanielsouza.github.io/motionflix/index.html#/ref/60"}]}}</script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              red: '#E50914',
+              hoverRed: '#B20710',
+              dark: '#0B0C10',
+              card: '#14161F',
+              cardHover: '#1B1E2B',
+              border: '#272A38',
+              accent: '#6366F1',
+              neon: '#00F2FE'
+            }
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            display: ['"Space Grotesk"', 'sans-serif']
+          }
+        }
+      }
+    };
+  </script>
+  <link rel="stylesheet" href="../assets/site-theme.css">
+  <script src="../assets/site-chrome.js"></script>
+</head>
+<body class="bg-brand-dark text-slate-100 font-sans min-h-screen antialiased selection:bg-brand-red selection:text-white overflow-x-hidden">
+
+  <div id="site-header-mount"></div>
+  <script>
+    MotionflixChrome.renderHeader({
+      page: 'styles',
+      basePath: '../',
+      showSearch: false,
+      skipTarget: '#main-style'
+    });
+  </script>
+
+  <main id="main-style" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-10">
+    <!-- Breadcrumb -->
+    <nav aria-label="Caminho de navegação" class="flex flex-wrap items-center gap-2 text-[13px] text-slate-300">
+      <a href="../index.html" class="hover:text-white transition-colors">Início</a>
+      <span aria-hidden="true">/</span>
+      <a href="../index.html?view=styles" class="hover:text-white transition-colors">Enciclopédia de Estilos</a>
+      <span aria-hidden="true">/</span>
+      <span class="text-white font-semibold">UGC</span>
+    </nav>
+
+    <!-- Style Hero -->
+    <section class="relative rounded-3xl overflow-hidden border border-brand-border bg-brand-card p-6 sm:p-10 shadow-2xl">
+      <div class="absolute inset-0 bg-gradient-to-br from-rose-500 to-pink-600 opacity-15 pointer-events-none"></div>
+      <div class="relative flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+        <div class="space-y-3 max-w-3xl">
+          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-[13px] font-bold text-slate-100">
+            <span aria-hidden="true">🤳</span>
+            <span>Ficha Técnica de Estilo · UGC Style</span>
+          </div>
+          <h1 class="font-display font-black text-3xl sm:text-5xl text-white tracking-tight leading-tight">
+            UGC
+          </h1>
+          <p class="text-base sm:text-lg text-slate-200 leading-relaxed">
+            Estética nativa de redes sociais (User Generated Content) combinada com motion graphics sobrepostos, legendas dinâmicas e cards flutuantes.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-3 shrink-0">
+          <div class="bg-brand-dark/80 border border-white/15 px-4 py-2.5 rounded-xl">
+            <span class="block text-2xl font-extrabold text-white font-display">2</span>
+            <span class="text-[13px] text-slate-300 uppercase tracking-wider font-medium">Referências</span>
+          </div>
+          <div class="bg-brand-dark/80 border border-white/15 px-4 py-2.5 rounded-xl">
+            <span class="block text-2xl font-extrabold text-indigo-300 font-display">0</span>
+            <span class="text-[13px] text-slate-300 uppercase tracking-wider font-medium">Tutoriais</span>
+          </div>
+          <a href="../index.html?view=grid&style=UGC" class="px-5 py-3 min-h-[44px] rounded-xl bg-brand-red hover:bg-rose-600 text-white font-bold text-[14px] inline-flex items-center gap-2 shadow-lg shadow-brand-red/25 transition-colors">
+            <span>Abrir no Catálogo</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ficha Técnica: Direção de Arte, Graph Editor e Onde Aplicar -->
+    <section aria-label="Especificação técnica do estilo" class="grid grid-cols-1 md:grid-cols-3 gap-5">
+      <div class="rounded-2xl bg-brand-card border border-brand-border p-6 space-y-2.5">
+        <h2 class="text-[13px] font-bold uppercase tracking-wider text-rose-300">🎨 Direção de Arte &amp; Estética</h2>
+        <p class="text-sm sm:text-[15px] text-slate-200 leading-relaxed">Estética nativa de redes sociais (User Generated Content) combinada com motion graphics sobrepostos, legendas dinâmicas e cards flutuantes.</p>
+      </div>
+      <div class="rounded-2xl bg-brand-card border border-brand-border p-6 space-y-2.5">
+        <h2 class="text-[13px] font-bold uppercase tracking-wider text-indigo-300">📈 Curvas no Graph Editor &amp; Física</h2>
+        <p class="text-sm sm:text-[15px] text-slate-200 leading-relaxed">Entradas rápidas de pop-up nos primeiros 3 segundos para retenção no feed vertical (9:16).</p>
+      </div>
+      <div class="rounded-2xl bg-brand-card border border-brand-border p-6 space-y-2.5">
+        <h2 class="text-[13px] font-bold uppercase tracking-wider text-emerald-300">🎯 Onde Aplicar</h2>
+        <p class="text-sm sm:text-[15px] text-slate-200 leading-relaxed">Criativos de tráfego pago (Ads), depoimentos dinâmicos e vídeos curtos de conversão.</p>
+      </div>
+    </section>
+
+    
+    <section aria-label="Criadores em destaque neste estilo" class="rounded-2xl bg-brand-card/70 border border-brand-border p-5 sm:p-6 space-y-3">
+      <h2 class="text-[13px] font-bold uppercase tracking-wider text-slate-200">Criadores de destaque em UGC</h2>
+      <div class="flex flex-wrap gap-2">
+        <a href="../index.html#/creator/%40newcopuae" class="px-3 py-1.5 rounded-full bg-white/5 hover:bg-brand-red/25 border border-white/15 text-[13px] font-semibold text-slate-100 hover:text-white transition-colors">@newcopuae (1)</a>
+            <a href="../index.html#/creator/%40oscarcastillo.oc" class="px-3 py-1.5 rounded-full bg-white/5 hover:bg-brand-red/25 border border-white/15 text-[13px] font-semibold text-slate-100 hover:text-white transition-colors">@oscarcastillo.oc (1)</a>
+      </div>
+    </section>
+
+    <!-- Referências deste Estilo -->
+    <section aria-label="Referências curadas" class="space-y-5">
+      <div class="flex flex-wrap items-center justify-between gap-3">
+        <h2 class="font-display font-bold text-2xl sm:text-3xl text-white">
+          Referências dissecadas de UGC <span class="text-slate-300 text-lg font-sans">(2)</span>
+        </h2>
+        <a href="../minha-lista.html" class="text-[13px] font-semibold text-indigo-300 hover:text-white underline underline-offset-2">Ver Minha Lista →</a>
+      </div>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
+        
+    <article class="card--v2 group relative rounded-2xl overflow-hidden flex flex-col">
+      <a href="../index.html#/ref/57" class="card--v2__thumb block w-full shrink-0" aria-label="Abrir ficha técnica de Tênis que surgem de um gesto na batida">
+        <img src="../assets/thumbs/ref_57.svg" alt="Capa da referência: Tênis que surgem de um gesto na batida por @newcopuae" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-amber-600/95 text-white text-[13px] font-bold backdrop-blur-sm shadow">🎬 Exemplo</span>
+        <span class="absolute bottom-2 left-2.5 px-2 py-0.5 rounded bg-black/80 text-[13px] font-bold text-slate-100 border border-white/15">TikTok</span>
+      </a>
+      <div class="p-4 flex flex-col justify-between flex-1 gap-3">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <a href="../index.html#/creator/%40newcopuae" class="text-[13px] font-bold text-rose-300 hover:text-white line-clamp-1 transition-colors">@newcopuae</a>
+            <a href="https://www.tiktok.com/@newcopuae/video/7655588610367819030" target="_blank" rel="noopener noreferrer" class="shrink-0 text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2">Fonte ↗</a>
+          </div>
+          <h3 class="card--v2__title text-[15px] font-bold text-white leading-snug">
+            <a href="../index.html#/ref/57" class="hover:text-rose-200 transition-colors">Tênis que surgem de um gesto na batida</a>
+          </h3>
+          <p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">Vídeo de 16 s de uma loja de tênis em Dubai: em cinco cenas de cerca de 3 s, a apresentadora faz um gesto (abre as mãos, joga o boné na lente) e um par aparece, com o corte escondido atrás do produto e na batida. Não tem fala, texto nem preço, e foi o mais visto e o mais salvo do perfil. Noflex Academy</p>
+        </div>
+        <div class="pt-2.5 border-t border-white/10 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 overflow-hidden"><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Anúncio</span><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Edit musical</span></div>
+          <a href="../index.html#/ref/57" class="shrink-0 text-[13px] font-bold text-indigo-300 hover:text-white">Ver ficha →</a>
+        </div>
+      </div>
+    </article>
+
+    <article class="card--v2 group relative rounded-2xl overflow-hidden flex flex-col">
+      <a href="../index.html#/ref/60" class="card--v2__thumb block w-full shrink-0" aria-label="Abrir ficha técnica de Celular na mão em plano-sequência, base para troca de tela">
+        <img src="../assets/thumbs/ref_60.svg" alt="Capa da referência: Celular na mão em plano-sequência, base para troca de tela por @oscarcastillo.oc" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+        <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-amber-600/95 text-white text-[13px] font-bold backdrop-blur-sm shadow">🎬 Exemplo</span>
+        <span class="absolute bottom-2 left-2.5 px-2 py-0.5 rounded bg-black/80 text-[13px] font-bold text-slate-100 border border-white/15">Instagram</span>
+      </a>
+      <div class="p-4 flex flex-col justify-between flex-1 gap-3">
+        <div class="space-y-1.5">
+          <div class="flex items-center justify-between gap-2">
+            <a href="../index.html#/creator/%40oscarcastillo.oc" class="text-[13px] font-bold text-rose-300 hover:text-white line-clamp-1 transition-colors">@oscarcastillo.oc</a>
+            <a href="https://www.instagram.com/reel/DdMYKWSyL2f/" target="_blank" rel="noopener noreferrer" class="shrink-0 text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2">Fonte ↗</a>
+          </div>
+          <h3 class="card--v2__title text-[15px] font-bold text-white leading-snug">
+            <a href="../index.html#/ref/60" class="hover:text-rose-200 transition-colors">Celular na mão em plano-sequência, base para troca de tela</a>
+          </h3>
+          <p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">Reel de 43 s em plano único: uma mão gira um Unihertz Titan 2 Elite, a tela acende de um quadro para o outro e o polegar navega pelos apps diante de uma sala desfocada. A análise mediu a tela e testou o rastreio dos quatro cantos para trocar o conteúdo por outra interface. PartoMotion</p>
+        </div>
+        <div class="pt-2.5 border-t border-white/10 flex items-center justify-between gap-2">
+          <div class="flex items-center gap-1.5 overflow-hidden"><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">Interface de produto</span><span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">UGC</span></div>
+          <a href="../index.html#/ref/60" class="shrink-0 text-[13px] font-bold text-indigo-300 hover:text-white">Ver ficha →</a>
+        </div>
+      </div>
+    </article>
+      </div>
+    </section>
+
+    <!-- Navegação entre todos os 17 Estilos -->
+    <section aria-label="Outros estilos de Motion Design" class="rounded-2xl bg-brand-card/60 border border-brand-border p-6 space-y-4">
+      <h2 class="font-display font-bold text-xl text-white">Explorar os outros 16 estilos</h2>
+      <div class="flex flex-wrap gap-2">
+        <a href="interface-de-produto.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">📱</span><span>Interface de produto</span><span class="text-slate-300">(80)</span></a>
+          <a href="minimalista.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">⚪</span><span>Minimalista</span><span class="text-slate-300">(37)</span></a>
+          <a href="tipografia-cinetica.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">🔤</span><span>Tipografia cinética</span><span class="text-slate-300">(30)</span></a>
+          <a href="anuncio.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">🚀</span><span>Anúncio</span><span class="text-slate-300">(25)</span></a>
+          <a href="apple-claro.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">🍎</span><span>Apple claro</span><span class="text-slate-300">(22)</span></a>
+          <a href="escuro-com-neon.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">⚡</span><span>Escuro com neon</span><span class="text-slate-300">(22)</span></a>
+          <a href="saas.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">💻</span><span>SaaS</span><span class="text-slate-300">(19)</span></a>
+          <a href="3d.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">🧊</span><span>3D</span><span class="text-slate-300">(19)</span></a>
+          <a href="narrado.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">🎙️</span><span>Narrado</span><span class="text-slate-300">(16)</span></a>
+          <a href="edit-musical.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">🎵</span><span>Edit musical</span><span class="text-slate-300">(14)</span></a>
+          <a href="cinematografico.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">🎬</span><span>Cinematográfico</span><span class="text-slate-300">(16)</span></a>
+          <a href="sound-design.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">🎧</span><span>Sound design</span><span class="text-slate-300">(12)</span></a>
+          <a href="colagem.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">✂️</span><span>Colagem</span><span class="text-slate-300">(10)</span></a>
+          <a href="colagem-estilo-vox.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">🗞️</span><span>Colagem estilo Vox</span><span class="text-slate-300">(2)</span></a>
+          <a href="documental.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">📽️</span><span>Documental</span><span class="text-slate-300">(2)</span></a>
+          <a href="lousa.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">✏️</span><span>Lousa</span><span class="text-slate-300">(1)</span></a>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer-mount"></div>
+  <script>
+    MotionflixChrome.renderFooter({ basePath: '../' });
+  </script>
+</body>
+</html>
