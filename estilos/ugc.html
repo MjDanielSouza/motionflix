@@ -74,33 +74,33 @@
       <span class="text-white font-semibold">UGC</span>
     </nav>
 
-    <!-- Style Hero -->
-    <section class="relative rounded-3xl overflow-hidden border border-brand-border bg-brand-card p-6 sm:p-10 shadow-2xl">
-      <div class="absolute inset-0 bg-gradient-to-br from-rose-500 to-pink-600 opacity-15 pointer-events-none"></div>
-      <div class="relative flex flex-col lg:flex-row lg:items-end justify-between gap-6">
-        <div class="space-y-3 max-w-3xl">
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-[13px] font-bold text-slate-100">
-            <span aria-hidden="true">🤳</span>
-            <span>Ficha Técnica de Estilo · UGC Style</span>
-          </div>
-          <h1 class="font-display font-black text-3xl sm:text-5xl text-white tracking-tight leading-tight">
+    <!-- Style Hero (Editorial Limpo, sem card aninhado nem pill acima do H1) -->
+    <section class="border-b border-white/10 pb-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+        <div class="space-y-2.5 max-w-2xl">
+          <p class="mf-eyebrow text-slate-300">
+            Ficha Técnica de Estilo · UGC Style
+          </p>
+          <h1 class="font-display font-bold text-3xl sm:text-5xl text-white leading-[1.08]">
             UGC
           </h1>
-          <p class="text-base sm:text-lg text-slate-200 leading-relaxed">
+          <p class="mf-prose text-base sm:text-lg text-slate-300">
             Estética nativa de redes sociais (User Generated Content) combinada com motion graphics sobrepostos, legendas dinâmicas e cards flutuantes.
           </p>
         </div>
 
-        <div class="flex flex-wrap items-center gap-3 shrink-0">
-          <div class="bg-brand-dark/80 border border-white/15 px-4 py-2.5 rounded-xl">
-            <span class="block text-2xl font-extrabold text-white font-display">2</span>
-            <span class="text-[13px] text-slate-300 uppercase tracking-wider font-medium">Referências</span>
+        <div class="flex flex-wrap items-center gap-5 shrink-0 pt-2 lg:pt-0">
+          <div class="flex items-center divide-x divide-white/10">
+            <div class="pr-5">
+              <span class="block text-2xl font-bold text-white font-display mf-tabular">2</span>
+              <span class="text-[13px] text-slate-300">referências</span>
+            </div>
+            <div class="pl-5">
+              <span class="block text-2xl font-bold text-indigo-300 font-display mf-tabular">0</span>
+              <span class="text-[13px] text-slate-300">tutoriais</span>
+            </div>
           </div>
-          <div class="bg-brand-dark/80 border border-white/15 px-4 py-2.5 rounded-xl">
-            <span class="block text-2xl font-extrabold text-indigo-300 font-display">0</span>
-            <span class="text-[13px] text-slate-300 uppercase tracking-wider font-medium">Tutoriais</span>
-          </div>
-          <a href="../index.html?view=grid&style=UGC" class="px-5 py-3 min-h-[44px] rounded-xl bg-brand-red hover:bg-rose-600 text-white font-bold text-[14px] inline-flex items-center gap-2 shadow-lg shadow-brand-red/25 transition-colors">
+          <a href="../index.html?view=grid&style=UGC" class="mf-btn-tactile px-5 py-2.5 min-h-[44px] rounded-xl bg-brand-red hover:bg-brand-hoverRed text-white font-bold text-[14px] inline-flex items-center gap-2">
             <span>Abrir no Catálogo</span>
             <span aria-hidden="true">→</span>
           </a>
@@ -110,16 +110,16 @@
 
     <!-- Ficha Técnica: Direção de Arte, Graph Editor e Onde Aplicar -->
     <section aria-label="Especificação técnica do estilo" class="grid grid-cols-1 md:grid-cols-3 gap-5">
-      <div class="rounded-2xl bg-brand-card border border-brand-border p-6 space-y-2.5">
-        <h2 class="text-[13px] font-bold uppercase tracking-wider text-rose-300">🎨 Direção de Arte &amp; Estética</h2>
+      <div class="rounded-2xl bg-brand-card border border-white/10 p-6 space-y-2.5">
+        <h2 class="mf-eyebrow text-rose-300">Direção de Arte &amp; Estética</h2>
         <p class="text-sm sm:text-[15px] text-slate-200 leading-relaxed">Estética nativa de redes sociais (User Generated Content) combinada com motion graphics sobrepostos, legendas dinâmicas e cards flutuantes.</p>
       </div>
-      <div class="rounded-2xl bg-brand-card border border-brand-border p-6 space-y-2.5">
-        <h2 class="text-[13px] font-bold uppercase tracking-wider text-indigo-300">📈 Curvas no Graph Editor &amp; Física</h2>
+      <div class="rounded-2xl bg-brand-card border border-white/10 p-6 space-y-2.5">
+        <h2 class="mf-eyebrow text-indigo-300">Curvas no Graph Editor &amp; Física</h2>
         <p class="text-sm sm:text-[15px] text-slate-200 leading-relaxed">Entradas rápidas de pop-up nos primeiros 3 segundos para retenção no feed vertical (9:16).</p>
       </div>
-      <div class="rounded-2xl bg-brand-card border border-brand-border p-6 space-y-2.5">
-        <h2 class="text-[13px] font-bold uppercase tracking-wider text-emerald-300">🎯 Onde Aplicar</h2>
+      <div class="rounded-2xl bg-brand-card border border-white/10 p-6 space-y-2.5">
+        <h2 class="mf-eyebrow text-emerald-300">Onde Aplicar</h2>
         <p class="text-sm sm:text-[15px] text-slate-200 leading-relaxed">Criativos de tráfego pago (Ads), depoimentos dinâmicos e vídeos curtos de conversão.</p>
       </div>
     </section>

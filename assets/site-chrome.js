@@ -194,15 +194,15 @@
     var isSkills = opts.page === 'skills';
     var newMenu = isNewMenuActive();
 
-    var baseNavCls = 'px-3 2xl:px-3.5 py-2 min-h-[40px] rounded-full text-[13px] font-semibold transition-all inline-flex items-center gap-1.5 whitespace-nowrap';
+    var baseNavCls = 'mf-btn-tactile px-3 2xl:px-3.5 py-2 min-h-[40px] rounded-full text-[13px] font-semibold inline-flex items-center gap-1.5 whitespace-nowrap';
     var inactiveCls = baseNavCls + ' bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/10';
-    var activeBrandCls = baseNavCls + ' bg-brand-red text-white border border-brand-red shadow-lg shadow-brand-red/25 font-bold';
+    var activeBrandCls = baseNavCls + ' bg-brand-red text-white border border-brand-red font-bold';
     var radarCls = isRadar
-      ? baseNavCls + ' bg-indigo-600/35 text-white border border-indigo-400/60 shadow-md shadow-indigo-600/20 font-bold'
-      : baseNavCls + ' bg-indigo-500/15 hover:bg-indigo-500/25 text-indigo-200 hover:text-white border border-indigo-400/35';
+      ? baseNavCls + ' bg-indigo-600/35 text-white border border-indigo-400/60 font-bold'
+      : baseNavCls + ' bg-indigo-500/10 hover:bg-indigo-500/20 text-indigo-200 hover:text-white border border-indigo-400/25';
     var skillsCls = isSkills
-      ? baseNavCls + ' bg-emerald-600/35 text-white border border-emerald-400/60 shadow-md shadow-emerald-600/20 font-bold'
-      : baseNavCls + ' bg-emerald-500/15 hover:bg-emerald-500/25 text-emerald-200 hover:text-white border border-emerald-400/35';
+      ? baseNavCls + ' bg-emerald-600/35 text-white border border-emerald-400/60 font-bold'
+      : baseNavCls + ' bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-200 hover:text-white border border-emerald-400/25';
 
     var logoHref = isIndex ? '#' : withMenuParam(p + 'index.html', newMenu);
     var logoOnClick = isIndex ? ' onclick="setView(\'home\'); return false;"' : '';
