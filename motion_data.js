@@ -62,7 +62,7 @@ window.MOTION_DATA = [
     "original_id": 4,
     "type": "Exemplo",
     "is_bonus": false,
-    "thumbnail": "assets/thumbs/ref_3.jpg"
+    "thumbnail": "assets/thumbs/ref_3.webp"
   },
   {
     "id": 4,
@@ -1444,7 +1444,7 @@ window.MOTION_DATA = [
     "original_id": 82,
     "type": "Exemplo",
     "is_bonus": false,
-    "thumbnail": "assets/thumbs/ref_66.jpg"
+    "thumbnail": "assets/thumbs/ref_66.webp"
   },
   {
     "id": 67,
@@ -1759,7 +1759,7 @@ window.MOTION_DATA = [
     "original_id": 98,
     "type": "Tutorial",
     "is_bonus": false,
-    "thumbnail": "assets/thumbs/ref_80.jpg"
+    "thumbnail": "assets/thumbs/ref_80.webp"
   },
   {
     "id": 81,
@@ -1782,7 +1782,7 @@ window.MOTION_DATA = [
     "original_id": 99,
     "type": "Exemplo",
     "is_bonus": false,
-    "thumbnail": "assets/thumbs/ref_81.jpg"
+    "thumbnail": "assets/thumbs/ref_81.webp"
   },
   {
     "id": 82,
@@ -1804,7 +1804,7 @@ window.MOTION_DATA = [
     "original_id": 100,
     "type": "Tutorial",
     "is_bonus": false,
-    "thumbnail": "assets/thumbs/ref_82.jpg"
+    "thumbnail": "assets/thumbs/ref_82.webp"
   },
   {
     "id": 83,
@@ -1826,7 +1826,7 @@ window.MOTION_DATA = [
     "original_id": 101,
     "type": "Exemplo",
     "is_bonus": false,
-    "thumbnail": "assets/thumbs/ref_83.jpg"
+    "thumbnail": "assets/thumbs/ref_83.webp"
   },
   {
     "id": 84,
@@ -1848,7 +1848,7 @@ window.MOTION_DATA = [
     "original_id": 102,
     "type": "Exemplo",
     "is_bonus": false,
-    "thumbnail": "assets/thumbs/ref_84.jpg"
+    "thumbnail": "assets/thumbs/ref_84.webp"
   },
   {
     "id": 85,
@@ -1870,7 +1870,7 @@ window.MOTION_DATA = [
     "original_id": 103,
     "type": "Exemplo",
     "is_bonus": false,
-    "thumbnail": "assets/thumbs/ref_85.jpg"
+    "thumbnail": "assets/thumbs/ref_85.webp"
   },
   {
     "id": 86,
@@ -1892,7 +1892,7 @@ window.MOTION_DATA = [
     "original_id": 104,
     "type": "Tutorial",
     "is_bonus": false,
-    "thumbnail": "assets/thumbs/ref_86.jpg"
+    "thumbnail": "assets/thumbs/ref_86.webp"
   },
   {
     "id": 87,
@@ -1914,7 +1914,7 @@ window.MOTION_DATA = [
     "original_id": 105,
     "type": "Exemplo",
     "is_bonus": false,
-    "thumbnail": "assets/thumbs/ref_87.jpg"
+    "thumbnail": "assets/thumbs/ref_87.webp"
   },
   {
     "id": 88,
@@ -1937,7 +1937,7 @@ window.MOTION_DATA = [
     "original_id": 106,
     "type": "Exemplo",
     "is_bonus": false,
-    "thumbnail": "assets/thumbs/ref_88.jpg"
+    "thumbnail": "assets/thumbs/ref_88.webp"
   },
   {
     "id": 89,
@@ -1959,7 +1959,7 @@ window.MOTION_DATA = [
     "original_id": 107,
     "type": "Tutorial",
     "is_bonus": false,
-    "thumbnail": "assets/thumbs/ref_89.jpg"
+    "thumbnail": "assets/thumbs/ref_89.webp"
   },
   {
     "id": 90,
@@ -1981,7 +1981,7 @@ window.MOTION_DATA = [
     "original_id": 108,
     "type": "Exemplo",
     "is_bonus": false,
-    "thumbnail": "assets/thumbs/ref_90.jpg"
+    "thumbnail": "assets/thumbs/ref_90.webp"
   },
   {
     "id": 91,
@@ -2004,7 +2004,7 @@ window.MOTION_DATA = [
     "original_id": 109,
     "type": "Tutorial",
     "is_bonus": false,
-    "thumbnail": "assets/thumbs/ref_91.jpg"
+    "thumbnail": "assets/thumbs/ref_91.webp"
   },
   {
     "id": 92,
@@ -2026,7 +2026,7 @@ window.MOTION_DATA = [
     "original_id": 110,
     "type": "Exemplo",
     "is_bonus": false,
-    "thumbnail": "assets/thumbs/ref_92.jpg"
+    "thumbnail": "assets/thumbs/ref_92.webp"
   },
   {
     "id": 93,
@@ -2048,7 +2048,7 @@ window.MOTION_DATA = [
     "original_id": 111,
     "type": "Tutorial",
     "is_bonus": false,
-    "thumbnail": "assets/thumbs/ref_93.jpg"
+    "thumbnail": "assets/thumbs/ref_93.webp"
   },
   {
     "id": 94,
@@ -2070,7 +2070,7 @@ window.MOTION_DATA = [
     "original_id": 112,
     "type": "Exemplo",
     "is_bonus": false,
-    "thumbnail": "assets/thumbs/ref_94.jpg"
+    "thumbnail": "assets/thumbs/ref_94.webp"
   },
   {
     "id": 95,
@@ -2092,7 +2092,7 @@ window.MOTION_DATA = [
     "original_id": 113,
     "type": "Exemplo",
     "is_bonus": false,
-    "thumbnail": "assets/thumbs/ref_95.jpg"
+    "thumbnail": "assets/thumbs/ref_95.webp"
   },
   {
     "id": 96,
@@ -2113,7 +2113,7 @@ window.MOTION_DATA = [
     "original_id": 114,
     "type": "Exemplo",
     "is_bonus": false,
-    "thumbnail": "assets/thumbs/ref_96.jpg"
+    "thumbnail": "assets/thumbs/ref_96.webp"
   },
   {
     "id": 97,
@@ -2136,7 +2136,7 @@ window.MOTION_DATA = [
     "original_id": 115,
     "type": "Exemplo",
     "is_bonus": false,
-    "thumbnail": "assets/thumbs/ref_97.jpg"
+    "thumbnail": "assets/thumbs/ref_97.webp"
   },
   {
     "id": 98,
@@ -2158,7 +2158,7 @@ window.MOTION_DATA = [
     "original_id": 116,
     "type": "Exemplo",
     "is_bonus": false,
-    "thumbnail": "assets/thumbs/ref_98.jpg"
+    "thumbnail": "assets/thumbs/ref_98.webp"
   },
   {
     "id": 99,
@@ -2180,7 +2180,7 @@ window.MOTION_DATA = [
     "original_id": 117,
     "type": "Tutorial",
     "is_bonus": false,
-    "thumbnail": "assets/thumbs/ref_99.jpg"
+    "thumbnail": "assets/thumbs/ref_99.webp"
   },
   {
     "id": 100,
@@ -2202,7 +2202,7 @@ window.MOTION_DATA = [
     "original_id": 118,
     "type": "Exemplo",
     "is_bonus": false,
-    "thumbnail": "assets/thumbs/ref_100.jpg"
+    "thumbnail": "assets/thumbs/ref_100.webp"
   },
   {
     "id": 101,
@@ -2224,7 +2224,7 @@ window.MOTION_DATA = [
     "original_id": 119,
     "type": "Exemplo",
     "is_bonus": false,
-    "thumbnail": "assets/thumbs/ref_101.jpg"
+    "thumbnail": "assets/thumbs/ref_101.webp"
   },
   {
     "id": 102,
@@ -2246,7 +2246,7 @@ window.MOTION_DATA = [
     "original_id": 120,
     "type": "Tutorial",
     "is_bonus": false,
-    "thumbnail": "assets/thumbs/ref_102.jpg"
+    "thumbnail": "assets/thumbs/ref_102.webp"
   },
   {
     "id": 103,
@@ -2268,7 +2268,7 @@ window.MOTION_DATA = [
     "original_id": 121,
     "type": "Exemplo",
     "is_bonus": false,
-    "thumbnail": "assets/thumbs/ref_103.jpg"
+    "thumbnail": "assets/thumbs/ref_103.webp"
   },
   {
     "id": 104,
@@ -2290,7 +2290,7 @@ window.MOTION_DATA = [
     "original_id": 122,
     "type": "Tutorial",
     "is_bonus": false,
-    "thumbnail": "assets/thumbs/ref_104.jpg"
+    "thumbnail": "assets/thumbs/ref_104.webp"
   },
   {
     "id": 105,
@@ -2312,7 +2312,7 @@ window.MOTION_DATA = [
     "original_id": 123,
     "type": "Tutorial",
     "is_bonus": false,
-    "thumbnail": "assets/thumbs/ref_105.jpg"
+    "thumbnail": "assets/thumbs/ref_105.webp"
   },
   {
     "id": 106,
@@ -2335,7 +2335,7 @@ window.MOTION_DATA = [
     "original_id": 124,
     "type": "Exemplo",
     "is_bonus": false,
-    "thumbnail": "assets/thumbs/ref_106.jpg"
+    "thumbnail": "assets/thumbs/ref_106.webp"
   },
   {
     "id": 107,
@@ -2356,7 +2356,7 @@ window.MOTION_DATA = [
     "original_id": 125,
     "type": "Exemplo",
     "is_bonus": false,
-    "thumbnail": "assets/thumbs/ref_107.jpg"
+    "thumbnail": "assets/thumbs/ref_107.webp"
   },
   {
     "id": 108,
@@ -2379,7 +2379,7 @@ window.MOTION_DATA = [
     "original_id": 126,
     "type": "Exemplo",
     "is_bonus": false,
-    "thumbnail": "assets/thumbs/ref_108.jpg"
+    "thumbnail": "assets/thumbs/ref_108.webp"
   },
   {
     "id": 109,
