@@ -37,6 +37,164 @@
 
 const DEFAULT_SKILL_TUTORIALS = [
   {
+    id: "sk-1796238000000",
+    slug: "craft-anything-claude-code-analise-e-guia",
+    title: "Craft Anything + Claude Code: O Que Ele Realmente Recria, Como Usar no Modo Clean Room e a Regra Atualizada da Anthropic",
+    summary: "Entenda o que é fato e o que é exagero no Craft Anything (45,9k estrelas no GitHub): instale o app gratuito em Rust, conecte ao seu Claude Code para estudar layouts e criar suas próprias ferramentas e saiba como a regra de jogos (v2.1.317) funciona hoje.",
+    category: "Claude Code & Skills",
+    difficulty: "Iniciante",
+    duration: "25 min",
+    date: "2 de dezembro de 2026",
+    icon: "🐦‍⬛",
+    accent: "from-sky-500 via-blue-600 to-indigo-700",
+    coverImage: "assets/capa-craft-anything-claude-code.webp",
+    author: "Daniel Souza",
+    authorAvatar: "assets/daniel_souza.jpg",
+    authorInstagram: "https://www.instagram.com/7danielsouza/",
+    source: {
+      platform: "YouTube",
+      creator: "VOXIA com Pracy",
+      handle: "@voxIAP",
+      postUrl: "https://youtube.com/shorts/dgIbXhdAys4",
+      materialUrl: "https://youtu.be/OFh2G_N-7hw"
+    },
+    requirements: [
+      "Claude Code instalado e autenticado na sua conta (claude auth login, a partir do plano Claude Pro — o Craft Anything não inclui créditos de IA)",
+      "Windows, macOS ou Linux (instaladores oficiais prontos e assinados — não precisa compilar em Rust)",
+      "Opcional (só se quiser compilar do código-fonte): Rust 1.97+ (rustup update)",
+      "Opcional (só para Modo Deep em programas nativos): Ghidra instalado localmente"
+    ],
+    tools: [
+      {
+        name: "Craft Anything",
+        type: "Repositório",
+        url: "https://github.com/storytold/craft-anything",
+        description: "Motor open-source em Rust (v0.6.1, early alpha) com app desktop, CLI e servidor MCP de 320 ferramentas para estudar sites, apps e jogos e refinar recriações com o Claude Code.",
+        price: "Grátis (usa sua conta do Claude Code)",
+        license: "MIT / Apache-2.0"
+      },
+      {
+        name: "ArtCraft Launcher & Instaladores",
+        type: "Plataforma",
+        url: "https://getartcraft.com/apps/craft-anything",
+        description: "Página oficial com instaladores prontos (Windows .msi/portable, macOS .dmg universal notarizado, Linux AppImage/DEB/RPM) e acesso à família criativa open-source ArtCraft (EffectCraft, FilmCraft e PhotoCraft).",
+        price: "Grátis",
+        license: "MIT / Apache-2.0"
+      },
+      {
+        name: "Claude Code",
+        type: "Ferramenta",
+        url: "https://code.claude.com",
+        description: "Agente de código da Anthropic usado como motor de construção pelo Craft Anything. Atualizado na v2.1.317 com a regra ajustada sobre referências de jogos.",
+        price: "A partir de US$ 20/mês (Claude Pro)",
+        license: "Proprietário"
+      },
+      {
+        name: "REA — Reverse Engineer Anything",
+        type: "Repositório",
+        url: "https://github.com/morluto/rea",
+        description: "Alternativa focada em engenharia reversa profunda via MCP para binários, Electron e tráfego de rede (não confundir com o Craft Anything).",
+        price: "Grátis",
+        license: "MIT"
+      },
+      {
+        name: "Replica Skill",
+        type: "Skill",
+        url: "https://github.com/Jakeschincariol/replica-skill",
+        description: "Pacote complementar de 11 skills para Claude Code que mapeia fluxos de apps, lê avaliações reais de usuários e gera um produto original com marca própria.",
+        price: "Grátis",
+        license: "MIT"
+      }
+    ],
+    intro: "<p>Vídeos virais chamam o <strong>Craft Anything</strong> (<code>storytold/craft-anything</code>) de <em>\"a máquina que clona qualquer app, site ou jogo de graça\"</em>. Na prática, ele é algo mais interessante — e mais pé no chão: um app gratuito feito em Rust que <strong>inspeciona um alvo com ferramentas reais</strong>, pede para o <strong>seu Claude Code</strong> construir uma versão nova e depois <strong>compara o resultado visualmente em 3 larguras de tela</strong>, listando o que ainda não bate até refinar.</p><p><strong>O que você precisa saber antes de usar (atualizado):</strong><br>• <strong>Early Alpha real:</strong> o placar de semelhança (<em>likeness score</em>) mede visual e layout — ele não garante que login, pagamento ou banco de dados estejam prontos; e a verificação de comportamento de apps e jogos ainda é parcial.<br>• <strong>Regra do Claude Code para jogos (<code>tengu_heron_brook</code>):</strong> no fim de outubro de 2026, a Anthropic adicionou 2 frases ao Claude Code proibindo recriar um jogo específico existente (mesmo trocando o nome). Em <strong>05/11/2026 (v2.1.317)</strong>, a empresa flexibilizou o texto: <strong>citar um jogo como referência de gênero ou mecânica voltou a funcionar</strong> para criar projetos originais, enquanto cópias diretas continuam recusadas.<br>• <strong>Clean Room não é escudo jurídico nem antivírus:</strong> o modo padrão só impede a ferramenta de ler o código interno do alvo. Use sempre para estudar referências, migrar seus próprios sites ou criar ferramentas originais com identidade própria.</p>",
+    steps: [
+      {
+        title: "Entenda a estrutura de pastas que o Craft Anything cria",
+        body: "<p>Antes de rodar o primeiro projeto, vale saber onde tudo fica salvo para você nunca se perder. Por padrão, o app salva cada projeto em <code>Documents/Craft Anything/&lt;nome-do-projeto&gt;/</code> (alterável em <em>Settings → General</em>), separando evidências, código gerado e comparações visuais.</p>",
+        code: "Documents/Craft Anything/meu-projeto/\n├── craft.json          # Pedido original, alvo, status e histórico\n├── capture/            # Prints e medições capturadas do alvo (layout, cores, fontes)\n├── app/                # O projeto novo que o Claude Code construiu para você\n├── checks/             # Comparações lado a lado e nota de semelhança de cada rodada\n├── investigation.cany/ # Registro técnico de evidências (o que foi visto vs. inferido)\n└── inbox/              # Perguntas abertas esperando sua aprovação",
+        codeLabel: "Estrutura de Pastas",
+        tip: "Você também pode apontar para uma pasta sua já existente (Choose a folder…) e escolher se quer editar seu site/projeto atual no lugar ou usar os arquivos como material de partida."
+      },
+      {
+        title: "Instale o Craft Anything sem compilar nada e valide o Claude Code",
+        body: "<p>Baixe o instalador oficial pronto no site da <strong>ArtCraft</strong> (<code>getartcraft.com/apps/craft-anything</code>) ou na aba <strong>Releases</strong> do GitHub (<code>v0.6.1</code>): <strong>.msi</strong> ou <strong>.zip</strong> portátil no Windows, <strong>.dmg</strong> universal notarizado no macOS (já traz a CLI dentro) ou <strong>.AppImage / .deb / .rpm</strong> no Linux (evite o Flatpak ao estudar sites, pois o sandbox bloqueia abrir o navegador).</p><p>Depois, confirme no terminal se o seu <strong>Claude Code</strong> está logado e se o diagnóstico está verde:</p>",
+        code: "# 1. Confirmar se o Claude Code está autenticado na sua conta\nclaude auth status\n\n# Se não estiver logado, autentique com:\nclaude auth login\n\n# 2. Diagnóstico do Craft Anything (se estiver usando a CLI)\ncraft-anything-cli doctor",
+        codeLabel: "Terminal",
+        tip: "O Craft Anything nunca lê nem armazena sua senha ou token da Anthropic — ele apenas executa o binário claude original instalado na sua máquina no modo headless (claude -p)."
+      },
+      {
+        title: "Rode seu primeiro projeto no Modo Simples + Clean Room",
+        body: "<p>Abra o <strong>Craft Anything</strong> e mantenha duas configurações seguras no início: interface em <strong>Simple</strong> (mostra as 4 etapas <strong>Study → Build → Check → Ready</strong> com perguntas em linguagem humana) e modo <strong>Clean Room</strong> ativado (lê apenas o que um visitante vê na tela — prints, layout, espaçamento, cores e fontes — sem abrir código interno).</p><p>Escolha <strong>Website</strong>, <strong>App</strong> ou <strong>Game</strong>, informe o alvo (ex.: a URL do seu próprio site antigo ou um protótipo de referência), descreva o que quer construir com sua própria marca e conteúdo e clique em <strong>Start</strong>.</p>",
+        code: "# Equivalente pelo terminal (CLI), caso prefira sem interface gráfica:\ncraft-anything-cli rebuild https://seu-site-antigo.com \"Recrie este portfólio com layout moderno, minhas cores e textos em português\"\n\n# Ou criar uma ferramenta do zero sem alvo externo (1 rodada):\ncraft-anything-cli rebuild - \"Uma calculadora web de orçamento e prazo para projetos de motion design\" --rounds 1",
+        codeLabel: "Terminal (CLI Opcional)",
+        tip: "Atenção nas aprovações: quando o agente pedir permissão para rodar npm install ou cargo, revise antes de clicar em 'always allow', pois instalar pacotes executa scripts no seu computador."
+      },
+      {
+        title: "Revise o Check visual e refine sem cair em bloqueios",
+        body: "<p>Ao terminar a construção, o Craft Anything entra na fase <strong>Check</strong>: ele compara telas (em sites, testa em 3 larguras), mostra os prints lado a lado e lista o que ainda difere.</p><p><strong>Teste os botões na mão:</strong> não confie só na nota de semelhança (<em>likeness score</em>) — clique nos menus, formulários e estados responsivos. Se for criar um jogo ou protótipo interativo, cite referências apenas como <strong>gênero e mecânica</strong> (regra v2.1.317 do Claude Code) e defina regras, tema visual e nome originais.</p>",
+        code: "# Continuar um projeto já criado aplicando uma mudança específica:\ncraft-anything-cli rebuild https://seu-site-antigo.com \"Troque a paleta para tema escuro e adicione uma galeria de reels em 9:16\" --continue-in \"Documents/Craft Anything/meu-projeto\"\n\n# Conectar as 320 ferramentas do Craft Anything diretamente como MCP no Claude Code:\ncraft-anything-cli setup",
+        codeLabel: "Terminal",
+        tip: "Só ative o Modo Deep (que abre código-fonte, arquivos internos e integra com Ghidra) para auditar projetos seus, softwares open-source ou arquivos que você tem autorização explícita para analisar."
+      }
+    ],
+    library: {
+      title: "Raio-X Técnico: Fatos, Limites e Regras Atualizadas",
+      description: "Resumo verificado diretamente no repositório storytold/craft-anything (v0.6.1) e nas mudanças do Claude Code (v2.1.317).",
+      items: [
+        {
+          name: "Modo Clean Room vs. Deep",
+          badge: "Privacidade",
+          description: "Clean Room analisa só o que aparece na tela (prints, layout, tipografia). Deep lê código/binários/JS e usa Ghidra. Nenhum dos dois substitui licença ou autorização legal.",
+          link: "https://github.com/storytold/craft-anything#clean-room-or-deep"
+        },
+        {
+          name: "Regra do Claude Code para Jogos (v2.1.317)",
+          badge: "Atualizado",
+          description: "A regra tengu_heron_brook (27/10) impedia recriar jogos existentes e gerou falsos positivos. Na v2.1.317 (05/11), a Anthropic liberou citar títulos como referência de gênero/mecânica, mantendo proibida a cópia direta.",
+          link: "https://code.claude.com/docs/en/best-practices"
+        },
+        {
+          name: "O Que Funciona Hoje (Early Alpha)",
+          badge: "Status v0.6.1",
+          description: "App desktop, CLI, MCP (320 tools), ciclo Study→Build→Check→Ready com Claude Code e checks de sites em 3 larguras já funcionam. Outros agentes (Codex, Copilot, Grok) e checks comportamentais de apps/jogos ainda são parciais.",
+          link: "https://github.com/storytold/craft-anything/blob/main/docs/STATUS.md"
+        },
+        {
+          name: "Bônus para Criadores: Família ArtCraft",
+          badge: "Ecossistema",
+          description: "A mesma equipe open-source desenvolve em Rust o EffectCraft (motion/VFX), FilmCraft (edição de vídeo), PhotoCraft, VectorCraft e AniCraft — todos gratuitos no mesmo launcher.",
+          link: "https://getartcraft.com/apps"
+        }
+      ]
+    },
+    prompts: [
+      {
+        title: "1. Migrar ou repaginar seu próprio portfólio/site de motion",
+        description: "Usa o modo Clean Room para modernizar um site seu sem perder a estrutura das seções.",
+        text: "Estude o layout, o espaçamento e a hierarquia visual deste site em 3 larguras de tela (desktop, tablet e mobile). Construa uma versão nova e limpa em HTML/Tailwind com a minha identidade visual (fundo #0B0B10, destaque #6366F1, fonte Inter), trocando todos os textos, imagens e marcas por placeholders editáveis para o meu portfólio de motion design. Depois valide o alinhamento no Check."
+      },
+      {
+        title: "2. Criar uma microferramenta interna para seu fluxo de vídeo",
+        description: "Cria um app web utilitário do zero (sem clonar marca de terceiros) usando o fluxo guiado do Craft Anything.",
+        text: "Crie uma aplicação web local simples para editores de vídeo e motion designers calcularem orçamento de Reels e vídeos institucionais: entrada de duração em segundos, nível de complexidade (básico, intermediário, 3D/VFX), número de revisões incluídas e prazo urgente. Gere um resumo copiável para mandar no WhatsApp do cliente e exportação em PDF limpo."
+      },
+      {
+        title: "3. Criar um mini-jogo ou interativo original sem cair no bloqueio da regra v2.1.317",
+        description: "Segue a diretriz atualizada da Anthropic: usa gênero/mecânica como referência, com arte, regras e identidade 100% originais.",
+        text: "Quero criar um mini-jogo web 100% original inspirado nas mecânicas clássicas de jogos de ritmo e quebra-cabeça de tempo (usando esse gênero apenas como referência de gameplay, sem copiar nenhum jogo existente). Tema original: um editor sincronizando cortes na batida da trilha sonora. Defina regras próprias, placar de precisão por frame, visuais geométricos autorais e modo de teste automático."
+      }
+    ],
+    checklist: [
+      "Claude Code autenticado na sua conta (claude auth status OK) e atualizado para a versão 2.1.317 ou superior",
+      "Craft Anything instalado pelo instalador oficial assinado (v0.6.1+) e validado com craft-anything-cli doctor",
+      "Modo Clean Room mantido ativo por padrão; Modo Deep usado apenas em arquivos seus ou autorizados",
+      "Permissões de instalação (npm/cargo) revisadas manualmente antes de liberar \"always allow\"",
+      "Resultado testado clicando em botões e fluxos reais (não apenas pela nota visual do Check)",
+      "Marca, textos, imagens e domínio 100% originais antes de publicar ou comercializar qualquer projeto"
+    ],
+    tags: ["Craft Anything", "Claude Code", "Engenharia Reversa", "Clean Room", "MCP", "ArtCraft", "Open Source", "Vibe Coding"]
+  },
+  {
     id: "sk-1796086800000",
     slug: "remotion-estilo-vox-motion-editorial-sem-ia-video",
     title: "Remotion no Estilo Vox (Sem IA de Vídeo): Guia Completo de Motion Editorial em Código",
