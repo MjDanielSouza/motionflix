@@ -404,8 +404,8 @@
       <div class="relative rounded-3xl overflow-hidden border border-brand-border bg-gradient-to-r from-brand-card via-slate-900 to-rose-950/30 p-6 sm:p-8 lg:p-10 shadow-2xl">
         <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
           <div class="max-w-2xl space-y-2">
-            <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-red/15 border border-brand-red/30 text-brand-red text-xs font-bold uppercase tracking-wider">
-              <span>👥</span>
+            <div class="mf-eyebrow text-brand-red">
+              <i class="ph ph-users-three text-[15px]" aria-hidden="true"></i>
               <span>Diretório de Criadores & Estúdios</span>
             </div>
             <h1 class="font-display font-extrabold text-2xl sm:text-4xl text-white tracking-tight">
@@ -426,7 +426,7 @@
                 class="bg-brand-dark/90 text-xs sm:text-sm text-white placeholder-slate-400 pl-9 pr-4 py-2.5 rounded-xl border border-brand-border focus:border-brand-red focus:outline-none w-full sm:w-64"
                 oninput="handleCreatorSearch(this.value)"
               >
-              <span class="absolute left-3 top-2.5 text-slate-400 text-xs">🔍</span>
+              <i class="ph ph-magnifying-glass absolute left-3 top-2.5 text-slate-400 text-[15px] pointer-events-none" aria-hidden="true"></i>
             </div>
           </div>
         </div>
@@ -437,17 +437,17 @@
           <button onclick="filterCreatorCategory('all')" data-ccat="all" class="creator-cat-pill active px-3.5 py-1.5 rounded-full text-xs font-bold bg-brand-red text-white shadow-lg shadow-brand-red/30 transition-all whitespace-nowrap">
             Todos os Criadores (50)
           </button>
-          <button onclick="filterCreatorCategory('YouTube')" data-ccat="YouTube" class="creator-cat-pill px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white/5 hover:bg-white/10 text-slate-300 border border-white/10 transition-all whitespace-nowrap">
+          <button onclick="filterCreatorCategory('YouTube')" data-ccat="YouTube" class="creator-cat-pill inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white/5 hover:bg-white/10 text-slate-300 border border-white/10 transition-all whitespace-nowrap">
             ▶ Educadores & Canais YouTube
           </button>
-          <button onclick="filterCreatorCategory('Instagram')" data-ccat="Instagram" class="creator-cat-pill px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white/5 hover:bg-white/10 text-slate-300 border border-white/10 transition-all whitespace-nowrap">
-            📷 Criadores Reels & UI Motion
+          <button onclick="filterCreatorCategory('Instagram')" data-ccat="Instagram" class="creator-cat-pill inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white/5 hover:bg-white/10 text-slate-300 border border-white/10 transition-all whitespace-nowrap">
+            <i class="ph ph-instagram-logo" aria-hidden="true"></i> Criadores Reels & UI Motion
           </button>
-          <button onclick="filterCreatorCategory('AI')" data-ccat="AI" class="creator-cat-pill px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white/5 hover:bg-white/10 text-slate-300 border border-white/10 transition-all whitespace-nowrap">
-            🤖 Estúdios & Labs de IA
+          <button onclick="filterCreatorCategory('AI')" data-ccat="AI" class="creator-cat-pill inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white/5 hover:bg-white/10 text-slate-300 border border-white/10 transition-all whitespace-nowrap">
+            <i class="ph ph-robot" aria-hidden="true"></i> Estúdios & Labs de IA
           </button>
-          <button onclick="filterCreatorCategory('Template')" data-ccat="Template" class="creator-cat-pill px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white/5 hover:bg-white/10 text-slate-300 border border-white/10 transition-all whitespace-nowrap">
-            📦 Sistemas & Templates AE
+          <button onclick="filterCreatorCategory('Template')" data-ccat="Template" class="creator-cat-pill inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white/5 hover:bg-white/10 text-slate-300 border border-white/10 transition-all whitespace-nowrap">
+            <i class="ph ph-package" aria-hidden="true"></i> Sistemas & Templates AE
           </button>
         </div>
       </div>
@@ -464,8 +464,8 @@
       <!-- Styles Page Header & Navigation -->
       <div class="relative rounded-3xl overflow-hidden border border-brand-border bg-gradient-to-r from-brand-card via-slate-900 to-indigo-950/40 p-6 sm:p-8 lg:p-10 shadow-2xl">
         <div class="max-w-3xl space-y-2">
-          <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-indigo-500/20 border border-indigo-500/30 text-indigo-300 text-xs font-bold uppercase tracking-wider">
-            <span>🎨</span>
+          <div class="mf-eyebrow text-indigo-300">
+            <i class="ph ph-palette text-[15px]" aria-hidden="true"></i>
             <span>Enciclopédia de Estilos Visuais & Direção de Arte</span>
           </div>
           <h1 class="font-display font-extrabold text-2xl sm:text-4xl text-white tracking-tight">
@@ -510,21 +510,21 @@
             <!-- Sort Filter -->
             <select id="sort-filter" aria-label="Ordenar referências" onchange="applyGridFilters()" class="w-full md:w-auto bg-brand-dark text-[13px] text-slate-100 border border-brand-border rounded-lg px-3 py-2.5 sm:py-2 focus:outline-none focus:border-brand-red font-semibold">
               <option value="recent">⏱️ Mais Recentes</option>
-              <option value="featured">⭐ Destaques Primeiro</option>
-              <option value="title-asc">🔤 Título (A-Z)</option>
-              <option value="title-desc">🔤 Título (Z-A)</option>
+              <option value="featured">Destaques primeiro</option>
+              <option value="title-asc">Título (A–Z)</option>
+              <option value="title-desc">Título (Z–A)</option>
             </select>
 
             <!-- Type Filter Dropdown -->
             <select id="type-filter" aria-label="Filtrar por tipo" onchange="applyGridFilters()" class="w-full md:w-auto bg-brand-dark text-[13px] text-slate-100 border border-brand-border rounded-lg px-3 py-2.5 sm:py-2 focus:outline-none focus:border-brand-red">
               <option value="all">Todos os Tipos (126)</option>
-              <option value="Tutorial">🎓 Apenas Tutoriais (44)</option>
-              <option value="Exemplo">🎬 Apenas Exemplos (76)</option>
+              <option value="Tutorial">Apenas tutoriais (44)</option>
+              <option value="Exemplo">Apenas exemplos (76)</option>
             </select>
 
             <!-- Style Filter Dropdown (Dynamically populated) -->
             <select id="style-filter" aria-label="Filtrar por estilo visual" onchange="applyGridFilters()" class="w-full md:w-auto bg-brand-dark text-[13px] text-slate-100 border border-brand-border rounded-lg px-3 py-2.5 sm:py-2 focus:outline-none focus:border-brand-red">
-              <option value="all">🎨 Todos os Estilos (17)</option>
+              <option value="all">Todos os estilos (17)</option>
             </select>
 
             <!-- More Filters Toggle Button -->
@@ -553,7 +553,7 @@
           <div class="space-y-1">
             <label for="creator-filter" class="block text-[13px] font-semibold text-slate-300">Criador</label>
             <select id="creator-filter" onchange="applyGridFilters()" class="w-full bg-brand-dark text-[13px] text-slate-100 border border-brand-border rounded-lg px-3 py-2.5 focus:outline-none focus:border-brand-red">
-              <option value="all">👥 Todos os Criadores (50)</option>
+              <option value="all">Todos os criadores (50)</option>
             </select>
           </div>
 
@@ -573,8 +573,8 @@
             <label for="status-filter" class="block text-[13px] font-semibold text-slate-300">Meu Progresso</label>
             <select id="status-filter" onchange="applyGridFilters()" class="w-full bg-brand-dark text-[13px] text-slate-100 border border-brand-border rounded-lg px-3 py-2.5 focus:outline-none focus:border-brand-red">
               <option value="all">Todos os Itens</option>
-              <option value="saved">★ Salvos na Minha Lista</option>
-              <option value="completed">✓ Marcados como Estudados</option>
+              <option value="saved">Salvos na Minha Lista</option>
+              <option value="completed">Marcados como estudados</option>
               <option value="pending">○ Ainda não estudados</option>
             </select>
           </div>
@@ -604,7 +604,7 @@
         <span>Voltar</span>
       </button>
       <button type="button" id="creator-share-btn" onclick="shareCurrentCreator(event)" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-indigo-600/20 hover:bg-indigo-600 text-indigo-200 hover:text-white text-[13px] sm:text-sm font-bold border border-indigo-400/40 transition-all">
-        <span aria-hidden="true">🔗</span>
+        <i class="ph ph-link-simple" aria-hidden="true"></i>
         <span>Compartilhar criador</span>
       </button>
     </div>
@@ -625,7 +625,7 @@
             <span>Voltar para o catálogo</span>
           </button>
           <button type="button" id="modal-share-btn" onclick="shareCurrentRef(event)" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-indigo-600/20 hover:bg-indigo-600 text-indigo-200 hover:text-white text-[13px] sm:text-sm font-bold border border-indigo-400/40 transition-all">
-            <span aria-hidden="true">🔗</span>
+            <i class="ph ph-link-simple" aria-hidden="true"></i>
             <span>Compartilhar referência</span>
           </button>
         </div>
@@ -650,10 +650,12 @@
 
             <div class="flex flex-wrap items-center gap-2 pt-2">
               <button type="button" id="modal-save-btn" onclick="toggleSaveCurrentModal()" class="px-3.5 py-2 rounded-xl bg-brand-card border border-brand-border text-[13px] font-semibold text-slate-200 hover:text-white hover:border-white/25 flex items-center gap-1.5 transition-all">
+                <i id="modal-save-icon" class="ph ph-bookmark-simple text-[16px]" aria-hidden="true"></i>
                 <span id="modal-save-text">Salvar</span>
               </button>
               <button type="button" id="modal-check-btn" onclick="toggleCompleteCurrentModal()" class="px-3.5 py-2 rounded-xl bg-brand-card border border-brand-border text-[13px] font-semibold text-slate-200 hover:text-emerald-300 hover:border-emerald-400/40 flex items-center gap-1.5 transition-all">
-                <span id="modal-check-text">Marcar Estudada</span>
+                <i id="modal-check-icon" class="ph ph-check-circle text-[16px]" aria-hidden="true"></i>
+                <span id="modal-check-text">Marcar estudada</span>
               </button>
               <a id="modal-direct-link" href="#" target="_blank" rel="noopener noreferrer" class="px-4 py-2 rounded-xl bg-brand-red hover:bg-rose-600 text-[13px] font-bold text-white flex items-center gap-1.5 shadow-md shadow-brand-red/30 transition-all">
                 <span>Link Original</span>
@@ -749,7 +751,7 @@
 
   <!-- ==================== TOAST NOTIFICATION ==================== -->
   <div id="toast" class="fixed bottom-6 right-4 sm:right-6 z-50 transform translate-y-20 opacity-0 transition-all duration-300 pointer-events-none px-4 py-3 rounded-xl bg-brand-card border border-brand-border shadow-2xl text-[13px] font-semibold text-white flex items-center gap-2">
-    <span id="toast-icon">✓</span>
+    <i id="toast-icon" class="ph ph-check-circle text-[18px] text-emerald-400" aria-hidden="true"></i>
     <span id="toast-message">Notificação</span>
   </div>
 
@@ -861,119 +863,119 @@
 
     const STYLE_SPECIFICATIONS = {
       "Interface de produto": {
-        icon: "📱",
+        icon: "device-mobile",
         gradient: "from-indigo-600 to-blue-600",
         aesthetic: "Interfaces limpas em camadas, cards flutuantes com bordas translúcidas (1px), cursores coreografados e foco em microinterações de tela.",
         physics: "Curvas em S acentuadas (Ease Out 80% / Ease In 20%), morphing contínuo entre estados de botões e stagger de 2 a 3 frames entre listas.",
         useCase: "Demonstrações de aplicativos, lançamentos de produtos digitais, onboarding e vídeos de funcionalidades."
       },
       "Minimalista": {
-        icon: "⚪",
+        icon: "circle",
         gradient: "from-slate-600 to-zinc-700",
         aesthetic: "Amplos espaços negativos (respiro visual), paleta reduzida a 2 ou 3 tons, formas geométricas puras e ausência de ornamentos desnecessários.",
         physics: "Acelerações ultra-suaves com desaceleração longa no final (exponential ease-out), mantendo um único foco de atenção por cena.",
         useCase: "Branding de luxo, apresentações institucionais, fintechs e identidades visuais elegantes."
       },
       "Tipografia cinética": {
-        icon: "🔤",
+        icon: "text-aa",
         gradient: "from-rose-600 to-orange-600",
         aesthetic: "O texto é o protagonista absoluto: fontes neo-grotescas pesadas, grids suíços rigorosos, distorção elástica de letras e alto contraste.",
         physics: "Saída explosiva no Graph Editor (90% de influência inicial) com 'snap & cushion' nos últimos 3 frames, sincronizada com a locução ou batida.",
         useCase: "Reels de retenção, manifestos de marca, aberturas de eventos, lyric videos e cortes dinâmicos."
       },
       "Anúncio": {
-        icon: "🚀",
+        icon: "rocket-launch",
         gradient: "from-amber-500 to-red-600",
         aesthetic: "Direção de arte comercial de alto impacto, ganchos visuais nos primeiros 2 segundos, contraste de cor vibrante e call-to-action claro.",
         physics: "Ritmo acelerado com cortes em movimento (match cuts), whip pans rápidos e transições invisíveis que prendem o olhar.",
         useCase: "Campanhas de performance, comerciais de lançamento, anúncios para redes sociais e promos de produto."
       },
       "Apple claro": {
-        icon: "🍎",
+        icon: "apple-logo",
         gradient: "from-cyan-500 to-blue-600",
         aesthetic: "Fundos claros (#F5F5F7), vidro fosco (glassmorphism), sombras difusas multicamadas, iluminação de estúdio suave e tipografia San Francisco/Inter.",
         physics: "Física de mola inercial calibrada (overshoot sutil de 8% a 12%), botões que expandem em pílulas (Dynamic Island) e fluidez a 60fps.",
         useCase: "Keynotes de tecnologia, vídeos estilo Apple, showcases de iOS/macOS e produtos premium."
       },
       "Escuro com neon": {
-        icon: "⚡",
+        icon: "lightning",
         gradient: "from-purple-600 via-fuchsia-600 to-cyan-500",
         aesthetic: "Backgrounds profundos (#0B0C10) contrastados por luzes emissivas (Deep Glow), refração de vidro escuro, feixes de luz e estética cyber-tech.",
         physics: "Movimentos de câmera 3D imersivos no eixo Z (dolly zoom), brilhos pulsantes reativos e revelações de borda luminosa (trim paths + glow).",
         useCase: "Produtos de IA, cripto/web3, games, dashboards dark-mode e trailers tecnológicos."
       },
       "SaaS": {
-        icon: "💻",
+        icon: "laptop",
         gradient: "from-emerald-500 to-teal-600",
         aesthetic: "Abstração simplificada de dashboards complexos: gráficos que crescem, janelas modulares em perspectiva isométrica ou 2.5D e conexões de nós.",
         physics: "Animação guiada pelo trajeto do cursor: clique com compressão de escala (100% → 94% → 100%) seguido de resposta elástica dos componentes.",
         useCase: "Explainers de startups B2B, páginas de vendas de softwares, tours de plataforma e vídeos para Product Hunt."
       },
       "3D": {
-        icon: "🧊",
+        icon: "cube",
         gradient: "from-violet-600 to-indigo-700",
         aesthetic: "Volume tridimensional real ou 2.5D avançado, shaders metálicos, vidro refrativo, iluminação volumétrica e profundidade de campo (DOF).",
         physics: "Câmeras com inércia física real, rotação orbital contínua e colisões ou flutuação suave com ruído procedural (noise/wiggle lento).",
         useCase: "Reveals de hardware, ícones 3D interativos (Spline/Blender/C4D), vinhetas e hero sections."
       },
       "Narrado": {
-        icon: "🎙️",
+        icon: "microphone",
         gradient: "from-blue-600 to-indigo-600",
         aesthetic: "Visual totalmente subordinado à voz (voiceover): cada palavra-chave falada dispara um ícone, metáfora visual ou destaque na tela.",
         physics: "Timing ditado pela cadência da fala, com pausas dramáticas (holds) e entradas rápidas exatamente nas sílabas tônicas.",
         useCase: "Vídeos explicativos, estudos de caso no Instagram/YouTube, aulas e storytelling de negócios."
       },
       "Edit musical": {
-        icon: "🎵",
+        icon: "music-notes",
         gradient: "from-pink-600 to-rose-600",
         aesthetic: "Montagem rítmica de alta energia onde cortes, zooms, flashes e máscaras seguem rigorosamente o BPM e os transientes da faixa musical.",
         physics: "Curvas de velocidade extremas (Time Remapping / Speed Ramp) que aceleram no corte e congelam na batida seca (kick/snare).",
         useCase: "Reels virais, TikTok edits, teasers de eventos, moda e vídeos de impacto rápido."
       },
       "Cinematográfico": {
-        icon: "🎬",
+        icon: "film-slate",
         gradient: "from-amber-600 to-stone-800",
         aesthetic: "Proporção widescreen, color grading dramático, granulação de película (film grain), aberração cromática sutil e composição fotográfica.",
         physics: "Movimentos de câmera orgânicos (handheld sutil ou dolly lento), dissoluções atmosféricas e ritmo contemplativo alternado com clímax.",
         useCase: "Filmes de marca (brand films), trailers, documentários e comerciais emocionais."
       },
       "Sound design": {
-        icon: "🎧",
+        icon: "headphones",
         gradient: "from-orange-500 to-amber-600",
         aesthetic: "A imagem parece 'fazer barulho': cada clique, deslize, morph ou rotação possui textura sonora tátil (foleys mecânicos, risers, whooshes e sub-bass).",
         physics: "Sincronia milimétrica ao frame entre o pico de velocidade no Graph Editor e o transiente sonoro.",
         useCase: "Showreels de motion, UI motion tátil, sound redesigns e comerciais imersivos."
       },
       "Colagem": {
-        icon: "✂️",
+        icon: "scissors",
         gradient: "from-yellow-600 to-red-600",
         aesthetic: "Mistura de recortes fotográficos, texturas de papel rasgado, rabiscos manuais, meios-tons (halftone) e sobreposições analógicas.",
         physics: "Taxa de quadros reduzida (posterizeTime em 8fps ou 12fps) simulando stop-motion tátil e cortes secos sem interpolação lisa.",
         useCase: "Editoriais de cultura, música, história, moda e vídeos autorais com personalidade artesanal."
       },
       "Colagem estilo Vox": {
-        icon: "🗞️",
+        icon: "newspaper",
         gradient: "from-teal-600 to-emerald-700",
         aesthetic: "Jornalismo visual explicativo: recortes de arquivo, marca-texto animado sobre documentos, mapas em câmera 3D e gráficos históricos claros.",
         physics: "Combinação de câmera 3D fluida sobre mesa de documentos com elementos recortados em 12fps e revelações de linha.",
         useCase: "Ensaios em vídeo (video essays), documentários curtos, canais de educação e análises de mercado."
       },
       "Documental": {
-        icon: "📽️",
+        icon: "film-reel",
         gradient: "from-slate-700 to-stone-800",
         aesthetic: "Narrativa investigativa com estética de arquivo, linhas do tempo históricas, fotografias com parallax 2.5D e tipografia editorial séria.",
         physics: "Zooms lentos contínuos (Ken Burns avançado com separação de planos) e transições sobrias.",
         useCase: "Documentários, biografias, jornalismo investigativo e retrospectivas."
       },
       "UGC": {
-        icon: "🤳",
+        icon: "device-mobile-camera",
         gradient: "from-rose-500 to-pink-600",
         aesthetic: "Estética nativa de redes sociais (User Generated Content) combinada com motion graphics sobrepostos, legendas dinâmicas e cards flutuantes.",
         physics: "Entradas rápidas de pop-up nos primeiros 3 segundos para retenção no feed vertical (9:16).",
         useCase: "Criativos de tráfego pago (Ads), depoimentos dinâmicos e vídeos curtos de conversão."
       },
       "Lousa": {
-        icon: "✏️",
+        icon: "pencil-simple",
         gradient: "from-sky-600 to-blue-700",
         aesthetic: "Traços desenhados em tempo real (trim paths), diagramas esquemáticos e explicação visual passo a passo como em um quadro negro/branco.",
         physics: "Velocidade constante de desenho acompanhando o raciocínio do narrador.",
@@ -1177,7 +1179,7 @@
       // Populate Select Dropdown in Showcase Grid
       const creatorSelect = document.getElementById('creator-filter');
       if (creatorSelect) {
-        creatorSelect.innerHTML = `<option value="all">👥 Todos os Criadores (${allCreatorsList.length})</option>`;
+        creatorSelect.innerHTML = `<option value="all">Todos os criadores (${allCreatorsList.length})</option>`;
         allCreatorsList.forEach(c => {
           const opt = document.createElement('option');
           opt.value = c.name;
@@ -1199,24 +1201,24 @@
 
         const allStyleBtn = document.createElement('button');
         allStyleBtn.className = 'style-pill active px-3.5 py-2 rounded-xl text-xs font-bold bg-indigo-600 text-white shadow-lg shadow-indigo-600/30 transition-all flex items-center gap-1.5';
-        allStyleBtn.innerHTML = `<span>📚 Todos os Estilos Separados</span><span class="text-[10px] px-1.5 py-0.2 rounded-full bg-white/20 text-white font-bold">${sortedStyles.length}</span>`;
+        allStyleBtn.innerHTML = `<i class="ph ph-books text-[15px]" aria-hidden="true"></i><span>Todos os estilos</span><span class="text-[10px] px-1.5 py-0.2 rounded-full bg-white/20 text-white font-bold">${sortedStyles.length}</span>`;
         allStyleBtn.onclick = () => selectStyleSection('all');
         styleContainer.appendChild(allStyleBtn);
 
         sortedStyles.forEach(([sName, count]) => {
-          const spec = STYLE_SPECIFICATIONS[sName] || { icon: '🎨' };
+          const spec = STYLE_SPECIFICATIONS[sName] || { icon: 'palette' };
           const enLabel = getStyleLabelEN(sName);
           const btn = document.createElement('button');
           btn.setAttribute('data-style-name', sName);
           btn.className = 'style-pill px-3.5 py-2 rounded-xl text-xs font-semibold bg-white/5 hover:bg-white/10 text-slate-300 border border-white/10 hover:border-indigo-500 transition-all flex items-center gap-1.5';
-          btn.innerHTML = `<span>${spec.icon}</span><span>${sName}</span><span class="text-[10px] text-slate-500">(${enLabel})</span><span class="text-[10px] px-1.5 py-0.2 rounded-full bg-white/10 text-slate-300 font-bold">${count}</span>`;
+          btn.innerHTML = `<i class="ph ph-${spec.icon} text-[15px]" aria-hidden="true"></i><span>${sName}</span><span class="text-[10px] text-slate-500">(${enLabel})</span><span class="text-[10px] px-1.5 py-0.2 rounded-full bg-white/10 text-slate-300 font-bold">${count}</span>`;
           btn.onclick = () => selectStyleSection(sName);
           styleContainer.appendChild(btn);
         });
       }
 
       if (styleSelect) {
-        styleSelect.innerHTML = `<option value="all">🎨 Todos os Estilos (${sortedStyles.length})</option>`;
+        styleSelect.innerHTML = `<option value="all">Todos os estilos (${sortedStyles.length})</option>`;
         sortedStyles.forEach(([sName, count]) => {
           const enLabel = getStyleLabelEN(sName);
           const opt = document.createElement('option');
@@ -1234,9 +1236,9 @@
       currentCreatorCategoryFilter = cat;
       document.querySelectorAll('.creator-cat-pill').forEach(btn => {
         if (btn.getAttribute('data-ccat') === cat) {
-          btn.className = 'creator-cat-pill active px-3.5 py-1.5 rounded-full text-xs font-bold bg-brand-red text-white shadow-lg shadow-brand-red/30 transition-all whitespace-nowrap';
+          btn.className = 'creator-cat-pill active inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-bold bg-brand-red text-white shadow-lg shadow-brand-red/30 transition-all whitespace-nowrap';
         } else {
-          btn.className = 'creator-cat-pill px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white/5 hover:bg-white/10 text-slate-300 border border-white/10 transition-all whitespace-nowrap';
+          btn.className = 'creator-cat-pill inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full text-xs font-semibold bg-white/5 hover:bg-white/10 text-slate-300 border border-white/10 transition-all whitespace-nowrap';
         }
       });
       renderCreatorCards();
@@ -1312,10 +1314,10 @@
         const sampleWorksPreview = c.items.slice(0, 2).map(w => `
           <div onclick="openModal(${w.id}); event.stopPropagation();" class="p-2 rounded-lg bg-brand-dark/80 hover:bg-white/10 border border-white/5 flex items-center justify-between gap-2 cursor-pointer transition-colors">
             <div class="flex items-center gap-2 min-w-0">
-              <span class="text-xs shrink-0">${w.type === 'Tutorial' ? '🎓' : '🎬'}</span>
+              <i class="ph ${w.type === 'Tutorial' ? 'ph-graduation-cap' : 'ph-film-slate'} text-[14px] text-slate-400 shrink-0" aria-hidden="true"></i>
               <span class="text-[11px] text-slate-200 font-medium truncate">${w.title}</span>
             </div>
-            <span class="text-[10px] text-brand-red font-bold shrink-0">▶</span>
+            <i class="ph-fill ph-play text-[12px] text-brand-red shrink-0" aria-hidden="true"></i>
           </div>
         `).join('');
 
@@ -1336,7 +1338,7 @@
             <div onclick="openCreatorProfileModal('${safeCreatorName}')" class="cursor-pointer px-5 -mt-9 relative z-10 flex items-end justify-between gap-2">
               <div class="relative">
                 <img src="${avatarUrl}" alt="Avatar do criador ${c.name}" width="64" height="64" loading="lazy" decoding="async" class="w-16 h-16 rounded-2xl object-cover border-4 border-brand-card shadow-xl bg-brand-dark">
-                <span class="absolute -bottom-1 -right-1 w-5 h-5 rounded-full bg-emerald-500 border-2 border-brand-card flex items-center justify-center text-[13px] text-white font-bold" title="Criador Verificado no Catálogo">✓</span>
+                <span class="absolute -bottom-1 -right-1 w-5 h-5 rounded-full bg-emerald-500 border-2 border-brand-card flex items-center justify-center text-[12px] text-white" title="Criador verificado no catálogo"><i class="ph-bold ph-check" aria-hidden="true"></i></span>
               </div>
               <span class="px-2.5 py-1 rounded-full bg-brand-red/15 border border-brand-red/30 text-rose-200 text-[13px] font-bold">
                 ${c.count} ${c.count === 1 ? 'obra' : 'obras'}
@@ -1412,7 +1414,7 @@
 
       const styleBadges = c.rawStyles.map(s => `
         <button type="button" onclick="closeCreatorProfileModal(); selectStyleSection('${s}');" class="px-3 py-1 rounded-full bg-white/10 hover:bg-brand-red text-[13px] font-semibold text-white border border-white/10 transition-colors">
-          🎨 ${s} (${getStyleLabelEN(s)})
+          ${s} (${getStyleLabelEN(s)})
         </button>
       `).join('');
 
@@ -1450,7 +1452,7 @@
           <div class="grid grid-cols-1 lg:grid-cols-3 gap-4 my-6">
             <div class="lg:col-span-2 p-5 rounded-2xl bg-brand-dark/70 border border-white/10 space-y-2">
               <h4 class="text-xs font-bold uppercase tracking-wider text-brand-red flex items-center gap-1.5">
-                <span>👤</span> Quem é ${c.name}
+                <i class="ph ph-user" aria-hidden="true"></i> Quem é ${c.name}
               </h4>
               <p class="text-sm text-slate-200 leading-relaxed">${c.bio}</p>
               ${c.sampleTech ? `
@@ -1462,7 +1464,7 @@
 
             <div class="p-5 rounded-2xl bg-brand-dark/70 border border-white/10 space-y-3">
               <h4 class="text-xs font-bold uppercase tracking-wider text-indigo-400 flex items-center gap-1.5">
-                <span>🎨</span> Estilos deste Criador
+                <i class="ph ph-palette" aria-hidden="true"></i> Estilos deste criador
               </h4>
               <div class="flex flex-wrap gap-1.5">
                 ${styleBadges}
@@ -1474,7 +1476,7 @@
           <div class="space-y-4 mt-6">
             <div class="flex items-center justify-between">
               <h3 class="font-display font-bold text-lg sm:text-xl text-white flex items-center gap-2">
-                <span>🎬</span>
+                <i class="ph ph-film-slate text-brand-red" aria-hidden="true"></i>
                 <span>Obras, Estudos & Tutoriais de ${c.name}</span>
                 <span class="text-xs px-2.5 py-0.5 rounded-full bg-brand-red text-white font-bold">${c.count}</span>
               </h3>
@@ -1581,7 +1583,7 @@
 
       entries.forEach(([sName, items]) => {
         const spec = STYLE_SPECIFICATIONS[sName] || {
-          icon: '🎨',
+          icon: 'palette',
           gradient: 'from-indigo-600 to-purple-600',
           aesthetic: 'Estilo visual caracterizado por direção de arte coesa e composição gráfica moderna.',
           physics: 'Curvas de aceleração calibradas no Graph Editor para fluidez e leitura visual.',
@@ -1598,7 +1600,7 @@
           <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-5 border-b border-white/10">
             <div class="flex items-start sm:items-center gap-3.5">
               <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-gradient-to-tr ${spec.gradient} flex items-center justify-center text-2xl sm:text-3xl shadow-lg shrink-0">
-                ${spec.icon}
+                <i class="ph ph-${spec.icon} text-white" aria-hidden="true"></i>
               </div>
               <div>
                 <div class="flex flex-wrap items-center gap-2">
@@ -1631,19 +1633,19 @@
           <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
             <div class="p-4 rounded-2xl bg-brand-dark/80 border border-white/5 space-y-1.5">
               <div class="text-[10px] font-bold uppercase tracking-wider text-indigo-400 flex items-center gap-1.5">
-                <span>🎨</span> Direção de Arte & Estética
+                <i class="ph ph-palette" aria-hidden="true"></i> Direção de arte & estética
               </div>
               <p class="text-xs text-slate-300 leading-relaxed">${spec.aesthetic}</p>
             </div>
             <div class="p-4 rounded-2xl bg-brand-dark/80 border border-white/5 space-y-1.5">
               <div class="text-[10px] font-bold uppercase tracking-wider text-emerald-400 flex items-center gap-1.5">
-                <span>📈</span> Física & Graph Editor
+                <i class="ph ph-chart-line-up" aria-hidden="true"></i> Física & Graph Editor
               </div>
               <p class="text-xs text-slate-300 leading-relaxed">${spec.physics}</p>
             </div>
             <div class="p-4 rounded-2xl bg-brand-dark/80 border border-white/5 space-y-1.5">
               <div class="text-[10px] font-bold uppercase tracking-wider text-amber-400 flex items-center gap-1.5">
-                <span>🎯</span> Onde Aplicar
+                <i class="ph ph-target" aria-hidden="true"></i> Onde aplicar
               </div>
               <p class="text-xs text-slate-300 leading-relaxed">${spec.useCase}</p>
             </div>
@@ -1652,7 +1654,7 @@
           <!-- References Grid for this Specific Style -->
           <div class="pt-2">
             <div class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3 flex items-center justify-between">
-              <span>🎬 Exemplos & Tutoriais do Estilo "${sName}" (${items.length})</span>
+              <span>Exemplos & tutoriais do estilo "${sName}" (${items.length})</span>
             </div>
             <div class="style-items-grid grid grid-cols-1 xs:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-4"></div>
           </div>
@@ -2341,7 +2343,7 @@
         ${chips.map(c => `
           <button type="button" onclick="clearSingleFilter('${c.key}')" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-brand-red/20 hover:bg-brand-red/35 text-rose-100 border border-brand-red/45 text-[13px] font-semibold transition-colors" aria-label="Remover filtro ${c.label}">
             <span>${c.label}</span>
-            <span aria-hidden="true">✕</span>
+            <i class="ph ph-x text-[16px]" aria-hidden="true"></i>
           </button>
         `).join('')}
         <button type="button" onclick="resetAllGridFilters()" class="ml-auto px-3 py-1 rounded-full bg-white/5 hover:bg-white/15 text-slate-200 hover:text-white border border-white/15 text-[13px] font-semibold transition-colors">
@@ -2481,11 +2483,11 @@
       // Modal Type Badge
       const typeBadge = document.getElementById('modal-type-badge');
       if (item.type === 'Tutorial') {
-        typeBadge.className = 'px-2 py-0.5 rounded bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 font-bold uppercase';
-        typeBadge.innerText = '🎓 Tutorial';
+        typeBadge.className = 'px-2 py-0.5 rounded bg-indigo-500/20 text-indigo-300 border border-indigo-500/30 font-bold uppercase inline-flex items-center gap-1';
+        typeBadge.innerHTML = '<i class="ph ph-graduation-cap" aria-hidden="true"></i> Tutorial';
       } else {
-        typeBadge.className = 'px-2 py-0.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/30 font-bold uppercase';
-        typeBadge.innerText = '🎬 Exemplo de Motion';
+        typeBadge.className = 'px-2 py-0.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/30 font-bold uppercase inline-flex items-center gap-1';
+        typeBadge.innerHTML = '<i class="ph ph-film-slate" aria-hidden="true"></i> Exemplo de Motion';
       }
 
       // Direct Link
@@ -2581,8 +2583,12 @@
       const isSaved = savedList.includes(currentModalItem.id);
       const isCompleted = completedList.includes(currentModalItem.id);
 
-      document.getElementById('modal-save-text').innerText = isSaved ? '★ Na Lista' : '+ Salvar';
-      document.getElementById('modal-check-text').innerText = isCompleted ? '✓ Concluída' : 'Marcar Estudada';
+      document.getElementById('modal-save-text').innerText = isSaved ? 'Na lista' : 'Salvar';
+      document.getElementById('modal-check-text').innerText = isCompleted ? 'Concluída' : 'Marcar estudada';
+      const saveIcon = document.getElementById('modal-save-icon');
+      const checkIcon = document.getElementById('modal-check-icon');
+      if (saveIcon) saveIcon.className = (isSaved ? 'ph-fill' : 'ph') + ' ph-bookmark-simple text-[16px]';
+      if (checkIcon) checkIcon.className = (isCompleted ? 'ph-fill text-emerald-400' : 'ph') + ' ph-check-circle text-[16px]';
     }
 
     function closeModal(updateHash = true) {
@@ -2635,7 +2641,7 @@
         showToast('Marcado como Não Estudado');
       } else {
         completedList.push(id);
-        showToast('Aula marcada como Estudada! 🎉');
+        showToast('Aula marcada como estudada');
       }
       localStorage.setItem('motion_completed_items', JSON.stringify(completedList));
       updateStats();
@@ -2693,7 +2699,7 @@
         fallbackBox.className = 'relative w-full aspect-video bg-gradient-to-br from-purple-950 via-slate-900 to-pink-950 flex flex-col items-center justify-center p-6 text-center border-b border-brand-border/80';
         fallbackBox.innerHTML = `
           <div class="w-16 h-16 rounded-2xl bg-gradient-to-tr from-yellow-500 via-pink-600 to-purple-600 flex items-center justify-center text-3xl mb-3 shadow-2xl shadow-pink-500/20 text-white" aria-hidden="true">
-            📷
+            <i class="ph ph-instagram-logo" aria-hidden="true"></i>
           </div>
           <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-pink-500/20 border border-pink-400/35 text-pink-200 text-[13px] font-bold uppercase tracking-wider mb-2">
             <span>Instagram Reel</span>
@@ -2715,7 +2721,7 @@
         fallbackBox.className = 'relative w-full aspect-video bg-gradient-to-br from-red-950 via-slate-900 to-rose-950 flex flex-col items-center justify-center p-6 text-center border-b border-brand-border/80';
         fallbackBox.innerHTML = `
           <div class="w-16 h-16 rounded-2xl bg-red-600 flex items-center justify-center text-3xl mb-3 shadow-2xl shadow-red-600/30 text-white font-bold" aria-hidden="true">
-            📌
+            <i class="ph ph-pinterest-logo" aria-hidden="true"></i>
           </div>
           <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-red-500/20 border border-red-400/35 text-red-200 text-[13px] font-bold uppercase tracking-wider mb-2">
             <span>Prancha &amp; Loops no Pinterest</span>
@@ -2737,7 +2743,7 @@
         fallbackBox.className = 'relative w-full aspect-video bg-gradient-to-br from-emerald-950 via-slate-900 to-indigo-950 flex flex-col items-center justify-center p-6 text-center border-b border-brand-border/80';
         fallbackBox.innerHTML = `
           <div class="w-16 h-16 rounded-2xl bg-gradient-to-tr from-emerald-600 to-teal-500 flex items-center justify-center text-3xl mb-3 shadow-2xl shadow-emerald-500/20 text-white" aria-hidden="true">
-            📦
+            <i class="ph ph-package" aria-hidden="true"></i>
           </div>
           <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/20 border border-emerald-400/35 text-emerald-200 text-[13px] font-bold uppercase tracking-wider mb-2">
             <span>Projeto &amp; Template After Effects</span>
@@ -2758,7 +2764,7 @@
       } else {
         fallbackBox.className = 'relative w-full aspect-video bg-gradient-to-br from-indigo-950 via-slate-900 to-rose-950 flex flex-col items-center justify-center p-6 text-center border-b border-brand-border/80';
         fallbackBox.innerHTML = `
-          <div class="w-16 h-16 rounded-2xl bg-white/10 border border-white/20 flex items-center justify-center text-3xl mb-3 shadow-xl text-white" aria-hidden="true">🎬</div>
+          <div class="w-16 h-16 rounded-2xl bg-white/10 border border-white/20 flex items-center justify-center text-3xl mb-3 shadow-xl text-white" aria-hidden="true"><i class="ph ph-film-slate"></i></div>
           <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 text-slate-200 text-[13px] font-bold uppercase tracking-wider mb-2">
             <span>${item.platform}</span>
             <span aria-hidden="true">•</span>
@@ -2810,7 +2816,7 @@
         aeTip = `Mantenha a coerência espacial do vetor de movimento. Todas as entradas devem respeitar o mesmo ponto de fuga ou eixo de aceleração.`;
       }
 
-      return `🤖 AI PROMPT RECIPE (Midjourney, Runway Gen-3, Kling, Sora, ComfyUI):\n"${aiVisualPrompt}"\n\n⚙️ GRAPH EDITOR & AFTER EFFECTS KEYFRAMES:\n${aeTip}\n\n📐 REFERENCE METADATA:\n• Creator: ${item.creator}\n• Visual Styles: ${(item.styles || []).join(', ')}\n• Aspect Ratio: ${item.aspect || '16:9'}`;
+      return `AI PROMPT RECIPE (Midjourney, Runway Gen-3, Kling, Sora, ComfyUI):\n"${aiVisualPrompt}"\n\nGRAPH EDITOR & AFTER EFFECTS KEYFRAMES:\n${aeTip}\n\nREFERENCE METADATA:\n• Creator: ${item.creator}\n• Visual Styles: ${(item.styles || []).join(', ')}\n• Aspect Ratio: ${item.aspect || '16:9'}`;
     }
 
     function copyAIPrompt() {
@@ -2819,7 +2825,7 @@
 
       navigator.clipboard.writeText(promptText).then(() => {
         const btn = document.getElementById('copy-ai-prompt-btn');
-        if (btn) btn.innerText = 'Prompt Copiado para o Clipboard! ✓';
+        if (btn) btn.innerText = 'Prompt copiado';
         showToast('Prompt pronto copiado para você usar na IA!');
         setTimeout(() => {
           if (btn) btn.innerText = 'Copiar Prompt para IA';
@@ -2849,12 +2855,12 @@
         return;
       }
       if (navigator.clipboard && window.isSecureContext) {
-        navigator.clipboard.writeText(url).then(() => showToast('🔗 Link copiado para compartilhar!'));
+        navigator.clipboard.writeText(url).then(() => showToast('Link copiado para compartilhar'));
       } else {
         const ta = document.createElement('textarea');
         ta.value = url; document.body.appendChild(ta); ta.select();
         document.execCommand('copy'); ta.remove();
-        showToast('🔗 Link copiado para compartilhar!');
+        showToast('Link copiado para compartilhar');
       }
     }
 

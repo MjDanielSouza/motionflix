@@ -27,6 +27,9 @@ Never use pure `#000` or pure `#fff`. Neutrals are subtly tinted in **OKLCH** wi
 
 - **1 icon family everywhere:** [`@phosphor-icons/web@2.1.2`](https://phosphoricons.com/) (`regular` for UI controls/navigation/badges, `fill` for active saved/completed states), injected once via `assets/site-chrome.js`.
 - **No emoji soup in chrome:** Never mix random emojis (`🎓`, `🎬`, `📌`, `🔎`, `⚡`, `📦`) with UI controls or card badges. Use crisp `ph ph-*` glyphs optically aligned via `.ph { vertical-align: -0.125em; }`.
+- **Também vale para texto dinâmico:** `<option>`, toasts, botões de copiar e badges gerados por JS não levam emoji — `<option>` fica só com texto; badges/títulos usam `<i class="ph ph-*">`. Ícones de estilo em `STYLE_SPECIFICATIONS` guardam o *nome* Phosphor (ex.: `"film-slate"`), não o glifo.
+- **Estado = peso:** salvar usa `ph-bookmark-simple` (regular → `ph-fill` quando salvo); estudado usa `ph-check-circle` (regular → `ph-fill` verde quando concluído).
+- **Exceções tipográficas permitidas:** setas `↗ → ←`, `▸` e `•` são tipografia, não ícones, e podem ficar no texto. Emojis *dentro do corpo* das matérias (`insights_data.js`) são decisão editorial e ficam a critério do autor.
 
 ## 3. Typography
 
@@ -46,7 +49,7 @@ Never use pure `#000` or pure `#fff`. Neutrals are subtly tinted in **OKLCH** wi
 
 1. No gradient text fills (`bg-clip-text text-transparent`) on headlines.
 2. No biscuit pills above `h1` — use plain `.mf-eyebrow` typography.
-3. No colored side-tab borders (`border-l-2` / `border-l-4`) on callouts — use a subtle Phosphor icon + clean typography.
+3. No colored side-tab borders (`border-l-2` / `border-l-4`) on callouts — use a subtle Phosphor icon + clean typography. (Pull quotes editoriais em `<blockquote>` são a exceção.)
 4. No pulsing status dots (`animate-ping`, `animate-pulse`, `animate-bounce`) on static elements.
 5. No nested cards (`card inside card`) or conflicting border + wide colored glow shadows.
 6. No hardcoded search counts — always derive counts dynamically from the loaded index.

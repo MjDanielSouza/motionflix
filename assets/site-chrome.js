@@ -410,7 +410,7 @@
         <div id="file-protocol-banner" class="hidden bg-gradient-to-r from-amber-950 via-rose-950 to-amber-950 border-b border-amber-600/40 px-3 sm:px-6 py-2 text-[13px] text-amber-100">
           <div class="max-w-[1720px] mx-auto flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2">
             <div class="flex items-center gap-2">
-              <span class="text-base shrink-0" aria-hidden="true">⚠️</span>
+              <i class="ph ph-warning text-[18px] shrink-0" aria-hidden="true"></i>
               <span><strong>Como evitar o "Erro 153" do YouTube:</strong> O YouTube bloqueia vídeos em arquivos locais (<code class="bg-black/40 px-1 py-0.5 rounded text-amber-200">file:///</code>). Para assistir sem esse erro, abra o arquivo <strong>INICIAR_MOTIONFLIX.bat</strong> na pasta.</span>
             </div>
             <div class="flex items-center gap-2 shrink-0">

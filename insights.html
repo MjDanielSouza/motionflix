@@ -183,7 +183,7 @@
 
       <!-- Empty State -->
       <div id="empty-state" class="hidden text-center py-16 bg-brand-card/40 rounded-2xl border border-brand-border">
-        <span class="text-4xl block mb-2">🔍</span>
+        <i class="ph ph-magnifying-glass text-4xl block mb-2 text-slate-400" aria-hidden="true"></i>
         <h3 class="text-lg font-bold text-white">Nenhuma matéria encontrada</h3>
         <p class="text-sm text-slate-400 mt-1 max-w-md mx-auto">Tente buscar por outro termo ou selecione outra categoria.</p>
         <button onclick="filterCategory('all'); document.getElementById('search-input').value='';" class="mt-4 px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-semibold hover:bg-indigo-500 transition-colors">
@@ -204,7 +204,7 @@
             <span>Voltar para todas as matérias</span>
           </button>
           <button id="modal-share-btn" onclick="shareInsight(currentModalId, event)" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-indigo-600/20 hover:bg-indigo-600 text-indigo-300 hover:text-white text-xs sm:text-sm font-bold border border-indigo-500/35 transition-all">
-            <span>🔗</span>
+            <i class="ph ph-share-network text-[15px]" aria-hidden="true"></i>
             <span>Compartilhar matéria</span>
           </button>
         </div>
@@ -278,7 +278,7 @@
   </section>
 
   <!-- Toast -->
-  <div id="toast" class="fixed bottom-8 left-1/2 -translate-x-1/2 z-[60] px-4 py-2 rounded-xl bg-indigo-600 text-white text-[13px] font-bold shadow-2xl shadow-indigo-600/30 opacity-0 pointer-events-none transition-opacity duration-300">✓ Link da matéria copiado!</div>
+  <div id="toast" class="fixed bottom-8 left-1/2 -translate-x-1/2 z-[60] px-4 py-2 rounded-xl bg-indigo-600 text-white text-[13px] font-bold shadow-2xl shadow-indigo-600/30 opacity-0 pointer-events-none transition-opacity duration-300">Link da matéria copiado</div>
 
   <!-- ==================== RODAPÉ COMPARTILHADO ==================== -->
   <div id="site-footer-mount"></div>
