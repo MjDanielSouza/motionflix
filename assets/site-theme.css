@@ -31,6 +31,10 @@
   --mf-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --mf-duration-fast: 160ms;
   --mf-duration-base: 240ms;
+  /* Mola amostrada (k=380, c=30, m=1 · ~2% de overshoot · ~400ms) — técnica de Josh W. Comeau:
+     springs para manipulação direta; o fallback é o ease-out exponencial. */
+  --mf-ease-spring: var(--mf-ease-out);
+  --mf-duration-spring: 400ms;
 }
 
 /* Neutros tingidos em OKLCH (sem #000 nem #fff puro — Impeccable Dica 26) */
@@ -301,4 +305,94 @@ summary:focus-visible,
 .mf-editorial-cover {
   background: linear-gradient(145deg, var(--mf-surface-hover) 0%, var(--mf-bg) 100%);
   border-bottom: 1px solid var(--mf-hairline);
+}
+
+/* ==========================================================================
+   Motion 2.0 · Aprendizados de GSAP, scroll-driven-animations.style,
+   web.dev/learn/design e Josh W. Comeau (progressive enhancement, CSS-first)
+   ========================================================================== */
+
+/* 1) Spring real via linear() — só onde o navegador entende */
+@supports (transition-timing-function: linear(0, 1)) {
+  :root {
+    --mf-ease-spring: linear(0, 0.0175, 0.0632, 0.1282, 0.2052, 0.2886, 0.3739, 0.4578, 0.5378, 0.6123, 0.6803, 0.7412, 0.7947, 0.8411, 0.8807, 0.9139, 0.9413, 0.9635, 0.9811, 0.9947, 1.005, 1.0124, 1.0174, 1.0206, 1.0222, 1.0227, 1.0223, 1.0213, 1.0198, 1.018, 1.0161, 1.0142, 1.0123, 1.0105, 1.0088, 1.0072, 1.0059, 1.0046, 1.0036, 1.0027, 1);
+  }
+}
+
+/* Assimetria de transição (Comeau): pressionar é instantâneo (80ms),
+   soltar/voltar usa a mola — o elemento "assenta" em vez de parar seco. */
+.mf-btn-tactile,
+.card--v2 {
+  transition-property: transform, background-color, border-color, color, opacity;
+  transition-duration: var(--mf-duration-spring), var(--mf-duration-fast), var(--mf-duration-fast), var(--mf-duration-fast), var(--mf-duration-fast);
+  transition-timing-function: var(--mf-ease-spring), var(--mf-ease-out), var(--mf-ease-out), var(--mf-ease-out), var(--mf-ease-out);
+}
+.mf-btn-tactile:active {
+  transition-duration: 80ms;
+  transition-timing-function: var(--mf-ease-out);
+}
+
+/* 2) Barra de progresso de leitura: transform: scaleX (GPU-only) em vez de width.
+   O JS só publica --mf-progress (0–1); com scroll-timeline o CSS assume sozinho. */
+#top-progress,
+#sidebar-progress {
+  width: 100% !important;
+  transform-origin: left center;
+  transform: scaleX(var(--mf-progress, 0));
+  transition: none !important;
+  will-change: transform;
+}
+
+@keyframes mf-progress-grow {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+
+@supports (animation-timeline: scroll()) {
+  #top-progress,
+  #sidebar-progress {
+    animation: mf-progress-grow linear both;
+    animation-timeline: scroll(root block);
+  }
+}
+
+/* 3) Reveal ao entrar na viewport (animation-timeline: view()) com stagger em CSS
+   — o "stagger" do GSAP traduzido para animation-range por coluna.
+   Só existe se: navegador suporta + usuário não pediu movimento reduzido.
+   Sem suporte, o conteúdo aparece normalmente (nunca fica escondido). */
+@keyframes mf-reveal-up {
+  from { opacity: 0; transform: translateY(18px) scale(0.985); }
+  to { opacity: 1; transform: none; }
+}
+
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .grid > .card--v2,
+    .mf-reveal,
+    #main-article figure {
+      animation: mf-reveal-up linear both;
+      animation-timeline: view();
+      animation-range: entry 0% cover 22%;
+    }
+    .grid > .card--v2:nth-child(3n + 2) { animation-range: entry 6% cover 26%; }
+    .grid > .card--v2:nth-child(3n + 3) { animation-range: entry 12% cover 30%; }
+  }
+}
+
+/* 4) Responsivo (web.dev/learn/design): alvo de toque ≥ 44px só em ponteiro grosso
+   e viewport dinâmica (dvh) para modais no mobile. */
+@media (pointer: coarse) {
+  .creator-cat-pill,
+  .style-pill,
+  #filter-pills button,
+  #mode-tutorials,
+  #mode-toolbox {
+    min-height: 44px;
+  }
+}
+
+@supports (height: 100dvh) {
+  .max-h-\[90vh\] { max-height: 90dvh; }
+  .max-h-\[85vh\] { max-height: 85dvh; }
+  .h-screen { height: 100dvh; }
 }

@@ -41,9 +41,16 @@ Never use pure `#000` or pure `#fff`. Neutrals are subtly tinted in **OKLCH** wi
 
 ## 4. Motion Craft & Restrained Overdrive
 
-- **Curve:** Exponential ease-out `--mf-ease-out: cubic-bezier(0.22, 1, 0.36, 1)` (`160ms–220ms`), zero bounce.
+> Referências: [GSAP](https://gsap.com/), [scroll-driven-animations.style](https://scroll-driven-animations.style/), [web.dev/learn/design](https://web.dev/learn/design), [Josh W. Comeau](https://www.joshwcomeau.com/).
+
+- **Curve:** Exponential ease-out `--mf-ease-out: cubic-bezier(0.22, 1, 0.36, 1)` (`160ms–220ms`) for state changes, fades and UI that the user did not touch directly — zero bounce.
+- **Spring for direct manipulation (Josh W. Comeau):** `--mf-ease-spring` is a real damped spring (k=380, c=30, m=1) sampled into `linear()` — ~400ms, ~2% overshoot, imperceptible as "bounce" but felt as weight. Only on `transform` of things the user presses/hovers (`.mf-btn-tactile`, `.card--v2`). Fallback = `--mf-ease-out`.
+- **Asymmetric timing:** press is instant (`80ms` ease-out on `:active`), release settles with the spring.
 - **GPU-only transitions:** Animate only `transform`, `opacity`, `border-color`, and `background-color` — never `width`, `height`, or `top`.
 - **One deliberate overdrive moment:** Subtle mouse-reactive cinema spotlight (`.mf-hero-spotlight`) strictly inside the Home `#hero-section`, disabled on touch and under `prefers-reduced-motion: reduce`.
+- **Scroll-driven, CSS-first (scroll-driven-animations.style):** reading progress (`#top-progress`, `#sidebar-progress`) uses `animation-timeline: scroll(root)` on `transform: scaleX()`; JS only publishes `--mf-progress` as fallback. Card reveal uses `animation-timeline: view()` + `animation-range: entry 0% cover 22%`, staggered per column via `nth-child` (the GSAP `stagger` idea, without the library). Always inside `@supports (animation-timeline: …)` **and** `prefers-reduced-motion: no-preference` — content must never depend on the animation to be visible.
+- **GSAP policy:** the site doesn't load GSAP — everything above is native CSS. Add GSAP/ScrollTrigger only for a *timeline* that CSS can't express (pinning + scrub of several sequenced elements), loaded only on that page.
+- **Responsive (web.dev/learn/design):** touch targets `≥ 44px` under `pointer: coarse`; hover effects only under `hover: hover`; mobile modals use `dvh` instead of `vh`.
 
 ## 5. Forbidden Patterns (Anti-Slop Guardrails)
 

@@ -373,8 +373,8 @@
     function updateProgress() {
       const docH = document.documentElement.scrollHeight - window.innerHeight;
       const pct = docH > 0 ? Math.min(100, Math.max(0, Math.round((window.scrollY / docH) * 100))) : 0;
-      if (topBar) topBar.style.width = pct + '%';
-      if (sideBar) sideBar.style.width = pct + '%';
+      if (topBar) topBar.style.setProperty('--mf-progress', String(pct / 100));
+      if (sideBar) sideBar.style.setProperty('--mf-progress', String(pct / 100));
       if (pctEl) pctEl.textContent = pct + '%';
     }
     window.addEventListener('scroll', updateProgress, { passive: true });
