@@ -33,11 +33,21 @@ Never use pure `#000` or pure `#fff`. Neutrals are subtly tinted in **OKLCH** wi
 
 ## 3. Typography
 
-- **Display / Headings:** `Space Grotesk` (600–700), controlled tracking (`-0.025em` on `h1`, `-0.015em` on `h2`), `text-wrap: balance`.
-- **Body / UI:** `Plus Jakarta Sans` (400–600), comfortable reading measure (`65–72ch` via `.mf-prose`), `line-height: 1.65`, `text-wrap: pretty`.
+One family per role, loaded once (same Google Fonts URL on every page) and exposed as CSS tokens in `assets/site-theme.css`. Inter, Space Grotesk, Plus Jakarta Sans and Outfit are retired — they read as default AI/template choices.
+
+| Role | Family | Token | Where |
+| --- | --- | --- | --- |
+| Display / Headings | **Archivo** (variable `wdth 62–125`, `wght 500–900`) | `--mf-font-display` · Tailwind `font-display` | All `h1–h3` with `.font-display`. Page `h1` uses the **condensed cut** (`font-stretch: 78%`, `line-height: 1.08`) — film-credit / poster feel. Use `.mf-display-condensed` for other hero titles. |
+| UI & body | **Geist** (`300–800`) | `--mf-font-sans` · Tailwind `font-sans` (default) | Navigation, cards, buttons, filters, metadata, tutorials (`skills.html`). |
+| Long-form reading | **Newsreader** (optical size `6–72`) | `--mf-font-serif` · Tailwind `font-serif` | Only the running text (`p`, `li`, `blockquote`) of Radar IA articles: `.article-body` (static pages) and `#modal-html-content` (reader modal). Callouts, cards, tables, `details` and links keep Geist. `font-size-adjust: 0.5` matches its x-height to Geist. |
+| Code & prompts | **Geist Mono** (`400–600`) | `--mf-font-mono` · Tailwind `font-mono` | `pre`, `code`, `kbd`, copy-ready prompts; ligatures off so commands copy exactly as seen. |
+
+- **Tracking:** `-0.025em` on `h1` (condensed `h1`: `-0.012em`), `-0.015em` on `h2`; `text-wrap: balance` on headings, `text-wrap: pretty` on paragraphs.
+- **Reading measure:** `65–72ch` via `.mf-prose`, `line-height: 1.65` (serif article text: `1.7`).
 - **Numbers & Counters:** `font-variant-numeric: tabular-nums` on all counters, metrics, and tables.
 - **Minimum Interface Size:** `13px` (`0.8125rem`) floor.
 - **Heading Hierarchy:** Strict `h1 -> h2 -> h3` without skipped levels.
+- **Changing a font later:** edit the Google Fonts URL (same string in every page + `_tools/build_style_pages.mjs`), the Tailwind `fontFamily` block, and the `--mf-font-*` tokens.
 
 ## 4. Motion Craft & Restrained Overdrive
 

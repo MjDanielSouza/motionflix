@@ -11,10 +11,10 @@
   <!-- Favicon Unificado -->
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
 
-  <!-- Google Fonts: Plus Jakarta Sans, Space Grotesk & JetBrains Mono -->
+  <!-- Google Fonts: Archivo (títulos), Geist (UI), Newsreader (leitura), Geist Mono (código) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Geist:wght@300..800&family=Geist+Mono:wght@400..600&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap" rel="stylesheet">
 
   <!-- Tailwind CSS via CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -36,9 +36,10 @@
             }
           },
           fontFamily: {
-            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
-            display: ['"Space Grotesk"', 'sans-serif'],
-            mono: ['"JetBrains Mono"', 'monospace']
+            sans: ['Geist', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            display: ['Archivo', 'Geist', 'ui-sans-serif', 'sans-serif'],
+            serif: ['Newsreader', 'Georgia', 'serif'],
+            mono: ['"Geist Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace']
           }
         }
       }
@@ -64,11 +65,11 @@
     .tut-rich strong { color: #fff; }
     .tut-rich em { color: #a7f3d0; font-style: normal; }
     .tut-rich a { color: #34d399; text-decoration: underline; text-underline-offset: 3px; }
-    .tut-rich code { font-family: "JetBrains Mono", monospace; font-size: 0.85em; padding: 0.1rem 0.4rem; border-radius: 0.35rem; background: rgba(16,185,129,0.12); color: #6ee7b7; border: 1px solid rgba(16,185,129,0.2); }
+    .tut-rich code { font-family: var(--mf-font-mono); font-size: 0.85em; padding: 0.1rem 0.4rem; border-radius: 0.35rem; background: rgba(16,185,129,0.12); color: #6ee7b7; border: 1px solid rgba(16,185,129,0.2); }
     .tut-rich ul { list-style: disc; padding-left: 1.25rem; margin-bottom: 0.85rem; color: #cbd5e1; }
-    .tut-rich h3 { font-family: "Space Grotesk", sans-serif; font-weight: 700; color: #fff; font-size: 1.15rem; margin: 1.25rem 0 0.5rem; }
+    .tut-rich h3 { font-family: var(--mf-font-display); font-weight: 700; color: #fff; font-size: 1.15rem; margin: 1.25rem 0 0.5rem; }
 
-    .code-block { font-family: "JetBrains Mono", monospace; }
+    .code-block { font-family: var(--mf-font-mono); }
     .fade-in { animation: fadeIn .35s ease-out both; }
     @keyframes fadeIn { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
     pre { max-width: 100%; overflow-x: auto; }

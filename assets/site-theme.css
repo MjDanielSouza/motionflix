@@ -27,6 +27,14 @@
   /* Piso mínimo legível de tipografia (13px) */
   --mf-font-min: 0.8125rem; /* 13px */
 
+  /* Tipografia: Archivo (títulos, eixo de largura 62–125) · Geist (UI) ·
+     Newsreader (leitura longa) · Geist Mono (código/prompts) */
+  --mf-font-display: 'Archivo', 'Geist', ui-sans-serif, system-ui, sans-serif;
+  --mf-font-sans: 'Geist', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --mf-font-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
+  --mf-font-mono: 'Geist Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --mf-stretch-condensed: 78%;
+
   /* Ease-out exponencial sem bounce (Impeccable Dica 15) */
   --mf-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --mf-duration-fast: 160ms;
@@ -60,6 +68,14 @@
 body {
   background-color: var(--mf-bg);
   color: var(--mf-text-primary);
+  font-family: var(--mf-font-sans);
+  font-optical-sizing: auto;
+  -webkit-font-smoothing: antialiased;
+}
+
+code, kbd, samp, pre, .font-mono {
+  font-family: var(--mf-font-mono);
+  font-feature-settings: "liga" 0, "calt" 0;
 }
 
 /* ==========================================================================
@@ -85,6 +101,32 @@ h1, h2, h3 {
 
 h1 {
   letter-spacing: -0.025em;
+}
+
+/* Archivo: títulos em largura normal; o h1 e os títulos de destaque usam o
+   corte condensado (cara de crédito de filme / cartaz). */
+.font-display {
+  font-family: var(--mf-font-display);
+  font-stretch: 100%;
+}
+
+h1.font-display,
+.mf-display-condensed {
+  font-stretch: var(--mf-stretch-condensed);
+  letter-spacing: -0.012em;
+  line-height: 1.08;
+}
+
+/* Leitura longa das matérias (Radar IA): Newsreader só no corpo do texto.
+   Caixas, cards, tabelas e código continuam em Geist / Geist Mono. */
+:where(.article-body, #modal-html-content) :is(p, li, blockquote):not(:where(.article-body, #modal-html-content) :is(a, pre, table, details, [class*="rounded"]) *) {
+  font-family: var(--mf-font-serif);
+  font-size-adjust: 0.5;
+  line-height: 1.7;
+}
+
+:where(.article-body, #modal-html-content) :is(p, li, blockquote) :is(strong, b) {
+  font-weight: 600;
 }
 
 h2 {
