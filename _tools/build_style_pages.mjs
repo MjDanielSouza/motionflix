@@ -76,7 +76,9 @@ function renderRefCard(item) {
     ? (item.thumbnail.startsWith('http') ? item.thumbnail : '../' + item.thumbnail)
     : (item.youtube_id ? `https://img.youtube.com/vi/${item.youtube_id}/mqdefault.jpg` : '');
   const typeBadgeCls = item.type === 'Tutorial' ? 'bg-indigo-600/95 text-white' : 'bg-amber-600/95 text-white';
-  const typeLabel = item.type === 'Tutorial' ? '🎓 Tutorial' : '🎬 Exemplo';
+  const typeLabel = item.type === 'Tutorial'
+    ? '<i class="ph ph-graduation-cap text-[14px]" aria-hidden="true"></i><span>Tutorial</span>'
+    : '<i class="ph ph-play-circle text-[14px]" aria-hidden="true"></i><span>Exemplo</span>';
   const safeAlt = escHtml(`Capa da referência: ${item.title} por ${item.creator}`);
   const styleTags = (item.styles || []).slice(0, 2)
     .map((s) => `<span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">${escHtml(s)}</span>`)
@@ -90,7 +92,7 @@ function renderRefCard(item) {
           : `<div class="w-full h-full bg-gradient-to-br from-indigo-950 via-slate-900 to-rose-950 flex items-center justify-center p-4 text-center"><span class="text-[13px] font-bold text-slate-200">${escHtml(item.creator)}</span></div>`
         }
         <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
-        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full ${typeBadgeCls} text-[13px] font-bold backdrop-blur-sm shadow">${typeLabel}</span>
+        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-md ${typeBadgeCls} text-[13px] font-bold backdrop-blur-sm shadow inline-flex items-center gap-1">${typeLabel}</span>
         <span class="absolute bottom-2 left-2.5 px-2 py-0.5 rounded bg-black/80 text-[13px] font-bold text-slate-100 border border-white/15">${escHtml(item.platform || 'Web')}</span>
       </a>
       <div class="p-4 flex flex-col justify-between flex-1 gap-3">

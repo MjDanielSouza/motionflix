@@ -310,7 +310,9 @@
           var isCompleted = completedSet.has(id);
           var thumb = getThumb(item);
           var typeBadgeCls = item.type === 'Tutorial' ? 'bg-indigo-600/95 text-white' : 'bg-amber-600/95 text-white';
-          var typeLabel = item.type === 'Tutorial' ? '🎓 Tutorial' : '🎬 Exemplo';
+          var typeLabel = item.type === 'Tutorial'
+            ? '<i class="ph ph-graduation-cap text-[14px]" aria-hidden="true"></i><span>Tutorial</span>'
+            : '<i class="ph ph-play-circle text-[14px]" aria-hidden="true"></i><span>Exemplo</span>';
           var firstStyle = (item.styles && item.styles[0]) ? item.styles[0] : '';
 
           var card = document.createElement('article');
@@ -319,16 +321,16 @@
             '<div class="card--v2__thumb">' +
               '<a href="index.html#/ref/' + id + '" class="block w-full h-full">' +
                 (thumb
-                  ? '<img src="' + escHtml(thumb) + '" alt="' + escHtml('Capa da referência: ' + item.title + ' por ' + item.creator) + '" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">'
+                  ? '<img src="' + escHtml(thumb) + '" alt="' + escHtml('Capa da referência: ' + item.title + ' por ' + item.creator) + '" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500">'
                   : '<div class="w-full h-full bg-slate-900 flex items-center justify-center text-slate-300 text-sm">Sem miniatura</div>') +
               '</a>' +
-              '<span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-md text-[13px] font-bold shadow ' + typeBadgeCls + '">' + typeLabel + '</span>' +
+              '<span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-md text-[13px] font-bold shadow inline-flex items-center gap-1 ' + typeBadgeCls + '">' + typeLabel + '</span>' +
               '<div class="absolute top-2.5 right-2.5 flex items-center gap-1.5">' +
-                '<button type="button" onclick="toggleMyListSave(' + id + ')" aria-pressed="' + (isSaved ? 'true' : 'false') + '" aria-label="' + (isSaved ? 'Remover dos salvos' : 'Salvar referência') + '" title="' + (isSaved ? 'Remover dos salvos' : 'Salvar referência') + '" class="w-9 h-9 rounded-full flex items-center justify-center border transition-colors ' + (isSaved ? 'bg-brand-red text-white border-rose-300/60' : 'bg-black/75 text-slate-200 border-white/20 hover:bg-black') + '">' +
-                  '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="' + (isSaved ? 'currentColor' : 'none') + '" stroke="currentColor" stroke-width="2"><path d="M5 3a2 2 0 0 0-2 2v16l9-4 9 4V5a2 2 0 0 0-2-2H5z"/></svg>' +
+                '<button type="button" onclick="toggleMyListSave(' + id + ')" aria-pressed="' + (isSaved ? 'true' : 'false') + '" aria-label="' + (isSaved ? 'Remover dos salvos' : 'Salvar referência') + '" title="' + (isSaved ? 'Remover dos salvos' : 'Salvar referência') + '" class="mf-btn-tactile w-9 h-9 rounded-full flex items-center justify-center border ' + (isSaved ? 'bg-brand-red text-white border-rose-300/60' : 'bg-black/75 text-slate-200 border-white/20 hover:bg-black') + '">' +
+                  '<i class="' + (isSaved ? 'ph-fill' : 'ph') + ' ph-bookmark-simple text-[16px]" aria-hidden="true"></i>' +
                 '</button>' +
-                '<button type="button" onclick="toggleMyListCompleted(' + id + ')" aria-pressed="' + (isCompleted ? 'true' : 'false') + '" aria-label="' + (isCompleted ? 'Desmarcar como estudado' : 'Marcar como estudado') + '" title="' + (isCompleted ? 'Desmarcar como estudado' : 'Marcar como estudado') + '" class="w-9 h-9 rounded-full flex items-center justify-center border transition-colors ' + (isCompleted ? 'bg-emerald-600 text-white border-emerald-300/60' : 'bg-black/75 text-slate-200 border-white/20 hover:bg-black') + '">' +
-                  '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>' +
+                '<button type="button" onclick="toggleMyListCompleted(' + id + ')" aria-pressed="' + (isCompleted ? 'true' : 'false') + '" aria-label="' + (isCompleted ? 'Desmarcar como estudado' : 'Marcar como estudado') + '" title="' + (isCompleted ? 'Desmarcar como estudado' : 'Marcar como estudado') + '" class="mf-btn-tactile w-9 h-9 rounded-full flex items-center justify-center border ' + (isCompleted ? 'bg-emerald-600 text-white border-emerald-300/60' : 'bg-black/75 text-slate-200 border-white/20 hover:bg-black') + '">' +
+                  '<i class="' + (isCompleted ? 'ph-fill' : 'ph') + ' ph-check-circle text-[17px]" aria-hidden="true"></i>' +
                 '</button>' +
               '</div>' +
             '</div>' +
