@@ -1,53 +1,52 @@
 # DESIGN.md · Motionflix Visual System
 
-> Inspired by [Impeccable](https://impeccable.style/) craft standards and adapted to Motionflix's dark studio identity.
+> Guided by [Impeccable](https://impeccable.style/), [robsonbarbosa.dev/IA/impeccable](https://www.robsonbarbosa.dev/IA/impeccable), and [Phosphor Icons](https://phosphoricons.com/).
 
-## 1. Color Palette & Surfaces
+## 1. Color Palette & OKLCH Tinted Neutrals
 
-| Token | Value | Role |
-| --- | --- | --- |
-| `--mf-bg` | `#0B0C10` | Primary canvas (deep obsidian) |
-| `--mf-surface` | `#14161F` | Primary elevated surface (cards, panels) |
-| `--mf-surface-hover` | `#1B1E2B` | Subtle interactive surface hover |
-| `--mf-border` | `rgba(255, 255, 255, 0.09)` | Quiet 1px structural hairline |
-| `--mf-border-strong` | `rgba(255, 255, 255, 0.16)` | Interactive control border |
-| `--mf-text-primary` | `#F8FAFC` | Headings & primary reading copy |
-| `--mf-text-secondary` | `#CBD5E1` | Supporting descriptions (~12.5:1 on dark) |
-| `--mf-text-muted` | `#94A3B8` | Metadata, eyebrows, timestamps (~6.6:1 on surface) |
+Never use pure `#000` or pure `#fff`. Neutrals are subtly tinted in **OKLCH** with Motionflix's cool cinema-slate hue (`260deg`), keeping contrast `>= 4.5:1` (WCAG AA) across every surface:
 
-### Section Accents (Used with Restraint — 1 Accent per Section)
-- **Catálogo / Marca:** `#E50914` (`--mf-accent-brand`, hover `#C20812`)
-- **Radar IA:** `#818CF8` / `#6366F1` (`--mf-accent-radar`)
-- **Ferramentas & Repos:** `#34D399` / `#10B981` (`--mf-accent-tools`)
-- **Focus Ring (WCAG AA):** `#38BDF8` (`--mf-focus-ring`)
+| Token | OKLCH Value | Fallback | Role |
+| --- | --- | --- | --- |
+| `--mf-bg` | `oklch(0.145 0.012 260)` | `#0B0C10` | Primary canvas (tinted obsidian) |
+| `--mf-surface` | `oklch(0.195 0.016 262)` | `#14161F` | Elevated cards & panels |
+| `--mf-surface-hover` | `oklch(0.232 0.018 262)` | `#1B1E2B` | Subtle interactive hover surface |
+| `--mf-hairline` | `oklch(0.96 0.006 250 / 0.09)` | `rgba(255,255,255,0.09)` | Quiet 1px structural divider |
+| `--mf-hairline-strong` | `oklch(0.96 0.006 250 / 0.16)` | `rgba(255,255,255,0.16)` | Interactive control border |
+| `--mf-text-primary` | `oklch(0.972 0.006 250)` | `#F8FAFC` | Headings & primary reading copy |
+| `--mf-text-secondary` | `oklch(0.865 0.014 252)` | `#CBD5E1` | Supporting descriptions |
+| `--mf-text-muted` | `oklch(0.715 0.022 254)` | `#94A3B8` | Metadata, eyebrows, timestamps |
 
-## 2. Typography
+### Section Accents (1 Accent per Context)
+- **Catálogo / Marca:** `oklch(0.577 0.235 27)` (`#E50914`, hover `#C20812`)
+- **Radar IA:** `oklch(0.68 0.16 276)` (`#818CF8`)
+- **Ferramentas & Repos:** `oklch(0.76 0.15 162)` (`#34D399`)
+- **Focus Ring (WCAG AA):** `oklch(0.77 0.14 230)` (`#38BDF8`)
 
-- **Display / Headings:** `Space Grotesk` (600–700), tight controlled tracking (`-0.025em` on `h1`, `-0.015em` on `h2`), `text-wrap: balance`.
-- **Body / UI:** `Plus Jakarta Sans` (400–600), comfortable reading measure (`62ch–72ch`), `line-height: 1.6` for prose, `text-wrap: pretty`.
-- **Numbers & Counters:** `font-variant-numeric: tabular-nums` on all stats, badges, counts, and tables.
-- **Minimum Interface Size:** `13px` (`0.8125rem`) floor across all labels, chips, and captions.
-- **Heading Hierarchy:** Strict `h1 -> h2 -> h3` without skipped levels; single visible `h1` per view.
+## 2. Single Icon System — Phosphor Icons
 
-## 3. Shape, Elevation & Spacing
+- **1 icon family everywhere:** [`@phosphor-icons/web@2.1.2`](https://phosphoricons.com/) (`regular` for UI controls/navigation/badges, `fill` for active saved/completed states), injected once via `assets/site-chrome.js`.
+- **No emoji soup in chrome:** Never mix random emojis (`🎓`, `🎬`, `📌`, `🔎`, `⚡`, `📦`) with UI controls or card badges. Use crisp `ph ph-*` glyphs optically aligned via `.ph { vertical-align: -0.125em; }`.
 
-- **Radii Scale:** `8px` inputs/buttons · `12px` cards/thumbnails · `16px` major panels · `9999px` nav pills & filter chips.
-- **Elevation Discipline:** Define cards with **either** a quiet 1px hairline border **or** a soft neutral shadow — never a thick colored border + wide colored glow shadow together.
-- **Flatten Nested Cards:** Avoid putting bordered cards inside bordered cards inside bordered cards. Use spacing, typography, and `1px` dividers (`border-white/10`) to group related info.
-- **Spacing Rhythm:** Tight gaps within a group (`8px–12px`), generous breathing room between distinct sections (`32px–56px`).
+## 3. Typography
 
-## 4. Motion Craft
+- **Display / Headings:** `Space Grotesk` (600–700), controlled tracking (`-0.025em` on `h1`, `-0.015em` on `h2`), `text-wrap: balance`.
+- **Body / UI:** `Plus Jakarta Sans` (400–600), comfortable reading measure (`65–72ch` via `.mf-prose`), `line-height: 1.65`, `text-wrap: pretty`.
+- **Numbers & Counters:** `font-variant-numeric: tabular-nums` on all counters, metrics, and tables.
+- **Minimum Interface Size:** `13px` (`0.8125rem`) floor.
+- **Heading Hierarchy:** Strict `h1 -> h2 -> h3` without skipped levels.
 
-- **Curves:** `--mf-ease-out: cubic-bezier(0.2, 0, 0, 1)` for UI transitions (`150ms–220ms`).
-- **Tactile Feedback:** Subtle `translateY(-1px)` on hover and `scale(0.98)` on active press for buttons; smooth `translateY(-2px)` on `.card--v2`.
-- **No Decorative Motion:** Never use `animate-ping`, `animate-pulse`, or `animate-bounce` on static badges or status dots.
-- **Reduced Motion:** Full `@media (prefers-reduced-motion: reduce)` override.
+## 4. Motion Craft & Restrained Overdrive
 
-## 5. Anti-Slop Guardrails (Mandatory)
+- **Curve:** Exponential ease-out `--mf-ease-out: cubic-bezier(0.22, 1, 0.36, 1)` (`160ms–220ms`), zero bounce.
+- **GPU-only transitions:** Animate only `transform`, `opacity`, `border-color`, and `background-color` — never `width`, `height`, or `top`.
+- **One deliberate overdrive moment:** Subtle mouse-reactive cinema spotlight (`.mf-hero-spotlight`) strictly inside the Home `#hero-section`, disabled on touch and under `prefers-reduced-motion: reduce`.
 
-1. **No gradient text fills** (`bg-clip-text text-transparent`) on headlines — use solid high-contrast color + weight/size for emphasis.
-2. **No biscuit pills above `h1`** — use plain typographic eyebrows (`13px`, uppercase, subtle tracking, muted/accent text) instead of pill containers above main titles.
-3. **No pulsing status dots** on static labels.
-4. **No colored neon glow shadows** (`shadow-brand-red/30`, `shadow-pink-600/30`, `shadow-indigo-600/20`) on buttons or cards.
-5. **No giant emojis as card covers or filter-pill clutter** — reserve icons for purposeful SVG indicators and clean text labels.
-6. **No stub orphan words on headings** — apply `text-wrap: balance` to headings and `text-wrap: pretty` to paragraphs.
+## 5. Forbidden Patterns (Anti-Slop Guardrails)
+
+1. No gradient text fills (`bg-clip-text text-transparent`) on headlines.
+2. No biscuit pills above `h1` — use plain `.mf-eyebrow` typography.
+3. No colored side-tab borders (`border-l-2` / `border-l-4`) on callouts — use a subtle Phosphor icon + clean typography.
+4. No pulsing status dots (`animate-ping`, `animate-pulse`, `animate-bounce`) on static elements.
+5. No nested cards (`card inside card`) or conflicting border + wide colored glow shadows.
+6. No hardcoded search counts — always derive counts dynamically from the loaded index.

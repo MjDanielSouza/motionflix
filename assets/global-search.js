@@ -79,13 +79,14 @@
       '  <div class="p-4 border-b border-white/10 space-y-3">',
       '    <div class="flex items-center justify-between gap-2">',
       '      <h2 id="mf-gs-title" class="text-[13px] font-bold uppercase tracking-wider text-slate-200 flex items-center gap-2">',
-      '        <span>🔎 Busca Global · Todo o Motionflix</span>',
-      '        <span class="px-2 py-0.5 rounded bg-indigo-500/20 text-indigo-200 border border-indigo-400/35 text-[13px] font-semibold">254 itens</span>',
+      '        <i class="ph ph-magnifying-glass text-[16px] text-indigo-300" aria-hidden="true"></i>',
+      '        <span>Busca Global · Motionflix</span>',
+      '        <span id="mf-gs-total-badge" class="px-2 py-0.5 rounded bg-indigo-500/20 text-indigo-200 border border-indigo-400/35 text-[13px] font-semibold mf-tabular">…</span>',
       '      </h2>',
-      '      <button type="button" id="mf-gs-close" aria-label="Fechar busca global" class="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-white/15 text-slate-200 hover:text-white text-[13px] font-semibold">Esc ✕</button>',
+      '      <button type="button" id="mf-gs-close" aria-label="Fechar busca global" class="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-white/15 text-slate-200 hover:text-white text-[13px] font-semibold inline-flex items-center gap-1"><span>Esc</span><i class="ph ph-x text-[14px]" aria-hidden="true"></i></button>',
       '    </div>',
       '    <div class="relative flex items-center">',
-      '      <svg class="w-4 h-4 text-slate-300 absolute left-3.5 pointer-events-none" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>',
+      '      <i class="ph ph-magnifying-glass text-[16px] text-slate-300 absolute left-3.5 pointer-events-none" aria-hidden="true"></i>',
       '      <input type="search" id="mf-gs-input" autocomplete="off" placeholder="Busque referências, estilos, criadores, Radar IA ou ferramentas..." aria-label="Termo de busca global" class="w-full pl-10 pr-4 py-3 rounded-xl bg-[#0B0C10] border border-[#272A38] focus:border-sky-400 text-sm text-white placeholder-slate-300 focus:outline-none">',
       '    </div>',
       '    <div id="mf-gs-tabs" class="flex items-center gap-1.5 overflow-x-auto pb-0.5 text-[13px]">',
@@ -229,6 +230,11 @@
       return;
     }
 
+    var totalBadge = document.getElementById('mf-gs-total-badge');
+    if (totalBadge) {
+      totalBadge.textContent = cachedIndex.length + ' itens';
+    }
+
     currentResults = searchItems(query);
     var q = (query || '').trim();
 
@@ -240,7 +246,7 @@
 
     status.textContent = q
       ? (currentResults.length + (currentResults.length === 1 ? ' resultado encontrado' : ' resultados exibidos') + ' para "' + q + '"')
-      : 'Sugestões em destaque · Digite para buscar em 254 itens';
+      : ('Sugestões em destaque · Digite para buscar em ' + cachedIndex.length + ' itens');
 
     box.innerHTML = currentResults.map(function (item, idx) {
       var meta = KIND_META[item.kind] || { label: item.kind, cls: 'bg-white/10 text-slate-200 border-white/20' };

@@ -157,13 +157,14 @@
 
   <!-- ==================== HERO BILLBOARD (FEATURED REFERENCE) ==================== -->
   <section id="hero-section" class="relative pt-20 pb-12 sm:pt-28 sm:pb-20 lg:pt-36 lg:pb-28 overflow-hidden">
-    <!-- Hero Background Layer with Backdrop Blur and Cinematic Glow -->
+    <!-- Hero Background Layer + Restrained Mouse-Reactive Spotlight (only in Hero) -->
     <div id="hero-backdrop" class="absolute inset-0 z-0 bg-cover bg-center transition-all duration-700 opacity-35 sm:opacity-45 scale-105 filter blur-xs sm:blur-sm"></div>
+    <div class="mf-hero-spotlight" aria-hidden="true"></div>
     <div class="absolute inset-0 z-0 hero-gradient"></div>
     <div class="absolute inset-0 z-0 bg-gradient-to-t from-brand-dark via-brand-dark/50 to-transparent"></div>
 
     <div class="relative z-10 max-w-[1720px] mx-auto px-4 sm:px-6 lg:px-8">
-      <!-- Quiet Editorial Context Line (replaces heavy pill bar) -->
+      <!-- Quiet Editorial Context Line -->
       <p class="mb-5 text-[13px] text-slate-300 flex flex-wrap items-center gap-x-2.5 gap-y-1">
         <span class="font-semibold text-white">Palácio Mental do Motion Design</span>
         <span class="text-slate-500" aria-hidden="true">·</span>
@@ -172,7 +173,7 @@
 
       <div class="max-w-3xl flex flex-col items-start gap-3.5 sm:gap-4">
         
-        <!-- Clean Inline Eyebrow Metadata (no pulsing dot, no chip soup) -->
+        <!-- Clean Inline Eyebrow Metadata -->
         <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[13px]">
           <span id="hero-type-badge" class="mf-eyebrow text-rose-300">
             Aula em Destaque
@@ -183,7 +184,7 @@
           <span id="hero-duration" class="text-slate-300 font-medium mf-tabular">20 min 39 s</span>
         </div>
 
-        <!-- Hero Title (balanced measure & crisp editorial scale) -->
+        <!-- Hero Title -->
         <h1 id="hero-title" class="font-display font-bold text-3xl sm:text-4xl lg:text-[3.1rem] text-white leading-[1.08] break-words">
           Morph estilo Apple com uma expressão de mola
         </h1>
@@ -202,18 +203,21 @@
           Aula de After Effects em que um ponto vira botão, pílula, card de produto e pílula de status, sempre com keyframes lineares curtos e a expressão de mola inercial de Dan Ebberts. O botão atravessa todos os morphs.
         </p>
 
-        <!-- Techniques Editorial Note (flat left-rule instead of heavy nested card) -->
-        <div class="border-l-2 border-brand-red/75 pl-4 py-0.5 max-w-2xl">
-          <p class="text-[13px] uppercase tracking-wider text-rose-300 font-bold mb-0.5">Técnicas dissecadas</p>
+        <!-- Techniques Editorial Note (icon + subtle top hairline, zero colored side-tab border) -->
+        <div class="pt-3 border-t border-white/10 max-w-2xl space-y-1">
+          <p class="text-[13px] uppercase tracking-wider text-rose-300 font-bold flex items-center gap-1.5">
+            <i class="ph ph-bezier-curve text-[15px]" aria-hidden="true"></i>
+            <span>Técnicas dissecadas</span>
+          </p>
           <p id="hero-techniques" class="text-[13px] sm:text-sm text-slate-300 leading-relaxed line-clamp-2 sm:line-clamp-none">
             mola inercial em keyframes lineares, elemento persistente que atravessa o morph, clique 100-96-100 antes do morph, texto com mola por palavra.
           </p>
         </div>
 
-        <!-- Action Buttons (1 clear primary CTA + calm secondary actions) -->
+        <!-- Action Buttons -->
         <div class="flex flex-wrap items-center gap-2.5 sm:gap-3 pt-1 w-full sm:w-auto">
           <button type="button" id="hero-play-btn" onclick="openModal(currentHeroId)" class="mf-btn-tactile w-full sm:w-auto px-5 sm:px-6 py-3 min-h-[44px] rounded-xl bg-white hover:bg-slate-100 text-brand-dark font-bold text-sm sm:text-[15px] flex items-center justify-center gap-2">
-            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+            <i class="ph-fill ph-play text-[16px]" aria-hidden="true"></i>
             <span>Assistir / Abrir Referência</span>
           </button>
 
@@ -227,7 +231,7 @@
             </button>
 
             <button type="button" onclick="randomHero()" class="mf-btn-tactile px-3.5 py-2.5 min-h-[44px] rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-[13px] text-slate-200 hover:text-white flex items-center gap-1.5" title="Alternar Destaque" aria-label="Sortear outro destaque na vitrine">
-              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
+              <i class="ph ph-shuffle text-[16px]" aria-hidden="true"></i>
               <span class="hidden xs:inline">Outro destaque</span>
             </button>
           </div>
@@ -244,31 +248,32 @@
     <div id="home-view" class="space-y-8 sm:space-y-12 transition-all duration-300">
       
       <!-- Quick Filter Pills Bar: STRICT TUTORIALS & EXAMPLES -->
-      <div class="flex items-center gap-2 overflow-x-auto pb-2 pt-1 border-b border-white/5 no-scrollbar -mx-3 px-3 sm:mx-0 sm:px-0">
+      <div class="flex items-center gap-2 overflow-x-auto pb-2 pt-1 border-b border-white/10 no-scrollbar -mx-3 px-3 sm:mx-0 sm:px-0">
         <span class="text-[13px] uppercase font-bold text-slate-300 whitespace-nowrap pl-1">Filtrar:</span>
-        <button type="button" onclick="filterByType('all')" class="type-pill active px-3.5 py-1.5 rounded-full text-[13px] font-semibold bg-brand-red text-white transition-all whitespace-nowrap">Todos (126)</button>
-        <button type="button" onclick="filterByType('Tutorial')" class="type-pill px-3.5 py-1.5 rounded-full text-[13px] font-semibold bg-indigo-950/80 text-indigo-200 border border-indigo-600/60 hover:bg-indigo-900 transition-all whitespace-nowrap">🎓 Apenas Tutoriais (44)</button>
-        <button type="button" onclick="filterByType('Exemplo')" class="type-pill px-3.5 py-1.5 rounded-full text-[13px] font-semibold bg-amber-950/80 text-amber-200 border border-amber-600/60 hover:bg-amber-900 transition-all whitespace-nowrap">🎬 Apenas Exemplos (76)</button>
-        <span class="text-slate-500" aria-hidden="true">|</span>
-        <button type="button" onclick="filterByStyle('Apple claro')" class="style-pill px-3.5 py-1.5 rounded-full text-[13px] font-semibold bg-brand-card hover:bg-brand-cardHover text-slate-200 border border-brand-border transition-all whitespace-nowrap">Estilo Apple</button>
-        <button type="button" onclick="filterByStyle('SaaS')" class="style-pill px-3.5 py-1.5 rounded-full text-[13px] font-semibold bg-brand-card hover:bg-brand-cardHover text-slate-200 border border-brand-border transition-all whitespace-nowrap">SaaS</button>
-        <button type="button" onclick="filterByStyle('Sound design')" class="style-pill px-3.5 py-1.5 rounded-full text-[13px] font-semibold bg-brand-card hover:bg-brand-cardHover text-slate-200 border border-brand-border transition-all whitespace-nowrap">Sound Design</button>
-        <button type="button" onclick="filterByStyle('3D')" class="style-pill px-3.5 py-1.5 rounded-full text-[13px] font-semibold bg-brand-card hover:bg-brand-cardHover text-slate-200 border border-brand-border transition-all whitespace-nowrap">3D &amp; Neon</button>
-        <button type="button" onclick="filterByPlatform('Pinterest')" class="style-pill px-3.5 py-1.5 rounded-full text-[13px] font-semibold bg-rose-950/60 text-rose-200 border border-rose-700/60 hover:bg-rose-900 transition-all whitespace-nowrap">📌 Pranchas Pinterest</button>
+        <button type="button" onclick="filterByType('all')" class="mf-btn-tactile type-pill active px-3.5 py-1.5 rounded-full text-[13px] font-semibold bg-brand-red text-white whitespace-nowrap mf-tabular">Todos (126)</button>
+        <button type="button" onclick="filterByType('Tutorial')" class="mf-btn-tactile type-pill px-3.5 py-1.5 rounded-full text-[13px] font-semibold bg-indigo-950/70 text-indigo-200 border border-indigo-500/40 hover:bg-indigo-900/70 whitespace-nowrap inline-flex items-center gap-1.5 mf-tabular"><i class="ph ph-graduation-cap text-[15px]" aria-hidden="true"></i><span>Apenas Tutoriais (44)</span></button>
+        <button type="button" onclick="filterByType('Exemplo')" class="mf-btn-tactile type-pill px-3.5 py-1.5 rounded-full text-[13px] font-semibold bg-amber-950/70 text-amber-200 border border-amber-500/40 hover:bg-amber-900/70 whitespace-nowrap inline-flex items-center gap-1.5 mf-tabular"><i class="ph ph-play-circle text-[15px]" aria-hidden="true"></i><span>Apenas Exemplos (76)</span></button>
+        <span class="text-slate-600" aria-hidden="true">|</span>
+        <button type="button" onclick="filterByStyle('Apple claro')" class="mf-btn-tactile style-pill px-3.5 py-1.5 rounded-full text-[13px] font-semibold bg-brand-card hover:bg-brand-cardHover text-slate-200 border border-white/10 whitespace-nowrap">Estilo Apple</button>
+        <button type="button" onclick="filterByStyle('SaaS')" class="mf-btn-tactile style-pill px-3.5 py-1.5 rounded-full text-[13px] font-semibold bg-brand-card hover:bg-brand-cardHover text-slate-200 border border-white/10 whitespace-nowrap">SaaS</button>
+        <button type="button" onclick="filterByStyle('Sound design')" class="mf-btn-tactile style-pill px-3.5 py-1.5 rounded-full text-[13px] font-semibold bg-brand-card hover:bg-brand-cardHover text-slate-200 border border-white/10 whitespace-nowrap">Sound Design</button>
+        <button type="button" onclick="filterByStyle('3D')" class="mf-btn-tactile style-pill px-3.5 py-1.5 rounded-full text-[13px] font-semibold bg-brand-card hover:bg-brand-cardHover text-slate-200 border border-white/10 whitespace-nowrap">3D &amp; Neon</button>
+        <button type="button" onclick="filterByPlatform('Pinterest')" class="mf-btn-tactile style-pill px-3.5 py-1.5 rounded-full text-[13px] font-semibold bg-rose-950/50 text-rose-200 border border-rose-500/35 hover:bg-rose-900/60 whitespace-nowrap inline-flex items-center gap-1.5"><i class="ph ph-push-pin text-[15px]" aria-hidden="true"></i><span>Pranchas Pinterest</span></button>
       </div>
 
       <!-- CAROUSEL 1: MASTERCLASS TUTORIALS -->
       <section class="space-y-2.5 sm:space-y-3" aria-label="Tutoriais e Aulas Práticas">
         <div class="flex items-center justify-between">
-          <div class="flex items-center gap-2">
-            <h2 class="font-display font-bold text-lg sm:text-2xl text-white flex items-center gap-1.5 sm:gap-2">
-              <span class="text-indigo-400" aria-hidden="true">🎓</span> Tutoriais &amp; Aulas Práticas
+          <div class="flex items-center gap-2.5">
+            <h2 class="font-display font-bold text-lg sm:text-2xl text-white flex items-center gap-2">
+              <i class="ph ph-graduation-cap text-indigo-300 text-[22px]" aria-hidden="true"></i>
+              <span>Tutoriais &amp; Aulas Práticas</span>
             </h2>
-            <span class="text-[13px] px-2.5 py-0.5 rounded bg-indigo-500/20 text-indigo-200 font-semibold border border-indigo-400/35 hidden md:inline">Passo a Passo de After Effects &amp; Técnicas</span>
+            <span class="text-[13px] px-2.5 py-0.5 rounded-md bg-white/5 text-slate-300 font-medium border border-white/10 hidden md:inline">After Effects &amp; Técnicas</span>
           </div>
           <div class="hidden sm:flex items-center gap-2">
-            <button type="button" onclick="scrollRow('carousel-tutorials', -600)" aria-label="Rolar Tutoriais e Aulas Práticas para a esquerda" class="w-9 h-9 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">‹</button>
-            <button type="button" onclick="scrollRow('carousel-tutorials', 600)" aria-label="Rolar Tutoriais e Aulas Práticas para a direita" class="w-9 h-9 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">›</button>
+            <button type="button" onclick="scrollRow('carousel-tutorials', -600)" aria-label="Rolar Tutoriais e Aulas Práticas para a esquerda" class="mf-btn-tactile w-9 h-9 rounded-full bg-brand-card border border-white/10 hover:bg-brand-red text-white flex items-center justify-center"><i class="ph ph-caret-left text-[16px]" aria-hidden="true"></i></button>
+            <button type="button" onclick="scrollRow('carousel-tutorials', 600)" aria-label="Rolar Tutoriais e Aulas Práticas para a direita" class="mf-btn-tactile w-9 h-9 rounded-full bg-brand-card border border-white/10 hover:bg-brand-red text-white flex items-center justify-center"><i class="ph ph-caret-right text-[16px]" aria-hidden="true"></i></button>
           </div>
         </div>
         <div id="carousel-tutorials" class="carousel-row flex gap-3 sm:gap-4 overflow-x-auto py-2 sm:py-3 -mx-3 px-3 sm:mx-0 sm:px-0">
@@ -279,15 +284,16 @@
       <!-- CAROUSEL 2: TOP MOTION EXAMPLES -->
       <section class="space-y-2.5 sm:space-y-3" aria-label="Exemplos em Alta no Motion Design">
         <div class="flex items-center justify-between">
-          <div class="flex items-center gap-2">
-            <h2 class="font-display font-bold text-lg sm:text-2xl text-white flex items-center gap-1.5 sm:gap-2">
-              <span class="text-brand-red" aria-hidden="true">🔥</span> Exemplos em Alta no Motion Design
+          <div class="flex items-center gap-2.5">
+            <h2 class="font-display font-bold text-lg sm:text-2xl text-white flex items-center gap-2">
+              <i class="ph ph-flame text-rose-400 text-[22px]" aria-hidden="true"></i>
+              <span>Exemplos em Alta no Motion Design</span>
             </h2>
-            <span class="text-[13px] px-2.5 py-0.5 rounded bg-amber-500/20 text-amber-200 font-semibold border border-amber-400/35 hidden md:inline">Comerciais Reais, UI Edits &amp; Openers</span>
+            <span class="text-[13px] px-2.5 py-0.5 rounded-md bg-white/5 text-slate-300 font-medium border border-white/10 hidden md:inline">Comerciais, UI Edits &amp; Openers</span>
           </div>
           <div class="hidden sm:flex items-center gap-2">
-            <button type="button" onclick="scrollRow('carousel-popular', -600)" aria-label="Rolar Exemplos em Alta para a esquerda" class="w-9 h-9 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">‹</button>
-            <button type="button" onclick="scrollRow('carousel-popular', 600)" aria-label="Rolar Exemplos em Alta para a direita" class="w-9 h-9 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">›</button>
+            <button type="button" onclick="scrollRow('carousel-popular', -600)" aria-label="Rolar Exemplos em Alta para a esquerda" class="mf-btn-tactile w-9 h-9 rounded-full bg-brand-card border border-white/10 hover:bg-brand-red text-white flex items-center justify-center"><i class="ph ph-caret-left text-[16px]" aria-hidden="true"></i></button>
+            <button type="button" onclick="scrollRow('carousel-popular', 600)" aria-label="Rolar Exemplos em Alta para a direita" class="mf-btn-tactile w-9 h-9 rounded-full bg-brand-card border border-white/10 hover:bg-brand-red text-white flex items-center justify-center"><i class="ph ph-caret-right text-[16px]" aria-hidden="true"></i></button>
           </div>
         </div>
         <div id="carousel-popular" class="carousel-row flex gap-3 sm:gap-4 overflow-x-auto py-2 sm:py-3 -mx-3 px-3 sm:mx-0 sm:px-0">
@@ -298,15 +304,16 @@
       <!-- CAROUSEL 3: APPLE LIGHT & UI MOTION -->
       <section class="space-y-2.5 sm:space-y-3" aria-label="UI Motion e Estilo Apple">
         <div class="flex items-center justify-between">
-          <div class="flex items-center gap-2">
-            <h2 class="font-display font-bold text-lg sm:text-2xl text-white flex items-center gap-1.5 sm:gap-2">
-              <span class="text-cyan-400" aria-hidden="true">📱</span> UI Motion &amp; Estilo Apple
+          <div class="flex items-center gap-2.5">
+            <h2 class="font-display font-bold text-lg sm:text-2xl text-white flex items-center gap-2">
+              <i class="ph ph-device-mobile text-sky-300 text-[22px]" aria-hidden="true"></i>
+              <span>UI Motion &amp; Estilo Apple</span>
             </h2>
-            <span class="text-[13px] px-2.5 py-0.5 rounded bg-white/10 text-slate-200 font-semibold hidden md:inline">Dynamic Island, Vidro Líquido &amp; Molas</span>
+            <span class="text-[13px] px-2.5 py-0.5 rounded-md bg-white/5 text-slate-300 font-medium border border-white/10 hidden md:inline">Dynamic Island, Vidro &amp; Molas</span>
           </div>
           <div class="hidden sm:flex items-center gap-2">
-            <button type="button" onclick="scrollRow('carousel-apple', -600)" aria-label="Rolar UI Motion e Estilo Apple para a esquerda" class="w-9 h-9 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">‹</button>
-            <button type="button" onclick="scrollRow('carousel-apple', 600)" aria-label="Rolar UI Motion e Estilo Apple para a direita" class="w-9 h-9 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">›</button>
+            <button type="button" onclick="scrollRow('carousel-apple', -600)" aria-label="Rolar UI Motion e Estilo Apple para a esquerda" class="mf-btn-tactile w-9 h-9 rounded-full bg-brand-card border border-white/10 hover:bg-brand-red text-white flex items-center justify-center"><i class="ph ph-caret-left text-[16px]" aria-hidden="true"></i></button>
+            <button type="button" onclick="scrollRow('carousel-apple', 600)" aria-label="Rolar UI Motion e Estilo Apple para a direita" class="mf-btn-tactile w-9 h-9 rounded-full bg-brand-card border border-white/10 hover:bg-brand-red text-white flex items-center justify-center"><i class="ph ph-caret-right text-[16px]" aria-hidden="true"></i></button>
           </div>
         </div>
         <div id="carousel-apple" class="carousel-row flex gap-3 sm:gap-4 overflow-x-auto py-2 sm:py-3 -mx-3 px-3 sm:mx-0 sm:px-0">
@@ -317,15 +324,16 @@
       <!-- CAROUSEL 4: SAAS & EXPLAINERS -->
       <section class="space-y-2.5 sm:space-y-3" aria-label="SaaS e Vídeos de Produto">
         <div class="flex items-center justify-between">
-          <div class="flex items-center gap-2">
-            <h2 class="font-display font-bold text-lg sm:text-2xl text-white flex items-center gap-1.5 sm:gap-2">
-              <span class="text-emerald-400" aria-hidden="true">⚡</span> SaaS &amp; Vídeos de Produto
+          <div class="flex items-center gap-2.5">
+            <h2 class="font-display font-bold text-lg sm:text-2xl text-white flex items-center gap-2">
+              <i class="ph ph-browsers text-emerald-300 text-[22px]" aria-hidden="true"></i>
+              <span>SaaS &amp; Vídeos de Produto</span>
             </h2>
-            <span class="text-[13px] px-2.5 py-0.5 rounded bg-white/10 text-slate-200 font-semibold hidden md:inline">Morphings contínuos e interfaces vivas</span>
+            <span class="text-[13px] px-2.5 py-0.5 rounded-md bg-white/5 text-slate-300 font-medium border border-white/10 hidden md:inline">Morphings contínuos e interfaces vivas</span>
           </div>
           <div class="hidden sm:flex items-center gap-2">
-            <button type="button" onclick="scrollRow('carousel-saas', -600)" aria-label="Rolar SaaS e Vídeos de Produto para a esquerda" class="w-9 h-9 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">‹</button>
-            <button type="button" onclick="scrollRow('carousel-saas', 600)" aria-label="Rolar SaaS e Vídeos de Produto para a direita" class="w-9 h-9 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">›</button>
+            <button type="button" onclick="scrollRow('carousel-saas', -600)" aria-label="Rolar SaaS e Vídeos de Produto para a esquerda" class="mf-btn-tactile w-9 h-9 rounded-full bg-brand-card border border-white/10 hover:bg-brand-red text-white flex items-center justify-center"><i class="ph ph-caret-left text-[16px]" aria-hidden="true"></i></button>
+            <button type="button" onclick="scrollRow('carousel-saas', 600)" aria-label="Rolar SaaS e Vídeos de Produto para a direita" class="mf-btn-tactile w-9 h-9 rounded-full bg-brand-card border border-white/10 hover:bg-brand-red text-white flex items-center justify-center"><i class="ph ph-caret-right text-[16px]" aria-hidden="true"></i></button>
           </div>
         </div>
         <div id="carousel-saas" class="carousel-row flex gap-3 sm:gap-4 overflow-x-auto py-2 sm:py-3 -mx-3 px-3 sm:mx-0 sm:px-0">
@@ -336,15 +344,16 @@
       <!-- CAROUSEL 5: 3D & NEON DARK -->
       <section class="space-y-2.5 sm:space-y-3" aria-label="3D, Hologramas e Escuro com Neon">
         <div class="flex items-center justify-between">
-          <div class="flex items-center gap-2">
-            <h2 class="font-display font-bold text-lg sm:text-2xl text-white flex items-center gap-1.5 sm:gap-2">
-              <span class="text-purple-400" aria-hidden="true">✨</span> 3D, Hologramas &amp; Escuro com Neon
+          <div class="flex items-center gap-2.5">
+            <h2 class="font-display font-bold text-lg sm:text-2xl text-white flex items-center gap-2">
+              <i class="ph ph-cube text-violet-300 text-[22px]" aria-hidden="true"></i>
+              <span>3D, Hologramas &amp; Escuro com Neon</span>
             </h2>
-            <span class="text-[13px] px-2.5 py-0.5 rounded bg-white/10 text-slate-200 font-semibold hidden md:inline">Brilho volumétrico, Blender e After Effects</span>
+            <span class="text-[13px] px-2.5 py-0.5 rounded-md bg-white/5 text-slate-300 font-medium border border-white/10 hidden md:inline">Brilho volumétrico, Blender e After Effects</span>
           </div>
           <div class="hidden sm:flex items-center gap-2">
-            <button type="button" onclick="scrollRow('carousel-3d', -600)" aria-label="Rolar 3D, Hologramas e Neon para a esquerda" class="w-9 h-9 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">‹</button>
-            <button type="button" onclick="scrollRow('carousel-3d', 600)" aria-label="Rolar 3D, Hologramas e Neon para a direita" class="w-9 h-9 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">›</button>
+            <button type="button" onclick="scrollRow('carousel-3d', -600)" aria-label="Rolar 3D, Hologramas e Neon para a esquerda" class="mf-btn-tactile w-9 h-9 rounded-full bg-brand-card border border-white/10 hover:bg-brand-red text-white flex items-center justify-center"><i class="ph ph-caret-left text-[16px]" aria-hidden="true"></i></button>
+            <button type="button" onclick="scrollRow('carousel-3d', 600)" aria-label="Rolar 3D, Hologramas e Neon para a direita" class="mf-btn-tactile w-9 h-9 rounded-full bg-brand-card border border-white/10 hover:bg-brand-red text-white flex items-center justify-center"><i class="ph ph-caret-right text-[16px]" aria-hidden="true"></i></button>
           </div>
         </div>
         <div id="carousel-3d" class="carousel-row flex gap-3 sm:gap-4 overflow-x-auto py-2 sm:py-3 -mx-3 px-3 sm:mx-0 sm:px-0">
@@ -355,15 +364,16 @@
       <!-- CAROUSEL 6: AI MOTION -->
       <section class="space-y-2.5 sm:space-y-3" aria-label="Motion com Inteligência Artificial">
         <div class="flex items-center justify-between">
-          <div class="flex items-center gap-2">
-            <h2 class="font-display font-bold text-lg sm:text-2xl text-white flex items-center gap-1.5 sm:gap-2">
-              <span class="text-teal-400" aria-hidden="true">🤖</span> Motion com Inteligência Artificial
+          <div class="flex items-center gap-2.5">
+            <h2 class="font-display font-bold text-lg sm:text-2xl text-white flex items-center gap-2">
+              <i class="ph ph-sparkle text-teal-300 text-[22px]" aria-hidden="true"></i>
+              <span>Motion com Inteligência Artificial</span>
             </h2>
-            <span class="text-[13px] px-2.5 py-0.5 rounded bg-white/10 text-slate-200 font-semibold hidden md:inline">Tutoriais e Exemplos com Higgsfield, Seedance e Remotion</span>
+            <span class="text-[13px] px-2.5 py-0.5 rounded-md bg-white/5 text-slate-300 font-medium border border-white/10 hidden md:inline">Higgsfield, Seedance e Remotion</span>
           </div>
           <div class="hidden sm:flex items-center gap-2">
-            <button type="button" onclick="scrollRow('carousel-ia', -600)" aria-label="Rolar Motion com IA para a esquerda" class="w-9 h-9 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">‹</button>
-            <button type="button" onclick="scrollRow('carousel-ia', 600)" aria-label="Rolar Motion com IA para a direita" class="w-9 h-9 rounded-full bg-brand-card border border-brand-border hover:bg-brand-red text-white flex items-center justify-center transition-colors">›</button>
+            <button type="button" onclick="scrollRow('carousel-ia', -600)" aria-label="Rolar Motion com IA para a esquerda" class="mf-btn-tactile w-9 h-9 rounded-full bg-brand-card border border-white/10 hover:bg-brand-red text-white flex items-center justify-center"><i class="ph ph-caret-left text-[16px]" aria-hidden="true"></i></button>
+            <button type="button" onclick="scrollRow('carousel-ia', 600)" aria-label="Rolar Motion com IA para a direita" class="mf-btn-tactile w-9 h-9 rounded-full bg-brand-card border border-white/10 hover:bg-brand-red text-white flex items-center justify-center"><i class="ph ph-caret-right text-[16px]" aria-hidden="true"></i></button>
           </div>
         </div>
         <div id="carousel-ia" class="carousel-row flex gap-3 sm:gap-4 overflow-x-auto py-2 sm:py-3 -mx-3 px-3 sm:mx-0 sm:px-0">
@@ -371,17 +381,17 @@
         </div>
       </section>
 
-      <!-- EXPLORAR MAIS COLEÇÕES (acesso rápido ao conteúdo completo no Showcase) -->
-      <section aria-label="Explorar mais coleções" class="rounded-2xl bg-brand-card/90 border border-brand-border p-5 sm:p-6 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+      <!-- EXPLORAR MAIS COLEÇÕES -->
+      <section aria-label="Explorar mais coleções" class="rounded-2xl bg-brand-card border border-white/10 p-5 sm:p-6 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
         <div class="space-y-1">
           <h2 class="font-display font-bold text-lg sm:text-xl text-white">Quer mergulhar fundo nas 126 referências?</h2>
           <p class="text-[13px] sm:text-sm text-slate-300">Sound Design, Pranchas Pinterest e todos os 17 estilos visuais estão organizados com filtros rápidos no Catálogo.</p>
         </div>
         <div class="flex flex-wrap items-center gap-2">
-          <button type="button" onclick="openShowcaseWithStyle('Sound design')" class="px-3.5 py-2 min-h-[42px] rounded-xl bg-white/5 hover:bg-white/15 border border-white/15 text-[13px] font-semibold text-slate-100 transition-colors">🎧 Sound Design</button>
-          <button type="button" onclick="filterByPlatform('Pinterest')" class="px-3.5 py-2 min-h-[42px] rounded-xl bg-rose-950/60 hover:bg-rose-900 border border-rose-700/60 text-[13px] font-semibold text-rose-100 transition-colors">📌 Pranchas Pinterest</button>
-          <button type="button" onclick="showStylesView()" class="px-3.5 py-2 min-h-[42px] rounded-xl bg-indigo-500/15 hover:bg-indigo-500/25 border border-indigo-400/35 text-[13px] font-semibold text-indigo-100 transition-colors">🎨 Todos os 17 Estilos</button>
-          <button type="button" onclick="showCatalogView()" class="px-4 py-2 min-h-[42px] rounded-xl bg-brand-red hover:bg-rose-600 text-[13px] font-bold text-white shadow-md shadow-brand-red/25 transition-colors">Explorar Catálogo (126) →</button>
+          <button type="button" onclick="openShowcaseWithStyle('Sound design')" class="mf-btn-tactile px-3.5 py-2 min-h-[42px] rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-[13px] font-semibold text-slate-100 inline-flex items-center gap-1.5"><i class="ph ph-waveform text-[15px]" aria-hidden="true"></i><span>Sound Design</span></button>
+          <button type="button" onclick="filterByPlatform('Pinterest')" class="mf-btn-tactile px-3.5 py-2 min-h-[42px] rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-[13px] font-semibold text-rose-200 inline-flex items-center gap-1.5"><i class="ph ph-push-pin text-[15px]" aria-hidden="true"></i><span>Pranchas Pinterest</span></button>
+          <button type="button" onclick="showStylesView()" class="mf-btn-tactile px-3.5 py-2 min-h-[42px] rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-[13px] font-semibold text-indigo-200 inline-flex items-center gap-1.5"><i class="ph ph-palette text-[15px]" aria-hidden="true"></i><span>Todos os 17 Estilos</span></button>
+          <button type="button" onclick="showCatalogView()" class="mf-btn-tactile px-4 py-2 min-h-[42px] rounded-xl bg-brand-red hover:bg-brand-hoverRed text-[13px] font-bold text-white inline-flex items-center gap-1.5"><span>Explorar Catálogo (126)</span><span aria-hidden="true">→</span></button>
         </div>
       </section>
 
@@ -489,9 +499,9 @@
         <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
           <div>
             <h2 id="grid-view-title" class="font-display font-bold text-xl sm:text-2xl text-white flex items-center gap-2">
-              <span aria-hidden="true">🎬</span>
+              <i class="ph ph-film-strip text-rose-400 text-[22px]" aria-hidden="true"></i>
               <span>Catálogo Geral · Explorar</span>
-              <span id="grid-count-badge" class="text-[13px] px-2.5 py-0.5 rounded-full bg-brand-red text-white font-bold">126</span>
+              <span id="grid-count-badge" class="text-[13px] px-2.5 py-0.5 rounded-full bg-brand-red text-white font-bold mf-tabular">126</span>
             </h2>
             <p id="grid-view-subtitle" class="text-[13px] text-slate-300 mt-1">Explore e filtre todas as aulas e exemplos práticos em uma única grade.</p>
           </div>
@@ -1855,7 +1865,9 @@
       ).join('');
 
       const typeBadgeClass = item.type === 'Tutorial' ? 'bg-indigo-600/95 text-white' : 'bg-amber-600/95 text-white';
-      const typeLabel = item.type === 'Tutorial' ? '🎓 Tutorial' : '🎬 Exemplo';
+      const typeLabel = item.type === 'Tutorial'
+        ? '<i class="ph ph-graduation-cap text-[14px]" aria-hidden="true"></i><span>Tutorial</span>'
+        : '<i class="ph ph-play-circle text-[14px]" aria-hidden="true"></i><span>Exemplo</span>';
       const safeAlt = (`Capa da referência: ${item.title || ''} por ${item.creator || 'Motionflix'}`).replace(/"/g, '&quot;');
       const safeCreatorJs = (item.creator || '').replace(/'/g, "\\'");
       const sourceLinkHtml = item.url
@@ -1877,23 +1889,23 @@
       };
 
       if (isGrid) {
-        // Variante .card--v2 (Fase 2 · Showcase): menos ruído sobre a imagem, 2 tags visíveis, descrição em 2 linhas, card inteiro clicável
+        // Variante .card--v2 (Fase 2 · Showcase)
         card.className = 'card--v2 group relative w-full rounded-2xl overflow-hidden cursor-pointer flex flex-col';
         card.innerHTML = `
           <div class="card--v2__thumb w-full flex items-center justify-center shrink-0">
             ${thumbUrl ? `
-              <img src="${thumbUrl}" alt="${safeAlt}" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+              <img src="${thumbUrl}" alt="${safeAlt}" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500">
             ` : `
-              <div class="w-full h-full bg-gradient-to-br from-indigo-950 via-slate-900 to-rose-950 flex flex-col items-center justify-center p-3 text-center">
-                <span class="text-2xl mb-1" aria-hidden="true">${getPlatformIcon(item.platform)}</span>
+              <div class="w-full h-full mf-editorial-cover flex flex-col items-center justify-center p-3 text-center">
+                <span class="text-2xl mb-1 text-slate-300" aria-hidden="true">${getPlatformIcon(item.platform)}</span>
                 <span class="text-[13px] font-bold text-slate-200 uppercase tracking-wider line-clamp-1">${item.creator}</span>
               </div>
             `}
             <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
-            <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full ${typeBadgeClass} text-[13px] font-bold backdrop-blur-sm shadow">${typeLabel}</span>
+            <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-md ${typeBadgeClass} text-[13px] font-bold backdrop-blur-sm shadow inline-flex items-center gap-1">${typeLabel}</span>
             <div class="absolute top-2.5 right-2.5 flex items-center gap-1">
-              ${isCompleted ? '<span class="w-6 h-6 rounded-full bg-emerald-600 text-white flex items-center justify-center text-[13px] font-bold shadow" title="Estudada" aria-label="Referência estudada">✓</span>' : ''}
-              ${isSaved ? '<span class="w-6 h-6 rounded-full bg-brand-red text-white flex items-center justify-center text-[13px] font-bold shadow" title="Salva na Lista" aria-label="Referência salva na lista">★</span>' : ''}
+              ${isCompleted ? '<span class="w-6 h-6 rounded-full bg-emerald-600 text-white flex items-center justify-center shadow" title="Estudada" aria-label="Referência estudada"><i class="ph-fill ph-check-circle text-[15px]" aria-hidden="true"></i></span>' : ''}
+              ${isSaved ? '<span class="w-6 h-6 rounded-full bg-brand-red text-white flex items-center justify-center shadow" title="Salva na Lista" aria-label="Referência salva na lista"><i class="ph-fill ph-bookmark-simple text-[14px]" aria-hidden="true"></i></span>' : ''}
             </div>
             <div class="absolute bottom-2 left-2.5 z-10">
               ${getPlatformBadge(item.platform)}
@@ -1917,11 +1929,11 @@
                 ${styleTags}
               </div>
               <div class="flex items-center gap-0.5 shrink-0">
-                <button type="button" onclick="toggleSave(${item.id}); event.stopPropagation();" class="card-action-btn p-2 rounded-lg hover:bg-white/10 text-slate-300 hover:text-white transition-colors" title="Salvar na Minha Lista" aria-label="${isSaved ? 'Remover dos salvos' : 'Salvar na Minha Lista'}">
-                  <svg class="w-4 h-4 ${isSaved ? 'text-brand-red fill-current' : ''}" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z"></path></svg>
+                <button type="button" onclick="toggleSave(${item.id}); event.stopPropagation();" class="card-action-btn p-2 rounded-lg hover:bg-white/10 ${isSaved ? 'text-brand-red' : 'text-slate-300 hover:text-white'} transition-colors" title="Salvar na Minha Lista" aria-label="${isSaved ? 'Remover dos salvos' : 'Salvar na Minha Lista'}">
+                  <i class="${isSaved ? 'ph-fill' : 'ph'} ph-bookmark-simple text-[16px]" aria-hidden="true"></i>
                 </button>
-                <button type="button" onclick="toggleComplete(${item.id}); event.stopPropagation();" class="card-action-btn p-2 rounded-lg hover:bg-white/10 text-slate-300 hover:text-emerald-300 transition-colors" title="Marcar como Estudado" aria-label="${isCompleted ? 'Desmarcar como estudado' : 'Marcar como estudado'}">
-                  <svg class="w-4 h-4 ${isCompleted ? 'text-emerald-400' : ''}" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                <button type="button" onclick="toggleComplete(${item.id}); event.stopPropagation();" class="card-action-btn p-2 rounded-lg hover:bg-white/10 ${isCompleted ? 'text-emerald-400' : 'text-slate-300 hover:text-emerald-300'} transition-colors" title="Marcar como Estudado" aria-label="${isCompleted ? 'Desmarcar como estudado' : 'Marcar como estudado'}">
+                  <i class="${isCompleted ? 'ph-fill' : 'ph'} ph-check-circle text-[17px]" aria-hidden="true"></i>
                 </button>
               </div>
             </div>
@@ -1930,16 +1942,16 @@
         return card;
       }
 
-      // Variante original nos carrosséis da Home (rodando em paralelo com .card--v2 do Showcase)
-      card.className = 'group relative flex-none w-[230px] xs:w-[260px] sm:w-[280px] md:w-[300px] carousel-item rounded-xl bg-brand-card border border-brand-border/70 hover:border-brand-red overflow-hidden cursor-pointer transition-all duration-300 card-hover-effect flex flex-col';
+      // Variante nos carrosséis da Home
+      card.className = 'card--v2 group relative flex-none w-[230px] xs:w-[260px] sm:w-[280px] md:w-[300px] carousel-item rounded-xl overflow-hidden cursor-pointer flex flex-col';
 
       card.innerHTML = `
         <div class="relative w-full aspect-video bg-slate-900 overflow-hidden flex items-center justify-center shrink-0">
           ${thumbUrl ? `
-            <img src="${thumbUrl}" alt="${safeAlt}" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">
+            <img src="${thumbUrl}" alt="${safeAlt}" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500">
           ` : `
-            <div class="w-full h-full bg-gradient-to-br from-indigo-950 via-slate-900 to-rose-950 flex flex-col items-center justify-center p-3 text-center">
-              <span class="text-xl sm:text-2xl mb-1" aria-hidden="true">${getPlatformIcon(item.platform)}</span>
+            <div class="w-full h-full mf-editorial-cover flex flex-col items-center justify-center p-3 text-center">
+              <span class="text-xl sm:text-2xl mb-1 text-slate-300" aria-hidden="true">${getPlatformIcon(item.platform)}</span>
               <span class="text-[13px] font-bold text-slate-200 uppercase tracking-wider line-clamp-1">${item.creator}</span>
             </div>
           `}
@@ -1948,45 +1960,46 @@
 
           <!-- Badges on Poster -->
           <div class="absolute top-2 left-2 flex items-center gap-1 z-10">
-            <span class="px-2 py-0.5 rounded ${typeBadgeClass} text-[13px] font-bold uppercase tracking-wider backdrop-blur-sm shadow">${typeLabel}</span>
-            <span class="px-2 py-0.5 rounded bg-brand-dark/90 backdrop-blur-sm text-[13px] font-mono font-bold text-slate-200 border border-white/15">#${item.id}</span>
+            <span class="px-2 py-0.5 rounded-md ${typeBadgeClass} text-[13px] font-bold uppercase tracking-wider backdrop-blur-sm shadow inline-flex items-center gap-1">${typeLabel}</span>
+            <span class="px-2 py-0.5 rounded-md bg-brand-dark/90 backdrop-blur-sm text-[13px] font-mono font-bold text-slate-200 border border-white/15 mf-tabular">#${item.id}</span>
           </div>
 
           <div class="absolute top-2 right-2 flex items-center gap-1 z-10">
-            ${isCompleted ? '<span class="w-6 h-6 rounded-full bg-emerald-600 text-white flex items-center justify-center text-[13px] font-bold shadow" title="Estudada" aria-label="Referência estudada">✓</span>' : ''}
-            ${isSaved ? '<span class="w-6 h-6 rounded-full bg-brand-red text-white flex items-center justify-center text-[13px] font-bold shadow" title="Salva na Lista" aria-label="Referência salva na lista">★</span>' : ''}
+            ${isCompleted ? '<span class="w-6 h-6 rounded-full bg-emerald-600 text-white flex items-center justify-center shadow" title="Estudada" aria-label="Referência estudada"><i class="ph-fill ph-check-circle text-[15px]" aria-hidden="true"></i></span>' : ''}
+            ${isSaved ? '<span class="w-6 h-6 rounded-full bg-brand-red text-white flex items-center justify-center shadow" title="Salva na Lista" aria-label="Referência salva na lista"><i class="ph-fill ph-bookmark-simple text-[14px]" aria-hidden="true"></i></span>' : ''}
           </div>
 
           <div class="absolute bottom-1.5 left-2 right-2 flex items-center justify-between text-[13px] text-slate-200 z-10 font-medium">
             ${getPlatformBadge(item.platform)}
-            <span class="shrink-0 text-[13px] bg-black/80 px-2 py-0.5 rounded backdrop-blur-sm text-slate-100 font-mono">${item.date || item.duration || item.aspect || ''}</span>
+            <span class="shrink-0 text-[13px] bg-black/80 px-2 py-0.5 rounded backdrop-blur-sm text-slate-100 font-mono mf-tabular">${item.date || item.duration || item.aspect || ''}</span>
           </div>
         </div>
 
         <div class="p-3.5 flex flex-col justify-between flex-1 space-y-2">
           <div class="space-y-1">
             <div class="flex items-center justify-between gap-2">
-              <button type="button" onclick="openCreatorProfileModal('${safeCreatorJs}'); event.stopPropagation();" class="card-action-btn text-[13px] font-bold text-rose-300 hover:text-white uppercase tracking-wider flex items-center gap-1 line-clamp-1 text-left transition-colors" title="Ver Perfil do Criador">
-                <span>👤 ${item.creator}</span>
+              <button type="button" onclick="openCreatorProfileModal('${safeCreatorJs}'); event.stopPropagation();" class="card-action-btn text-[13px] font-bold text-rose-300 hover:text-white tracking-wide inline-flex items-center gap-1 line-clamp-1 text-left transition-colors" title="Ver Perfil do Criador">
+                <i class="ph ph-user text-[14px]" aria-hidden="true"></i>
+                <span class="truncate">${item.creator}</span>
               </button>
               ${sourceLinkHtml}
             </div>
-            <h3 class="text-sm font-bold text-white group-hover:text-rose-300 transition-colors line-clamp-2 leading-snug">${item.title}</h3>
+            <h3 class="text-sm font-bold text-white group-hover:text-rose-200 transition-colors line-clamp-2 leading-snug">${item.title}</h3>
           </div>
 
           <p class="text-[13px] text-slate-300 line-clamp-2 leading-relaxed">${item.description || item.techniques || ''}</p>
 
-          <div class="pt-2 flex items-center justify-between border-t border-brand-border/60 gap-2">
+          <div class="pt-2 flex items-center justify-between border-t border-white/10 gap-2">
             <div class="flex items-center gap-1 overflow-hidden">
               ${styleTags}
             </div>
 
             <div class="flex items-center gap-0.5 sm:gap-1 shrink-0">
-              <button type="button" onclick="toggleSave(${item.id}); event.stopPropagation();" class="card-action-btn p-2 rounded-lg hover:bg-white/10 text-slate-300 hover:text-white transition-colors" title="Salvar na Minha Lista" aria-label="${isSaved ? 'Remover dos salvos' : 'Salvar na Minha Lista'}">
-                <svg class="w-4 h-4 ${isSaved ? 'text-brand-red fill-current' : ''}" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 5a2 2 0 012-2h10a2 2 0 012 2v16l-7-3.5L5 21V5z"></path></svg>
+              <button type="button" onclick="toggleSave(${item.id}); event.stopPropagation();" class="card-action-btn p-2 rounded-lg hover:bg-white/10 ${isSaved ? 'text-brand-red' : 'text-slate-300 hover:text-white'} transition-colors" title="Salvar na Minha Lista" aria-label="${isSaved ? 'Remover dos salvos' : 'Salvar na Minha Lista'}">
+                <i class="${isSaved ? 'ph-fill' : 'ph'} ph-bookmark-simple text-[16px]" aria-hidden="true"></i>
               </button>
-              <button type="button" onclick="toggleComplete(${item.id}); event.stopPropagation();" class="card-action-btn p-2 rounded-lg hover:bg-white/10 text-slate-300 hover:text-emerald-300 transition-colors" title="Marcar como Estudado" aria-label="${isCompleted ? 'Desmarcar como estudado' : 'Marcar como estudado'}">
-                <svg class="w-4 h-4 ${isCompleted ? 'text-emerald-400' : ''}" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+              <button type="button" onclick="toggleComplete(${item.id}); event.stopPropagation();" class="card-action-btn p-2 rounded-lg hover:bg-white/10 ${isCompleted ? 'text-emerald-400' : 'text-slate-300 hover:text-emerald-300'} transition-colors" title="Marcar como Estudado" aria-label="${isCompleted ? 'Desmarcar como estudado' : 'Marcar como estudado'}">
+                <i class="${isCompleted ? 'ph-fill' : 'ph'} ph-check-circle text-[17px]" aria-hidden="true"></i>
               </button>
             </div>
           </div>
@@ -1996,31 +2009,31 @@
     }
 
     function getPlatformIcon(p) {
-      if (p === 'YouTube') return '▶';
-      if (p === 'Instagram') return '📷';
-      if (p === 'TikTok') return '🎵';
-      if (p === 'Pinterest') return '📌';
-      if (p === 'Template') return '📦';
-      return '🌐';
+      if (p === 'YouTube') return '<i class="ph-fill ph-play" aria-hidden="true"></i>';
+      if (p === 'Instagram') return '<i class="ph ph-camera" aria-hidden="true"></i>';
+      if (p === 'TikTok') return '<i class="ph ph-music-notes" aria-hidden="true"></i>';
+      if (p === 'Pinterest') return '<i class="ph ph-push-pin" aria-hidden="true"></i>';
+      if (p === 'Template') return '<i class="ph ph-package" aria-hidden="true"></i>';
+      return '<i class="ph ph-globe" aria-hidden="true"></i>';
     }
 
     function getPlatformBadge(p) {
       if (p === 'YouTube') {
-        return `<span class="px-2 py-0.5 rounded-md bg-red-600/90 text-white text-[9px] font-extrabold uppercase tracking-wider shadow flex items-center gap-1"><span>▶</span> YouTube</span>`;
+        return `<span class="px-2 py-0.5 rounded-md bg-red-600/90 text-white text-[13px] font-bold uppercase tracking-wider shadow inline-flex items-center gap-1"><i class="ph-fill ph-play text-[12px]" aria-hidden="true"></i><span>YouTube</span></span>`;
       }
       if (p === 'Instagram') {
-        return `<span class="px-2 py-0.5 rounded-md bg-gradient-to-r from-purple-600 via-pink-600 to-amber-500 text-white text-[9px] font-extrabold uppercase tracking-wider shadow flex items-center gap-1"><span>📷</span> Reel</span>`;
+        return `<span class="px-2 py-0.5 rounded-md bg-rose-600/90 text-white text-[13px] font-bold uppercase tracking-wider shadow inline-flex items-center gap-1"><i class="ph ph-camera text-[13px]" aria-hidden="true"></i><span>Reel</span></span>`;
       }
       if (p === 'Pinterest') {
-        return `<span class="px-2 py-0.5 rounded-md bg-red-700 text-white text-[9px] font-extrabold uppercase tracking-wider shadow flex items-center gap-1"><span>📌</span> Pinterest</span>`;
+        return `<span class="px-2 py-0.5 rounded-md bg-red-700/90 text-white text-[13px] font-bold uppercase tracking-wider shadow inline-flex items-center gap-1"><i class="ph ph-push-pin text-[13px]" aria-hidden="true"></i><span>Pinterest</span></span>`;
       }
       if (p === 'Template') {
-        return `<span class="px-2 py-0.5 rounded-md bg-emerald-600 text-white text-[9px] font-extrabold uppercase tracking-wider shadow flex items-center gap-1"><span>📦</span> Template</span>`;
+        return `<span class="px-2 py-0.5 rounded-md bg-emerald-600/90 text-white text-[13px] font-bold uppercase tracking-wider shadow inline-flex items-center gap-1"><i class="ph ph-package text-[13px]" aria-hidden="true"></i><span>Template</span></span>`;
       }
       if (p === 'TikTok') {
-        return `<span class="px-2 py-0.5 rounded-md bg-cyan-600 text-white text-[9px] font-extrabold uppercase tracking-wider shadow flex items-center gap-1"><span>🎵</span> TikTok</span>`;
+        return `<span class="px-2 py-0.5 rounded-md bg-cyan-700/90 text-white text-[13px] font-bold uppercase tracking-wider shadow inline-flex items-center gap-1"><i class="ph ph-music-notes text-[13px]" aria-hidden="true"></i><span>TikTok</span></span>`;
       }
-      return `<span class="px-2 py-0.5 rounded-md bg-slate-700 text-white text-[9px] font-extrabold uppercase tracking-wider shadow flex items-center gap-1"><span>🌐</span> Web</span>`;
+      return `<span class="px-2 py-0.5 rounded-md bg-slate-700/90 text-white text-[13px] font-bold uppercase tracking-wider shadow inline-flex items-center gap-1"><i class="ph ph-globe text-[13px]" aria-hidden="true"></i><span>Web</span></span>`;
     }
 
     // Render Carousels
@@ -2893,10 +2906,25 @@
       });
     }
 
+    function setupHeroSpotlight() {
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      const hero = document.getElementById('hero-section');
+      if (!hero) return;
+      hero.addEventListener('pointermove', (e) => {
+        if (e.pointerType !== 'mouse') return;
+        const rect = hero.getBoundingClientRect();
+        const x = ((e.clientX - rect.left) / rect.width) * 100;
+        const y = ((e.clientY - rect.top) / rect.height) * 100;
+        hero.style.setProperty('--mx', `${x.toFixed(1)}%`);
+        hero.style.setProperty('--my', `${y.toFixed(1)}%`);
+      }, { passive: true });
+    }
+
     // Start
     window.addEventListener('DOMContentLoaded', () => {
       init();
       setupCarouselKeyboardAccess();
+      setupHeroSpotlight();
       handleIndexHash();
     });
     window.addEventListener('hashchange', handleIndexHash);

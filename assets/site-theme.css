@@ -1,10 +1,10 @@
 /* ==========================================================================
-   MOTIONFLIX · Shared Design Tokens, Typography & Impeccable Craft Rules
-   Evolui a identidade escura e cor por seção via variáveis de CSS, sem redesenho.
+   MOTIONFLIX · Shared Design Tokens, OKLCH Neutrals, Phosphor Icons & Motion Craft
    Referência: DESIGN.md & PRODUCT.md
    ========================================================================== */
 
 :root {
+  /* Hex fallbacks */
   --mf-bg: #0B0C10;
   --mf-surface: #14161F;
   --mf-surface-hover: #1B1E2B;
@@ -12,12 +12,12 @@
   --mf-hairline: rgba(255, 255, 255, 0.09);
   --mf-hairline-strong: rgba(255, 255, 255, 0.16);
 
-  /* Contraste >= 4.5:1 sobre #0B0C10 e #14161F (WCAG AA) */
+  /* Contraste >= 4.5:1 (WCAG AA) */
   --mf-text-primary: #F8FAFC;
-  --mf-text-secondary: #CBD5E1; /* ~12.5:1 em #0B0C10 */
-  --mf-text-muted: #94A3B8;     /* ~6.6:1 em #14161F */
+  --mf-text-secondary: #CBD5E1;
+  --mf-text-muted: #94A3B8;
 
-  /* Cores por seção (1 acento por contexto, sem néon excessivo) */
+  /* Cores por seção (1 acento por contexto) */
   --mf-accent-brand: #E50914;
   --mf-accent-brand-hover: #C20812;
   --mf-accent-radar: #818CF8;
@@ -27,17 +27,53 @@
   /* Piso mínimo legível de tipografia (13px) */
   --mf-font-min: 0.8125rem; /* 13px */
 
-  /* Curvas de movimento intencionais (Impeccable Motion Craft) */
-  --mf-ease-out: cubic-bezier(0.2, 0, 0, 1);
-  --mf-duration-fast: 150ms;
-  --mf-duration-base: 220ms;
+  /* Ease-out exponencial sem bounce (Impeccable Dica 15) */
+  --mf-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --mf-duration-fast: 160ms;
+  --mf-duration-base: 240ms;
+}
+
+/* Neutros tingidos em OKLCH (sem #000 nem #fff puro — Impeccable Dica 26) */
+@supports (color: oklch(0.5 0.1 260)) {
+  :root {
+    --mf-bg: oklch(0.145 0.012 260);
+    --mf-surface: oklch(0.195 0.016 262);
+    --mf-surface-hover: oklch(0.232 0.018 262);
+    --mf-border: oklch(0.285 0.02 262);
+    --mf-hairline: oklch(0.96 0.006 250 / 0.09);
+    --mf-hairline-strong: oklch(0.96 0.006 250 / 0.16);
+    --mf-text-primary: oklch(0.972 0.006 250);
+    --mf-text-secondary: oklch(0.865 0.014 252);
+    --mf-text-muted: oklch(0.715 0.022 254);
+    --mf-accent-brand: oklch(0.577 0.235 27);
+    --mf-accent-brand-hover: oklch(0.505 0.21 27);
+    --mf-accent-radar: oklch(0.68 0.16 276);
+    --mf-accent-tools: oklch(0.76 0.15 162);
+    --mf-focus-ring: oklch(0.77 0.14 230);
+  }
+}
+
+body {
+  background-color: var(--mf-bg);
+  color: var(--mf-text-primary);
+}
+
+/* ==========================================================================
+   Phosphor Icons — Alinhamento óptico uniforme em toda a interface
+   ========================================================================== */
+.ph,
+.ph-fill,
+.ph-bold {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  vertical-align: -0.125em;
+  flex-shrink: 0;
 }
 
 /* ==========================================================================
    Tipografia & Leitura (Impeccable /typeset)
-   - text-wrap: balance em títulos (elimina palavras órfãs na última linha)
-   - text-wrap: pretty em parágrafos (fluxo natural)
-   - tabular-nums em contadores, estatísticas e tabelas
    ========================================================================== */
 h1, h2, h3 {
   text-wrap: balance;
@@ -67,11 +103,11 @@ table,
   font-variant-numeric: tabular-nums;
 }
 
-/* Eyebrow editorial limpo (substitui "biscuit pills" acima de H1) */
+/* Eyebrow editorial limpo (sem biscuit pill acima de H1) */
 .mf-eyebrow {
   display: inline-flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: 0.45rem;
   font-size: var(--mf-font-min);
   font-weight: 700;
   letter-spacing: 0.08em;
@@ -92,13 +128,14 @@ summary:focus-visible,
   border-radius: 0.375rem;
 }
 
-/* Feedback tátil sutil em botões (hover lift 1px + press scale .98) */
+/* Feedback tátil GPU-only em botões (apenas transform, cores e bordas) */
 .mf-btn-tactile {
   transition:
     transform var(--mf-duration-fast) var(--mf-ease-out),
     background-color var(--mf-duration-fast) var(--mf-ease-out),
     border-color var(--mf-duration-fast) var(--mf-ease-out),
-    color var(--mf-duration-fast) var(--mf-ease-out);
+    color var(--mf-duration-fast) var(--mf-ease-out),
+    opacity var(--mf-duration-fast) var(--mf-ease-out);
 }
 
 @media (hover: hover) and (pointer: fine) {
@@ -111,6 +148,28 @@ summary:focus-visible,
   transform: scale(0.98);
 }
 
+/* Overdrive contido: spotlight sutil reativo ao mouse APENAS no Hero da Home (Dica 19) */
+.mf-hero-spotlight {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 420ms var(--mf-ease-out);
+  background: radial-gradient(
+    540px circle at var(--mx, 30%) var(--my, 35%),
+    oklch(0.62 0.17 27 / 0.14),
+    oklch(0.58 0.13 272 / 0.06) 42%,
+    transparent 72%
+  );
+}
+
+@media (hover: hover) and (pointer: fine) {
+  #hero-section:hover .mf-hero-spotlight {
+    opacity: 1;
+  }
+}
+
 /* Link de pular direto para o conteúdo principal */
 .mf-skip-link {
   position: fixed;
@@ -119,12 +178,12 @@ summary:focus-visible,
   z-index: 100;
   padding: 0.625rem 1rem;
   background: var(--mf-accent-brand);
-  color: #ffffff;
+  color: var(--mf-text-primary);
   font-size: 0.875rem;
   font-weight: 700;
   border-radius: 0.5rem;
   box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
-  transition: top var(--mf-duration-fast) var(--mf-ease-out);
+  transition: transform var(--mf-duration-fast) var(--mf-ease-out);
 }
 
 .mf-skip-link:focus {
@@ -141,7 +200,7 @@ summary:focus-visible,
   line-height: 1.35 !important;
 }
 
-/* Eleva contraste de textos muito apagados (slate-500 -> #94A3B8 >= 6.6:1 em dark cards) */
+/* Eleva contraste de textos muito apagados */
 .text-slate-500 {
   color: var(--mf-text-muted) !important;
 }
@@ -172,7 +231,7 @@ summary:focus-visible,
   }
 }
 
-/* Respiro nas extremidades dos carrosséis (evita cards colados na borda do scroller) */
+/* Respiro nas extremidades dos carrosséis */
 .carousel-row {
   scroll-padding-inline: 1rem;
   padding-inline: 0.25rem;
@@ -183,6 +242,9 @@ summary:focus-visible,
   html {
     scroll-behavior: auto !important;
   }
+  .mf-hero-spotlight {
+    display: none !important;
+  }
   *, *::before, *::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
@@ -191,8 +253,7 @@ summary:focus-visible,
 }
 
 /* ==========================================================================
-   Variante de card refinada (.card--v2)
-   Borda hairline limpa (sem conflitar com sombra pesada), 2 tags, descrição em 2 linhas.
+   Variante de card refinada (.card--v2) — GPU-only transitions
    ========================================================================== */
 .card--v2 {
   background: var(--mf-surface);
@@ -218,7 +279,7 @@ summary:focus-visible,
 .card--v2__thumb {
   position: relative;
   aspect-ratio: 16 / 9;
-  background: #0F1118;
+  background: var(--mf-bg);
   overflow: hidden;
 }
 
@@ -236,8 +297,8 @@ summary:focus-visible,
   overflow: hidden;
 }
 
-/* Capas editoriais limpas para tutoriais sem imagem (substitui gradiente néon + emoji gigante) */
+/* Capas editoriais limpas para tutoriais sem imagem */
 .mf-editorial-cover {
-  background: linear-gradient(145deg, #161926 0%, #0F111A 100%);
+  background: linear-gradient(145deg, var(--mf-surface-hover) 0%, var(--mf-bg) 100%);
   border-bottom: 1px solid var(--mf-hairline);
 }
