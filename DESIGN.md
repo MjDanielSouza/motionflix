@@ -42,6 +42,7 @@ One family per role, loaded once (same Google Fonts URL on every page) and expos
 | Long-form reading | **Newsreader** (optical size `6–72`) | `--mf-font-serif` · Tailwind `font-serif` | Only the running text (`p`, `li`, `blockquote`) of Radar IA articles: `.article-body` (static pages) and `#modal-html-content` (reader modal). Callouts, cards, tables, `details` and links keep Geist. `font-size-adjust: 0.5` matches its x-height to Geist. |
 | Code & prompts | **Geist Mono** (`400–600`) | `--mf-font-mono` · Tailwind `font-mono` | `pre`, `code`, `kbd`, copy-ready prompts; ligatures off so commands copy exactly as seen. |
 
+- **Kinetic card titles:** `.card--v2__title` and any `h3.font-display` inside `.card--v2` are Archivo at `font-stretch: 88%` and open to `100%` on card hover/focus-within (spring easing, `font-stretch` only — no layout hacks). Hover-only, skipped under `prefers-reduced-motion`. Don't add a second motion effect to the same card.
 - **Tracking:** `-0.025em` on `h1` (condensed `h1`: `-0.012em`), `-0.015em` on `h2`; `text-wrap: balance` on headings, `text-wrap: pretty` on paragraphs.
 - **Reading measure:** `65–72ch` via `.mf-prose`, `line-height: 1.65` (serif article text: `1.7`).
 - **Numbers & Counters:** `font-variant-numeric: tabular-nums` on all counters, metrics, and tables.

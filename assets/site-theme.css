@@ -329,6 +329,25 @@ summary:focus-visible,
   overflow: hidden;
 }
 
+/* Título de card em Archivo: condensado em repouso, abre a largura no hover
+   do card (eixo wdth variável — tipografia cinética sem JS). */
+.card--v2__title,
+.card--v2 h3.font-display {
+  font-family: var(--mf-font-display);
+  font-stretch: 88%;
+  letter-spacing: -0.005em;
+  transition: font-stretch var(--mf-duration-spring) var(--mf-ease-spring), color var(--mf-duration-fast) var(--mf-ease-out);
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .card--v2:hover .card--v2__title,
+  .card--v2:focus-within .card--v2__title,
+  .card--v2:hover h3.font-display,
+  .card--v2:focus-within h3.font-display {
+    font-stretch: 100%;
+  }
+}
+
 .card--v2__title {
   display: -webkit-box;
   -webkit-line-clamp: 2;
