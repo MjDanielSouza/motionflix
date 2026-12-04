@@ -162,12 +162,14 @@
     <!-- Hero Background Layer + Restrained Mouse-Reactive Spotlight (only in Hero) -->
     <div id="hero-backdrop" class="absolute inset-0 z-0 bg-cover bg-center transition-all duration-700 opacity-35 sm:opacity-45 scale-105 filter blur-xs sm:blur-sm"></div>
     <div class="mf-hero-spotlight" aria-hidden="true"></div>
+    <!-- Playhead da abertura cinematográfica (só aparece na sequência completa) -->
+    <div class="mf-intro-line" aria-hidden="true"></div>
     <div class="absolute inset-0 z-0 hero-gradient"></div>
     <div class="absolute inset-0 z-0 bg-gradient-to-t from-brand-dark via-brand-dark/50 to-transparent"></div>
 
     <div class="relative z-10 max-w-[1720px] mx-auto px-4 sm:px-6 lg:px-8">
       <!-- Quiet Editorial Context Line -->
-      <p class="mb-5 text-[13px] text-slate-300 flex flex-wrap items-center gap-x-2.5 gap-y-1">
+      <p data-mf-rise="1" class="mb-5 text-[13px] text-slate-300 flex flex-wrap items-center gap-x-2.5 gap-y-1">
         <span class="font-semibold text-white">Palácio Mental do Motion Design</span>
         <span class="text-slate-500" aria-hidden="true">·</span>
         <span>126 referências dissecadas, criadores, <a href="insights.html" class="text-indigo-300 hover:text-white underline underline-offset-4">Radar IA</a> e <a href="skills.html" class="text-emerald-300 hover:text-white underline underline-offset-4">Ferramentas &amp; Repos</a></span>
@@ -176,7 +178,7 @@
       <div class="max-w-3xl flex flex-col items-start gap-3.5 sm:gap-4">
         
         <!-- Clean Inline Eyebrow Metadata -->
-        <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[13px]">
+        <div data-mf-rise="2" class="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[13px]">
           <span id="hero-type-badge" class="mf-eyebrow text-rose-300">
             Aula em Destaque
           </span>
@@ -192,7 +194,7 @@
         </h1>
 
         <!-- Creator & Styles -->
-        <div class="flex flex-wrap items-center gap-2 text-slate-300 text-[13px] sm:text-sm">
+        <div data-mf-rise="4" class="flex flex-wrap items-center gap-2 text-slate-300 text-[13px] sm:text-sm">
           <span>Por <strong id="hero-creator" class="text-white font-semibold">Bart_VFX</strong></span>
           <span class="text-slate-500" aria-hidden="true">·</span>
           <div id="hero-styles" class="flex flex-wrap gap-1.5">
@@ -201,12 +203,12 @@
         </div>
 
         <!-- Description -->
-        <p id="hero-desc" class="mf-prose text-slate-200 text-sm sm:text-base line-clamp-2 sm:line-clamp-3">
+        <p id="hero-desc" data-mf-rise="5" class="mf-prose text-slate-200 text-sm sm:text-base line-clamp-2 sm:line-clamp-3">
           Aula de After Effects em que um ponto vira botão, pílula, card de produto e pílula de status, sempre com keyframes lineares curtos e a expressão de mola inercial de Dan Ebberts. O botão atravessa todos os morphs.
         </p>
 
         <!-- Techniques Editorial Note (icon + subtle top hairline, zero colored side-tab border) -->
-        <div class="pt-3 border-t border-white/10 max-w-2xl space-y-1">
+        <div data-mf-rise="6" class="pt-3 border-t border-white/10 max-w-2xl space-y-1">
           <p class="text-[13px] uppercase tracking-wider text-rose-300 font-bold flex items-center gap-1.5">
             <i class="ph ph-bezier-curve text-[15px]" aria-hidden="true"></i>
             <span>Técnicas dissecadas</span>
@@ -217,7 +219,7 @@
         </div>
 
         <!-- Action Buttons -->
-        <div class="flex flex-wrap items-center gap-2.5 sm:gap-3 pt-1 w-full sm:w-auto">
+        <div data-mf-rise="7" class="flex flex-wrap items-center gap-2.5 sm:gap-3 pt-1 w-full sm:w-auto">
           <button type="button" id="hero-play-btn" onclick="openModal(currentHeroId)" class="mf-btn-tactile w-full sm:w-auto px-5 sm:px-6 py-3 min-h-[44px] rounded-xl bg-white hover:bg-slate-100 text-brand-dark font-bold text-sm sm:text-[15px] flex items-center justify-center gap-2">
             <i class="ph-fill ph-play text-[16px]" aria-hidden="true"></i>
             <span>Assistir / Abrir Referência</span>
@@ -250,7 +252,7 @@
     <div id="home-view" class="space-y-8 sm:space-y-12 transition-all duration-300">
       
       <!-- Quick Filter Pills Bar: STRICT TUTORIALS & EXAMPLES -->
-      <div class="flex items-center gap-2 overflow-x-auto pb-2 pt-1 border-b border-white/10 no-scrollbar -mx-3 px-3 sm:mx-0 sm:px-0">
+      <div data-mf-rise="8" class="flex items-center gap-2 overflow-x-auto pb-2 pt-1 border-b border-white/10 no-scrollbar -mx-3 px-3 sm:mx-0 sm:px-0">
         <span class="text-[13px] uppercase font-bold text-slate-300 whitespace-nowrap pl-1">Filtrar:</span>
         <button type="button" onclick="filterByType('all')" class="mf-btn-tactile type-pill active px-3.5 py-1.5 rounded-full text-[13px] font-semibold bg-brand-red text-white whitespace-nowrap mf-tabular">Todos (126)</button>
         <button type="button" onclick="filterByType('Tutorial')" class="mf-btn-tactile type-pill px-3.5 py-1.5 rounded-full text-[13px] font-semibold bg-indigo-950/70 text-indigo-200 border border-indigo-500/40 hover:bg-indigo-900/70 whitespace-nowrap inline-flex items-center gap-1.5 mf-tabular"><i class="ph ph-graduation-cap text-[15px]" aria-hidden="true"></i><span>Apenas Tutoriais (44)</span></button>
@@ -264,7 +266,7 @@
       </div>
 
       <!-- CAROUSEL 1: MASTERCLASS TUTORIALS -->
-      <section class="space-y-2.5 sm:space-y-3" aria-label="Tutoriais e Aulas Práticas">
+      <section data-mf-sec class="space-y-2.5 sm:space-y-3" aria-label="Tutoriais e Aulas Práticas">
         <div class="flex items-center justify-between">
           <div class="flex items-center gap-2.5">
             <h2 class="font-display font-bold text-lg sm:text-2xl text-white flex items-center gap-2">
@@ -284,7 +286,7 @@
       </section>
 
       <!-- CAROUSEL 2: TOP MOTION EXAMPLES -->
-      <section class="space-y-2.5 sm:space-y-3" aria-label="Exemplos em Alta no Motion Design">
+      <section data-mf-sec class="space-y-2.5 sm:space-y-3" aria-label="Exemplos em Alta no Motion Design">
         <div class="flex items-center justify-between">
           <div class="flex items-center gap-2.5">
             <h2 class="font-display font-bold text-lg sm:text-2xl text-white flex items-center gap-2">
@@ -304,7 +306,7 @@
       </section>
 
       <!-- CAROUSEL 3: APPLE LIGHT & UI MOTION -->
-      <section class="space-y-2.5 sm:space-y-3" aria-label="UI Motion e Estilo Apple">
+      <section data-mf-sec class="space-y-2.5 sm:space-y-3" aria-label="UI Motion e Estilo Apple">
         <div class="flex items-center justify-between">
           <div class="flex items-center gap-2.5">
             <h2 class="font-display font-bold text-lg sm:text-2xl text-white flex items-center gap-2">
@@ -324,7 +326,7 @@
       </section>
 
       <!-- CAROUSEL 4: SAAS & EXPLAINERS -->
-      <section class="space-y-2.5 sm:space-y-3" aria-label="SaaS e Vídeos de Produto">
+      <section data-mf-sec class="space-y-2.5 sm:space-y-3" aria-label="SaaS e Vídeos de Produto">
         <div class="flex items-center justify-between">
           <div class="flex items-center gap-2.5">
             <h2 class="font-display font-bold text-lg sm:text-2xl text-white flex items-center gap-2">
@@ -344,7 +346,7 @@
       </section>
 
       <!-- CAROUSEL 5: 3D & NEON DARK -->
-      <section class="space-y-2.5 sm:space-y-3" aria-label="3D, Hologramas e Escuro com Neon">
+      <section data-mf-sec class="space-y-2.5 sm:space-y-3" aria-label="3D, Hologramas e Escuro com Neon">
         <div class="flex items-center justify-between">
           <div class="flex items-center gap-2.5">
             <h2 class="font-display font-bold text-lg sm:text-2xl text-white flex items-center gap-2">
@@ -364,7 +366,7 @@
       </section>
 
       <!-- CAROUSEL 6: AI MOTION -->
-      <section class="space-y-2.5 sm:space-y-3" aria-label="Motion com Inteligência Artificial">
+      <section data-mf-sec class="space-y-2.5 sm:space-y-3" aria-label="Motion com Inteligência Artificial">
         <div class="flex items-center justify-between">
           <div class="flex items-center gap-2.5">
             <h2 class="font-display font-bold text-lg sm:text-2xl text-white flex items-center gap-2">

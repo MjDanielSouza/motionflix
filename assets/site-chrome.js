@@ -8,6 +8,33 @@
   var currentBasePath = '';
   var gsScriptLoaded = false;
 
+  /* -----------------------------------------------------------------
+   * Motion 4.0 · Abertura e entrada de seções
+   * Roda no <head>, antes do primeiro frame: liga html.mf-motion (só se
+   * o usuário não pediu movimento reduzido) e escolhe o modo da abertura:
+   *  - "full": chegou de fora do site ou recarregou → sequência completa;
+   *  - "short": veio de outra página do Motionflix → só a entrada rápida.
+   * ----------------------------------------------------------------- */
+  var motionOK = false;
+  var introMode = '';
+  var introEndsAt = 0;
+  try {
+    motionOK = !(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    if (motionOK) {
+      var cameFromSite = false;
+      try {
+        cameFromSite = !!document.referrer && new URL(document.referrer).origin === location.origin;
+      } catch (e) {}
+      var navEntry = window.performance && performance.getEntriesByType && performance.getEntriesByType('navigation')[0];
+      var isReload = !!navEntry && navEntry.type === 'reload';
+      introMode = !cameFromSite || isReload ? 'full' : 'short';
+      document.documentElement.classList.add('mf-motion');
+      document.documentElement.setAttribute('data-mf-intro', introMode);
+    }
+  } catch (e) {
+    motionOK = false;
+  }
+
   /**
    * Configuração global de medição sem cookies (Fase 0).
    * Para ativar o GoatCounter, preencha `goatcounterCode` com seu subdomínio
@@ -720,6 +747,104 @@
     // Um segundo clique rápido cancela a transição anterior: isso é esperado, não é erro.
     if (transition.ready && transition.ready.catch) transition.ready.catch(function () {});
     transition.finished.then(untag, untag);
+  }
+
+  var WORD_STAGGER = 42;
+  var WORD_DURATION = 950;
+
+  // Título palavra por palavra. Depois da animação o texto volta a ser texto
+  // puro (quebra de linha natural, leitor de tela sem aria-label sobrando).
+  function watchTitle(el) {
+    var restoreTimer = 0;
+    var observer = null;
+
+    function play() {
+      var text = (el.textContent || '').replace(/\s+/g, ' ').trim();
+      var foreignMarkup = el.children.length && !el.querySelector('.mf-word');
+      if (!text || foreignMarkup) {
+        el.classList.add('mf-title-ready');
+        return;
+      }
+      clearTimeout(restoreTimer);
+      var introRunning = document.documentElement.getAttribute('data-mf-intro') === 'full';
+      var baseDelay = introRunning ? 580 : 0;
+      var words = text.split(' ');
+      el.setAttribute('aria-label', text);
+      el.textContent = '';
+      words.forEach(function (word, i) {
+        var mask = document.createElement('span');
+        mask.className = 'mf-word';
+        mask.setAttribute('aria-hidden', 'true');
+        var inner = document.createElement('span');
+        inner.textContent = word;
+        inner.style.animationDelay = baseDelay + i * WORD_STAGGER + 'ms';
+        mask.appendChild(inner);
+        el.appendChild(mask);
+        if (i < words.length - 1) el.appendChild(document.createTextNode(' '));
+      });
+      el.classList.add('mf-title-ready');
+      if (observer) observer.takeRecords();
+      restoreTimer = setTimeout(function () {
+        el.textContent = text;
+        el.removeAttribute('aria-label');
+        if (observer) observer.takeRecords();
+      }, baseDelay + words.length * WORD_STAGGER + WORD_DURATION + 80);
+    }
+
+    if ('MutationObserver' in window) {
+      // O destaque da Home troca o título via JS ("Outro destaque"): anima de novo.
+      observer = new MutationObserver(play);
+      observer.observe(el, { childList: true, characterData: true, subtree: true });
+    }
+    // Espera os outros scripts da página definirem o título final.
+    setTimeout(function () {
+      if (!el.querySelector('.mf-word')) play();
+    }, 0);
+  }
+
+  // Seções: cabeçalho sobe por trás de uma máscara e os cards entram em cascata.
+  function initSections() {
+    var sections = document.querySelectorAll('[data-mf-sec]');
+    if (!sections.length) return;
+    if (!('IntersectionObserver' in window)) {
+      sections.forEach(function (el) { el.classList.add('mf-in', 'mf-done'); });
+      return;
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        var el = entry.target;
+        io.unobserve(el);
+        // Se a abertura ainda está rodando, a seção espera a vez dela.
+        var wait = Math.max(0, Math.round(introEndsAt - performance.now()));
+        el.style.setProperty('--mf-sec-delay', wait + 'ms');
+        el.classList.add('mf-in');
+        // .mf-done desliga as regras: cards re-renderizados depois não reanimam.
+        setTimeout(function () { el.classList.add('mf-done'); }, wait + 1800);
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    sections.forEach(function (el) { io.observe(el); });
+  }
+
+  function initEntrance() {
+    if (!motionOK) return;
+    try {
+      introEndsAt = performance.now() + (introMode === 'full' ? 1150 : 150);
+      document.querySelectorAll('#hero-title, [data-mf-title]').forEach(watchTitle);
+      initSections();
+    } catch (err) {
+      // Qualquer falha: desarma tudo e mostra o conteúdo como sempre foi.
+      document.documentElement.classList.remove('mf-motion');
+    }
+    setTimeout(function () {
+      document.documentElement.removeAttribute('data-mf-intro');
+    }, introMode === 'full' ? 3200 : 1500);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initEntrance);
+  } else {
+    initEntrance();
   }
 
   window.MotionflixChrome = {

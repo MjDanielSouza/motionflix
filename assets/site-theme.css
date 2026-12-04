@@ -530,3 +530,178 @@ html.mf-flip::view-transition-old(root) {
 html.mf-flip::view-transition-new(root) {
   animation: none;
 }
+
+/* ==========================================================================
+   Motion 4.0 · Abertura cinematográfica + entrada de seções
+   Sequência de título de filme na chegada ao site e cascata por seção ao rolar.
+   Tudo depende de html.mf-motion, que o site-chrome.js só liga quando há JS e
+   o usuário NÃO pediu movimento reduzido — sem isso, nada fica escondido.
+   Só transform/opacity/clip-path; estados iniciais vêm do próprio keyframe
+   (fill backwards), então um erro de JS nunca deixa conteúdo invisível.
+   ========================================================================== */
+@keyframes mf-rise-in {
+  from { opacity: 0; transform: translateY(20px); }
+}
+
+@keyframes mf-word-rise {
+  from { transform: translateY(125%) rotate(6deg); }
+}
+
+@keyframes mf-bar-open {
+  to { transform: scaleY(0); }
+}
+
+@keyframes mf-line-draw {
+  0% { transform: scaleX(0); opacity: 1; }
+  60% { transform: scaleX(1); opacity: 1; }
+  100% { transform: scaleX(1); opacity: 0; }
+}
+
+@keyframes mf-backdrop-settle {
+  from { opacity: 0; transform: scale(1.24); }
+}
+
+@keyframes mf-header-drop {
+  from { transform: translateY(-100%); }
+}
+
+@keyframes mf-card-cascade {
+  from { opacity: 0; transform: translateX(72px) scale(0.955); }
+}
+
+@keyframes mf-fade-in {
+  from { opacity: 0; }
+}
+
+@keyframes mf-failsafe-show {
+  to { opacity: 1; }
+}
+
+/* --- 1) Título palavra por palavra (o JS envolve cada palavra em .mf-word) --- */
+html.mf-motion #hero-title:not(.mf-title-ready),
+html.mf-motion [data-mf-title]:not(.mf-title-ready) {
+  opacity: 0;
+  /* Rede de segurança: aparece sozinho se o JS não chegar a preparar o título. */
+  animation: mf-failsafe-show 1ms 1600ms forwards;
+}
+
+.mf-word {
+  display: inline-block;
+  /* Máscara com folga para acentos e descendentes (Ç, g, p) não serem cortados. */
+  clip-path: inset(-0.16em -0.08em -0.18em -0.08em);
+}
+
+.mf-word > span {
+  display: inline-block;
+  transform-origin: 0 100%;
+  animation: mf-word-rise 950ms var(--mf-ease-out) both;
+  will-change: transform;
+}
+
+/* --- 2) Blocos do hero em sequência (data-mf-rise="1..8") --- */
+html[data-mf-intro="full"] { --mf-intro-base: 660ms; }
+html[data-mf-intro="short"] { --mf-intro-base: 40ms; }
+
+[data-mf-rise="1"] { --mf-r: 0; }
+[data-mf-rise="2"] { --mf-r: 1; }
+[data-mf-rise="3"] { --mf-r: 2; }
+[data-mf-rise="4"] { --mf-r: 3; }
+[data-mf-rise="5"] { --mf-r: 4; }
+[data-mf-rise="6"] { --mf-r: 5; }
+[data-mf-rise="7"] { --mf-r: 6; }
+[data-mf-rise="8"] { --mf-r: 7; }
+
+html.mf-motion[data-mf-intro] [data-mf-rise] {
+  animation: mf-rise-in 850ms var(--mf-ease-out) both;
+  animation-delay: calc(var(--mf-intro-base, 0ms) + var(--mf-r, 0) * 75ms);
+}
+
+/* --- 3) Abertura completa (só na primeira chegada ou no recarregar) --- */
+.mf-intro-line {
+  display: none;
+}
+
+html.mf-motion[data-mf-intro="full"] #hero-section::before,
+html.mf-motion[data-mf-intro="full"] #hero-section::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 50.5%;
+  z-index: 20;
+  background: var(--mf-bg);
+  pointer-events: none;
+  animation: mf-bar-open 1050ms cubic-bezier(0.76, 0, 0.24, 1) 380ms both;
+}
+
+html.mf-motion[data-mf-intro="full"] #hero-section::before {
+  top: 0;
+  transform-origin: 50% 0;
+}
+
+html.mf-motion[data-mf-intro="full"] #hero-section::after {
+  bottom: 0;
+  transform-origin: 50% 100%;
+}
+
+/* A linha vermelha é o "playhead": risca o centro e as barras abrem a partir dela. */
+html.mf-motion[data-mf-intro="full"] .mf-intro-line {
+  display: block;
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 50%;
+  height: 2px;
+  margin-top: -1px;
+  z-index: 21;
+  pointer-events: none;
+  background: var(--mf-accent-brand, #E50914);
+  box-shadow: 0 0 24px 2px oklch(0.577 0.235 27 / 0.55);
+  transform-origin: 0 50%;
+  animation: mf-line-draw 900ms cubic-bezier(0.76, 0, 0.24, 1) both;
+}
+
+html.mf-motion[data-mf-intro="full"] #hero-backdrop {
+  animation: mf-backdrop-settle 2200ms var(--mf-ease-out) 300ms both;
+}
+
+html.mf-motion[data-mf-intro="full"] #main-header {
+  animation: mf-header-drop 700ms var(--mf-ease-out) 120ms both;
+}
+
+/* --- 4) Entrada de seções ao rolar (data-mf-sec; o JS marca .mf-in / .mf-done) --- */
+html.mf-motion [data-mf-sec]:not(.mf-in) > :first-child,
+html.mf-motion [data-mf-sec]:not(.mf-in) .carousel-row > :nth-child(-n + 8) {
+  opacity: 0;
+}
+
+html.mf-motion [data-mf-sec]:not(.mf-done) h2 {
+  clip-path: inset(-0.2em -0.1em -0.25em -0.1em);
+}
+
+html.mf-motion [data-mf-sec].mf-in:not(.mf-done) > :first-child {
+  animation: mf-fade-in 500ms var(--mf-ease-out) var(--mf-sec-delay, 0ms) both;
+}
+
+html.mf-motion [data-mf-sec].mf-in:not(.mf-done) h2 > * {
+  animation: mf-word-rise 850ms var(--mf-ease-out) both;
+  animation-delay: var(--mf-sec-delay, 0ms);
+}
+
+html.mf-motion [data-mf-sec].mf-in:not(.mf-done) h2 > :nth-child(2) {
+  animation-delay: calc(var(--mf-sec-delay, 0ms) + 70ms);
+}
+
+.carousel-row > :nth-child(1) { --mf-c: 0; }
+.carousel-row > :nth-child(2) { --mf-c: 1; }
+.carousel-row > :nth-child(3) { --mf-c: 2; }
+.carousel-row > :nth-child(4) { --mf-c: 3; }
+.carousel-row > :nth-child(5) { --mf-c: 4; }
+.carousel-row > :nth-child(6) { --mf-c: 5; }
+.carousel-row > :nth-child(7) { --mf-c: 6; }
+.carousel-row > :nth-child(8) { --mf-c: 7; }
+
+html.mf-motion [data-mf-sec].mf-in:not(.mf-done) .carousel-row > :nth-child(-n + 8) {
+  animation: mf-card-cascade 820ms var(--mf-ease-out) both;
+  animation-delay: calc(var(--mf-sec-delay, 0ms) + 140ms + var(--mf-c, 0) * 65ms);
+}
