@@ -19,33 +19,7 @@
 
   <!-- Tailwind CSS via CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          colors: {
-            brand: {
-              red: '#E50914',
-              hoverRed: '#B20710',
-              dark: '#0B0C10',
-              card: '#14161F',
-              cardHover: '#1B1E2B',
-              border: '#272A38',
-              accent: '#6366F1',
-              neon: '#00F2FE'
-            }
-          },
-          fontFamily: {
-            sans: ['Geist', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-            display: ['Archivo', 'Geist', 'ui-sans-serif', 'sans-serif'],
-            serif: ['Newsreader', 'Georgia', 'serif'],
-            mono: ['"Geist Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace']
-          }
-        }
-      }
-    }
-  </script>
+  <script src="assets/tailwind-config.js"></script>
 
   <link rel="stylesheet" href="assets/site-theme.css">
   <!-- Segura o 1º frame até a lista existir: a capa da matéria precisa de um card para onde voltar (view transition). -->
@@ -101,7 +75,7 @@
           <p class="mf-eyebrow text-indigo-300">
             Radar Editorial · Atualização Semanal
           </p>
-          <h1 data-mf-title class="font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] leading-[1.1] text-white">
+          <h1 data-mf-title class="font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] text-white leading-[1.1]">
             Notícias, análises e tendências de IA
           </h1>
           <p class="mf-prose text-sm sm:text-base text-slate-300">
@@ -221,7 +195,7 @@
               <span class="text-slate-500">•</span>
               <span id="modal-date" class="text-xs text-slate-400">Data</span>
             </div>
-            <h1 id="modal-title" class="text-2xl sm:text-3xl lg:text-4xl font-black font-display text-white tracking-tight leading-tight">
+            <h1 id="modal-title" class="font-display font-bold text-2xl sm:text-3xl lg:text-4xl text-white leading-[1.1]">
               Título da Matéria
             </h1>
           </div>

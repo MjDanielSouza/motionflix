@@ -177,33 +177,7 @@ for (const st of stylesList) {
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Geist:wght@300..800&family=Geist+Mono:wght@400..600&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          colors: {
-            brand: {
-              red: '#E50914',
-              hoverRed: '#B20710',
-              dark: '#0B0C10',
-              card: '#14161F',
-              cardHover: '#1B1E2B',
-              border: '#272A38',
-              accent: '#6366F1',
-              neon: '#00F2FE'
-            }
-          },
-          fontFamily: {
-            sans: ['Geist', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-            display: ['Archivo', 'Geist', 'ui-sans-serif', 'sans-serif'],
-            serif: ['Newsreader', 'Georgia', 'serif'],
-            mono: ['"Geist Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace']
-          }
-        }
-      }
-    };
-  </script>
+  <script src="../assets/tailwind-config.js"></script>
   <link rel="stylesheet" href="../assets/site-theme.css">
   <script src="../assets/site-chrome.js"></script>
 </head>
@@ -236,7 +210,7 @@ for (const st of stylesList) {
           <p class="mf-eyebrow text-slate-300">
             Ficha Técnica de Estilo · ${escHtml(st.en)}
           </p>
-          <h1 class="font-display font-bold text-3xl sm:text-5xl text-white leading-[1.08]">
+          <h1 class="font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] text-white leading-[1.1]">
             ${escHtml(st.name)}
           </h1>
           <p class="mf-prose text-base sm:text-lg text-slate-300">

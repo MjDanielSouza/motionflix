@@ -24,33 +24,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Geist:wght@300..800&family=Geist+Mono:wght@400..600&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          colors: {
-            brand: {
-              red: '#E50914',
-              hoverRed: '#B20710',
-              dark: '#0B0C10',
-              card: '#14161F',
-              cardHover: '#1B1E2B',
-              border: '#272A38',
-              accent: '#6366F1',
-              neon: '#00F2FE'
-            }
-          },
-          fontFamily: {
-            sans: ['Geist', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-            display: ['Archivo', 'Geist', 'ui-sans-serif', 'sans-serif'],
-            serif: ['Newsreader', 'Georgia', 'serif'],
-            mono: ['"Geist Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace']
-          }
-        }
-      }
-    };
-  </script>
+  <script src="../assets/tailwind-config.js"></script>
   <link rel="stylesheet" href="../assets/site-theme.css">
   <script src="../assets/site-chrome.js"></script>
 </head>
@@ -83,7 +57,7 @@
           <p class="mf-eyebrow text-slate-300">
             Ficha Técnica de Estilo · Music Video Edit
           </p>
-          <h1 class="font-display font-bold text-3xl sm:text-5xl text-white leading-[1.08]">
+          <h1 class="font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] text-white leading-[1.1]">
             Edit musical
           </h1>
           <p class="mf-prose text-base sm:text-lg text-slate-300">
@@ -505,22 +479,22 @@
     <section aria-label="Outros estilos de Motion Design" class="rounded-2xl bg-brand-card/60 border border-brand-border p-6 space-y-4">
       <h2 class="font-display font-bold text-xl text-white">Explorar os outros 16 estilos</h2>
       <div class="flex flex-wrap gap-2">
-        <a href="interface-de-produto.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><i class="ph ph-device-mobile" aria-hidden="true"></i><span>Interface de produto</span><span class="text-slate-300">(80)</span></a>
-          <a href="minimalista.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><i class="ph ph-circle" aria-hidden="true"></i><span>Minimalista</span><span class="text-slate-300">(37)</span></a>
-          <a href="tipografia-cinetica.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><i class="ph ph-text-aa" aria-hidden="true"></i><span>Tipografia cinética</span><span class="text-slate-300">(30)</span></a>
-          <a href="anuncio.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><i class="ph ph-rocket-launch" aria-hidden="true"></i><span>Anúncio</span><span class="text-slate-300">(25)</span></a>
-          <a href="apple-claro.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><i class="ph ph-apple-logo" aria-hidden="true"></i><span>Apple claro</span><span class="text-slate-300">(22)</span></a>
-          <a href="escuro-com-neon.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><i class="ph ph-lightning" aria-hidden="true"></i><span>Escuro com neon</span><span class="text-slate-300">(22)</span></a>
-          <a href="saas.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><i class="ph ph-laptop" aria-hidden="true"></i><span>SaaS</span><span class="text-slate-300">(19)</span></a>
-          <a href="3d.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><i class="ph ph-cube" aria-hidden="true"></i><span>3D</span><span class="text-slate-300">(19)</span></a>
-          <a href="narrado.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><i class="ph ph-microphone" aria-hidden="true"></i><span>Narrado</span><span class="text-slate-300">(16)</span></a>
-          <a href="cinematografico.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><i class="ph ph-film-slate" aria-hidden="true"></i><span>Cinematográfico</span><span class="text-slate-300">(16)</span></a>
-          <a href="sound-design.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><i class="ph ph-headphones" aria-hidden="true"></i><span>Sound design</span><span class="text-slate-300">(12)</span></a>
-          <a href="colagem.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><i class="ph ph-scissors" aria-hidden="true"></i><span>Colagem</span><span class="text-slate-300">(10)</span></a>
-          <a href="colagem-estilo-vox.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><i class="ph ph-newspaper" aria-hidden="true"></i><span>Colagem estilo Vox</span><span class="text-slate-300">(2)</span></a>
-          <a href="documental.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><i class="ph ph-film-reel" aria-hidden="true"></i><span>Documental</span><span class="text-slate-300">(2)</span></a>
-          <a href="ugc.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><i class="ph ph-device-mobile-camera" aria-hidden="true"></i><span>UGC</span><span class="text-slate-300">(2)</span></a>
-          <a href="lousa.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><i class="ph ph-pencil-simple" aria-hidden="true"></i><span>Lousa</span><span class="text-slate-300">(1)</span></a>
+        <a href="interface-de-produto.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">device-mobile</span><span>Interface de produto</span><span class="text-slate-300">(80)</span></a>
+          <a href="minimalista.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">circle</span><span>Minimalista</span><span class="text-slate-300">(37)</span></a>
+          <a href="tipografia-cinetica.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">text-aa</span><span>Tipografia cinética</span><span class="text-slate-300">(30)</span></a>
+          <a href="anuncio.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">rocket-launch</span><span>Anúncio</span><span class="text-slate-300">(25)</span></a>
+          <a href="apple-claro.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">apple-logo</span><span>Apple claro</span><span class="text-slate-300">(22)</span></a>
+          <a href="escuro-com-neon.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">lightning</span><span>Escuro com neon</span><span class="text-slate-300">(22)</span></a>
+          <a href="saas.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">laptop</span><span>SaaS</span><span class="text-slate-300">(19)</span></a>
+          <a href="3d.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">cube</span><span>3D</span><span class="text-slate-300">(19)</span></a>
+          <a href="narrado.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">microphone</span><span>Narrado</span><span class="text-slate-300">(16)</span></a>
+          <a href="cinematografico.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">film-slate</span><span>Cinematográfico</span><span class="text-slate-300">(16)</span></a>
+          <a href="sound-design.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">headphones</span><span>Sound design</span><span class="text-slate-300">(12)</span></a>
+          <a href="colagem.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">scissors</span><span>Colagem</span><span class="text-slate-300">(10)</span></a>
+          <a href="colagem-estilo-vox.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">newspaper</span><span>Colagem estilo Vox</span><span class="text-slate-300">(2)</span></a>
+          <a href="documental.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">film-reel</span><span>Documental</span><span class="text-slate-300">(2)</span></a>
+          <a href="ugc.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">device-mobile-camera</span><span>UGC</span><span class="text-slate-300">(2)</span></a>
+          <a href="lousa.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">pencil-simple</span><span>Lousa</span><span class="text-slate-300">(1)</span></a>
       </div>
     </section>
   </main>

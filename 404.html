@@ -71,29 +71,51 @@
       }
     })();
   </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Geist:wght@300..800&family=Geist+Mono:wght@400..600&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
-  <style>
-    body { background: #0B0C10; color: #F8FAFC; font-family: system-ui, -apple-system, sans-serif; }
-  </style>
+  <!-- Caminhos absolutos: esta página é servida em qualquer profundidade de URL. -->
+  <script src="/motionflix/assets/tailwind-config.js"></script>
+  <link rel="stylesheet" href="/motionflix/assets/site-theme.css">
+  <script src="/motionflix/assets/site-chrome.js"></script>
 </head>
-<body class="min-h-screen flex items-center justify-center p-6">
-  <main class="max-w-xl w-full rounded-3xl bg-[#14161F] border border-[#272A38] p-8 sm:p-10 text-center space-y-6 shadow-2xl">
-    <div class="w-14 h-14 mx-auto rounded-2xl bg-gradient-to-tr from-[#E50914] to-rose-600 flex items-center justify-center shadow-lg">
-      <svg class="w-7 h-7 text-white fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4l4 7-4 7H4l4-7-4-7zm12 0h4l-4 7 4 7h-4l-4-7 4-7z"/></svg>
-    </div>
-    <div class="space-y-2">
-      <p class="text-[13px] font-bold uppercase tracking-widest text-rose-300">Erro 404 · Página não encontrada</p>
-      <h1 class="text-2xl sm:text-3xl font-black text-white">Esse endereço mudou ou não existe</h1>
-      <p class="text-sm text-slate-300 leading-relaxed">
+<body class="bg-brand-dark text-slate-100 font-sans min-h-screen antialiased selection:bg-brand-red selection:text-white overflow-x-hidden">
+
+  <div id="site-header-mount"></div>
+  <script>
+    MotionflixChrome.renderHeader({
+      page: '404',
+      basePath: '/motionflix/',
+      showSearch: false,
+      skipTarget: '#main-content'
+    });
+  </script>
+
+  <main id="main-content" class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 space-y-10">
+    <header class="space-y-4 border-b border-white/10 pb-8">
+      <p class="mf-eyebrow text-rose-300">
+        Erro 404 · Página não encontrada
+      </p>
+      <h1 class="font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] text-white leading-[1.1]">
+        Esse endereço mudou ou não existe
+      </h1>
+      <p class="mf-prose text-base sm:text-lg text-slate-300">
         Se você veio de um link antigo do Motionflix, use um dos atalhos abaixo para continuar navegando sem perder nada.
       </p>
-    </div>
-    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2">
-      <a href="/motionflix/index.html" class="px-4 py-3 rounded-xl bg-[#E50914] hover:bg-rose-600 text-white font-bold text-sm transition-colors">Início</a>
-      <a href="/motionflix/index.html?view=grid" class="px-4 py-3 rounded-xl bg-white/10 hover:bg-white/15 text-white font-semibold text-sm border border-white/15 transition-colors">Explorar Catálogo (126)</a>
-      <a href="/motionflix/insights.html" class="px-4 py-3 rounded-xl bg-indigo-500/20 hover:bg-indigo-500/30 text-indigo-100 font-semibold text-sm border border-indigo-400/35 transition-colors">Radar IA</a>
-      <a href="/motionflix/skills.html" class="px-4 py-3 rounded-xl bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-100 font-semibold text-sm border border-emerald-400/35 transition-colors">Ferramentas &amp; Aprender</a>
-    </div>
+    </header>
+
+    <nav aria-label="Atalhos do site" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+      <a href="/motionflix/index.html" class="px-4 py-3 rounded-xl bg-brand-red hover:bg-brand-hoverRed text-white font-bold text-sm text-center transition-colors">Início</a>
+      <a href="/motionflix/index.html?view=grid" class="px-4 py-3 rounded-xl bg-white/10 hover:bg-white/15 text-white font-semibold text-sm text-center border border-white/15 transition-colors">Explorar Catálogo (126)</a>
+      <a href="/motionflix/insights.html" class="px-4 py-3 rounded-xl bg-indigo-500/20 hover:bg-indigo-500/30 text-indigo-100 font-semibold text-sm text-center border border-indigo-400/35 transition-colors">Radar IA</a>
+      <a href="/motionflix/skills.html" class="px-4 py-3 rounded-xl bg-emerald-500/20 hover:bg-emerald-500/30 text-emerald-100 font-semibold text-sm text-center border border-emerald-400/35 transition-colors">Ferramentas &amp; Aprender</a>
+    </nav>
   </main>
+
+  <div id="site-footer-mount"></div>
+  <script>
+    MotionflixChrome.renderFooter({ basePath: '/motionflix/' });
+  </script>
 </body>
 </html>

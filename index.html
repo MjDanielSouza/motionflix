@@ -27,41 +27,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Geist:wght@300..800&family=Geist+Mono:wght@400..600&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        screens: {
-          'xs': '420px',
-          'sm': '640px',
-          'md': '768px',
-          'lg': '1024px',
-          'xl': '1280px',
-          '2xl': '1536px',
-        },
-        extend: {
-          colors: {
-            brand: {
-              red: '#E50914',
-              hoverRed: '#B20710',
-              dark: '#0B0C10',
-              card: '#14161F',
-              cardHover: '#1B1E2B',
-              border: '#272A38',
-              accent: '#6366F1',
-              neon: '#00F2FE'
-            }
-          },
-          fontFamily: {
-            sans: ['Geist', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-            display: ['Archivo', 'Geist', 'ui-sans-serif', 'sans-serif'],
-            serif: ['Newsreader', 'Georgia', 'serif'],
-            mono: ['"Geist Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace']
-          }
-        }
-      }
-    }
-  </script>
+  <script src="assets/tailwind-config.js"></script>
   <link rel="stylesheet" href="assets/site-theme.css">
   <script src="assets/site-chrome.js"></script>
   <style>
@@ -189,7 +155,7 @@
         </div>
 
         <!-- Hero Title -->
-        <h1 id="hero-title" class="font-display font-bold text-3xl sm:text-4xl lg:text-[3.1rem] text-white leading-[1.08] break-words">
+        <h1 id="hero-title" class="font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] text-white leading-[1.1] break-words">
           Morph estilo Apple com uma expressão de mola
         </h1>
 
@@ -412,7 +378,7 @@
               <i class="ph ph-users-three text-[15px]" aria-hidden="true"></i>
               <span>Diretório de Criadores & Estúdios</span>
             </div>
-            <h1 class="font-display font-extrabold text-2xl sm:text-4xl text-white tracking-tight">
+            <h1 class="font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] text-white leading-[1.1]">
               Perfis de Criadores de <span class="text-brand-red">Motion Design</span>
             </h1>
             <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
@@ -472,7 +438,7 @@
             <i class="ph ph-palette text-[15px]" aria-hidden="true"></i>
             <span>Enciclopédia de Estilos Visuais & Direção de Arte</span>
           </div>
-          <h1 class="font-display font-extrabold text-2xl sm:text-4xl text-white tracking-tight">
+          <h1 class="font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] text-white leading-[1.1]">
             Referências Separadas por <span class="text-indigo-400">Estilo de Motion</span>
           </h1>
           <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
@@ -649,7 +615,7 @@
               <span id="modal-duration">20 min</span>
             </div>
 
-            <h1 id="modal-title" class="font-display font-black text-2xl sm:text-3xl lg:text-4xl text-white tracking-tight leading-tight break-words">Título</h1>
+            <h1 id="modal-title" class="font-display font-bold text-2xl sm:text-3xl lg:text-4xl text-white leading-[1.1] break-words">Título</h1>
             <p class="text-[13px] sm:text-sm text-slate-200">Criador: <strong id="modal-creator" class="text-white font-semibold">Criador</strong></p>
 
             <div class="flex flex-wrap items-center gap-2 pt-2">

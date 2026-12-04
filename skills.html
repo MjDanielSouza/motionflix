@@ -18,33 +18,7 @@
 
   <!-- Tailwind CSS via CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          colors: {
-            brand: {
-              red: '#E50914',
-              hoverRed: '#B20710',
-              dark: '#0B0C10',
-              card: '#14161F',
-              cardHover: '#1B1E2B',
-              border: '#272A38',
-              accent: '#6366F1',
-              neon: '#00F2FE'
-            }
-          },
-          fontFamily: {
-            sans: ['Geist', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-            display: ['Archivo', 'Geist', 'ui-sans-serif', 'sans-serif'],
-            serif: ['Newsreader', 'Georgia', 'serif'],
-            mono: ['"Geist Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace']
-          }
-        }
-      }
-    }
-  </script>
+  <script src="assets/tailwind-config.js"></script>
 
   <link rel="stylesheet" href="assets/site-theme.css">
   <script src="assets/site-chrome.js"></script>
@@ -103,7 +77,7 @@
             <p class="mf-eyebrow text-emerald-300">
               Do Reels para o passo a passo
             </p>
-            <h1 data-mf-title class="font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] leading-[1.1] text-white">
+            <h1 data-mf-title class="font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] text-white leading-[1.1]">
               Skills, repositórios e ferramentas
             </h1>
             <p class="mf-prose text-sm sm:text-base text-slate-300">
@@ -502,7 +476,7 @@
                   <span class="text-slate-400">•</span>
                   <span class="text-slate-300">${esc(t.date || '')}</span>
                 </div>
-                <h1 class="font-display font-black text-2xl sm:text-4xl lg:text-[2.75rem] tracking-tight text-white leading-tight">${esc(t.title)}</h1>
+                <h1 class="font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] text-white leading-[1.1]">${esc(t.title)}</h1>
                 <p class="mt-3 text-sm sm:text-lg text-slate-300 leading-relaxed max-w-3xl">${esc(t.summary)}</p>
                 <div class="mt-5 flex flex-wrap items-center gap-2 text-[13px]">
                   <div class="flex items-center gap-2 bg-white/5 border border-white/10 px-3 py-1.5 rounded-xl">

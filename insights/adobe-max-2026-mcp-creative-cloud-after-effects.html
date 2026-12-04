@@ -34,29 +34,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Geist:wght@300..800&family=Geist+Mono:wght@400..600&family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&display=swap" rel="stylesheet">
   <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Geist', 'ui-sans-serif', 'system-ui', 'sans-serif'],
-            display: ['Archivo', 'Geist', 'ui-sans-serif', 'sans-serif'],
-            serif: ['Newsreader', 'Georgia', 'serif'],
-            mono: ['"Geist Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace']
-          },
-          colors: {
-            brand: {
-              red: '#E50914',
-              dark: '#0A0B0E',
-              card: '#13161F',
-              border: '#232838'
-            }
-          }
-        }
-      }
-    };
-  </script>
+  <script src="../assets/tailwind-config.js"></script>
   <style>
     body { background: #0A0B0E; color: #E2E8F0; }
     .article-body pre { max-width: 100%; overflow-x: auto; }
@@ -110,7 +88,7 @@
           <span>Por <strong class="text-white">Redação Motionflix</strong></span>
         </div>
 
-        <h1 class="font-display font-black text-[clamp(1.8rem,4vw,3.1rem)] text-white tracking-tight leading-[1.12]">
+        <h1 class="font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] text-white leading-[1.1]">
           Adobe MAX 2026: O 'USB-C da IA' chega à Creative Cloud com MCP no After Effects, Premiere, Photoshop e Hub Multi-Modelo
         </h1>
 
@@ -134,7 +112,7 @@
   </section>
 
   <!-- Main Content + Sticky TOC Sidebar -->
-  <main id="main-article" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-14">
+  <main id="main-article" class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12">
     <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 xl:gap-12 items-start">
 
       <!-- Main Reading Column (~68ch comfort width) -->
