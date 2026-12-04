@@ -51,7 +51,7 @@ One family per role, loaded once (same Google Fonts URL on every page) and expos
 
 ## 4. Motion Craft & Restrained Overdrive
 
-> Referências: [GSAP](https://gsap.com/), [scroll-driven-animations.style](https://scroll-driven-animations.style/), [web.dev/learn/design](https://web.dev/learn/design), [Josh W. Comeau](https://www.joshwcomeau.com/).
+> Referências: [GSAP](https://gsap.com/), [scroll-driven-animations.style](https://scroll-driven-animations.style/), [web.dev/learn/design](https://web.dev/learn/design), [Josh W. Comeau](https://www.joshwcomeau.com/), [Codrops](https://tympanus.net/codrops/).
 
 - **Curve:** Exponential ease-out `--mf-ease-out: cubic-bezier(0.22, 1, 0.36, 1)` (`160ms–220ms`) for state changes, fades and UI that the user did not touch directly — zero bounce.
 - **Spring for direct manipulation (Josh W. Comeau):** `--mf-ease-spring` is a real damped spring (k=380, c=30, m=1) sampled into `linear()` — ~400ms, ~2% overshoot, imperceptible as "bounce" but felt as weight. Only on `transform` of things the user presses/hovers (`.mf-btn-tactile`, `.card--v2`). Fallback = `--mf-ease-out`.
@@ -59,6 +59,11 @@ One family per role, loaded once (same Google Fonts URL on every page) and expos
 - **GPU-only transitions:** Animate only `transform`, `opacity`, `border-color`, and `background-color` — never `width`, `height`, or `top`.
 - **One deliberate overdrive moment:** Subtle mouse-reactive cinema spotlight (`.mf-hero-spotlight`) strictly inside the Home `#hero-section`, disabled on touch and under `prefers-reduced-motion: reduce`.
 - **Scroll-driven, CSS-first (scroll-driven-animations.style):** reading progress (`#top-progress`, `#sidebar-progress`) uses `animation-timeline: scroll(root)` on `transform: scaleX()`; JS only publishes `--mf-progress` as fallback. Card reveal uses `animation-timeline: view()` + `animation-range: entry 0% cover 22%`, staggered per column via `nth-child` (the GSAP `stagger` idea, without the library). Always inside `@supports (animation-timeline: …)` **and** `prefers-reduced-motion: no-preference` — content must never depend on the animation to be visible.
+- **Page transitions, native (Codrops):** the three patterns Codrops teaches most — page transition, grid → detail, Flip filter — are done with the View Transitions API, no Barba.js/GSAP. All of it lives in `assets/site-theme.css` ("Motion 3.0") + `assets/site-chrome.js`.
+  - *Between pages:* `@view-transition { navigation: auto; }` inside `prefers-reduced-motion: no-preference`. Old page fades out in `140ms`, new one rises `10px` in `300ms`. `#main-header` has its own `view-transition-name` so the chrome stays still.
+  - *Grid → detail:* the article hero (`figure img[fetchpriority="high"]`) is named `mf-cover` in CSS; `site-chrome.js` gives the same name to the clicked card image on `pageswap` and to the origin card on `pagereveal` (Back). **One `mf-cover` per document** — a duplicated name cancels the whole transition. List pages that render cards with JS need `<link rel="expect" href="#mf-list-ready" blocking="render">` + the marker at the end of `<body>`, otherwise the card doesn't exist yet when the browser captures the new page.
+  - *Flip filter:* `MotionflixChrome.flip(renderFn, scope)` wraps a re-render in `document.startViewTransition`. Items carry `data-vt="unique-css-ident"`; names are applied only while the transition runs (cheap, and they never leak into page transitions). Use it for discrete filter clicks, not for per-keystroke search.
+  - *Budget:* `380–420ms` ease-out for travelling elements, never bounce. Keep named elements to a few dozen per transition.
 - **GSAP policy:** the site doesn't load GSAP — everything above is native CSS. Add GSAP/ScrollTrigger only for a *timeline* that CSS can't express (pinning + scrub of several sequenced elements), loaded only on that page.
 - **Responsive (web.dev/learn/design):** touch targets `≥ 44px` under `pointer: coarse`; hover effects only under `hover: hover`; mobile modals use `dvh` instead of `vh`.
 

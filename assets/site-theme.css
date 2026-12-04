@@ -438,3 +438,95 @@ summary:focus-visible,
   .max-h-\[85vh\] { max-height: 85dvh; }
   .h-screen { height: 100dvh; }
 }
+
+/* ==========================================================================
+   Motion 3.0 · Aprendizados do Codrops (tympanus.net/codrops)
+   Os três padrões que o Codrops mais ensina — transição entre páginas,
+   "grid → detalhe" e filtro com Flip — refeitos com a View Transitions API
+   nativa, sem Barba.js nem GSAP. Progressive enhancement: sem suporte ou com
+   movimento reduzido, a navegação e o filtro funcionam exatamente como antes.
+   ========================================================================== */
+
+/* 1) Transição entre páginas (multi-page): a troca de documento vira um corte
+   suave em vez de um flash. Saída curta, entrada um pouco mais longa (assimetria). */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+}
+
+@keyframes mf-vt-fade-out {
+  to { opacity: 0; }
+}
+
+@keyframes mf-vt-rise-in {
+  from { opacity: 0; transform: translateY(10px); }
+}
+
+::view-transition-old(root) {
+  animation: 140ms var(--mf-ease-out) both mf-vt-fade-out;
+}
+
+::view-transition-new(root) {
+  animation: 300ms var(--mf-ease-out) 50ms both mf-vt-rise-in;
+}
+
+/* O cabeçalho é o mesmo objeto em todas as páginas: fica parado enquanto o
+   conteúdo troca (só o item ativo do menu faz crossfade). */
+#main-header {
+  view-transition-name: mf-header;
+}
+
+/* 2) Grid → detalhe: a capa do card clicado viaja até virar a capa da matéria.
+   A capa da matéria já nasce nomeada; o card recebe o mesmo nome via
+   site-chrome.js só durante a navegação (um nome por página, sempre). */
+figure img[fetchpriority="high"] {
+  view-transition-name: mf-cover;
+}
+
+::view-transition-group(mf-cover) {
+  animation-duration: 420ms;
+  animation-timing-function: var(--mf-ease-out);
+}
+
+/* Regra separada de propósito: navegador sem view-transition-class descarta
+   só esta, não a de cima. */
+::view-transition-group(.mf-flip-item) {
+  animation-duration: 380ms;
+  animation-timing-function: var(--mf-ease-out);
+}
+
+/* Card (16:9 pequeno) e capa (16:9 grande) podem ter proporções levemente
+   diferentes: recorta em vez de esticar durante o trajeto. */
+::view-transition-old(mf-cover),
+::view-transition-new(mf-cover) {
+  height: 100%;
+  object-fit: cover;
+  overflow: clip;
+}
+
+::view-transition-group(mf-cover) {
+  border-radius: 1rem;
+  overflow: clip;
+}
+
+/* Sem par do outro lado (ex.: o card não está na lista filtrada): a capa
+   acompanha o ritmo do resto da página em vez de ficar para trás. */
+::view-transition-old(mf-cover):only-child {
+  animation: 140ms var(--mf-ease-out) both mf-vt-fade-out;
+}
+
+::view-transition-new(mf-cover):only-child {
+  animation: 300ms var(--mf-ease-out) 50ms both mf-vt-rise-in;
+}
+
+/* 3) Filtro estilo Flip: ao trocar de categoria, os cards que permanecem
+   deslizam para a nova posição; os que saem/entram fazem fade. O fundo não
+   anima (classe .mf-flip no <html> só durante a transição). */
+html.mf-flip::view-transition-old(root) {
+  display: none;
+}
+
+html.mf-flip::view-transition-new(root) {
+  animation: none;
+}

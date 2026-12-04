@@ -590,12 +590,145 @@
     initAnalytics();
   }
 
+  /* -----------------------------------------------------------------
+   * Motion 3.0 · View Transitions (aprendizados do Codrops)
+   * O CSS (site-theme.css) liga a transição entre páginas; aqui só ficam
+   * as duas coisas que o CSS não consegue decidir sozinho:
+   *  1) qual card "vira" a capa da matéria (grid → detalhe e a volta);
+   *  2) o filtro estilo Flip (MotionflixChrome.flip).
+   * Sem suporte à API, nada disso roda e o site se comporta como antes.
+   * ----------------------------------------------------------------- */
+  var COVER_NAME = 'mf-cover';
+  var HERO_SELECTOR = 'figure img[fetchpriority="high"]';
+  var namedCover = null;
+  var mutedHero = null;
+  var flipToken = 0;
+
+  function prefersReducedMotion() {
+    return !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  }
+
+  function pageKey(url) {
+    try {
+      var u = new URL(url, location.href);
+      return u.origin + u.pathname.replace(/index\.html$/, '');
+    } catch (e) {
+      return '';
+    }
+  }
+
+  // Primeira imagem grande dentro de um link que aponta para `url`.
+  function findCoverFor(url) {
+    var key = pageKey(url);
+    if (!key) return null;
+    var imgs = document.querySelectorAll('a[href] img');
+    for (var i = 0; i < imgs.length; i++) {
+      var link = imgs[i].closest('a[href]');
+      if (!link || pageKey(link.href) !== key) continue;
+      if (imgs[i].getBoundingClientRect().width < 120) continue;
+      return imgs[i];
+    }
+    return null;
+  }
+
+  function clearCover() {
+    if (namedCover) namedCover.style.viewTransitionName = '';
+    if (mutedHero) mutedHero.style.viewTransitionName = '';
+    namedCover = null;
+    mutedHero = null;
+  }
+
+  function nameCover(img, hero) {
+    // Um único mf-cover por documento: nome duplicado cancela a transição.
+    if (hero) {
+      hero.style.viewTransitionName = 'none';
+      mutedHero = hero;
+    }
+    img.style.viewTransitionName = COVER_NAME;
+    namedCover = img;
+  }
+
+  // Saindo desta página: se o destino é a matéria de um card visível, a capa dele viaja junto.
+  window.addEventListener('pageswap', function (e) {
+    if (!e.viewTransition || !e.activation || !e.activation.entry) return;
+    clearCover();
+    var hero = document.querySelector(HERO_SELECTOR);
+    var img = findCoverFor(e.activation.entry.url);
+    if (img && img !== hero) nameCover(img, hero);
+  });
+
+  // Chegando (inclusive pelo botão Voltar): a capa da matéria volta para o card de origem.
+  window.addEventListener('pagereveal', function (e) {
+    clearCover();
+    if (!e.viewTransition) return;
+    var activation = window.navigation && window.navigation.activation;
+    if (!activation || !activation.from) return;
+    // Página de matéria já tem a própria capa nomeada via CSS.
+    if (document.querySelector(HERO_SELECTOR)) return;
+    var img = findCoverFor(activation.from.url);
+    if (!img) return;
+    nameCover(img, null);
+    e.viewTransition.finished.then(clearCover, clearCover);
+  });
+
+  /**
+   * Filtro estilo Flip: roda `update` (que re-renderiza a lista) dentro de uma
+   * view transition. Elementos com data-vt="nome-unico" que existem antes e
+   * depois deslizam para a nova posição; os demais fazem fade.
+   */
+  function flip(update, scope) {
+    if (typeof document.startViewTransition !== 'function' || prefersReducedMotion()) {
+      update();
+      return;
+    }
+    var root = document.documentElement;
+    var token = ++flipToken;
+
+    function tag() {
+      var seen = {};
+      (scope || document).querySelectorAll('[data-vt]').forEach(function (el) {
+        var name = el.getAttribute('data-vt');
+        if (!name || seen[name]) return;
+        seen[name] = true;
+        el.style.viewTransitionName = name;
+        el.style.setProperty('view-transition-class', 'mf-flip-item');
+      });
+    }
+
+    function untag() {
+      if (token !== flipToken) return; // um filtro mais novo já assumiu
+      (scope || document).querySelectorAll('[data-vt]').forEach(function (el) {
+        el.style.viewTransitionName = '';
+        el.style.removeProperty('view-transition-class');
+      });
+      root.classList.remove('mf-flip');
+    }
+
+    tag();
+    root.classList.add('mf-flip');
+    var transition;
+    try {
+      transition = document.startViewTransition(function () {
+        update();
+        tag();
+      });
+    } catch (err) {
+      update();
+      untag();
+      return;
+    }
+    // Um segundo clique rápido cancela a transição anterior: isso é esperado, não é erro.
+    if (transition.ready && transition.ready.catch) transition.ready.catch(function () {});
+    transition.finished.then(untag, untag);
+  }
+
   window.MotionflixChrome = {
     renderHeader: renderHeader,
     renderFooter: renderFooter,
     toggleMobileDrawer: toggleMobileDrawer,
     closeMobileDrawer: closeMobileDrawer,
     openGlobalSearch: openGlobalSearch,
+    flip: flip,
     isNewMenuActive: isNewMenuActive,
     getBasePath: function () { return currentBasePath; }
   };
