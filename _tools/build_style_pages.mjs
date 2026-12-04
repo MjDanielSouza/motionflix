@@ -144,7 +144,7 @@ for (const st of stylesList) {
 
   const otherStylesHtml = stylesList
     .filter((o) => o.slug !== st.slug)
-    .map((o) => `<a href="${o.slug}.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><span aria-hidden="true">${o.spec.icon}</span><span>${escHtml(o.name)}</span><span class="text-slate-300">(${o.items.length})</span></a>`)
+    .map((o) => `<a href="${o.slug}.html" class="px-3 py-2 rounded-xl bg-white/5 hover:bg-white/15 border border-white/10 text-[13px] font-semibold text-slate-200 hover:text-white transition-colors inline-flex items-center gap-1.5"><i class="ph ph-${o.spec.icon}" aria-hidden="true"></i><span>${escHtml(o.name)}</span><span class="text-slate-300">(${o.items.length})</span></a>`)
     .join('\n          ');
 
   const topCreatorsHtml = st.topCreators
