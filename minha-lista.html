@@ -144,13 +144,13 @@
     <section aria-label="Itens da sua lista" class="space-y-6">
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 border-b border-white/10 pb-4">
         <div role="tablist" aria-label="Filtrar itens da Minha Lista" class="flex flex-wrap items-center gap-2">
-          <button type="button" role="tab" id="tab-all" aria-selected="true" onclick="setActiveTab('all')" class="mylist-tab px-4 py-2 min-h-[44px] rounded-full text-[13px] font-bold bg-brand-red text-white border border-brand-red shadow-md transition-all">
+          <button type="button" role="tab" id="tab-all" aria-selected="true" onclick="setActiveTab('all')" class="mylist-tab active mf-btn-tactile mf-filter is-active">
             Todos da Minha Lista (<span id="count-tab-all">0</span>)
           </button>
-          <button type="button" role="tab" id="tab-saved" aria-selected="false" onclick="setActiveTab('saved')" class="mylist-tab px-4 py-2 min-h-[44px] rounded-full text-[13px] font-semibold bg-white/5 hover:bg-white/10 text-slate-200 border border-white/10 transition-all">
+          <button type="button" role="tab" id="tab-saved" aria-selected="false" onclick="setActiveTab('saved')" class="mylist-tab mf-btn-tactile mf-filter">
             Salvos (<span id="count-tab-saved">0</span>)
           </button>
-          <button type="button" role="tab" id="tab-completed" aria-selected="false" onclick="setActiveTab('completed')" class="mylist-tab px-4 py-2 min-h-[44px] rounded-full text-[13px] font-semibold bg-white/5 hover:bg-white/10 text-slate-200 border border-white/10 transition-all">
+          <button type="button" role="tab" id="tab-completed" aria-selected="false" onclick="setActiveTab('completed')" class="mylist-tab mf-btn-tactile mf-filter">
             Estudados (<span id="count-tab-completed">0</span>)
           </button>
         </div>
@@ -366,8 +366,8 @@
           var isSelected = t === tab;
           btn.setAttribute('aria-selected', isSelected ? 'true' : 'false');
           btn.className = isSelected
-            ? 'mylist-tab px-4 py-2 min-h-[44px] rounded-full text-[13px] font-bold bg-brand-red text-white border border-brand-red shadow-md transition-all'
-            : 'mylist-tab px-4 py-2 min-h-[44px] rounded-full text-[13px] font-semibold bg-white/5 hover:bg-white/10 text-slate-200 border border-white/10 transition-all';
+            ? 'mylist-tab active mf-btn-tactile mf-filter is-active'
+            : 'mylist-tab mf-btn-tactile mf-filter';
         });
         render();
       };

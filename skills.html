@@ -127,7 +127,7 @@
         <!-- View switch + category pills -->
         <div class="mt-8 flex flex-col lg:flex-row gap-3 lg:items-center justify-between">
           <div class="inline-flex p-1 rounded-xl bg-brand-card border border-white/10 self-start">
-            <button type="button" id="mode-tutorials" onclick="setMode('tutorials')" class="mf-btn-tactile px-4 py-2 rounded-lg text-[13px] sm:text-sm font-bold bg-emerald-600 text-white">Tutoriais</button>
+            <button type="button" id="mode-tutorials" onclick="setMode('tutorials')" class="mf-btn-tactile px-4 py-2 rounded-lg text-[13px] sm:text-sm font-bold bg-brand-red text-white">Tutoriais</button>
             <button type="button" id="mode-toolbox" onclick="setMode('toolbox')" class="mf-btn-tactile px-4 py-2 rounded-lg text-[13px] sm:text-sm font-semibold text-slate-200 hover:text-white">Caixa de Ferramentas</button>
           </div>
           <div class="flex items-center gap-1.5 overflow-x-auto pb-1 -mx-4 px-4 sm:mx-0 sm:px-0 scrollbar-none" id="filter-pills">
@@ -351,14 +351,14 @@
         ? CATEGORIES
         : TOOL_TYPES.map(t => ({ id: t, label: t === 'all' ? 'Todos' : `<span class="inline-flex items-center gap-1">${typeStyle(t).icon} ${t}</span>` }));
       el.innerHTML = opts.map(o => `
-        <button onclick="setFilter('${o.id.replace(/'/g, "\\'")}')" class="px-3.5 py-1.5 rounded-full text-xs whitespace-nowrap transition-all ${currentFilter === o.id ? 'bg-emerald-600 text-white font-bold' : 'bg-white/5 hover:bg-white/10 text-slate-300 font-semibold'}">${o.label}</button>
+        <button onclick="setFilter('${o.id.replace(/'/g, "\\'")}')" class="${currentFilter === o.id ? 'active mf-btn-tactile mf-filter is-active' : 'mf-btn-tactile mf-filter'}">${o.label}</button>
       `).join('');
     }
     function setFilter(id) { currentFilter = id; renderPills(); renderList(); }
     function setMode(m) {
       mode = m; currentFilter = 'all';
-      document.getElementById('mode-tutorials').className = `px-4 py-1.5 rounded-lg text-xs sm:text-sm transition-all ${m === 'tutorials' ? 'font-bold bg-emerald-600 text-white' : 'font-semibold text-slate-300 hover:text-white'}`;
-      document.getElementById('mode-toolbox').className = `px-4 py-1.5 rounded-lg text-xs sm:text-sm transition-all ${m === 'toolbox' ? 'font-bold bg-emerald-600 text-white' : 'font-semibold text-slate-300 hover:text-white'}`;
+      document.getElementById('mode-tutorials').className = `mf-btn-tactile px-4 py-2 rounded-lg text-[13px] sm:text-sm ${m === 'tutorials' ? 'font-bold bg-brand-red text-white' : 'font-semibold text-slate-200 hover:text-white'}`;
+      document.getElementById('mode-toolbox').className = `mf-btn-tactile px-4 py-2 rounded-lg text-[13px] sm:text-sm ${m === 'toolbox' ? 'font-bold bg-brand-red text-white' : 'font-semibold text-slate-200 hover:text-white'}`;
       renderPills(); renderList();
     }
     function handleSearch(v) {

@@ -238,10 +238,10 @@
     var inactiveCls = baseNavCls + ' bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/10';
     var activeBrandCls = baseNavCls + ' bg-brand-red text-white border border-brand-red font-bold';
     var radarCls = isRadar
-      ? baseNavCls + ' bg-indigo-600/35 text-white border border-indigo-400/60 font-bold'
+      ? activeBrandCls
       : baseNavCls + ' bg-indigo-500/10 hover:bg-indigo-500/20 text-indigo-200 hover:text-white border border-indigo-400/25';
     var skillsCls = isSkills
-      ? baseNavCls + ' bg-emerald-600/35 text-white border border-emerald-400/60 font-bold'
+      ? activeBrandCls
       : baseNavCls + ' bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-200 hover:text-white border border-emerald-400/25';
 
     var logoHref = isIndex ? '#' : withMenuParam(p + 'index.html', newMenu);
@@ -268,7 +268,7 @@
           </a>
           <a href="${withMenuParam(p + 'insights.html', true)}" id="tab-insights" class="${radarCls}" data-menu-v2="radar">
             ${ICONS.radar}<span>Radar</span>
-            <span class="hidden 2xl:inline-block text-[13px] px-1.5 py-0.5 rounded-full bg-indigo-500/35 text-indigo-100 border border-indigo-400/45 font-bold">${window.MOTIONFLIX_CONFIG.radarCadence}</span>
+            <span class="hidden 2xl:inline-block text-[13px] px-1.5 py-0.5 rounded-full ${isRadar ? 'bg-white/20 text-white' : 'bg-indigo-500/35 text-indigo-100 border border-indigo-400/45'} font-bold">${window.MOTIONFLIX_CONFIG.radarCadence}</span>
           </a>
         `
         : `
@@ -314,13 +314,13 @@
           <a href="${withMenuParam(p + 'index.html?view=creators', true)}" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl bg-white/5 text-slate-200 hover:bg-white/10 font-semibold text-[13px]">
             ${ICONS.creators}<span>Criadores (50)</span>
           </a>
-          <a href="${withMenuParam(p + 'skills.html', true)}" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl ${isSkills ? 'bg-emerald-600/35 text-white border border-emerald-400/60 font-bold' : 'bg-emerald-500/15 text-emerald-100 font-semibold'} text-[13px]">
+          <a href="${withMenuParam(p + 'skills.html', true)}" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl ${isSkills ? 'bg-brand-red text-white font-bold' : 'bg-emerald-500/15 text-emerald-100 font-semibold'} text-[13px]">
             ${ICONS.tools}<span>Aprender</span>
           </a>
-          <a href="${withMenuParam(p + 'insights.html', true)}" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl ${isRadar ? 'bg-indigo-600/35 text-white border border-indigo-400/60 font-bold' : 'bg-indigo-500/15 text-indigo-100 font-semibold'} text-[13px]">
+          <a href="${withMenuParam(p + 'insights.html', true)}" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl ${isRadar ? 'bg-brand-red text-white font-bold' : 'bg-indigo-500/15 text-indigo-100 font-semibold'} text-[13px]">
             ${ICONS.radar}<span>Radar</span>
           </a>
-          <a href="${withMenuParam(p + 'minha-lista.html', true)}" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl ${opts.page === 'mylist' ? 'bg-rose-600/35 text-white border border-rose-400/60 font-bold' : 'bg-rose-500/15 text-rose-100 hover:bg-rose-500/25 font-semibold'} text-[13px]">
+          <a href="${withMenuParam(p + 'minha-lista.html', true)}" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl ${opts.page === 'mylist' ? 'bg-brand-red text-white font-bold' : 'bg-rose-500/15 text-rose-100 hover:bg-rose-500/25 font-semibold'} text-[13px]">
             ${ICONS.bookmark}<span>Minha Lista</span>
           </a>
           <a href="${withMenuParam(p + 'sobre.html', true)}" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl bg-white/5 text-slate-200 hover:bg-white/10 font-semibold text-[13px]">
@@ -355,7 +355,7 @@
             ${ICONS.creators}<span>Criadores</span>
             <span class="hidden 2xl:inline-block text-[13px] px-1.5 py-0.5 rounded-full bg-white/10 text-slate-200 font-bold">50</span>
           </a>
-          <a href="${p}index.html?view=styles" id="tab-styles" class="${inactiveCls}">
+          <a href="${p}index.html?view=styles" id="tab-styles" class="${opts.page === 'styles' ? activeBrandCls : inactiveCls}">
             ${ICONS.styles}<span>Estilos</span>
             <span class="hidden 2xl:inline-block text-[13px] px-1.5 py-0.5 rounded-full bg-white/10 text-slate-200 font-bold">17</span>
           </a>
@@ -368,7 +368,7 @@
       desktopNavHtml = desktopItems + `
         <a href="${p}insights.html" id="tab-insights" class="${radarCls}">
           ${ICONS.radar}<span>Radar IA</span>
-          <span class="hidden 2xl:inline-block text-[13px] px-1.5 py-0.5 rounded-full bg-indigo-500/35 text-indigo-100 border border-indigo-400/45 font-bold">${window.MOTIONFLIX_CONFIG.radarCadence}</span>
+          <span class="hidden 2xl:inline-block text-[13px] px-1.5 py-0.5 rounded-full ${isRadar ? 'bg-white/20 text-white' : 'bg-indigo-500/35 text-indigo-100 border border-indigo-400/45'} font-bold">${window.MOTIONFLIX_CONFIG.radarCadence}</span>
         </a>
         <a href="${p}skills.html" id="tab-skills" class="${skillsCls}">
           ${ICONS.tools}<span>Ferramentas</span>
@@ -406,13 +406,13 @@
         `;
 
       mobileNavHtml = mobileItems + `
-        <a href="${p}insights.html" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl ${isRadar ? 'bg-indigo-600/35 text-white border border-indigo-400/60 font-bold' : 'bg-indigo-500/15 text-indigo-100 hover:bg-indigo-500/25 font-semibold'} text-[13px]">
+        <a href="${p}insights.html" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl ${isRadar ? 'bg-brand-red text-white font-bold' : 'bg-indigo-500/15 text-indigo-100 hover:bg-indigo-500/25 font-semibold'} text-[13px]">
           ${ICONS.radar}<span>Radar IA</span>
         </a>
-        <a href="${p}skills.html" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl ${isSkills ? 'bg-emerald-600/35 text-white border border-emerald-400/60 font-bold' : 'bg-emerald-500/15 text-emerald-100 hover:bg-emerald-500/25 font-semibold'} text-[13px]">
+        <a href="${p}skills.html" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl ${isSkills ? 'bg-brand-red text-white font-bold' : 'bg-emerald-500/15 text-emerald-100 hover:bg-emerald-500/25 font-semibold'} text-[13px]">
           ${ICONS.tools}<span>Ferramentas</span>
         </a>
-        <a href="${p}minha-lista.html" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl ${opts.page === 'mylist' ? 'bg-rose-600/35 text-white border border-rose-400/60 font-bold' : 'bg-rose-500/15 text-rose-100 hover:bg-rose-500/25 font-semibold'} text-[13px]">
+        <a href="${p}minha-lista.html" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl ${opts.page === 'mylist' ? 'bg-brand-red text-white font-bold' : 'bg-rose-500/15 text-rose-100 hover:bg-rose-500/25 font-semibold'} text-[13px]">
           ${ICONS.bookmark}<span>Minha Lista</span>
         </a>
         <a href="${p}sobre.html" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl bg-white/5 text-slate-200 hover:bg-white/10 font-semibold text-[13px] sm:col-span-2">

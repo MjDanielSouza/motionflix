@@ -834,3 +834,37 @@ html.mf-motion [data-mf-sec][data-mf-in]:not([data-mf-done]) .carousel-row > :nt
 @media (min-width: 1536px) {
   .mf-wordmark { min-width: 282px; }
 }
+
+/* Botão de filtro único (Home, Criadores, Estilos, Radar, Ferramentas, Minha
+   Lista): pílula de 40px, 13px; selecionado = vermelho da marca, igual ao item
+   ativo do menu. CSS puro, sem depender do Tailwind em tempo de execução. */
+.mf-filter {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+  flex: none;
+  min-height: 40px;
+  padding: 0 1rem;
+  border-radius: 9999px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  background-color: rgba(255, 255, 255, 0.05);
+  color: #e2e8f0;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+.mf-filter:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #fff;
+}
+.mf-filter.is-active,
+.mf-filter.is-active:hover {
+  background-color: #E50914;
+  border-color: #E50914;
+  color: #fff;
+  font-weight: 700;
+}
+@media (pointer: coarse) {
+  .mf-filter { min-height: 44px; }
+}

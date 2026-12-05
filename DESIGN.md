@@ -86,4 +86,5 @@ One family per role, loaded once (same Google Fonts URL on every page) and expos
 - **One container everywhere:** `max-w-[1720px] mx-auto px-4 sm:px-6 lg:px-8` — the same box as the header, so content starts on the logo's left edge on every page. Only long-form reading (`sobre.html`, opened articles) uses a narrower measure.
 - **One page header:** `.mf-eyebrow` (no icon) + `h1` (`font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] leading-[1.1]`, plain white) + description (`mf-prose text-sm sm:text-base text-slate-300`, `max-w-2xl`). No panel, border box or gradient around it; it closes with a hairline (`.mf-page-head`). Views inside `index.html` use `.mf-view-top` to sit at the same distance from the fixed header.
 - **Header nav never shifts:** `.mf-wordmark` reserves the width of the longest page badge from `1536px` up.
-
+- **One filter button:** `.mf-filter` (pill, `40px`, `13px`; `44px` on touch) with `.is-active` = brand red. Used by every filter row (Home, Criadores, Estilos, Radar, Ferramentas, Minha Lista). No per-page accent colours on filters.
+- **One active nav item:** the current page is always the solid brand-red pill, on desktop and in the mobile drawer (Radar and Ferramentas keep their tint only when inactive).
