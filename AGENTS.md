@@ -45,3 +45,4 @@ Sempre que Daniel abrir uma conversa neste repositório enviando um link (YouTub
 - `_tools/adicionar_insight.py`: Script CLI Python para cadastrar matéria via linha de comando ou JSON.
 - `NOVO_INSIGHT.bat`: Atalho Windows com 1 clique para cadastrar insights e sincronizar com o GitHub Pages.
 - `INICIAR_MOTIONFLIX.bat`: Servidor HTTP local na porta 3000 para testes locais sem restrições de player.
+- `_tools/publicar_instagram.py`: Publica carrosséis no Instagram (@7danielsouza) via Instagram Graph API. As lâminas ficam em `assets/instagram/<pasta>/` (JPEG, servidas pelo GitHub Pages). O token fica salvo como segredo de rede do ambiente de nuvem (nunca no repositório). **NUNCA publique no Instagram sem aprovação explícita de Daniel no chat**; rode antes com `--dry-run`.

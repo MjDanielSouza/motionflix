@@ -1,0 +1,19 @@
+A Envato agora responde dentro do chat da IA.
+
+A empresa lançou um servidor MCP oficial que conecta Claude, ChatGPT e Gemini ao catálogo de vídeos, trilhas, efeitos sonoros e templates. Na prática: você entrega o roteiro, a IA busca as opções por cena e você só escolhe.
+
+Quem edita sabe quanto tempo vai embora entre abrir o navegador, ouvir vinte trilhas, baixar, renomear e organizar pasta. Esse tempo pode voltar para a edição.
+
+No carrossel:
+01. O que é MCP, em português claro
+02. Onde está o ganho de tempo
+03. Como montar um banco local de assets licenciados
+04. Quem mais já entrega assets via MCP
+
+Atenção: a licença do Envato Elements vale por projeto. Reutilizar um asset exige uma nova licença, e o certificado é o que resolve uma reivindicação de direitos autorais no YouTube.
+
+A matéria completa, com a configuração passo a passo, um prompt pronto para copiar e os limites da primeira versão, está no Radar IA do Motionflix. Link na bio.
+
+Salve para consultar quando for montar o seu fluxo. E me conta: qual banco de assets você usa hoje?
+
+#edicaodevideo #motiondesign #inteligenciaartificial #mcp #envato #editordevideo #criadordeconteudo #videocomia #workflow #motionflix

@@ -5,6 +5,7 @@ _tools/*
 !_tools/build_search_index.mjs
 !_tools/build_rss_feed.mjs
 !_tools/build_style_pages.mjs
+!_tools/publicar_instagram.py
 *.pyc
 __pycache__/
 .cache/
