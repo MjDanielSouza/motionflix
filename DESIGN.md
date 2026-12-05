@@ -70,6 +70,7 @@ One family per role, loaded once (same Google Fonts URL on every page) and expos
   - *Flip filter:* `MotionflixChrome.flip(renderFn, scope)` wraps a re-render in `document.startViewTransition`. Items carry `data-vt="unique-css-ident"`; names are applied only while the transition runs (cheap, and they never leak into page transitions). Use it for discrete filter clicks, not for per-keystroke search.
   - *Budget:* `380–420ms` ease-out for travelling elements, never bounce. Keep named elements to a few dozen per transition.
 - **GSAP policy:** the site doesn't load GSAP — everything above is native CSS. Add GSAP/ScrollTrigger only for a *timeline* that CSS can't express (pinning + scrub of several sequenced elements), loaded only on that page.
+- **Phones (< 640px):** the header search shows the short placeholder `Buscar` and, on focus or with text, takes over the wordmark and global-search button (`:has()`), so the query is readable. Meta rows never end on an orphan `·`: mark the separator `.mf-sep-sm-hide` and the lead item `.mf-break-sm`. Card style tags sit in `.mf-chip-row`, which only shows whole chips. The opening sequence and section cascade run on a shorter clock below `768px` (bars open at `180ms`, cards travel `36px`) because the hero fills the whole screen there.
 - **Responsive (web.dev/learn/design):** touch targets `≥ 44px` under `pointer: coarse`; hover effects only under `hover: hover`; mobile modals use `dvh` instead of `vh`.
 
 ## 5. Forbidden Patterns (Anti-Slop Guardrails)

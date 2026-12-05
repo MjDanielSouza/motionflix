@@ -456,7 +456,7 @@
 
     var searchHtml = opts.showSearch
       ? `
-        <div class="relative flex items-center">
+        <div class="mf-header-search relative flex items-center">
           <span class="absolute left-2.5 sm:left-3 pointer-events-none">${ICONS.search}</span>
           <input
             type="search"
@@ -503,7 +503,7 @@
               <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-lg bg-gradient-to-tr from-brand-red to-rose-600 flex items-center justify-center shadow-lg shadow-brand-red/30 group-hover:scale-105 transition-transform">
                 <svg class="w-4 h-4 text-white fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4l4 7-4 7H4l4-7-4-7zm12 0h4l-4 7 4 7h-4l-4-7 4-7z"/></svg>
               </div>
-              <div class="flex items-center gap-1.5">
+              <div class="mf-wordmark flex items-center gap-1.5">
                 <span class="font-display font-black text-[15px] sm:text-xl tracking-wider text-white">
                   MOTION<span class="text-brand-red">FLIX</span>
                 </span>
@@ -534,6 +534,13 @@
       </header>
       ${opts.addSpacer ? `<div class="${newMenu ? 'h-24' : 'h-16'}" aria-hidden="true"></div>` : ''}
     `;
+
+    // Celular estreito: o campo tem ~100px, então o placeholder longo aparecia cortado ("Busc").
+    // A descrição completa continua no aria-label.
+    var headerSearch = opts.showSearch ? document.getElementById(opts.searchId) : null;
+    if (headerSearch && window.matchMedia && window.matchMedia('(max-width: 639px)').matches) {
+      headerSearch.placeholder = 'Buscar';
+    }
   }
 
   function renderFooter(options) {
@@ -750,6 +757,10 @@
   }
 
   var WORD_STAGGER = 42;
+
+  function isSmallScreen() {
+    return !!(window.matchMedia && window.matchMedia('(max-width: 767px)').matches);
+  }
   var WORD_DURATION = 950;
 
   // Título palavra por palavra. Depois da animação o texto volta a ser texto
@@ -767,7 +778,7 @@
       }
       clearTimeout(restoreTimer);
       var introRunning = document.documentElement.getAttribute('data-mf-intro') === 'full';
-      var baseDelay = introRunning ? 580 : 0;
+      var baseDelay = introRunning ? (isSmallScreen() ? 340 : 580) : 0;
       var words = text.split(' ');
       el.setAttribute('aria-label', text);
       el.textContent = '';
@@ -822,14 +833,17 @@
         // .mf-done desliga as regras: cards re-renderizados depois não reanimam.
         setTimeout(function () { el.classList.add('mf-done'); }, wait + 1800);
       });
-    }, { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
+    }, isSmallScreen()
+      // No celular a rolagem é rápida: a seção começa a entrar assim que aponta na tela.
+      ? { threshold: 0.02, rootMargin: '0px 0px 6% 0px' }
+      : { threshold: 0.12, rootMargin: '0px 0px -6% 0px' });
     sections.forEach(function (el) { io.observe(el); });
   }
 
   function initEntrance() {
     if (!motionOK) return;
     try {
-      introEndsAt = performance.now() + (introMode === 'full' ? 1150 : 150);
+      introEndsAt = performance.now() + (introMode === 'full' ? (isSmallScreen() ? 800 : 1150) : 150);
       document.querySelectorAll('#hero-title, [data-mf-title]').forEach(watchTitle);
       initSections();
     } catch (err) {

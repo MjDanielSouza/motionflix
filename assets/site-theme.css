@@ -705,3 +705,110 @@ html.mf-motion [data-mf-sec].mf-in:not(.mf-done) .carousel-row > :nth-child(-n +
   animation: mf-card-cascade 820ms var(--mf-ease-out) both;
   animation-delay: calc(var(--mf-sec-delay, 0ms) + 140ms + var(--mf-c, 0) * 65ms);
 }
+
+/* ==========================================================================
+   Ajustes de celular (< 640px) — cabeçalho, hero, etiquetas e ritmo do motion
+   ========================================================================== */
+
+/* Etiquetas de estilo nos cards: mostra só etiquetas inteiras. A que não cabe
+   quebra para uma segunda linha que fica escondida, em vez de ser cortada no
+   meio da palavra; se nem a primeira couber, ganha reticências. */
+.mf-chip-row {
+  align-content: flex-start;
+  row-gap: 1rem;
+  max-height: 1.6rem;
+}
+
+@media (max-width: 639px) {
+  /* Separadores "·" que sobravam no fim da linha quando o texto quebrava. */
+  .mf-sep-sm-hide {
+    display: none;
+  }
+
+  /* (#hero-type-badge por id: o JS da Home troca as classes dele a cada destaque.) */
+  .mf-break-sm,
+  #hero-type-badge {
+    flex-basis: 100%;
+  }
+
+  /* Busca do cabeçalho: sem texto, não reserva espaço para o botão de limpar. */
+  .mf-header-search input:placeholder-shown {
+    padding-right: 0.5rem;
+  }
+
+  /* Ao tocar na busca (ou com texto digitado), ela toma o lugar do nome do
+     site e do botão de busca global — dá para ler o que se digita. */
+  #main-header:has(.mf-header-search input:focus) .mf-wordmark,
+  #main-header:has(.mf-header-search input:not(:placeholder-shown)) .mf-wordmark,
+  #main-header:has(.mf-header-search input:focus) #mf-global-search-btn,
+  #main-header:has(.mf-header-search input:not(:placeholder-shown)) #mf-global-search-btn {
+    display: none;
+  }
+
+  #main-header:has(.mf-header-search input:focus) .mf-header-search input,
+  #main-header:has(.mf-header-search input:not(:placeholder-shown)) .mf-header-search input {
+    width: min(64vw, 17rem);
+  }
+}
+
+/* Telas de 360px: logo + busca + 2 botões não cabiam e a busca cobria o nome do site. */
+@media (max-width: 379px) {
+  .mf-header-search input {
+    width: 5.6rem;
+    padding-left: 1.85rem;
+  }
+
+  .mf-header-search input:placeholder-shown {
+    padding-right: 0.3rem;
+  }
+
+  .mf-wordmark > span:first-child {
+    font-size: 0.8125rem;
+    letter-spacing: 0.04em;
+  }
+}
+
+/* Ritmo do motion no celular: o hero ocupa a tela inteira, então a abertura
+   completa deixava a tela preta por tempo demais. Mais curta, mesmo desenho. */
+@media (max-width: 767px) {
+  html[data-mf-intro="full"] { --mf-intro-base: 400ms; }
+
+  html.mf-motion[data-mf-intro="full"] #hero-section::before,
+  html.mf-motion[data-mf-intro="full"] #hero-section::after {
+    animation-duration: 800ms;
+    animation-delay: 180ms;
+  }
+
+  html.mf-motion[data-mf-intro="full"] .mf-intro-line {
+    animation-duration: 620ms;
+  }
+
+  html.mf-motion[data-mf-intro="full"] #hero-backdrop {
+    animation-duration: 1500ms;
+    animation-delay: 150ms;
+  }
+
+  html.mf-motion[data-mf-intro="full"] #main-header {
+    animation-duration: 500ms;
+    animation-delay: 0ms;
+  }
+
+  html.mf-motion[data-mf-intro] [data-mf-rise] {
+    animation-duration: 650ms;
+    animation-delay: calc(var(--mf-intro-base, 0ms) + var(--mf-r, 0) * 55ms);
+  }
+
+  /* Seções: só cabem ~2 cards na tela; cascata curta e deslocamento menor. */
+  @keyframes mf-card-cascade-sm {
+    from { opacity: 0; transform: translateX(36px) scale(0.97); }
+  }
+
+  html.mf-motion [data-mf-sec].mf-in:not(.mf-done) h2 > * {
+    animation-duration: 600ms;
+  }
+
+  html.mf-motion [data-mf-sec].mf-in:not(.mf-done) .carousel-row > :nth-child(-n + 8) {
+    animation: mf-card-cascade-sm 560ms var(--mf-ease-out) both;
+    animation-delay: calc(var(--mf-sec-delay, 0ms) + 60ms + min(var(--mf-c, 0), 2) * 70ms);
+  }
+}

@@ -170,8 +170,8 @@
     <div class="relative z-10 max-w-[1720px] mx-auto px-4 sm:px-6 lg:px-8">
       <!-- Quiet Editorial Context Line -->
       <p data-mf-rise="1" class="mb-5 text-[13px] text-slate-300 flex flex-wrap items-center gap-x-2.5 gap-y-1">
-        <span class="font-semibold text-white">Palácio Mental do Motion Design</span>
-        <span class="text-slate-500" aria-hidden="true">·</span>
+        <span class="mf-break-sm font-semibold text-white">Palácio Mental do Motion Design</span>
+        <span class="mf-sep-sm-hide text-slate-500" aria-hidden="true">·</span>
         <span>126 referências dissecadas, criadores, <a href="insights.html" class="text-indigo-300 hover:text-white underline underline-offset-4">Radar IA</a> e <a href="skills.html" class="text-emerald-300 hover:text-white underline underline-offset-4">Ferramentas &amp; Repos</a></span>
       </p>
 
@@ -182,7 +182,7 @@
           <span id="hero-type-badge" class="mf-eyebrow text-rose-300">
             Aula em Destaque
           </span>
-          <span class="text-slate-500" aria-hidden="true">·</span>
+          <span class="mf-sep-sm-hide text-slate-500" aria-hidden="true">·</span>
           <span id="hero-platform" class="text-slate-300 font-medium">YouTube · 16:9</span>
           <span class="text-slate-500" aria-hidden="true">·</span>
           <span id="hero-duration" class="text-slate-300 font-medium mf-tabular">20 min 39 s</span>
@@ -196,7 +196,7 @@
         <!-- Creator & Styles -->
         <div data-mf-rise="4" class="flex flex-wrap items-center gap-2 text-slate-300 text-[13px] sm:text-sm">
           <span>Por <strong id="hero-creator" class="text-white font-semibold">Bart_VFX</strong></span>
-          <span class="text-slate-500" aria-hidden="true">·</span>
+          <span class="mf-sep-sm-hide text-slate-500" aria-hidden="true">·</span>
           <div id="hero-styles" class="flex flex-wrap gap-1.5">
             <!-- Badges inserted via JS -->
           </div>
@@ -220,12 +220,12 @@
 
         <!-- Action Buttons -->
         <div data-mf-rise="7" class="flex flex-wrap items-center gap-2.5 sm:gap-3 pt-1 w-full sm:w-auto">
-          <button type="button" id="hero-play-btn" onclick="openModal(currentHeroId)" class="mf-btn-tactile w-full sm:w-auto px-5 sm:px-6 py-3 min-h-[44px] rounded-xl bg-white hover:bg-slate-100 text-brand-dark font-bold text-sm sm:text-[15px] flex items-center justify-center gap-2">
+          <button type="button" id="hero-play-btn" onclick="openModal(currentHeroId)" class="mf-btn-tactile flex-1 sm:flex-none whitespace-nowrap px-5 sm:px-6 py-3 min-h-[44px] rounded-xl bg-white hover:bg-slate-100 text-brand-dark font-bold text-sm sm:text-[15px] flex items-center justify-center gap-2">
             <i class="ph-fill ph-play text-[16px]" aria-hidden="true"></i>
             <span>Assistir / Abrir Referência</span>
           </button>
 
-          <button type="button" id="hero-info-btn" onclick="openModal(currentHeroId)" class="mf-btn-tactile flex-1 sm:flex-none px-4 sm:px-5 py-3 min-h-[44px] rounded-xl bg-white/5 hover:bg-white/10 text-white font-semibold text-sm flex items-center justify-center gap-2 border border-white/15">
+          <button type="button" id="hero-info-btn" onclick="openModal(currentHeroId)" class="mf-btn-tactile flex-1 sm:flex-none whitespace-nowrap px-4 sm:px-5 py-3 min-h-[44px] rounded-xl bg-white/5 hover:bg-white/10 text-white font-semibold text-sm flex items-center justify-center gap-2 border border-white/15">
             <span>Ficha Técnica</span>
           </button>
 
@@ -1867,7 +1867,7 @@
       }
 
       const styleTags = (item.styles || []).slice(0, 2).map(s =>
-        `<span class="px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium whitespace-nowrap">${s}</span>`
+        `<span class="max-w-full truncate px-2 py-0.5 rounded bg-white/10 text-[13px] text-slate-200 font-medium">${s}</span>`
       ).join('');
 
       const typeBadgeClass = item.type === 'Tutorial' ? 'bg-indigo-600/95 text-white' : 'bg-amber-600/95 text-white';
@@ -1931,7 +1931,7 @@
             </div>
 
             <div class="pt-2.5 flex items-center justify-between border-t border-white/10 gap-2">
-              <div class="flex items-center gap-1.5 overflow-hidden">
+              <div class="mf-chip-row flex flex-wrap items-center gap-x-1.5 min-w-0 overflow-hidden">
                 ${styleTags}
               </div>
               <div class="flex items-center gap-0.5 shrink-0">
@@ -1949,7 +1949,7 @@
       }
 
       // Variante nos carrosséis da Home
-      card.className = 'card--v2 group relative flex-none w-[230px] xs:w-[260px] sm:w-[280px] md:w-[300px] carousel-item rounded-xl overflow-hidden cursor-pointer flex flex-col';
+      card.className = 'card--v2 group relative flex-none w-[256px] xs:w-[260px] sm:w-[280px] md:w-[300px] carousel-item rounded-xl overflow-hidden cursor-pointer flex flex-col';
 
       card.innerHTML = `
         <div class="relative w-full aspect-video bg-slate-900 overflow-hidden flex items-center justify-center shrink-0">
@@ -1996,7 +1996,7 @@
           <p class="text-[13px] text-slate-300 line-clamp-2 leading-relaxed">${item.description || item.techniques || ''}</p>
 
           <div class="pt-2 flex items-center justify-between border-t border-white/10 gap-2">
-            <div class="flex items-center gap-1 overflow-hidden">
+            <div class="mf-chip-row flex flex-wrap items-center gap-x-1 min-w-0 overflow-hidden">
               ${styleTags}
             </div>
 
