@@ -15,7 +15,11 @@ const DEFAULT_INSIGHTS = [
     author: "Daniel Souza",
     authorAvatar: "assets/daniel_souza.jpg",
     authorInstagram: "https://www.instagram.com/7danielsouza/",
-    coverImage: "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=1200&auto=format&fit=crop&q=80",
+    coverImage: "assets/capa-envato-mcp.jpg",
+    coverWebp: "assets/capa-envato-mcp.webp",
+    coverWidth: 1024,
+    coverHeight: 576,
+    coverAlt: "Ilustração editorial de bancada de edição à noite: o chat de IA no notebook solta fluxos de luz verde com miniaturas de vídeo, trilhas e efeitos sonoros que entram organizados nas pastas e na timeline do editor no monitor.",
     summary: "A Envato abriu um servidor MCP oficial que conecta Claude, ChatGPT e Gemini ao seu catálogo de vídeos, trilhas, efeitos sonoros e templates. Para quem edita, a promessa é tempo: delegar à IA as horas de busca, montar um banco local de assets licenciados e abrir caminho para a edição automatizada.",
     keyTakeaways: [
       "MCP é a ponte entre a IA e as suas ferramentas: com o endereço mcp.envato.com/mcp adicionado como conector, o assistente pesquisa o catálogo da Envato e devolve o link de cada asset, sem você abrir o navegador.",
