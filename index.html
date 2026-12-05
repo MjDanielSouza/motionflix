@@ -91,9 +91,16 @@
     .carousel-row::-webkit-scrollbar {
       display: none;
     }
+    /* Largura do card em CSS puro: não depende do Tailwind gerar flex-none / w-[…]
+       em tempo de execução (no Safari do iPhone os cards chegaram a colapsar). */
     .carousel-item {
       scroll-snap-align: start;
+      flex: 0 0 auto;
+      width: 256px;
     }
+    @media (min-width: 420px) { .carousel-item { width: 260px; } }
+    @media (min-width: 640px) { .carousel-item { width: 280px; } }
+    @media (min-width: 768px) { .carousel-item { width: 300px; } }
     
     .line-clamp-1 {
       display: -webkit-box;

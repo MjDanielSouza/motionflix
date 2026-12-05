@@ -735,11 +735,11 @@
         el.style.viewTransitionName = '';
         el.style.removeProperty('view-transition-class');
       });
-      root.classList.remove('mf-flip');
+      root.removeAttribute('data-mf-flip');
     }
 
     tag();
-    root.classList.add('mf-flip');
+    root.setAttribute('data-mf-flip', '');
     var transition;
     try {
       transition = document.startViewTransition(function () {
@@ -773,7 +773,7 @@
       var text = (el.textContent || '').replace(/\s+/g, ' ').trim();
       var foreignMarkup = el.children.length && !el.querySelector('.mf-word');
       if (!text || foreignMarkup) {
-        el.classList.add('mf-title-ready');
+        el.setAttribute('data-mf-ready', '');
         return;
       }
       clearTimeout(restoreTimer);
@@ -793,7 +793,7 @@
         el.appendChild(mask);
         if (i < words.length - 1) el.appendChild(document.createTextNode(' '));
       });
-      el.classList.add('mf-title-ready');
+      el.setAttribute('data-mf-ready', '');
       if (observer) observer.takeRecords();
       restoreTimer = setTimeout(function () {
         el.textContent = text;
@@ -818,7 +818,7 @@
     var sections = document.querySelectorAll('[data-mf-sec]');
     if (!sections.length) return;
     if (!('IntersectionObserver' in window)) {
-      sections.forEach(function (el) { el.classList.add('mf-in', 'mf-done'); });
+      sections.forEach(function (el) { el.setAttribute('data-mf-in', ''); el.setAttribute('data-mf-done', ''); });
       return;
     }
     var io = new IntersectionObserver(function (entries) {
@@ -829,9 +829,9 @@
         // Se a abertura ainda está rodando, a seção espera a vez dela.
         var wait = Math.max(0, Math.round(introEndsAt - performance.now()));
         el.style.setProperty('--mf-sec-delay', wait + 'ms');
-        el.classList.add('mf-in');
-        // .mf-done desliga as regras: cards re-renderizados depois não reanimam.
-        setTimeout(function () { el.classList.add('mf-done'); }, wait + 1800);
+        el.setAttribute('data-mf-in', '');
+        // data-mf-done desliga as regras: cards re-renderizados depois não reanimam.
+        setTimeout(function () { el.setAttribute('data-mf-done', ''); }, wait + 1800);
       });
     }, isSmallScreen()
       // No celular a rolagem é rápida: a seção começa a entrar assim que aponta na tela.
@@ -854,6 +854,29 @@
       document.documentElement.removeAttribute('data-mf-intro');
     }, introMode === 'full' ? 3200 : 1500);
   }
+
+  // Rede de segurança do Tailwind (Play CDN): os cards são criados via JS e as
+  // classes deles são geradas em tempo de execução. Se o navegador perder esse
+  // lote (visto no Safari do iPhone), pede uma geração completa de novo.
+  function healTailwind() {
+    try {
+      if (!window.tailwind || !document.body || !document.querySelector('.flex-none')) return;
+      var probe = document.createElement('div');
+      probe.className = 'flex-none';
+      probe.style.cssText = 'position:absolute;width:0;height:0;visibility:hidden;pointer-events:none';
+      document.body.appendChild(probe);
+      // Dá um quadro para o Tailwind processar antes de medir.
+      setTimeout(function () {
+        var lost = getComputedStyle(probe).flexShrink !== '0';
+        probe.remove();
+        if (lost) window.tailwind.config = window.tailwind.config;
+      }, 250);
+    } catch (err) { /* nunca quebra a página */ }
+  }
+  window.addEventListener('load', function () {
+    setTimeout(healTailwind, 700);
+    setTimeout(healTailwind, 3500);
+  });
 
   if (document.readyState === 'loading') {
     document.addEventListener('DOMContentLoaded', initEntrance);

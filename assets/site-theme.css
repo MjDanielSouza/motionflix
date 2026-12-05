@@ -522,12 +522,12 @@ figure img[fetchpriority="high"] {
 
 /* 3) Filtro estilo Flip: ao trocar de categoria, os cards que permanecem
    deslizam para a nova posição; os que saem/entram fazem fade. O fundo não
-   anima (classe .mf-flip no <html> só durante a transição). */
-html.mf-flip::view-transition-old(root) {
+   anima (atributo data-mf-flip no <html> só durante a transição). */
+html[data-mf-flip]::view-transition-old(root) {
   display: none;
 }
 
-html.mf-flip::view-transition-new(root) {
+html[data-mf-flip]::view-transition-new(root) {
   animation: none;
 }
 
@@ -578,8 +578,8 @@ html.mf-flip::view-transition-new(root) {
 }
 
 /* --- 1) Título palavra por palavra (o JS envolve cada palavra em .mf-word) --- */
-html.mf-motion #hero-title:not(.mf-title-ready),
-html.mf-motion [data-mf-title]:not(.mf-title-ready) {
+html.mf-motion #hero-title:not([data-mf-ready]),
+html.mf-motion [data-mf-title]:not([data-mf-ready]) {
   opacity: 0;
   /* Rede de segurança: aparece sozinho se o JS não chegar a preparar o título. */
   animation: mf-failsafe-show 1ms 1600ms forwards;
@@ -669,26 +669,26 @@ html.mf-motion[data-mf-intro="full"] #main-header {
   animation: mf-header-drop 700ms var(--mf-ease-out) 120ms both;
 }
 
-/* --- 4) Entrada de seções ao rolar (data-mf-sec; o JS marca .mf-in / .mf-done) --- */
-html.mf-motion [data-mf-sec]:not(.mf-in) > :first-child,
-html.mf-motion [data-mf-sec]:not(.mf-in) .carousel-row > :nth-child(-n + 8) {
+/* --- 4) Entrada de seções ao rolar (data-mf-sec; o JS marca data-mf-in / data-mf-done) --- */
+html.mf-motion [data-mf-sec]:not([data-mf-in]) > :first-child,
+html.mf-motion [data-mf-sec]:not([data-mf-in]) .carousel-row > :nth-child(-n + 8) {
   opacity: 0;
 }
 
-html.mf-motion [data-mf-sec]:not(.mf-done) h2 {
+html.mf-motion [data-mf-sec]:not([data-mf-done]) h2 {
   clip-path: inset(-0.2em -0.1em -0.25em -0.1em);
 }
 
-html.mf-motion [data-mf-sec].mf-in:not(.mf-done) > :first-child {
+html.mf-motion [data-mf-sec][data-mf-in]:not([data-mf-done]) > :first-child {
   animation: mf-fade-in 500ms var(--mf-ease-out) var(--mf-sec-delay, 0ms) both;
 }
 
-html.mf-motion [data-mf-sec].mf-in:not(.mf-done) h2 > * {
+html.mf-motion [data-mf-sec][data-mf-in]:not([data-mf-done]) h2 > * {
   animation: mf-word-rise 850ms var(--mf-ease-out) both;
   animation-delay: var(--mf-sec-delay, 0ms);
 }
 
-html.mf-motion [data-mf-sec].mf-in:not(.mf-done) h2 > :nth-child(2) {
+html.mf-motion [data-mf-sec][data-mf-in]:not([data-mf-done]) h2 > :nth-child(2) {
   animation-delay: calc(var(--mf-sec-delay, 0ms) + 70ms);
 }
 
@@ -701,7 +701,7 @@ html.mf-motion [data-mf-sec].mf-in:not(.mf-done) h2 > :nth-child(2) {
 .carousel-row > :nth-child(7) { --mf-c: 6; }
 .carousel-row > :nth-child(8) { --mf-c: 7; }
 
-html.mf-motion [data-mf-sec].mf-in:not(.mf-done) .carousel-row > :nth-child(-n + 8) {
+html.mf-motion [data-mf-sec][data-mf-in]:not([data-mf-done]) .carousel-row > :nth-child(-n + 8) {
   animation: mf-card-cascade 820ms var(--mf-ease-out) both;
   animation-delay: calc(var(--mf-sec-delay, 0ms) + 140ms + var(--mf-c, 0) * 65ms);
 }
@@ -803,11 +803,11 @@ html.mf-motion [data-mf-sec].mf-in:not(.mf-done) .carousel-row > :nth-child(-n +
     from { opacity: 0; transform: translateX(36px) scale(0.97); }
   }
 
-  html.mf-motion [data-mf-sec].mf-in:not(.mf-done) h2 > * {
+  html.mf-motion [data-mf-sec][data-mf-in]:not([data-mf-done]) h2 > * {
     animation-duration: 600ms;
   }
 
-  html.mf-motion [data-mf-sec].mf-in:not(.mf-done) .carousel-row > :nth-child(-n + 8) {
+  html.mf-motion [data-mf-sec][data-mf-in]:not([data-mf-done]) .carousel-row > :nth-child(-n + 8) {
     animation: mf-card-cascade-sm 560ms var(--mf-ease-out) both;
     animation-delay: calc(var(--mf-sec-delay, 0ms) + 60ms + min(var(--mf-c, 0), 2) * 70ms);
   }
