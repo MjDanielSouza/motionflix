@@ -409,20 +409,19 @@
     </div>
 
     <!-- ==================== CREATORS VIEW: DEDICATED CREATOR PROFILES ==================== -->
-    <div id="creators-view" class="hidden space-y-6 pt-20 sm:pt-24">
+    <div id="creators-view" class="hidden space-y-6 mf-view-top">
       
       <!-- Creators Page Hero Banner -->
-      <div class="relative rounded-3xl overflow-hidden border border-brand-border bg-gradient-to-r from-brand-card via-slate-900 to-rose-950/30 p-6 sm:p-8 lg:p-10 shadow-2xl">
-        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
-          <div class="max-w-2xl space-y-2">
+      <div class="mf-page-head">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+          <div class="max-w-2xl space-y-2.5">
             <div class="mf-eyebrow text-brand-red">
-              <i class="ph ph-users-three text-[15px]" aria-hidden="true"></i>
               <span>Diretório de Criadores & Estúdios</span>
             </div>
-            <h1 class="font-display font-extrabold text-2xl sm:text-4xl text-white tracking-tight">
-              Perfis de Criadores de <span class="text-brand-red">Motion Design</span>
+            <h1 class="font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] leading-[1.1] text-white">
+              Perfis de Criadores de Motion Design
             </h1>
-            <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+            <p class="mf-prose text-sm sm:text-base text-slate-300">
               Conheça quem está por trás das melhores referências do mercado: sua identidade visual, assinatura de curvas no Graph Editor, especialidades técnicas e portfólio individual.
             </p>
           </div>
@@ -443,7 +442,7 @@
         </div>
 
         <!-- Creator Category Filter Pills -->
-        <div class="mt-6 pt-5 border-t border-white/10 flex items-center gap-2 overflow-x-auto no-scrollbar">
+        <div class="mt-8 flex items-center gap-2 overflow-x-auto no-scrollbar">
           <span class="text-[11px] uppercase font-bold text-slate-400 whitespace-nowrap mr-1">Filtrar Perfil:</span>
           <button onclick="filterCreatorCategory('all')" data-ccat="all" class="creator-cat-pill active px-3.5 py-1.5 rounded-full text-xs font-bold bg-brand-red text-white shadow-lg shadow-brand-red/30 transition-all whitespace-nowrap">
             Todos os Criadores (50)
@@ -470,25 +469,24 @@
     </div>
 
     <!-- ==================== STYLES VIEW: REFERENCES SEPARATED & SPECIFIED BY STYLE ==================== -->
-    <div id="styles-view" class="hidden space-y-8 pt-20 sm:pt-24">
+    <div id="styles-view" class="hidden space-y-8 mf-view-top">
       
       <!-- Styles Page Header & Navigation -->
-      <div class="relative rounded-3xl overflow-hidden border border-brand-border bg-gradient-to-r from-brand-card via-slate-900 to-indigo-950/40 p-6 sm:p-8 lg:p-10 shadow-2xl">
-        <div class="max-w-3xl space-y-2">
+      <div class="mf-page-head">
+        <div class="max-w-2xl space-y-2.5">
           <div class="mf-eyebrow text-indigo-300">
-            <i class="ph ph-palette text-[15px]" aria-hidden="true"></i>
             <span>Enciclopédia de Estilos Visuais & Direção de Arte</span>
           </div>
-          <h1 class="font-display font-extrabold text-2xl sm:text-4xl text-white tracking-tight">
-            Referências Separadas por <span class="text-indigo-400">Estilo de Motion</span>
+          <h1 class="font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] leading-[1.1] text-white">
+            Referências separadas por estilo de motion
           </h1>
-          <p class="text-xs sm:text-sm text-slate-300 leading-relaxed">
+          <p class="mf-prose text-sm sm:text-base text-slate-300">
             Cada estilo possui sua própria gramática visual, iluminação, curvas de aceleração no Graph Editor e aplicação prática. Selecione um estilo abaixo ou explore todas as seções especificadas.
           </p>
         </div>
 
         <!-- Style Selector Pills -->
-        <div class="mt-6 pt-5 border-t border-white/10">
+        <div class="mt-8">
           <div class="text-[11px] uppercase font-bold text-slate-400 mb-2.5">Navegar por Estilo Específico:</div>
           <div id="style-pills-container" class="flex flex-wrap gap-2">
             <!-- Populated via JS -->
@@ -503,19 +501,21 @@
     </div>
 
     <!-- ==================== GRID VIEW: GENERAL SHOWCASE CATALOG ==================== -->
-    <div id="grid-view" class="hidden space-y-5 pt-20 sm:pt-24">
+    <div id="grid-view" class="hidden space-y-5 mf-view-top">
       
       <!-- Filter and View Header (Fase 2: Ordenação, Tipo e Estilo à vista + Mais filtros + Chips ativos) -->
-      <div class="p-4 sm:p-6 rounded-2xl bg-brand-card border border-brand-border space-y-4">
-        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
-          <div>
-            <h2 id="grid-view-title" class="font-display font-bold text-xl sm:text-2xl text-white flex items-center gap-2">
-              <i class="ph ph-film-strip text-rose-400 text-[22px]" aria-hidden="true"></i>
-              <span>Catálogo Geral · Explorar</span>
-              <span id="grid-count-badge" class="text-[13px] px-2.5 py-0.5 rounded-full bg-brand-red text-white font-bold mf-tabular">126</span>
-            </h2>
-            <p id="grid-view-subtitle" class="text-[13px] text-slate-300 mt-1">Explore e filtre todas as aulas e exemplos práticos em uma única grade.</p>
+      <div class="mf-page-head space-y-6">
+        <div class="max-w-2xl space-y-2.5">
+          <div class="mf-eyebrow text-rose-300">
+            <span>Catálogo Geral · Aulas e exemplos</span>
           </div>
+          <h1 id="grid-view-title" class="font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] leading-[1.1] text-white flex flex-wrap items-center gap-x-3 gap-y-1">
+            <span>Explorar o catálogo completo</span>
+            <span id="grid-count-badge" class="font-sans text-[13px] px-2.5 py-0.5 rounded-full bg-brand-red text-white font-bold mf-tabular">126</span>
+          </h1>
+          <p id="grid-view-subtitle" class="mf-prose text-sm sm:text-base text-slate-300">Explore e filtre todas as aulas e exemplos práticos em uma única grade.</p>
+        </div>
+        <div class="space-y-4">
 
           <div class="grid grid-cols-1 xs:grid-cols-2 md:flex flex-wrap items-center gap-2 sm:gap-2.5">
             <!-- Sort Filter -->

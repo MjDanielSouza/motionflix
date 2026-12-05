@@ -812,3 +812,25 @@ html.mf-motion [data-mf-sec][data-mf-in]:not([data-mf-done]) .carousel-row > :nt
     animation-delay: calc(var(--mf-sec-delay, 0ms) + 60ms + min(var(--mf-c, 0), 2) * 70ms);
   }
 }
+
+/* ==========================================================================
+   Padronização de páginas
+   Todas as páginas usam o mesmo contêiner do menu (max-w-[1720px] + px-4/6/8)
+   e o mesmo cabeçalho de página: etiqueta (.mf-eyebrow) + h1 + descrição,
+   sem painel/borda em volta, fechando com uma linha.
+   ========================================================================== */
+/* Distância do menu fixo até a etiqueta, igual à das páginas Radar/Ferramentas. */
+.mf-view-top { padding-top: 6rem; }
+.mf-page-head {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 2rem;
+}
+@media (min-width: 640px) {
+  .mf-view-top { padding-top: 6.75rem; }
+  .mf-page-head { padding-bottom: 2.75rem; }
+}
+/* A etiqueta ao lado do logo (PRO, RADAR, FERRAMENTAS…) muda de largura por
+   página; reservar o espaço mantém o menu no mesmo lugar em todo o site. */
+@media (min-width: 1536px) {
+  .mf-wordmark { min-width: 282px; }
+}
