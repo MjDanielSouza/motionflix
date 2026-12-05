@@ -4,6 +4,91 @@
 
 const DEFAULT_INSIGHTS = [
   {
+    id: "ins-018",
+    title: "Envato Lança MCP Oficial: O Banco de Assets do Editor Agora Responde Dentro do Chat da IA",
+    slug: "envato-mcp-assets-dentro-do-chat-ia-editores-de-video",
+    category: "Workflows & Ferramentas",
+    badgeColor: "from-emerald-500 to-teal-600",
+    date: "05 de Dezembro de 2026",
+    isoDate: "2026-12-05",
+    readTime: "6 min de leitura",
+    author: "Daniel Souza",
+    authorAvatar: "assets/daniel_souza.jpg",
+    authorInstagram: "https://www.instagram.com/7danielsouza/",
+    coverImage: "assets/capa-envato-mcp.jpg",
+    coverWebp: "assets/capa-envato-mcp.webp",
+    coverWidth: 1024,
+    coverHeight: 576,
+    coverAlt: "Ilustração editorial de bancada de edição à noite: o chat de IA no notebook solta fluxos de luz verde com miniaturas de vídeo, trilhas e efeitos sonoros que entram organizados nas pastas e na timeline do editor no monitor.",
+    summary: "A Envato abriu um servidor MCP oficial que conecta Claude, ChatGPT e Gemini ao seu catálogo de vídeos, trilhas, efeitos sonoros e templates. Para quem edita, a promessa é tempo: delegar à IA as horas de busca, montar um banco local de assets licenciados e abrir caminho para a edição automatizada.",
+    keyTakeaways: [
+      "MCP é a ponte entre a IA e as suas ferramentas: com o endereço mcp.envato.com/mcp adicionado como conector, o assistente pesquisa o catálogo da Envato e devolve o link de cada asset, sem você abrir o navegador.",
+      "O ganho real é tempo: a busca por trilha, B-roll e efeitos passa a ser delegada a partir do roteiro, e o resultado pode alimentar um banco local organizado, com a licença de cada arquivo registrada.",
+      "A licença do Envato Elements vale por projeto: o banco local é uma biblioteca de trabalho, não um estoque livre. E, nesta primeira versão, o download ainda é feito na página do item."
+    ],
+    contentHtml: `
+      <p class="text-lg text-slate-300 leading-relaxed mb-6 font-medium">Quem edita vídeo conhece o ritual: abrir o navegador, digitar <em>"cinematic drone city night"</em>, ouvir vinte trilhas até achar a que respira com o corte, baixar, renomear, arrastar para a pasta certa e importar. Multiplique isso por cada cena e por cada projeto da semana e o resultado são horas que não vão para a edição. A <strong>Envato</strong> — porta de entrada de muita gente no audiovisual por reunir vídeos, trilhas, efeitos sonoros, templates de After Effects e Premiere, fontes e gráficos numa assinatura só — acaba de colocar essa busca dentro do chat da IA com o seu <strong>servidor MCP oficial</strong>.</p>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">MCP em Português Claro</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">O <strong>MCP (Model Context Protocol)</strong> é um padrão de conexão entre a inteligência artificial e outros softwares. Pense nele como um adaptador universal: em vez de cada ferramenta inventar o seu próprio jeito de conversar com a IA, todas falam a mesma língua. Uma vez conectada, a IA deixa de apenas responder texto e passa a <strong>usar a ferramenta por você</strong> — consultar um catálogo, ler uma pasta, mexer em um projeto.</p>
+      <p class="text-slate-300 leading-relaxed mb-4">No caso da Envato, a conexão dá ao <strong>Claude</strong>, ao <strong>ChatGPT</strong> ou ao <strong>Gemini</strong> uma busca estruturada no catálogo inteiro: você descreve a cena, a IA devolve opções com link direto para cada item. No Claude, por exemplo, a configuração é esta:</p>
+      <pre class="bg-slate-900/80 border border-white/10 rounded-xl p-4 text-sm text-emerald-200 mb-6"><code>Endereço do servidor: https://mcp.envato.com/mcp
+Onde adicionar: Personalizar → Conectores → Adicionar conector personalizado
+Configurações avançadas (OAuth): deixe em branco</code></pre>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">O Tempo Que Volta Para a Edição</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">A mudança mais importante não é técnica, é de rotina. A pesquisa de mídia deixa de ser uma tarefa que você executa e passa a ser uma tarefa que você <strong>delega e revisa</strong>. Você entrega o roteiro ou a decupagem, a IA quebra em cenas e devolve opções para cada uma. O seu trabalho passa a ser escolher — que é justamente a parte que exige olhar de editor.</p>
+      <pre class="bg-slate-900/80 border border-white/10 rounded-xl p-4 text-sm text-slate-200 mb-6 whitespace-pre-wrap"><code>Leia o roteiro abaixo e divida em cenas. Para cada cena, busque na Envato 3 opções de B-roll e 1 efeito sonoro. Para o vídeo inteiro, traga 5 trilhas corporativas com tom otimista e crescimento no meio. Entregue uma tabela: cena, asset, link e motivo da escolha.</code></pre>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">Do Chat Para a Pasta: Um Banco Local Licenciado</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">O passo seguinte é transformar essas buscas em um <strong>banco de assets local</strong>, organizado e com a licença de cada arquivo registrada. Com um agente que tem acesso às suas pastas, a IA pode padronizar nomes, separar por tipo e manter uma planilha de controle — e, antes de buscar algo novo, conferir se você já tem um asset parecido.</p>
+      <pre class="bg-slate-900/80 border border-white/10 rounded-xl p-4 text-sm text-emerald-200 mb-6"><code>/ASSETS_LICENCIADOS
+  /musica    2026-12_corporativo-otimista_envato.wav
+  /broll     2026-12_cidade-amanhecer-aerea_envato.mp4
+  /sfx       2026-12_whoosh-transicao_envato.wav
+  licencas.csv   item | fonte | link | projeto | data | certificado</code></pre>
+      <div class="p-4 rounded-xl bg-amber-500/10 border border-amber-500/30 text-sm text-amber-200 mb-6">
+        <strong>Atenção à licença:</strong> no Envato Elements, cada download é licenciado para um projeto específico. Para usar o mesmo asset em outro trabalho, é preciso gerar uma nova licença para o novo projeto — sem custo extra, mas com a assinatura ativa. Projetos finalizados durante a assinatura continuam cobertos depois do cancelamento. Por isso o banco local é uma biblioteca de trabalho, não um estoque livre — e a coluna "projeto" da planilha é o que protege você. Guarde também o certificado de licença: é ele que resolve uma reivindicação de direitos autorais no YouTube.
+      </div>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">O Que Se Abre Para a Edição com IA e a Automação</h3>
+      <ul class="list-disc list-inside space-y-2 text-slate-300 mb-6 bg-slate-900/50 p-5 rounded-xl border border-white/5">
+        <li><strong>Pré-edição a partir do roteiro:</strong> a lista de mídia por cena sai pronta antes de você abrir a timeline.</li>
+        <li><strong>Montagem automatizada:</strong> em fluxos de vídeo em código, como Remotion e HyperFrames, a mesma lista de assets alimenta templates que montam versões do vídeo sozinhos.</li>
+        <li><strong>Integração com o editor:</strong> somada aos MCPs que já chegam ao Premiere e ao After Effects, a busca pode terminar com os arquivos importados e organizados nas pastas do projeto.</li>
+        <li><strong>Formatos em escala:</strong> uma única pesquisa abastece o horizontal, o vertical para Reels e os cortes curtos da mesma campanha.</li>
+        <li><strong>Stock e IA generativa juntos:</strong> o que existe no banco vem do stock, com custo fixo de assinatura. Só o que não existe vai para o Kling, o Runway ou o Veo, onde cada geração gasta créditos.</li>
+      </ul>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">Os Limites da Primeira Versão</h3>
+      <ul class="list-disc list-inside space-y-2 text-slate-300 mb-6 bg-slate-900/50 p-5 rounded-xl border border-white/5">
+        <li><strong>Só busca, não baixa:</strong> a central de ajuda da Envato avisa que o download dentro do assistente ainda não é possível. Cada resultado leva à página do item, onde você revisa, licencia e baixa. A própria Envato chama esta versão de prova de conceito.</li>
+        <li><strong>Cuidado com imitações:</strong> no GitHub circulam servidores "envato-mcp" de terceiros que usam a API do Envato Market com um token pessoal. Eles não são o servidor oficial.</li>
+      </ul>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">Quem Mais Já Entrega Assets via MCP</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">A Envato não está sozinha. Outros bancos de assets por assinatura já ligaram o próprio catálogo aos assistentes de IA:</p>
+      <ul class="list-disc list-inside space-y-2 text-slate-300 mb-6 bg-slate-900/50 p-5 rounded-xl border border-white/5">
+        <li><strong>Storyblocks:</strong> MCP oficial para Claude e ChatGPT. Assinantes ativos buscam <em>e baixam</em> vídeos, músicas e imagens direto do chat (a empresa fala em cerca de 10 milhões de assets). Hoje é o fluxo mais completo para quem quer alimentar um banco local sem sair do chat.</li>
+        <li><strong>Magnific (antiga Freepik):</strong> rebatizada em abril de 2026, tem MCP oficial em <code>mcp.magnific.com</code> que junta o banco de stock (fotos, vetores, ícones e vídeos) com geração de imagem, vídeo e áudio.</li>
+        <li><strong>Epidemic Sound:</strong> MCP em beta, focado em trilhas, efeitos sonoros e locução, com licença pensada para redes sociais.</li>
+        <li><strong>Artlist:</strong> também tem MCP em beta, mas voltado às ferramentas de geração por IA, não à busca no catálogo de stock.</li>
+      </ul>
+
+      <div class="p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-sm text-emerald-200">
+        <strong>Leitura do Motionflix:</strong> o ganho não está em baixar um arquivo mais rápido. Está em a IA montar a lista de mídia a partir do roteiro e manter o seu acervo organizado e licenciado. As horas que iam para a busca voltam para a edição. A curadoria — escolher a trilha que respira com o corte — continua sendo sua.
+      </div>
+    `,
+    relatedLinks: [
+      { label: "Envato — Envato MCP Server (anúncio oficial)", url: "https://elements.envato.com/learn/envato-mcp-server" },
+      { label: "Envato Help Center — Como conectar o MCP ao seu assistente", url: "https://help.elements.envato.com/hc/en-us/articles/64422929040025-Envato-MCP-server-Search-Envato-from-your-AI-assistant" },
+      { label: "Envato Help Center — Criar uma nova licença para outro projeto", url: "https://help.elements.envato.com/hc/en-us/articles/360000621763-Create-a-new-license" },
+      { label: "Storyblocks — Introducing our MCP Server", url: "https://www.storyblocks.com/resources/news/introducing-storyblocks-mcp-server" },
+      { label: "Magnific — MCP oficial", url: "https://www.magnific.com/br/mcp" }
+    ],
+    tags: ["Envato", "MCP", "Banco de Assets", "Edição de Vídeo", "Automação", "Licenciamento", "Storyblocks", "Magnific"]
+  },
+  {
     id: "ins-017",
     title: "Da Ilha de Fita à Era da IA: O Futuro do Editor Criativo",
     subtitle: "O que a transição analógica dos anos 90 e os fotógrafos de filme nos eventos ensinam sobre sobreviver, escalar e manter autoria artística na Revolução Industrial das IAs.",

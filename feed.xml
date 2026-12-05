@@ -5,8 +5,17 @@
     <link>https://mjdanielsouza.github.io/motionflix/insights.html</link>
     <description>Análises técnicas, tendências de mercado, repositórios open-source e workflows práticos sobre Motion Design e Inteligência Artificial.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 02 Dec 2026 17:02:06 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 08:59:39 GMT</lastBuildDate>
     <atom:link href="https://mjdanielsouza.github.io/motionflix/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Envato Lança MCP Oficial: O Banco de Assets do Editor Agora Responde Dentro do Chat da IA</title>
+      <link>https://mjdanielsouza.github.io/motionflix/insights/envato-mcp-assets-dentro-do-chat-ia-editores-de-video.html</link>
+      <guid isPermaLink="true">https://mjdanielsouza.github.io/motionflix/insights/envato-mcp-assets-dentro-do-chat-ia-editores-de-video.html</guid>
+      <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Workflows &amp; Ferramentas</category>
+      <dc:creator>Daniel Souza</dc:creator>
+      <description>A Envato abriu um servidor MCP oficial que conecta Claude, ChatGPT e Gemini ao seu catálogo de vídeos, trilhas, efeitos sonoros e templates. Para quem edita, a promessa é tempo: delegar à IA as horas de busca, montar um banco local de assets licenciados e abrir caminho para a edição automatizada.</description>
+    </item>
     <item>
       <title>Da Ilha de Fita à Era da IA: O Futuro do Editor Criativo</title>
       <link>https://mjdanielsouza.github.io/motionflix/insights/da-ilha-de-fita-a-era-da-ia-revolucao-edicao-mercado.html</link>
