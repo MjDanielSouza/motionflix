@@ -4,6 +4,72 @@
 
 const DEFAULT_INSIGHTS = [
   {
+    id: "ins-018",
+    title: "Envato Lança MCP Oficial: O Banco de Assets do Editor Agora Responde Dentro do Chat da IA",
+    slug: "envato-mcp-assets-dentro-do-chat-ia-editores-de-video",
+    category: "Workflows & Ferramentas",
+    badgeColor: "from-emerald-500 to-teal-600",
+    date: "05 de Dezembro de 2026",
+    isoDate: "2026-12-05",
+    readTime: "4 min de leitura",
+    author: "Daniel Souza",
+    authorAvatar: "assets/daniel_souza.jpg",
+    authorInstagram: "https://www.instagram.com/7danielsouza/",
+    coverImage: "https://images.unsplash.com/photo-1574717024653-61fd2cf4d44d?w=1200&auto=format&fit=crop&q=80",
+    summary: "A Envato abriu um servidor MCP oficial que conecta Claude, ChatGPT e Gemini ao seu catálogo de vídeos, trilhas, efeitos sonoros e templates. Para editores, criadores de conteúdo e quem está começando a fazer vídeo com IA, procurar asset deixa de ser uma aba no navegador e vira parte do fluxo — e a Envato não é a única a fazer isso.",
+    keyTakeaways: [
+      "Busca dentro da IA: com um único endereço (mcp.envato.com/mcp) adicionado como conector personalizado, o assistente pesquisa o catálogo da Envato e devolve o link de cada asset — sem login OAuth.",
+      "Download ainda é manual: nesta primeira versão, que a própria Envato chama de prova de conceito, licenciar e baixar continua acontecendo na página do item, com a assinatura do Envato Elements.",
+      "Monte sua mesa de assets via MCP: a Storyblocks já baixa direto pelo chat para assinantes, a Magnific (antiga Freepik) junta banco de stock e geração por IA, e a Epidemic Sound testa trilhas e efeitos em beta."
+    ],
+    contentHtml: `
+      <p class="text-lg text-slate-300 leading-relaxed mb-6 font-medium">Quem edita vídeo conhece o ritual: abrir o navegador, digitar <em>"cinematic drone city night"</em>, ouvir vinte trilhas até achar a que respira com o corte, baixar, renomear e importar. A <strong>Envato</strong> — porta de entrada de muita gente no audiovisual por reunir vídeos, trilhas, efeitos sonoros, templates de After Effects e Premiere, fontes e gráficos numa assinatura só — acaba de colocar esse ritual dentro do chat da IA com o seu <strong>servidor MCP oficial</strong>.</p>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">🔌 O que é o Envato MCP (em 30 segundos)</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">O <strong>MCP (Model Context Protocol)</strong> é o "plugue universal" que deixa um assistente de IA usar ferramentas de fora. No caso da Envato, o plugue dá ao <strong>Claude</strong>, ao <strong>ChatGPT</strong> ou ao <strong>Gemini</strong> uma busca estruturada no catálogo inteiro: você descreve a cena, a IA devolve opções com link direto para cada item.</p>
+      <p class="text-slate-300 leading-relaxed mb-4">A configuração é curta. No Claude, por exemplo:</p>
+      <pre class="bg-slate-900/80 border border-white/10 rounded-xl p-4 text-sm text-emerald-200 mb-6"><code>Endereço do servidor: https://mcp.envato.com/mcp
+Onde adicionar: Personalizar → Conectores → Adicionar conector personalizado
+Configurações avançadas (OAuth): deixe em branco</code></pre>
+      <p class="text-slate-300 leading-relaxed mb-4">Depois disso, a busca vira conversa. Um exemplo de pedido:</p>
+      <pre class="bg-slate-900/80 border border-white/10 rounded-xl p-4 text-sm text-slate-200 mb-6 whitespace-pre-wrap"><code>Estou editando um institucional de 60s para uma construtora, tom otimista e moderno. Me traga 5 trilhas corporativas com crescimento no meio, 3 tomadas aéreas de cidade ao amanhecer e 2 whooshes para as transições. Organize por cena do roteiro abaixo.</code></pre>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">🎬 O Que Muda Para Quem Edita e Para Quem Está Começando</h3>
+      <ul class="list-disc list-inside space-y-2 text-slate-300 mb-6 bg-slate-900/50 p-5 rounded-xl border border-white/5">
+        <li><strong>Editor de vídeo:</strong> a pesquisa entra no roteiro. Você entrega a decupagem para a IA e recebe sugestões de trilha e B-roll por cena, em vez de caçar asset por asset.</li>
+        <li><strong>Criador de conteúdo:</strong> menos abas e menos tempo de pesquisa por vídeo. O mesmo assistente que escreve o roteiro já devolve a lista de mídia.</li>
+        <li><strong>Quem está começando a fazer vídeo com IA:</strong> dá para misturar cenas geradas (Kling, Runway, Veo) com material de stock licenciado — trilha, efeitos sonoros, overlays e templates — na mesma conversa, com o custo previsível de uma assinatura.</li>
+      </ul>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">⚠️ Os Limites da Primeira Versão</h3>
+      <ul class="list-disc list-inside space-y-2 text-slate-300 mb-6 bg-slate-900/50 p-5 rounded-xl border border-white/5">
+        <li><strong>Só busca, não baixa:</strong> a central de ajuda da Envato avisa que o download dentro do assistente ainda não é possível. Cada resultado leva à página do item, onde você revisa, licencia e baixa.</li>
+        <li><strong>A licença continua na assinatura:</strong> o uso comercial depende de baixar com o Envato Elements ativo, exatamente como antes.</li>
+        <li><strong>Cuidado com imitações:</strong> no GitHub circulam servidores "envato-mcp" de terceiros que usam a API do Envato Market com um token pessoal. Eles não são o servidor oficial.</li>
+      </ul>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">🧰 Quem Mais Já Entrega Assets via MCP</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">A Envato não está sozinha. Outros bancos de assets por assinatura já ligaram o próprio catálogo aos assistentes de IA:</p>
+      <ul class="list-disc list-inside space-y-2 text-slate-300 mb-6 bg-slate-900/50 p-5 rounded-xl border border-white/5">
+        <li><strong>Storyblocks:</strong> MCP oficial para Claude e ChatGPT. Assinantes ativos buscam <em>e baixam</em> vídeos, músicas e imagens direto do chat (a empresa fala em cerca de 10 milhões de assets). Hoje é o fluxo mais completo do segmento.</li>
+        <li><strong>Magnific (antiga Freepik):</strong> rebatizada em abril de 2026, tem MCP oficial em <code>mcp.magnific.com</code> que junta o banco de stock (fotos, vetores, ícones e vídeos) com geração de imagem, vídeo e áudio. Para quem já assinava o Freepik, é o par natural.</li>
+        <li><strong>Epidemic Sound:</strong> MCP em beta, focado em trilhas, efeitos sonoros e locução, com licença pensada para redes sociais.</li>
+        <li><strong>Artlist:</strong> também tem MCP em beta, mas voltado às ferramentas de geração por IA, não à busca no catálogo de stock. Vale acompanhar.</li>
+      </ul>
+
+      <div class="p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-sm text-emerald-200">
+        <strong>Leitura do Motionflix:</strong> o ganho não está em baixar um arquivo mais rápido. Está em a IA montar a lista de mídia a partir do roteiro. Um banco de assets por assinatura, um gerador de vídeo e um agente com MCP transformam uma tarde de pré-produção em alguns minutos. A curadoria — escolher a trilha que respira com o corte — continua sendo sua.
+      </div>
+    `,
+    relatedLinks: [
+      { label: "Envato — Envato MCP Server (anúncio oficial)", url: "https://elements.envato.com/learn/envato-mcp-server" },
+      { label: "Envato Help Center — Como conectar o MCP ao seu assistente", url: "https://help.elements.envato.com/hc/en-us/articles/64422929040025-Envato-MCP-server-Search-Envato-from-your-AI-assistant" },
+      { label: "Storyblocks — Introducing our MCP Server", url: "https://www.storyblocks.com/resources/news/introducing-storyblocks-mcp-server" },
+      { label: "Magnific — MCP oficial", url: "https://www.magnific.com/br/mcp" }
+    ],
+    tags: ["Envato", "MCP", "Banco de Assets", "Edição de Vídeo", "Storyblocks", "Magnific", "Epidemic Sound", "Workflows"]
+  },
+  {
     id: "ins-017",
     title: "Da Ilha de Fita à Era da IA: O Futuro do Editor Criativo",
     subtitle: "O que a transição analógica dos anos 90 e os fotógrafos de filme nos eventos ensinam sobre sobreviver, escalar e manter autoria artística na Revolução Industrial das IAs.",
