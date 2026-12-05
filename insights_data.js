@@ -11,7 +11,7 @@ const DEFAULT_INSIGHTS = [
     badgeColor: "from-emerald-500 to-teal-600",
     date: "05 de Dezembro de 2026",
     isoDate: "2026-12-05",
-    readTime: "6 min de leitura",
+    readTime: "7 min de leitura",
     author: "Daniel Souza",
     authorAvatar: "assets/daniel_souza.jpg",
     authorInstagram: "https://www.instagram.com/7danielsouza/",
@@ -24,7 +24,7 @@ const DEFAULT_INSIGHTS = [
     keyTakeaways: [
       "MCP é a ponte entre a IA e as suas ferramentas: com o endereço mcp.envato.com/mcp adicionado como conector, o assistente pesquisa o catálogo da Envato e devolve o link de cada asset, sem você abrir o navegador.",
       "O ganho real é tempo: a busca por trilha, B-roll e efeitos passa a ser delegada a partir do roteiro, e o resultado pode alimentar um banco local organizado, com a licença de cada arquivo registrada.",
-      "A licença do Envato Elements vale por projeto: o banco local é uma biblioteca de trabalho, não um estoque livre. E, nesta primeira versão, o download ainda é feito na página do item."
+      "Busca pelo MCP, download pelo Chrome: o MCP da Envato faz a curadoria e devolve os links; a extensão Claude in Chrome, com a sua conta logada, baixa os arquivos. E a licença do Envato Elements continua valendo por projeto."
     ],
     contentHtml: `
       <p class="text-lg text-slate-300 leading-relaxed mb-6 font-medium">Quem edita vídeo conhece o ritual: abrir o navegador, digitar <em>"cinematic drone city night"</em>, ouvir vinte trilhas até achar a que respira com o corte, baixar, renomear, arrastar para a pasta certa e importar. Multiplique isso por cada cena e por cada projeto da semana e o resultado são horas que não vão para a edição. A <strong>Envato</strong> — porta de entrada de muita gente no audiovisual por reunir vídeos, trilhas, efeitos sonoros, templates de After Effects e Premiere, fontes e gráficos numa assinatura só — acaba de colocar essa busca dentro do chat da IA com o seu <strong>servidor MCP oficial</strong>.</p>
@@ -39,6 +39,20 @@ Configurações avançadas (OAuth): deixe em branco</code></pre>
       <h3 class="text-xl font-bold text-white mt-8 mb-4">O Tempo Que Volta Para a Edição</h3>
       <p class="text-slate-300 leading-relaxed mb-4">A mudança mais importante não é técnica, é de rotina. A pesquisa de mídia deixa de ser uma tarefa que você executa e passa a ser uma tarefa que você <strong>delega e revisa</strong>. Você entrega o roteiro ou a decupagem, a IA quebra em cenas e devolve opções para cada uma. O seu trabalho passa a ser escolher — que é justamente a parte que exige olhar de editor.</p>
       <pre class="bg-slate-900/80 border border-white/10 rounded-xl p-4 text-sm text-slate-200 mb-6 whitespace-pre-wrap"><code>Leia o roteiro abaixo e divida em cenas. Para cada cena, busque na Envato 3 opções de B-roll e 1 efeito sonoro. Para o vídeo inteiro, traga 5 trilhas corporativas com tom otimista e crescimento no meio. Entregue uma tabela: cena, asset, link e motivo da escolha.</code></pre>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">Na Prática: Busca pelo MCP, Download pelo Chrome</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">Nos meus testes, o fluxo completo funciona — mas em dupla. O <strong>MCP da Envato faz a curadoria</strong>: pesquisa, filtra e devolve o caminho de cada vídeo, trilha ou efeito. O <strong>download fica com a extensão Claude in Chrome</strong>, que navega no Google Chrome com a sua conta Envato já logada, abre cada link e baixa o arquivo.</p>
+      <ol class="list-decimal list-inside space-y-2 text-slate-300 mb-6 bg-slate-900/50 p-5 rounded-xl border border-white/5">
+        <li>Conecte o MCP da Envato ao Claude (configuração acima).</li>
+        <li>Instale a extensão Claude in Chrome e entre na sua conta Envato Elements nesse navegador.</li>
+        <li>Peça a curadoria a partir do roteiro e aprove a seleção.</li>
+        <li>Peça ao Claude no Chrome para baixar os itens aprovados, registrando o projeto em cada download.</li>
+      </ol>
+      <p class="text-slate-300 leading-relaxed mb-4">Os filtros do MCP deixam a curadoria bem mais fina. Na música, dá para pedir andamento (BPM), clima, gênero, faixas com stems separados e <strong>trilhas livres de reivindicação do Content ID do YouTube</strong>. No vídeo, resolução 4K, orientação vertical, canal alfa, loop e duração.</p>
+      <pre class="bg-slate-900/80 border border-white/10 rounded-xl p-4 text-sm text-slate-200 mb-6 whitespace-pre-wrap"><code>Busque na Envato 3 trilhas corporativas inspiradoras entre 90 e 110 BPM, livres de Content ID, e 2 tomadas aéreas verticais em 4K de cidade ao amanhecer. Depois que eu aprovar, abra cada link no Chrome e baixe registrando o projeto "Institucional Construtora".</code></pre>
+      <div class="p-4 rounded-xl bg-indigo-500/10 border border-indigo-500/30 text-sm text-indigo-200 mb-6">
+        <strong>A diferença para outras ferramentas:</strong> na Storyblocks, o próprio MCP já baixa o arquivo. Na Envato, o download depende dessa manobra pelo navegador — funciona bem, mas exige o Chrome aberto, a extensão instalada e a sua sessão logada.
+      </div>
 
       <h3 class="text-xl font-bold text-white mt-8 mb-4">Do Chat Para a Pasta: Um Banco Local Licenciado</h3>
       <p class="text-slate-300 leading-relaxed mb-4">O passo seguinte é transformar essas buscas em um <strong>banco de assets local</strong>, organizado e com a licença de cada arquivo registrada. Com um agente que tem acesso às suas pastas, a IA pode padronizar nomes, separar por tipo e manter uma planilha de controle — e, antes de buscar algo novo, conferir se você já tem um asset parecido.</p>
@@ -62,7 +76,7 @@ Configurações avançadas (OAuth): deixe em branco</code></pre>
 
       <h3 class="text-xl font-bold text-white mt-8 mb-4">Os Limites da Primeira Versão</h3>
       <ul class="list-disc list-inside space-y-2 text-slate-300 mb-6 bg-slate-900/50 p-5 rounded-xl border border-white/5">
-        <li><strong>Só busca, não baixa:</strong> a central de ajuda da Envato avisa que o download dentro do assistente ainda não é possível. Cada resultado leva à página do item, onde você revisa, licencia e baixa. A própria Envato chama esta versão de prova de conceito.</li>
+        <li><strong>O MCP sozinho não baixa:</strong> as ferramentas do conector são todas de busca, e cada resultado leva à página do item. Para baixar sem sair do fluxo, o caminho é o Claude in Chrome (seção acima); sem ele, você licencia e baixa na página, como sempre. A própria Envato chama esta versão de prova de conceito.</li>
         <li><strong>Cuidado com imitações:</strong> no GitHub circulam servidores "envato-mcp" de terceiros que usam a API do Envato Market com um token pessoal. Eles não são o servidor oficial.</li>
       </ul>
 
@@ -86,7 +100,7 @@ Configurações avançadas (OAuth): deixe em branco</code></pre>
       { label: "Storyblocks — Introducing our MCP Server", url: "https://www.storyblocks.com/resources/news/introducing-storyblocks-mcp-server" },
       { label: "Magnific — MCP oficial", url: "https://www.magnific.com/br/mcp" }
     ],
-    tags: ["Envato", "MCP", "Banco de Assets", "Edição de Vídeo", "Automação", "Licenciamento", "Storyblocks", "Magnific"]
+    tags: ["Envato", "MCP", "Banco de Assets", "Edição de Vídeo", "Automação", "Licenciamento", "Claude in Chrome", "Storyblocks", "Magnific"]
   },
   {
     id: "ins-017",
