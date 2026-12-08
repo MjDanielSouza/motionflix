@@ -1,0 +1,19 @@
+A IA do Google agora desmonta a imagem em peças.
+
+O Nano Banana 3 saiu nesta terça (8) e a novidade é simples de entender: se um objeto ficou errado, você conserta só ele. Não precisa mais gerar tudo de novo e torcer.
+
+Eu fiz o teste na prática:
+01. Pedi para trocar só a caneca de cor. O resto da cena não saiu do lugar.
+02. Pedi para separar em camadas. A IA tirou os objetos e desenhou o fundo que estava escondido.
+03. Pedi um adesivo. Já veio com fundo transparente.
+04. Pedi um card com texto. Troquei o título e a cor do botão direto no arquivo, sem gerar outra imagem.
+
+Nem tudo é perfeito: no arquivo editável, só o texto é "vivo". Os desenhos continuam sendo imagem comum.
+
+Já está disponível no app do Gemini, inclusive no plano gratuito, com limites. A liberação é gradual.
+
+A matéria completa, com os quatro testes em detalhe, os vídeos oficiais do Google e o que muda para Photoshop, After Effects e Remotion, está no Radar IA do Motionflix. Link na bio.
+
+Salve para testar quando chegar na sua conta. E me conta: qual seria o primeiro teste que você faria?
+
+#nanobanana3 #inteligenciaartificial #gemini #google #motiondesign #edicaodevideo #designgrafico #photoshop #aftereffects #criadordeconteudo #iagenerativa #motionflix
