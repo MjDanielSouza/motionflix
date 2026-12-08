@@ -4,6 +4,161 @@
 
 const DEFAULT_INSIGHTS = [
   {
+    id: "ins-019",
+    title: "Nano Banana 3: a IA do Google Agora Desmonta a Imagem em Peças (e Você Mexe em Cada Uma)",
+    slug: "nano-banana-3-google-desmonta-imagem-em-pecas-camadas-teste",
+    category: "Inteligência Artificial",
+    badgeColor: "from-yellow-500 to-amber-600",
+    date: "08 de Dezembro de 2026",
+    isoDate: "2026-12-08",
+    readTime: "6 min de leitura",
+    author: "Daniel Souza",
+    authorAvatar: "assets/daniel_souza.jpg",
+    authorInstagram: "https://www.instagram.com/7danielsouza/",
+    coverImage: "assets/capa-nano-banana-3.jpg",
+    coverWebp: "assets/capa-nano-banana-3.webp",
+    coverWidth: 1024,
+    coverHeight: 576,
+    coverAlt: "Ilustração de uma banana flutuando separada em quatro camadas de vidro empilhadas em profundidade, com contorno de seleção e um cursor tocando a camada da frente. Capa gerada com o próprio Nano Banana 3.",
+    summary: "O novo gerador de imagens do Google deixa você pegar um objeto da cena e mudar só ele, separa a foto em camadas e já entrega arte com fundo transparente. Testamos na prática para ver se a promessa se sustenta.",
+    keyTakeaways: [
+      "Dá para escolher um objeto da imagem e mudar só ele: no nosso teste, a caneca trocou de cor e o resto da cena ficou igual.",
+      "A IA tira os objetos da frente e desenha o fundo que estava escondido, o que adianta o trabalho de recorte e de parallax.",
+      "Fundo transparente e texto que você reescreve depois funcionam de verdade, mas no arquivo editável só o texto é \"vivo\"; os desenhos continuam sendo imagem comum."
+    ],
+    contentHtml: `
+      <p class="text-lg text-slate-300 leading-relaxed mb-6 font-medium">Sabe quando a IA gera uma imagem quase perfeita, mas o copo ficou no lugar errado? Até ontem a saída era pedir tudo de novo e torcer para o resto não mudar. O Google lançou nesta terça (8) o <strong>Nano Banana 3</strong>, e a grande novidade é justamente essa: agora você conserta só o copo.</p>
+
+      <div class="rounded-2xl overflow-hidden border border-white/10 bg-black/50 shadow-xl my-6">
+        <div class="relative aspect-video w-full">
+          <iframe class="w-full h-full" src="https://www.youtube.com/embed/Np09kWcQXzU" title="Nano Banana 3: Built for creative work" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <p class="px-4 py-3 text-xs text-slate-400 border-t border-white/5"><strong>Vídeo oficial do Google:</strong> Nano Banana 3: Built for creative work.</p>
+      </div>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">A Imagem Virou Quebra-Cabeça</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">O modelo passou a enxergar a cena como um conjunto de peças: a pessoa, o produto, o texto, o fundo. Você aponta uma delas, com um rabisco ou uma frase, e muda só aquilo. Pode mover, trocar a cor ou apagar.</p>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">Fizemos o Teste</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">Geramos uma mesa de editor com caneca, fones, claquete e uma banana, e pedimos quatro coisas ao Nano Banana 3. As imagens abaixo são os resultados reais, sem retoque.</p>
+
+      <p class="text-slate-300 leading-relaxed mb-4"><strong class="text-white">1. Trocar só a caneca de cor.</strong> Pedimos o vermelho exato da marca, pelo código <code>#E50914</code>. A caneca mudou e nada mais saiu do lugar. O tom ficou um pouco mais escuro que o código pedido, porque a IA respeita a luz da cena.</p>
+      <figure class="my-8">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div class="rounded-xl overflow-hidden border border-white/10 bg-black/50">
+            <picture>
+              <source srcset="assets/nb3-teste-cena-base.webp" type="image/webp">
+              <img src="assets/nb3-teste-cena-base.jpg" width="1024" height="576" alt="Mesa de madeira com caneca amarela, fones pretos, claquete e uma banana, com um pôster vermelho escrito Motionflix ao fundo" class="w-full h-auto block" loading="lazy" decoding="async">
+            </picture>
+            <p class="px-3 py-2 text-xs text-slate-400 border-t border-white/5"><strong>Antes:</strong> a cena original.</p>
+          </div>
+          <div class="rounded-xl overflow-hidden border border-white/10 bg-black/50">
+            <picture>
+              <source srcset="assets/nb3-teste-caneca-vermelha.webp" type="image/webp">
+              <img src="assets/nb3-teste-caneca-vermelha.jpg" width="1024" height="576" alt="A mesma mesa, idêntica, mas com a caneca agora vermelha" class="w-full h-auto block" loading="lazy" decoding="async">
+            </picture>
+            <p class="px-3 py-2 text-xs text-slate-400 border-t border-white/5"><strong>Depois:</strong> só a caneca mudou.</p>
+          </div>
+        </div>
+      </figure>
+
+      <p class="text-slate-300 leading-relaxed mb-4"><strong class="text-white">2. Separar em camadas.</strong> A IA devolveu a mesa vazia, com a madeira e a parede redesenhadas onde antes havia objetos. É o pedaço da foto que ninguém fotografou. Quem já recortou imagem na mão sabe o tempo que isso economiza.</p>
+      <figure class="my-8">
+        <div class="rounded-xl overflow-hidden border border-white/10 bg-black/50">
+          <picture>
+            <source srcset="assets/nb3-teste-fundo-reconstruido.webp" type="image/webp">
+            <img src="assets/nb3-teste-fundo-reconstruido.jpg" width="1024" height="576" alt="A mesma mesa de madeira agora vazia, sem caneca, fones, claquete nem banana, com o fundo completo" class="w-full h-auto block" loading="lazy" decoding="async">
+          </picture>
+          <p class="px-3 py-2 text-xs text-slate-400 border-t border-white/5"><strong>Camada de fundo:</strong> os quatro objetos saíram e a IA preencheu o que estava atrás deles.</p>
+        </div>
+      </figure>
+
+      <p class="text-slate-300 leading-relaxed mb-4"><strong class="text-white">3. Adesivo sem fundo.</strong> Saiu pronto para colar em qualquer arte, com transparência de verdade e borda suave. Sem borracha, sem varinha mágica.</p>
+      <figure class="my-8">
+        <div class="max-w-sm mx-auto rounded-xl overflow-hidden border border-white/10 bg-black/50">
+          <picture>
+            <source srcset="assets/nb3-teste-adesivo-transparente.webp" type="image/webp">
+            <img src="assets/nb3-teste-adesivo-transparente.jpg" width="720" height="720" alt="Adesivo de uma banana de desenho animado com fones de ouvido segurando uma claquete, sobre um xadrez cinza que indica o fundo transparente" class="w-full h-auto block" loading="lazy" decoding="async">
+          </picture>
+          <p class="px-3 py-2 text-xs text-slate-400 border-t border-white/5"><strong>Fundo transparente:</strong> o xadrez indica a área vazia do arquivo.</p>
+        </div>
+      </figure>
+
+      <p class="text-slate-300 leading-relaxed mb-4"><strong class="text-white">4. Texto que dá para reescrever.</strong> Pedimos um card de aula e recebemos um arquivo com o texto ainda editável. Trocamos "AULA NOVA" por "PROMOÇÃO" e o botão de vermelho para verde direto no arquivo, sem gerar outra imagem.</p>
+      <figure class="my-8">
+        <div class="grid grid-cols-2 gap-3 max-w-lg mx-auto">
+          <div class="rounded-xl overflow-hidden border border-white/10 bg-black/50">
+            <picture>
+              <source srcset="assets/nb3-teste-svg-antes.webp" type="image/webp">
+              <img src="assets/nb3-teste-svg-antes.jpg" width="540" height="960" alt="Card vertical com o título Aula Nova, uma claquete ao centro e um botão vermelho Assistir Agora" class="w-full h-auto block" loading="lazy" decoding="async">
+            </picture>
+            <p class="px-3 py-2 text-xs text-slate-400 border-t border-white/5"><strong>Como veio.</strong></p>
+          </div>
+          <div class="rounded-xl overflow-hidden border border-white/10 bg-black/50">
+            <picture>
+              <source srcset="assets/nb3-teste-svg-depois.webp" type="image/webp">
+              <img src="assets/nb3-teste-svg-depois.jpg" width="540" height="960" alt="O mesmo card com o título trocado para Promoção, novo subtítulo e botão verde Garantir Vaga" class="w-full h-auto block" loading="lazy" decoding="async">
+            </picture>
+            <p class="px-3 py-2 text-xs text-slate-400 border-t border-white/5"><strong>Depois de editar o texto.</strong></p>
+          </div>
+        </div>
+      </figure>
+
+      <div class="p-4 rounded-xl bg-amber-500/10 border border-amber-500/30 text-sm text-amber-200 mb-6">
+        <strong>O que o teste também mostrou:</strong> no arquivo editável, só os textos e o botão são "vivos"; a ilustração é imagem comum embutida, e o arquivo passou de 3 MB. E a separação em camadas, na plataforma que usamos (Higgsfield), devolveu o fundo limpo, mas não os objetos soltos.
+      </div>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">A Cor Exata e a Fonte Que Você Quer</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">Em vez de pedir "um azul bonito" e receber qualquer azul, você passa o código da cor da marca e o nome da fonte. O resultado já chega perto da identidade visual, com o ajuste fino por sua conta.</p>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">Outras Curiosidades</h3>
+      <ul class="list-disc list-inside space-y-2 text-slate-300 mb-6 bg-slate-900/50 p-5 rounded-xl border border-white/5">
+        <li><strong>Imagem gigante:</strong> ele amplia imagens até 8K, o que dá folga para zoom sem perder nitidez.</li>
+        <li><strong>Vídeo como referência:</strong> aceita um vídeo do YouTube como ponto de partida para criar uma arte.</li>
+        <li><strong>Selo invisível:</strong> tudo o que ele gera sai marcado com uma identificação de conteúdo feito por IA (SynthID e C2PA).</li>
+      </ul>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">O Que Muda Para Quem Cria</h3>
+      <ul class="list-disc list-inside space-y-2 text-slate-300 mb-6 bg-slate-900/50 p-5 rounded-xl border border-white/5">
+        <li><strong>Photoshop:</strong> as camadas chegam como imagens separadas, prontas para empilhar. Ainda não é arquivo PSD nem existe plugin oficial, mas o recorte chato já vem feito.</li>
+        <li><strong>After Effects:</strong> o efeito de profundidade em foto parada (parallax) fica mais rápido, porque o fundo já vem preenchido.</li>
+        <li><strong>Remotion:</strong> dá para gerar um layout uma vez e trocar título, preço ou idioma por código em cada vídeo.</li>
+      </ul>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">E no Antigravity, Muda Alguma Coisa?</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">A IA é a mesma. Muda quem faz o trabalho braçal. No aplicativo do Gemini, você gera, baixa e arrasta para o projeto. No <strong>Antigravity</strong>, o editor de código do Google com agentes, você pede e o agente gera as imagens, salva na pasta certa e já monta a animação.</p>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">Onde Usar: Já Está Disponível</h3>
+      <ul class="list-disc list-inside space-y-2 text-slate-300 mb-6 bg-slate-900/50 p-5 rounded-xl border border-white/5">
+        <li><strong>App do Gemini:</strong> liberado para maiores de 18 anos, inclusive no plano gratuito, com limites conforme a assinatura.</li>
+        <li><strong>Google Flow, Google Pics, Docs e Slides:</strong> para assinantes Google AI Pro e Ultra.</li>
+        <li><strong>Desenvolvedores:</strong> pelo AI Studio e pela API, só em projeto pago, a cerca de 3 centavos de dólar por imagem.</li>
+        <li><strong>Outras plataformas:</strong> já aparece em ferramentas de terceiros, como Higgsfield e Magnific.</li>
+      </ul>
+      <p class="text-slate-300 leading-relaxed mb-4">A liberação é gradual, então pode demorar um pouco para aparecer na sua conta.</p>
+
+      <div class="rounded-2xl overflow-hidden border border-white/10 bg-black/50 shadow-xl my-6">
+        <div class="relative aspect-video w-full">
+          <iframe class="w-full h-full" src="https://www.youtube.com/embed/Yi4oCQBBYg4" title="Introducing Nano Banana 3 and a fresh new image experience in Gemini" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen loading="lazy"></iframe>
+        </div>
+        <p class="px-4 py-3 text-xs text-slate-400 border-t border-white/5"><strong>Vídeo oficial do Google:</strong> a nova experiência de imagem no app do Gemini.</p>
+      </div>
+
+      <div class="p-4 rounded-xl bg-indigo-500/10 border border-indigo-500/30 text-sm text-indigo-200">
+        <strong>Leitura do Motionflix:</strong> a novidade não é a imagem mais bonita. É a imagem que chega desmontada, pronta para virar arte, animação ou vídeo. Quanto menos tempo no recorte, mais tempo na criação.
+      </div>
+    `,
+    relatedLinks: [
+      { label: "YouTube — Nano Banana 3: Built for creative work", url: "https://www.youtube.com/watch?v=Np09kWcQXzU" },
+      { label: "YouTube — Introducing Nano Banana 3 and a fresh new image experience in Gemini", url: "https://www.youtube.com/watch?v=Yi4oCQBBYg4" },
+      { label: "Google — Nano Banana 3 brings precise creative control to your images", url: "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" },
+      { label: "Google Brasil — Apresentamos o Nano Banana 3", url: "https://blog.google/intl/pt-br/novidades/tecnologia/nano-banana-3-gemini-app" },
+      { label: "Google Cloud — Introducing Nano Banana 3", url: "https://cloud.google.com/blog/products/ai-machine-learning/announcing-nano-banana-3" },
+      { label: "Google Cloud — Developer's guide to Nano Banana 3", url: "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3" }
+    ],
+    tags: ["Nano Banana 3", "Google", "Gemini", "IA de Imagem", "Camadas", "Fundo Transparente", "After Effects", "Remotion", "Antigravity"]
+  },
+  {
     id: "ins-018",
     title: "Envato Lança MCP Oficial: O Banco de Assets do Editor Agora Responde Dentro do Chat da IA",
     slug: "envato-mcp-assets-dentro-do-chat-ia-editores-de-video",

@@ -5,8 +5,17 @@
     <link>https://mjdanielsouza.github.io/motionflix/insights.html</link>
     <description>Análises técnicas, tendências de mercado, repositórios open-source e workflows práticos sobre Motion Design e Inteligência Artificial.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Sat, 05 Dec 2026 09:54:35 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 21:52:35 GMT</lastBuildDate>
     <atom:link href="https://mjdanielsouza.github.io/motionflix/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Nano Banana 3: a IA do Google Agora Desmonta a Imagem em Peças (e Você Mexe em Cada Uma)</title>
+      <link>https://mjdanielsouza.github.io/motionflix/insights/nano-banana-3-google-desmonta-imagem-em-pecas-camadas-teste.html</link>
+      <guid isPermaLink="true">https://mjdanielsouza.github.io/motionflix/insights/nano-banana-3-google-desmonta-imagem-em-pecas-camadas-teste.html</guid>
+      <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
+      <category>Inteligência Artificial</category>
+      <dc:creator>Daniel Souza</dc:creator>
+      <description>O novo gerador de imagens do Google deixa você pegar um objeto da cena e mudar só ele, separa a foto em camadas e já entrega arte com fundo transparente. Testamos na prática para ver se a promessa se sustenta.</description>
+    </item>
     <item>
       <title>Envato Lança MCP Oficial: O Banco de Assets do Editor Agora Responde Dentro do Chat da IA</title>
       <link>https://mjdanielsouza.github.io/motionflix/insights/envato-mcp-assets-dentro-do-chat-ia-editores-de-video.html</link>
