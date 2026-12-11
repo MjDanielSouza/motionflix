@@ -132,7 +132,7 @@ def main():
         subprocess.run(["git", "push", "origin", "gh-pages"], cwd=repo_dir)
         subprocess.run(["git", "checkout", "main"], cwd=repo_dir)
         print("\n🎉 Publicado com sucesso! A matéria já estará visível em:")
-        print("   👉 https://mjdanielsouza.github.io/motionflix/insights.html")
+        print("   👉 https://motionflix.pro/insights.html")
 
 if __name__ == "__main__":
     main()

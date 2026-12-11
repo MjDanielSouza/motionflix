@@ -9,7 +9,7 @@ import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
-const SITE = 'https://mjdanielsouza.github.io/motionflix';
+const SITE = 'https://motionflix.pro';
 
 const code = fs.readFileSync(path.join(ROOT, 'insights_data.js'), 'utf8');
 const ctx = { window: {} };

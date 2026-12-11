@@ -2,15 +2,15 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
     <title>MOTIONFLIX INSIGHTS · Radar Editorial de Motion Design &amp; IA</title>
-    <link>https://mjdanielsouza.github.io/motionflix/insights.html</link>
+    <link>https://motionflix.pro/insights.html</link>
     <description>Análises técnicas, tendências de mercado, repositórios open-source e workflows práticos sobre Motion Design e Inteligência Artificial.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 08 Dec 2026 21:52:35 GMT</lastBuildDate>
-    <atom:link href="https://mjdanielsouza.github.io/motionflix/feed.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 11 Dec 2026 23:27:27 GMT</lastBuildDate>
+    <atom:link href="https://motionflix.pro/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Nano Banana 3: a IA do Google Agora Desmonta a Imagem em Peças (e Você Mexe em Cada Uma)</title>
-      <link>https://mjdanielsouza.github.io/motionflix/insights/nano-banana-3-google-desmonta-imagem-em-pecas-camadas-teste.html</link>
-      <guid isPermaLink="true">https://mjdanielsouza.github.io/motionflix/insights/nano-banana-3-google-desmonta-imagem-em-pecas-camadas-teste.html</guid>
+      <link>https://motionflix.pro/insights/nano-banana-3-google-desmonta-imagem-em-pecas-camadas-teste.html</link>
+      <guid isPermaLink="true">https://motionflix.pro/insights/nano-banana-3-google-desmonta-imagem-em-pecas-camadas-teste.html</guid>
       <pubDate>Tue, 08 Dec 2026 12:00:00 GMT</pubDate>
       <category>Inteligência Artificial</category>
       <dc:creator>Daniel Souza</dc:creator>
@@ -18,8 +18,8 @@
     </item>
     <item>
       <title>Envato Lança MCP Oficial: O Banco de Assets do Editor Agora Responde Dentro do Chat da IA</title>
-      <link>https://mjdanielsouza.github.io/motionflix/insights/envato-mcp-assets-dentro-do-chat-ia-editores-de-video.html</link>
-      <guid isPermaLink="true">https://mjdanielsouza.github.io/motionflix/insights/envato-mcp-assets-dentro-do-chat-ia-editores-de-video.html</guid>
+      <link>https://motionflix.pro/insights/envato-mcp-assets-dentro-do-chat-ia-editores-de-video.html</link>
+      <guid isPermaLink="true">https://motionflix.pro/insights/envato-mcp-assets-dentro-do-chat-ia-editores-de-video.html</guid>
       <pubDate>Sat, 05 Dec 2026 12:00:00 GMT</pubDate>
       <category>Workflows &amp; Ferramentas</category>
       <dc:creator>Daniel Souza</dc:creator>
@@ -27,8 +27,8 @@
     </item>
     <item>
       <title>Da Ilha de Fita à Era da IA: O Futuro do Editor Criativo</title>
-      <link>https://mjdanielsouza.github.io/motionflix/insights/da-ilha-de-fita-a-era-da-ia-revolucao-edicao-mercado.html</link>
-      <guid isPermaLink="true">https://mjdanielsouza.github.io/motionflix/insights/da-ilha-de-fita-a-era-da-ia-revolucao-edicao-mercado.html</guid>
+      <link>https://motionflix.pro/insights/da-ilha-de-fita-a-era-da-ia-revolucao-edicao-mercado.html</link>
+      <guid isPermaLink="true">https://motionflix.pro/insights/da-ilha-de-fita-a-era-da-ia-revolucao-edicao-mercado.html</guid>
       <pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate>
       <category>Mercado &amp; Tendências</category>
       <dc:creator>Daniel Souza</dc:creator>
@@ -36,8 +36,8 @@
     </item>
     <item>
       <title>11 Fundamentos de UI Motion em Código: Como Dirigir Claude Code, Codex ou Antigravity para Criar Animações Profissionais no Remotion</title>
-      <link>https://mjdanielsouza.github.io/motionflix/insights/guia-ui-motion-profissional-remotion-claude-code-codex-antigravity.html</link>
-      <guid isPermaLink="true">https://mjdanielsouza.github.io/motionflix/insights/guia-ui-motion-profissional-remotion-claude-code-codex-antigravity.html</guid>
+      <link>https://motionflix.pro/insights/guia-ui-motion-profissional-remotion-claude-code-codex-antigravity.html</link>
+      <guid isPermaLink="true">https://motionflix.pro/insights/guia-ui-motion-profissional-remotion-claude-code-codex-antigravity.html</guid>
       <pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate>
       <category>Workflows &amp; Ferramentas</category>
       <dc:creator>Daniel Souza</dc:creator>
@@ -45,8 +45,8 @@
     </item>
     <item>
       <title>Por Onde Começar na IA Para Vídeo &amp; Motion: O Manual Prático do Editor Copiloto (Google AI Pro, Antigravity, Flow e MCP)</title>
-      <link>https://mjdanielsouza.github.io/motionflix/insights/por-onde-comecar-ia-video-motion-google-ai-pro-antigravity-flow-mcp.html</link>
-      <guid isPermaLink="true">https://mjdanielsouza.github.io/motionflix/insights/por-onde-comecar-ia-video-motion-google-ai-pro-antigravity-flow-mcp.html</guid>
+      <link>https://motionflix.pro/insights/por-onde-comecar-ia-video-motion-google-ai-pro-antigravity-flow-mcp.html</link>
+      <guid isPermaLink="true">https://motionflix.pro/insights/por-onde-comecar-ia-video-motion-google-ai-pro-antigravity-flow-mcp.html</guid>
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>Workflows &amp; Ferramentas</category>
       <dc:creator>Daniel Souza</dc:creator>
@@ -54,8 +54,8 @@
     </item>
     <item>
       <title>Remotion vs. HyperFrames: O Duelo dos Motores Open-Source de Vídeo por Código — Benchmarks, Tokens, Comunidade, Licenças e Comandos</title>
-      <link>https://mjdanielsouza.github.io/motionflix/insights/remotion-vs-hyperframes-duelo-motores-video-codigo-benchmarks-tokens-comunidade-comandos.html</link>
-      <guid isPermaLink="true">https://mjdanielsouza.github.io/motionflix/insights/remotion-vs-hyperframes-duelo-motores-video-codigo-benchmarks-tokens-comunidade-comandos.html</guid>
+      <link>https://motionflix.pro/insights/remotion-vs-hyperframes-duelo-motores-video-codigo-benchmarks-tokens-comunidade-comandos.html</link>
+      <guid isPermaLink="true">https://motionflix.pro/insights/remotion-vs-hyperframes-duelo-motores-video-codigo-benchmarks-tokens-comunidade-comandos.html</guid>
       <pubDate>Mon, 30 Nov 2026 12:00:00 GMT</pubDate>
       <category>Repositórios Open Source</category>
       <dc:creator>Daniel Souza</dc:creator>
@@ -63,8 +63,8 @@
     </item>
     <item>
       <title>O Futuro do Editor de Vídeo e do Motion Designer na Era dos Agentes (2026–2027)</title>
-      <link>https://mjdanielsouza.github.io/motionflix/insights/futuro-editor-de-video-motion-designer-era-dos-agentes.html</link>
-      <guid isPermaLink="true">https://mjdanielsouza.github.io/motionflix/insights/futuro-editor-de-video-motion-designer-era-dos-agentes.html</guid>
+      <link>https://motionflix.pro/insights/futuro-editor-de-video-motion-designer-era-dos-agentes.html</link>
+      <guid isPermaLink="true">https://motionflix.pro/insights/futuro-editor-de-video-motion-designer-era-dos-agentes.html</guid>
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>Mercado &amp; Tendências</category>
       <dc:creator>Daniel Souza</dc:creator>
@@ -72,8 +72,8 @@
     </item>
     <item>
       <title>Claude Duet Chega ao Brasil: O Agente Proativo que Trabalha Mesmo Com o App Fechado</title>
-      <link>https://mjdanielsouza.github.io/motionflix/insights/claude-duet-chega-ao-brasil-agente-proativo-anthropic.html</link>
-      <guid isPermaLink="true">https://mjdanielsouza.github.io/motionflix/insights/claude-duet-chega-ao-brasil-agente-proativo-anthropic.html</guid>
+      <link>https://motionflix.pro/insights/claude-duet-chega-ao-brasil-agente-proativo-anthropic.html</link>
+      <guid isPermaLink="true">https://motionflix.pro/insights/claude-duet-chega-ao-brasil-agente-proativo-anthropic.html</guid>
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>Inteligência Artificial</category>
       <dc:creator>Redação Motionflix</dc:creator>
@@ -81,8 +81,8 @@
     </item>
     <item>
       <title>MAGI-2 (Sand AI) vs. Seedance 2.5: Vídeo de 30 Segundos com Som Nativo 7,5x Mais Barato</title>
-      <link>https://mjdanielsouza.github.io/motionflix/insights/magi-2-sand-ai-vs-seedance-2-5-benchmark-preco.html</link>
-      <guid isPermaLink="true">https://mjdanielsouza.github.io/motionflix/insights/magi-2-sand-ai-vs-seedance-2-5-benchmark-preco.html</guid>
+      <link>https://motionflix.pro/insights/magi-2-sand-ai-vs-seedance-2-5-benchmark-preco.html</link>
+      <guid isPermaLink="true">https://motionflix.pro/insights/magi-2-sand-ai-vs-seedance-2-5-benchmark-preco.html</guid>
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>Inteligência Artificial</category>
       <dc:creator>Redação Motionflix</dc:creator>
@@ -90,8 +90,8 @@
     </item>
     <item>
       <title>Claude Apps: Como Transformar Qualquer Artifact em Aplicativo Nativo no Mac e Windows</title>
-      <link>https://mjdanielsouza.github.io/motionflix/insights/claude-apps-transformar-artifacts-em-apps-nativos-mac-windows.html</link>
-      <guid isPermaLink="true">https://mjdanielsouza.github.io/motionflix/insights/claude-apps-transformar-artifacts-em-apps-nativos-mac-windows.html</guid>
+      <link>https://motionflix.pro/insights/claude-apps-transformar-artifacts-em-apps-nativos-mac-windows.html</link>
+      <guid isPermaLink="true">https://motionflix.pro/insights/claude-apps-transformar-artifacts-em-apps-nativos-mac-windows.html</guid>
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>Workflows &amp; Ferramentas</category>
       <dc:creator>Redação Motionflix</dc:creator>
@@ -99,8 +99,8 @@
     </item>
     <item>
       <title>OpenAI OpenWorks: Por Que a OpenAI Está Pagando Até US$ 8 Mil/Mês Para Implementadores de IA</title>
-      <link>https://mjdanielsouza.github.io/motionflix/insights/openai-openworks-paga-8-mil-por-mes-implementadores-ia.html</link>
-      <guid isPermaLink="true">https://mjdanielsouza.github.io/motionflix/insights/openai-openworks-paga-8-mil-por-mes-implementadores-ia.html</guid>
+      <link>https://motionflix.pro/insights/openai-openworks-paga-8-mil-por-mes-implementadores-ia.html</link>
+      <guid isPermaLink="true">https://motionflix.pro/insights/openai-openworks-paga-8-mil-por-mes-implementadores-ia.html</guid>
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>Mercado &amp; Tendências</category>
       <dc:creator>Redação Motionflix</dc:creator>
@@ -108,8 +108,8 @@
     </item>
     <item>
       <title>A Reviravolta na NVIDIA: Jensen Huang Volta ao Cargo de CEO 11 Dias Após Renunciar</title>
-      <link>https://mjdanielsouza.github.io/motionflix/insights/reviravolta-nvidia-jensen-huang-volta-ceo-11-dias.html</link>
-      <guid isPermaLink="true">https://mjdanielsouza.github.io/motionflix/insights/reviravolta-nvidia-jensen-huang-volta-ceo-11-dias.html</guid>
+      <link>https://motionflix.pro/insights/reviravolta-nvidia-jensen-huang-volta-ceo-11-dias.html</link>
+      <guid isPermaLink="true">https://motionflix.pro/insights/reviravolta-nvidia-jensen-huang-volta-ceo-11-dias.html</guid>
       <pubDate>Sun, 29 Nov 2026 12:00:00 GMT</pubDate>
       <category>Mercado &amp; Tendências</category>
       <dc:creator>Redação Motionflix</dc:creator>
@@ -117,8 +117,8 @@
     </item>
     <item>
       <title>Adobe MAX 2026: O &apos;USB-C da IA&apos; chega à Creative Cloud com MCP no After Effects, Premiere, Photoshop e Hub Multi-Modelo</title>
-      <link>https://mjdanielsouza.github.io/motionflix/insights/adobe-max-2026-mcp-creative-cloud-after-effects.html</link>
-      <guid isPermaLink="true">https://mjdanielsouza.github.io/motionflix/insights/adobe-max-2026-mcp-creative-cloud-after-effects.html</guid>
+      <link>https://motionflix.pro/insights/adobe-max-2026-mcp-creative-cloud-after-effects.html</link>
+      <guid isPermaLink="true">https://motionflix.pro/insights/adobe-max-2026-mcp-creative-cloud-after-effects.html</guid>
       <pubDate>Wed, 11 Nov 2026 12:00:00 GMT</pubDate>
       <category>Workflows &amp; Ferramentas</category>
       <dc:creator>Redação Motionflix</dc:creator>
@@ -126,8 +126,8 @@
     </item>
     <item>
       <title>Kling AI vs Runway Gen-3: Como a IA Generativa está revolucionando comerciais de Motion Design</title>
-      <link>https://mjdanielsouza.github.io/motionflix/insights/kling-vs-runway-gen3-motion-design.html</link>
-      <guid isPermaLink="true">https://mjdanielsouza.github.io/motionflix/insights/kling-vs-runway-gen3-motion-design.html</guid>
+      <link>https://motionflix.pro/insights/kling-vs-runway-gen3-motion-design.html</link>
+      <guid isPermaLink="true">https://motionflix.pro/insights/kling-vs-runway-gen3-motion-design.html</guid>
       <pubDate>Wed, 11 Nov 2026 12:00:00 GMT</pubDate>
       <category>Inteligência Artificial</category>
       <dc:creator>Daniel Souza</dc:creator>
@@ -135,8 +135,8 @@
     </item>
     <item>
       <title>Remotion: Criando vídeos e animações de Motion através de código React e TypeScript</title>
-      <link>https://mjdanielsouza.github.io/motionflix/insights/remotion-video-em-codigo-react.html</link>
-      <guid isPermaLink="true">https://mjdanielsouza.github.io/motionflix/insights/remotion-video-em-codigo-react.html</guid>
+      <link>https://motionflix.pro/insights/remotion-video-em-codigo-react.html</link>
+      <guid isPermaLink="true">https://motionflix.pro/insights/remotion-video-em-codigo-react.html</guid>
       <pubDate>Tue, 10 Nov 2026 12:00:00 GMT</pubDate>
       <category>Repositórios Open Source</category>
       <dc:creator>Daniel Souza</dc:creator>
@@ -144,8 +144,8 @@
     </item>
     <item>
       <title>A Revolução do 3D Web Interativo: Spline 3D + Shaders no Motion Design Moderno</title>
-      <link>https://mjdanielsouza.github.io/motionflix/insights/spline-3d-shaders-motion-moderno.html</link>
-      <guid isPermaLink="true">https://mjdanielsouza.github.io/motionflix/insights/spline-3d-shaders-motion-moderno.html</guid>
+      <link>https://motionflix.pro/insights/spline-3d-shaders-motion-moderno.html</link>
+      <guid isPermaLink="true">https://motionflix.pro/insights/spline-3d-shaders-motion-moderno.html</guid>
       <pubDate>Mon, 09 Nov 2026 12:00:00 GMT</pubDate>
       <category>Workflows &amp; Ferramentas</category>
       <dc:creator>Daniel Souza</dc:creator>
@@ -153,8 +153,8 @@
     </item>
     <item>
       <title>O Retorno da Tipografia Suíça e Kinetic Type em Campanhas Digitais de 2026</title>
-      <link>https://mjdanielsouza.github.io/motionflix/insights/tipografia-suica-kinetic-type-2026.html</link>
-      <guid isPermaLink="true">https://mjdanielsouza.github.io/motionflix/insights/tipografia-suica-kinetic-type-2026.html</guid>
+      <link>https://motionflix.pro/insights/tipografia-suica-kinetic-type-2026.html</link>
+      <guid isPermaLink="true">https://motionflix.pro/insights/tipografia-suica-kinetic-type-2026.html</guid>
       <pubDate>Sun, 08 Nov 2026 12:00:00 GMT</pubDate>
       <category>Mercado &amp; Tendências</category>
       <dc:creator>Daniel Souza</dc:creator>
@@ -162,8 +162,8 @@
     </item>
     <item>
       <title>Theatre.js: A biblioteca de animação JavaScript que traz a timeline do After Effects para o navegador</title>
-      <link>https://mjdanielsouza.github.io/motionflix/insights/theatre-js-timeline-motion-no-navegador.html</link>
-      <guid isPermaLink="true">https://mjdanielsouza.github.io/motionflix/insights/theatre-js-timeline-motion-no-navegador.html</guid>
+      <link>https://motionflix.pro/insights/theatre-js-timeline-motion-no-navegador.html</link>
+      <guid isPermaLink="true">https://motionflix.pro/insights/theatre-js-timeline-motion-no-navegador.html</guid>
       <pubDate>Sat, 07 Nov 2026 12:00:00 GMT</pubDate>
       <category>Repositórios Open Source</category>
       <dc:creator>Daniel Souza</dc:creator>
@@ -171,8 +171,8 @@
     </item>
     <item>
       <title>ComfyUI para Animadores: Construindo fluxos de IA controláveis sem loteria de prompts</title>
-      <link>https://mjdanielsouza.github.io/motionflix/insights/comfyui-para-motion-designers.html</link>
-      <guid isPermaLink="true">https://mjdanielsouza.github.io/motionflix/insights/comfyui-para-motion-designers.html</guid>
+      <link>https://motionflix.pro/insights/comfyui-para-motion-designers.html</link>
+      <guid isPermaLink="true">https://motionflix.pro/insights/comfyui-para-motion-designers.html</guid>
       <pubDate>Fri, 06 Nov 2026 12:00:00 GMT</pubDate>
       <category>Inteligência Artificial</category>
       <dc:creator>Daniel Souza</dc:creator>

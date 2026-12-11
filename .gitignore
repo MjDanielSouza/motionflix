@@ -9,3 +9,7 @@ _tools/*
 *.pyc
 __pycache__/
 .cache/
+
+# Dependências locais (GSAP/Lenis são vendorizados em assets/vendor)
+node_modules/
+.claude/

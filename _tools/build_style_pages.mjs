@@ -10,7 +10,7 @@ import { fileURLToPath } from 'node:url';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
-const SITE = 'https://mjdanielsouza.github.io/motionflix';
+const SITE = 'https://motionflix.pro';
 
 function slugify(str) {
   return String(str || '')
@@ -186,10 +186,10 @@ for (const st of stylesList) {
             brand: {
               red: '#E50914',
               hoverRed: '#B20710',
-              dark: '#0B0C10',
-              card: '#14161F',
-              cardHover: '#1B1E2B',
-              border: '#272A38',
+              dark: '#050507',
+              card: '#0E0E12',
+              cardHover: '#15151B',
+              border: '#1F1F26',
               accent: '#6366F1',
               neon: '#00F2FE'
             }

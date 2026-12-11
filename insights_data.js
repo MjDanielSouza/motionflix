@@ -911,10 +911,10 @@ Vamos criar um vídeo vertical (1080x1920, 60fps, ~45-55s) em estilo Dark Cinema
 
       <h3 class="text-xl font-bold text-white mt-8 mb-4">📚 Próximos Tutoriais Recomendados no Motionflix</h3>
       <ul class="list-disc list-inside space-y-2 text-slate-300">
-        <li><a href="https://mjdanielsouza.github.io/motionflix/skills.html#/stack-video-ia-14-repositorios-claude-code-ffmpeg-motion" class="text-indigo-400 hover:underline">Stack Completa de Vídeo com IA: 14 Repositórios Open Source</a></li>
-        <li><a href="https://mjdanielsouza.github.io/motionflix/skills.html#/hyperframes-claude-code-17-efeitos" class="text-indigo-400 hover:underline">HyperFrames + IA: 17 Efeitos de Reels Feitos Só com Prompt</a></li>
-        <li><a href="https://mjdanielsouza.github.io/motionflix/skills.html#/motion-graphics-3d-claude-code-threejs" class="text-indigo-400 hover:underline">Motion Graphics 3D com Three.js Sem Assinaturas</a></li>
-        <li><a href="https://mjdanielsouza.github.io/motionflix/skills.html#/skill-watch-claude-assistir-qualquer-video" class="text-indigo-400 hover:underline">Skill Watch: Faça a IA Assistir Qualquer Vídeo com Minuto Exato</a></li>
+        <li><a href="https://motionflix.pro/skills.html#/stack-video-ia-14-repositorios-claude-code-ffmpeg-motion" class="text-indigo-400 hover:underline">Stack Completa de Vídeo com IA: 14 Repositórios Open Source</a></li>
+        <li><a href="https://motionflix.pro/skills.html#/hyperframes-claude-code-17-efeitos" class="text-indigo-400 hover:underline">HyperFrames + IA: 17 Efeitos de Reels Feitos Só com Prompt</a></li>
+        <li><a href="https://motionflix.pro/skills.html#/motion-graphics-3d-claude-code-threejs" class="text-indigo-400 hover:underline">Motion Graphics 3D com Three.js Sem Assinaturas</a></li>
+        <li><a href="https://motionflix.pro/skills.html#/skill-watch-claude-assistir-qualquer-video" class="text-indigo-400 hover:underline">Skill Watch: Faça a IA Assistir Qualquer Vídeo com Minuto Exato</a></li>
       </ul>
     `,
     relatedLinks: [
@@ -1244,8 +1244,8 @@ claude plugin install hyperframes@hyperframes</pre>
       </div>
     `,
     relatedLinks: [
-      { label: "Catálogo de Skills & Repos Motionflix", url: "https://mjdanielsouza.github.io/motionflix/skills.html" },
-      { label: "Dossiê Adobe MAX 2026 & MCP", url: "https://mjdanielsouza.github.io/motionflix/insights.html" }
+      { label: "Catálogo de Skills & Repos Motionflix", url: "https://motionflix.pro/skills.html" },
+      { label: "Dossiê Adobe MAX 2026 & MCP", url: "https://motionflix.pro/insights.html" }
     ],
     tags: ["Mercado", "Futuro do Motion", "Editor de Vídeo", "Agentes de IA", "Taste", "Carreira"]
   },

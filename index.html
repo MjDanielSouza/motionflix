@@ -6,7 +6,7 @@
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>MOTIONFLIX · Palácio Mental do Motion Design, Referências &amp; Radar IA</title>
   <meta name="description" content="Catálogo curado de 126 referências técnicas de Motion Design, 50 perfis de criadores, enciclopédia de 17 estilos visuais, radar semanal de IA e tutoriais práticos de ferramentas.">
-  <link rel="canonical" href="https://mjdanielsouza.github.io/motionflix/">
+  <link rel="canonical" href="https://motionflix.pro/">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="alternate" type="application/rss+xml" title="Motionflix Radar IA · RSS" href="feed.xml">
 
@@ -16,12 +16,12 @@
   <meta property="og:site_name" content="Motionflix">
   <meta property="og:title" content="MOTIONFLIX · Palácio Mental do Motion Design, Referências &amp; Radar IA">
   <meta property="og:description" content="126 referências dissecadas de Motion Design, 50 criadores, 17 estilos visuais, radar editorial de IA e tutoriais práticos de ferramentas.">
-  <meta property="og:url" content="https://mjdanielsouza.github.io/motionflix/">
-  <meta property="og:image" content="https://mjdanielsouza.github.io/motionflix/assets/capa-fita-para-ia.jpg">
+  <meta property="og:url" content="https://motionflix.pro/">
+  <meta property="og:image" content="https://motionflix.pro/assets/capa-fita-para-ia.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="MOTIONFLIX · Palácio Mental do Motion Design &amp; IA">
   <meta name="twitter:description" content="Referências dissecadas de Motion Design, perfis de criadores, estilos visuais, radar de IA e ferramentas práticas.">
-  <meta name="twitter:image" content="https://mjdanielsouza.github.io/motionflix/assets/capa-fita-para-ia.jpg">
+  <meta name="twitter:image" content="https://motionflix.pro/assets/capa-fita-para-ia.jpg">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -44,10 +44,10 @@
             brand: {
               red: '#E50914',
               hoverRed: '#B20710',
-              dark: '#0B0C10',
-              card: '#14161F',
-              cardHover: '#1B1E2B',
-              border: '#272A38',
+              dark: '#050507',
+              card: '#0E0E12',
+              cardHover: '#15151B',
+              border: '#1F1F26',
               accent: '#6366F1',
               neon: '#00F2FE'
             }
@@ -71,10 +71,10 @@
       height: 6px;
     }
     ::-webkit-scrollbar-track {
-      background: #0B0C10;
+      background: #050507;
     }
     ::-webkit-scrollbar-thumb {
-      background: #272A38;
+      background: #1F1F26;
       border-radius: 4px;
     }
     ::-webkit-scrollbar-thumb:hover {
@@ -123,10 +123,7 @@
     
     /* Poster gradient overlay */
     .poster-overlay {
-      background: linear-gradient(180deg, rgba(20,22,31,0) 0%, rgba(11,12,16,0.92) 100%);
-    }
-    .hero-gradient {
-      background: linear-gradient(77deg, rgba(11,12,16,0.98) 0%, rgba(11,12,16,0.92) 50%, rgba(11,12,16,0.4) 100%);
+      background: linear-gradient(180deg, rgba(14,14,18,0) 0%, rgba(5,5,7,0.92) 100%);
     }
     
     /* Only scale cards on devices with true mouse hover to prevent stuck tap states on mobile */
@@ -164,28 +161,63 @@
     });
   </script>
 
-  <!-- ==================== HERO BILLBOARD (FEATURED REFERENCE) ==================== -->
-  <section id="hero-section" class="relative pt-20 pb-12 sm:pt-28 sm:pb-20 lg:pt-36 lg:pb-28 overflow-hidden">
-    <!-- Hero Background Layer + Restrained Mouse-Reactive Spotlight (only in Hero) -->
-    <div id="hero-backdrop" class="absolute inset-0 z-0 bg-cover bg-center transition-all duration-700 opacity-35 sm:opacity-45 scale-105 filter blur-xs sm:blur-sm"></div>
+  <!-- ==================== HERO 100vh · VÍDEO EM LOOP + HEADLINE CENTRAL ==================== -->
+  <section id="hero-section" class="mf-hero" aria-labelledby="hero-brand-title">
+    <div class="mf-hero__media" aria-hidden="true">
+      <!-- Backdrop da referência em destaque: fallback quando o vídeo não carrega -->
+      <div id="hero-backdrop" class="absolute inset-0 z-0 bg-cover bg-center transition-all duration-700 opacity-25 scale-105 filter blur-sm"></div>
+      <!-- Loop cinematográfico (gerado em assets/videos/). preload=metadata + poster:
+           o navegador só baixa o arquivo quando decide tocar. -->
+      <video class="mf-hero__video" autoplay muted loop playsinline preload="metadata" poster="assets/videos/hero-poster.jpg" disablepictureinpicture disableremoteplayback>
+        <source src="assets/videos/hero-loop.webm" type="video/webm">
+        <source src="assets/videos/hero-loop.mp4" type="video/mp4">
+      </video>
+      <div class="mf-hero__glow"></div>
+      <div class="mf-hero__overlay"></div>
+    </div>
     <div class="mf-hero-spotlight" aria-hidden="true"></div>
     <!-- Playhead da abertura cinematográfica (só aparece na sequência completa) -->
     <div class="mf-intro-line" aria-hidden="true"></div>
-    <div class="absolute inset-0 z-0 hero-gradient"></div>
-    <div class="absolute inset-0 z-0 bg-gradient-to-t from-brand-dark via-brand-dark/50 to-transparent"></div>
 
-    <div class="relative z-10 max-w-[1720px] mx-auto px-4 sm:px-6 lg:px-8">
-      <!-- Quiet Editorial Context Line -->
-      <p data-mf-rise="1" class="mb-5 text-[13px] text-slate-300 flex flex-wrap items-center gap-x-2.5 gap-y-1">
-        <span class="mf-break-sm font-semibold text-white">Palácio Mental do Motion Design</span>
-        <span class="mf-sep-sm-hide text-slate-500" aria-hidden="true">·</span>
-        <span>126 referências dissecadas, criadores, <a href="insights.html" class="text-indigo-300 hover:text-white underline underline-offset-4">Radar IA</a> e <a href="skills.html" class="text-emerald-300 hover:text-white underline underline-offset-4">Ferramentas &amp; Repos</a></span>
+    <div class="mf-hero__content">
+      <p data-hero-stagger class="mf-eyebrow text-slate-300">Palácio Mental do Motion Design</p>
+      <h1 id="hero-brand-title" data-hero-stagger class="mf-display-xl mf-hero__title">
+        Referências de motion <span class="mf-text-gradient">dissecadas quadro a quadro.</span>
+      </h1>
+      <p data-hero-stagger class="mf-lead mf-hero__sub">
+        IA News semanal, tutoriais práticos de ferramentas, enciclopédia de 17 estilos visuais, 50 perfis de criadores e 126 referências técnicas de Motion Design.
       </p>
+      <div data-hero-stagger class="mf-hero__actions">
+        <button type="button" onclick="openModal(currentHeroId)" class="mf-cta" aria-label="Assistir a referência em destaque">
+          <i class="ph-fill ph-play text-[16px]" aria-hidden="true"></i>
+          <span>Assistir destaque</span>
+        </button>
+        <button type="button" onclick="showCatalogView()" class="mf-cta-ghost" aria-label="Explorar o catálogo completo de referências">
+          <span>Explorar catálogo</span>
+          <i class="ph ph-arrow-right text-[16px]" aria-hidden="true"></i>
+        </button>
+      </div>
+      <p data-hero-stagger class="mf-hero__meta">
+        <span><a href="insights.html" class="text-indigo-300 hover:text-white underline underline-offset-4">IA News</a></span>
+        <span><a href="skills.html" class="text-emerald-300 hover:text-white underline underline-offset-4">Ferramentas &amp; Repos</a></span>
+        <span><strong data-count="styles">17</strong> estilos</span>
+        <span><strong data-count="creators">50</strong> criadores</span>
+        <span><strong data-count="refs">126</strong> referências</span>
+      </p>
+    </div>
 
-      <div class="max-w-3xl flex flex-col items-start gap-3.5 sm:gap-4">
-        
+    <a href="#mf-featured" class="mf-hero__cue" aria-label="Rolar para a referência em destaque">
+      <span>Rolar</span>
+      <span aria-hidden="true"></span>
+    </a>
+  </section>
+
+  <!-- ==================== EM DESTAQUE (REFERÊNCIA/GUIA DINÂMICO · ids preservados) ==================== -->
+  <section id="mf-featured" class="mf-section--tight relative z-10 max-w-[1720px] mx-auto px-4 sm:px-6 lg:px-8" aria-labelledby="hero-title">
+    <div class="mf-featured">
+      <div class="flex flex-col items-start gap-4" data-reveal="stagger">
         <!-- Clean Inline Eyebrow Metadata -->
-        <div data-mf-rise="2" class="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[13px]">
+        <div class="flex flex-wrap items-center gap-x-2.5 gap-y-1 text-[13px]">
           <span id="hero-type-badge" class="mf-eyebrow text-rose-300">
             Aula em Destaque
           </span>
@@ -195,13 +227,13 @@
           <span id="hero-duration" class="text-slate-300 font-medium mf-tabular">20 min 39 s</span>
         </div>
 
-        <!-- Hero Title -->
-        <h1 id="hero-title" class="font-display font-bold text-3xl sm:text-4xl lg:text-[3.1rem] text-white leading-[1.08] break-words">
+        <!-- Featured Title (o JS troca o texto; a animação palavra a palavra continua por #hero-title) -->
+        <h2 id="hero-title" class="mf-display-lg text-3xl sm:text-4xl lg:text-[3rem] text-white break-words">
           Morph estilo Apple com uma expressão de mola
-        </h1>
+        </h2>
 
         <!-- Creator & Styles -->
-        <div data-mf-rise="4" class="flex flex-wrap items-center gap-2 text-slate-300 text-[13px] sm:text-sm">
+        <div class="flex flex-wrap items-center gap-2 text-slate-300 text-[13px] sm:text-sm">
           <span>Por <strong id="hero-creator" class="text-white font-semibold">Bart_VFX</strong></span>
           <span class="mf-sep-sm-hide text-slate-500" aria-hidden="true">·</span>
           <div id="hero-styles" class="flex flex-wrap gap-1.5">
@@ -210,12 +242,12 @@
         </div>
 
         <!-- Description -->
-        <p id="hero-desc" data-mf-rise="5" class="mf-prose text-slate-200 text-sm sm:text-base line-clamp-2 sm:line-clamp-3">
+        <p id="hero-desc" class="mf-prose text-slate-200 text-sm sm:text-base line-clamp-3">
           Aula de After Effects em que um ponto vira botão, pílula, card de produto e pílula de status, sempre com keyframes lineares curtos e a expressão de mola inercial de Dan Ebberts. O botão atravessa todos os morphs.
         </p>
 
         <!-- Techniques Editorial Note (icon + subtle top hairline, zero colored side-tab border) -->
-        <div data-mf-rise="6" class="pt-3 border-t border-white/10 max-w-2xl space-y-1">
+        <div class="pt-3 border-t border-white/10 max-w-2xl space-y-1">
           <p class="text-[13px] uppercase tracking-wider text-rose-300 font-bold flex items-center gap-1.5">
             <i class="ph ph-bezier-curve text-[15px]" aria-hidden="true"></i>
             <span>Técnicas dissecadas</span>
@@ -226,28 +258,35 @@
         </div>
 
         <!-- Action Buttons -->
-        <div data-mf-rise="7" class="flex flex-wrap items-center gap-2.5 sm:gap-3 pt-1 w-full sm:w-auto">
-          <button type="button" id="hero-play-btn" onclick="openModal(currentHeroId)" class="mf-btn-tactile flex-1 sm:flex-none whitespace-nowrap px-5 sm:px-6 py-3 min-h-[44px] rounded-xl bg-white hover:bg-slate-100 text-brand-dark font-bold text-sm sm:text-[15px] flex items-center justify-center gap-2">
+        <div class="flex flex-wrap items-center gap-2.5 sm:gap-3 pt-1 w-full sm:w-auto">
+          <button type="button" id="hero-play-btn" onclick="openModal(currentHeroId)" class="mf-cta flex-1 sm:flex-none">
             <i class="ph-fill ph-play text-[16px]" aria-hidden="true"></i>
             <span>Assistir / Abrir Referência</span>
           </button>
 
-          <button type="button" id="hero-info-btn" onclick="openModal(currentHeroId)" class="mf-btn-tactile flex-1 sm:flex-none whitespace-nowrap px-4 sm:px-5 py-3 min-h-[44px] rounded-xl bg-white/5 hover:bg-white/10 text-white font-semibold text-sm flex items-center justify-center gap-2 border border-white/15">
+          <button type="button" id="hero-info-btn" onclick="openModal(currentHeroId)" class="mf-cta-ghost flex-1 sm:flex-none">
             <span>Ficha Técnica</span>
           </button>
 
           <div class="flex items-center gap-2">
-            <button type="button" id="hero-save-btn" onclick="toggleSave(currentHeroId)" class="mf-btn-tactile w-11 h-11 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 flex items-center justify-center text-slate-200 hover:text-white" title="Salvar na Minha Lista" aria-label="Salvar referência em destaque na Minha Lista">
+            <button type="button" id="hero-save-btn" onclick="toggleSave(currentHeroId)" class="mf-btn-tactile w-11 h-11 rounded-full bg-white/5 hover:bg-white/10 border border-white/15 flex items-center justify-center text-slate-200 hover:text-white" title="Salvar na Minha Lista" aria-label="Salvar referência em destaque na Minha Lista">
               <svg id="hero-save-icon" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4v16m8-8H4"></path></svg>
             </button>
 
-            <button type="button" onclick="randomHero()" class="mf-btn-tactile px-3.5 py-2.5 min-h-[44px] rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-[13px] text-slate-200 hover:text-white flex items-center gap-1.5" title="Alternar Destaque" aria-label="Sortear outro destaque na vitrine">
+            <button type="button" onclick="randomHero()" class="mf-btn-tactile px-3.5 py-2.5 min-h-[44px] rounded-full bg-white/5 hover:bg-white/10 border border-white/15 text-[13px] text-slate-200 hover:text-white flex items-center gap-1.5" title="Alternar Destaque" aria-label="Sortear outro destaque na vitrine">
               <i class="ph ph-shuffle text-[16px]" aria-hidden="true"></i>
               <span class="hidden xs:inline">Outro destaque</span>
             </button>
           </div>
         </div>
+      </div>
 
+      <!-- Poster 16:9 com glow (único glow fora do hero) -->
+      <div class="mf-media-glow" data-reveal>
+        <button type="button" class="mf-featured__poster block w-full" aria-label="Abrir a referência em destaque" onclick="document.getElementById('hero-play-btn').click()">
+          <img id="hero-featured-thumb" src="https://img.youtube.com/vi/cpQzSKuEAkM/maxresdefault.jpg" alt="Capa da referência em destaque" width="1280" height="720" loading="lazy" decoding="async">
+          <span class="mf-featured__play" aria-hidden="true"><span><i class="ph-fill ph-play" aria-hidden="true"></i></span></span>
+        </button>
       </div>
     </div>
   </section>
@@ -257,9 +296,265 @@
 
     <!-- HOME VIEW: NETFLIX STREAMING CAROUSELS -->
     <div id="home-view" class="space-y-8 sm:space-y-12 transition-all duration-300">
-      
+
+      <!-- ==================== SCROLLYTELLING · OS 5 PILARES (mídia sticky + capítulos) ====================
+           Ordem editorial: IA News → Ferramentas → Estilos → Criadores → Catálogo.
+           Os painéis de mídia (.mf-story__media) seguem a MESMA ordem dos capítulos. -->
+      <section id="mf-story" class="mf-section" aria-labelledby="mf-story-title">
+        <div class="mf-sec-head" data-reveal="stagger">
+          <p class="mf-eyebrow">O que você encontra aqui</p>
+          <h2 id="mf-story-title" class="mf-display-xl">Um só lugar para o que ficava <span class="mf-text-gradient">espalhado.</span></h2>
+          <p class="mf-lead">O Motionflix organiza o que normalmente fica entre salvos do Instagram, playlists do YouTube, boards do Pinterest e repositórios do GitHub.</p>
+        </div>
+
+        <div class="mf-story__grid">
+          <!-- Mídia fixa (desktop) -->
+          <div class="mf-story__media" aria-hidden="true">
+            <div class="mf-story__frame mf-media-glow">
+              <div class="mf-story__panel is-active">
+                <div class="mf-covers">
+                  <img src="assets/capa-nano-banana-3.webp" alt="" width="640" height="360" loading="lazy" decoding="async">
+                  <img src="assets/capa-envato-mcp.webp" alt="" width="640" height="360" loading="lazy" decoding="async">
+                  <img src="assets/capa-remotion-vs-hyperframes.webp" alt="" width="640" height="360" loading="lazy" decoding="async">
+                  <img src="assets/capa-craft-anything-claude-code.webp" alt="" width="640" height="360" loading="lazy" decoding="async">
+                </div>
+                <div class="mf-panel-fade"></div>
+              </div>
+              <div class="mf-story__panel">
+                <div class="mf-stylelist mf-stylelist--mono">
+                  <span>Claude Code</span><span>Remotion</span><span>HyperFrames</span><span>FFmpeg</span><span>Whisper</span><span>yt-dlp</span><span>Three.js</span><span>auto-editor</span><span>Demucs</span><span>MediaPipe</span><span>rembg</span><span>OpenMontage</span><span>Craft Anything</span><span>REA</span>
+                </div>
+              </div>
+              <div class="mf-story__panel">
+                <div class="mf-stylelist" data-story-styles></div>
+              </div>
+              <div class="mf-story__panel">
+                <div class="mf-avatars" data-story-creators></div>
+                <div class="mf-panel-fade"></div>
+              </div>
+              <div class="mf-story__panel">
+                <div class="mf-mosaic" data-story-mosaic></div>
+                <div class="mf-panel-fade"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Capítulos -->
+          <div class="mf-story__steps relative">
+            <div class="mf-story__rail" aria-hidden="true"><div class="mf-story__bar"></div></div>
+
+            <article class="mf-story__step is-active" id="pilar-ia-news">
+              <div class="mf-story__inline" aria-hidden="true">
+                <div class="mf-story__panel">
+                  <div class="mf-covers">
+                    <img src="assets/capa-nano-banana-3.webp" alt="" width="640" height="360" loading="lazy" decoding="async">
+                    <img src="assets/capa-envato-mcp.webp" alt="" width="640" height="360" loading="lazy" decoding="async">
+                    <img src="assets/capa-remotion-vs-hyperframes.webp" alt="" width="640" height="360" loading="lazy" decoding="async">
+                    <img src="assets/capa-craft-anything-claude-code.webp" alt="" width="640" height="360" loading="lazy" decoding="async">
+                  </div>
+                  <div class="mf-panel-fade"></div>
+                </div>
+              </div>
+              <p class="mf-story__index">01 / 05 · IA News</p>
+              <h3 class="mf-display-lg">IA News: o que mudou esta semana</h3>
+              <p>Análises técnicas aprofundadas, comparativos de ferramentas e tendências de mercado em Motion Design e Inteligência Artificial (Kling, Runway, Sora, ComfyUI), sempre com fontes numeradas e links oficiais.</p>
+              <ul class="mf-story__facts">
+                <li>Matérias com fontes verificáveis</li>
+                <li>Repositórios open source e mercado</li>
+                <li>Assinatura via RSS</li>
+              </ul>
+              <div><a href="insights.html" class="mf-cta mf-cta--sm">Ler IA News <i class="ph ph-lightning text-[15px]" aria-hidden="true"></i></a></div>
+            </article>
+
+            <article class="mf-story__step" id="pilar-ferramentas">
+              <div class="mf-story__inline" aria-hidden="true">
+                <div class="mf-story__panel">
+                  <div class="mf-stylelist mf-stylelist--mono">
+                    <span>Claude Code</span><span>Remotion</span><span>HyperFrames</span><span>FFmpeg</span><span>Whisper</span><span>yt-dlp</span><span>Three.js</span><span>auto-editor</span><span>Demucs</span><span>MediaPipe</span><span>rembg</span><span>OpenMontage</span><span>Craft Anything</span><span>REA</span>
+                  </div>
+                </div>
+              </div>
+              <p class="mf-story__index">02 / 05 · Ferramentas</p>
+              <h3 class="mf-display-lg">Ferramentas &amp; repositórios prontos para usar</h3>
+              <p>Tutoriais escritos passo a passo com comandos prontos, prompts testáveis e links diretos para repositórios open source: skills do Claude Code, animação em código, automação e workflows de IA.</p>
+              <ul class="mf-story__facts">
+                <li>Comandos e prompts copiáveis</li>
+                <li>Repositórios open source auditáveis</li>
+                <li>Crédito ao criador original em cada tutorial</li>
+              </ul>
+              <div><a href="skills.html" class="mf-cta-ghost mf-cta--sm">Ver Ferramentas &amp; Repos <i class="ph ph-wrench text-[15px]" aria-hidden="true"></i></a></div>
+            </article>
+
+            <article class="mf-story__step" id="pilar-estilos">
+              <div class="mf-story__inline" aria-hidden="true">
+                <div class="mf-story__panel"><div class="mf-stylelist" data-story-styles></div></div>
+              </div>
+              <p class="mf-story__index">03 / 05 · Estilos</p>
+              <h3 class="mf-display-lg"><span data-count="styles">17</span> gramáticas visuais</h3>
+              <p>Cada estilo possui sua própria gramática visual, iluminação, curvas de aceleração no Graph Editor e aplicação prática — do Apple claro ao escuro com neon, da tipografia cinética ao sound design.</p>
+              <ul class="mf-story__facts">
+                <li>Especificação técnica por estilo</li>
+                <li>Referências separadas por seção</li>
+                <li>Landing page própria de cada estilo</li>
+              </ul>
+              <div><button type="button" onclick="showStylesView()" class="mf-cta-ghost mf-cta--sm">Ver estilos <i class="ph ph-arrow-right text-[15px]" aria-hidden="true"></i></button></div>
+            </article>
+
+            <article class="mf-story__step" id="pilar-criadores">
+              <div class="mf-story__inline" aria-hidden="true">
+                <div class="mf-story__panel"><div class="mf-avatars" data-story-creators></div><div class="mf-panel-fade"></div></div>
+              </div>
+              <p class="mf-story__index">04 / 05 · Criadores</p>
+              <h3 class="mf-display-lg"><span data-count="creators">50</span> perfis de criadores</h3>
+              <p>Conheça quem está por trás das melhores referências do mercado: sua identidade visual, assinatura de curvas no Graph Editor, especialidades técnicas e portfólio individual.</p>
+              <ul class="mf-story__facts">
+                <li>Educadores &amp; canais YouTube</li>
+                <li>Criadores Reels &amp; UI Motion</li>
+                <li>Estúdios &amp; labs de IA</li>
+                <li>Sistemas &amp; templates AE</li>
+              </ul>
+              <div><button type="button" onclick="showCreatorsView()" class="mf-cta-ghost mf-cta--sm">Ver criadores <i class="ph ph-arrow-right text-[15px]" aria-hidden="true"></i></button></div>
+            </article>
+
+            <article class="mf-story__step" id="pilar-catalogo">
+              <div class="mf-story__inline" aria-hidden="true">
+                <div class="mf-story__panel"><div class="mf-mosaic" data-story-mosaic></div><div class="mf-panel-fade"></div></div>
+              </div>
+              <p class="mf-story__index">05 / 05 · Catálogo</p>
+              <h3 class="mf-display-lg"><span data-count="refs">126</span> referências dissecadas</h3>
+              <p>Aulas práticas e comerciais reais analisados por estilo visual, técnicas de Graph Editor, física de mola e criador. Cada item traz ficha técnica, prompt de IA pronto e link direto para a fonte original.</p>
+              <ul class="mf-story__facts">
+                <li><span data-count="tutorials">44</span> tutoriais e masterclasses</li>
+                <li><span data-count="examples">82</span> exemplos práticos</li>
+                <li>Ficha técnica + prompt de IA</li>
+              </ul>
+              <div><button type="button" onclick="showCatalogView()" class="mf-cta mf-cta--sm">Explorar catálogo <i class="ph ph-arrow-right text-[15px]" aria-hidden="true"></i></button></div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== BENTO · NÚMEROS, FORMATOS E ENTREGAS ==================== -->
+      <section id="mf-bento" class="mf-section--tight" aria-labelledby="mf-bento-title">
+        <div class="mf-sec-head" data-reveal="stagger">
+          <p class="mf-eyebrow">Em números</p>
+          <h2 id="mf-bento-title" class="mf-display-xl">Curadoria com <span class="mf-text-gradient">especificação.</span></h2>
+          <p class="mf-lead">Tudo derivado do catálogo carregado — nenhuma contagem é digitada à mão.</p>
+        </div>
+
+        <div class="mf-bento" data-reveal="stagger">
+          <a href="insights.html" class="mf-bento__card mf-bento--2 mf-bento--r2 mf-bento--wide-sm">
+            <div class="mf-bento__top">
+              <span class="mf-bento__label">IA News</span>
+              <span class="mf-bento__icon"><i class="ph ph-lightning" aria-hidden="true"></i></span>
+            </div>
+            <p class="mf-bento__num">Semanal</p>
+            <div class="mf-bento__chips">
+              <span>Inteligência Artificial</span>
+              <span>Repositórios Open Source</span>
+              <span>Workflows &amp; Ferramentas</span>
+              <span>Mercado &amp; Tendências</span>
+            </div>
+            <p class="mf-bento__desc">Kling, Runway, Sora, ComfyUI, repositórios open source e mercado — análises com fontes numeradas, links oficiais e assinatura por RSS.</p>
+          </a>
+
+          <a href="skills.html" class="mf-bento__card mf-bento--2">
+            <div class="mf-bento__top">
+              <span class="mf-bento__label">Ferramentas &amp; Repos</span>
+              <span class="mf-bento__icon"><i class="ph ph-wrench" aria-hidden="true"></i></span>
+            </div>
+            <p class="mf-bento__num">Tutoriais</p>
+            <p class="mf-bento__desc">Comandos prontos, prompts testáveis e links diretos para o GitHub.</p>
+          </a>
+
+          <a href="estilos/" onclick="showStylesView(); return false;" class="mf-bento__card mf-bento--2 text-left">
+            <div class="mf-bento__top">
+              <span class="mf-bento__label">Estilos</span>
+              <span class="mf-bento__icon"><i class="ph ph-palette" aria-hidden="true"></i></span>
+            </div>
+            <p class="mf-bento__num"><span data-count="styles">17</span><small>estilos</small></p>
+            <p class="mf-bento__desc">Enciclopédia visual com especificação de luz, ritmo e curvas por estilo.</p>
+          </a>
+
+          <a href="criadores/" onclick="showCreatorsView(); return false;" class="mf-bento__card mf-bento--2 text-left">
+            <div class="mf-bento__top">
+              <span class="mf-bento__label">Criadores</span>
+              <span class="mf-bento__icon"><i class="ph ph-users-three" aria-hidden="true"></i></span>
+            </div>
+            <p class="mf-bento__num"><span data-count="creators">50</span><small>perfis</small></p>
+            <p class="mf-bento__desc">Bio, assinatura técnica e todas as obras de cada criador em uma página.</p>
+          </a>
+
+          <a href="explorar/" onclick="showCatalogView(); return false;" class="mf-bento__card mf-bento--2 text-left">
+            <div class="mf-bento__top">
+              <span class="mf-bento__label">Catálogo</span>
+              <span class="mf-bento__icon"><i class="ph ph-film-strip" aria-hidden="true"></i></span>
+            </div>
+            <p class="mf-bento__num"><span data-count="refs">126</span><small>referências</small></p>
+            <div class="mf-bento__chips">
+              <span><b data-count="tutorials">44</b> tutoriais</span>
+              <span><b data-count="examples">82</b> exemplos</span>
+            </div>
+            <p class="mf-bento__desc">After Effects, Premiere, Blender, Remotion e Final Cut: keyframes, curvas, expressões de mola e transições.</p>
+          </a>
+
+          <a href="minha-lista.html" class="mf-bento__card mf-bento--2">
+            <div class="mf-bento__top">
+              <span class="mf-bento__label">Minha Lista</span>
+              <span class="mf-bento__icon"><i class="ph ph-bookmark-simple" aria-hidden="true"></i></span>
+            </div>
+            <p class="mf-bento__num"><span id="progress-percent">0%</span><small>estudado</small></p>
+            <div class="mf-bento__bar" aria-hidden="true"><i id="progress-bar"></i></div>
+            <p class="mf-bento__desc"><span id="progress-text">0 / 126</span> aulas concluídas · <span id="saved-count-pill" class="hidden">0</span><span id="saved-count-label">0</span> salvas. Sem login: fica no seu navegador.</p>
+          </a>
+
+          <div class="mf-bento__card mf-bento--3 mf-bento--wide-sm">
+            <div class="mf-bento__top">
+              <span class="mf-bento__label">Plataformas de origem</span>
+              <span class="mf-bento__icon"><i class="ph ph-globe" aria-hidden="true"></i></span>
+            </div>
+            <div class="mf-bento__chips" data-platforms>
+              <span><b>60</b> YouTube</span><span><b>29</b> Templates AE</span><span><b>22</b> Instagram Reels</span><span><b>10</b> Pinterest</span><span><b>3</b> TikTok</span>
+            </div>
+            <p class="mf-bento__desc">Todos os vídeos, reels e templates pertencem aos seus criadores originais e apontam diretamente para as fontes oficiais.</p>
+          </div>
+
+          <div class="mf-bento__card mf-bento--3 mf-bento--wide-sm">
+            <div class="mf-bento__top">
+              <span class="mf-bento__label">Formatos catalogados</span>
+              <span class="mf-bento__icon"><i class="ph ph-frame-corners" aria-hidden="true"></i></span>
+            </div>
+            <div class="mf-bento__chips" data-aspects>
+              <span><b>16:9</b></span><span><b>9:16</b></span><span><b>1:1</b></span>
+            </div>
+            <p class="mf-bento__desc">Horizontal para YouTube e comerciais, vertical para Reels e TikTok, quadrado para feed — com duração e data em cada ficha.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== EM CARTAZ · PRÉVIA MUDA NO HOVER + PLAYER COMPLETO ==================== -->
+      <section id="mf-portfolio" class="mf-section--tight" aria-labelledby="mf-portfolio-title">
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-8 sm:mb-10" data-reveal="stagger">
+          <div class="mf-sec-head !mb-0">
+            <p class="mf-eyebrow">Em cartaz</p>
+            <h2 id="mf-portfolio-title" class="mf-display-xl">Referências que valem <span class="mf-text-gradient">o quadro a quadro.</span></h2>
+            <p class="mf-lead">Passe o mouse para a prévia muda; clique para abrir o player completo com ficha técnica e prompt de IA.</p>
+          </div>
+          <div class="shrink-0"><button type="button" onclick="showCatalogView()" class="mf-cta-ghost">Ver as <span data-count="refs">126</span> referências <i class="ph ph-arrow-right text-[16px]" aria-hidden="true"></i></button></div>
+        </div>
+        <div id="mf-portfolio-grid" class="mf-port" data-reveal="stagger">
+          <!-- Renderizado por assets/scrollytelling.js a partir de MOTION_DATA -->
+        </div>
+      </section>
+
+      <!-- ==================== COLEÇÕES · CARROSSÉIS CURADOS ==================== -->
+      <div class="mf-sec-head pt-8 sm:pt-12 border-t border-white/10 !mb-6" data-reveal="stagger">
+        <p class="mf-eyebrow">Coleções</p>
+        <h2 class="mf-display-xl">Navegue por <span class="mf-text-gradient">coleção.</span></h2>
+      </div>
+
       <!-- Quick Filter Pills Bar: STRICT TUTORIALS & EXAMPLES -->
-      <div data-mf-rise="8" class="flex items-center gap-2 overflow-x-auto pb-2 pt-1 border-b border-white/10 no-scrollbar -mx-3 px-3 sm:mx-0 sm:px-0">
+      <div class="flex items-center gap-2 overflow-x-auto pb-2 pt-1 border-b border-white/10 no-scrollbar -mx-3 px-3 sm:mx-0 sm:px-0">
         <span class="text-[13px] uppercase font-bold text-slate-300 whitespace-nowrap pl-1">Filtrar:</span>
         <button type="button" onclick="filterByType('all')" class="mf-btn-tactile type-pill active px-3.5 py-1.5 rounded-full text-[13px] font-semibold bg-brand-red text-white whitespace-nowrap mf-tabular">Todos (126)</button>
         <button type="button" onclick="filterByType('Tutorial')" class="mf-btn-tactile type-pill px-3.5 py-1.5 rounded-full text-[13px] font-semibold bg-indigo-950/70 text-indigo-200 border border-indigo-500/40 hover:bg-indigo-900/70 whitespace-nowrap inline-flex items-center gap-1.5 mf-tabular"><i class="ph ph-graduation-cap text-[15px]" aria-hidden="true"></i><span>Apenas Tutoriais (44)</span></button>
@@ -418,9 +713,9 @@
             <div class="mf-eyebrow text-brand-red">
               <span>Diretório de Criadores & Estúdios</span>
             </div>
-            <h1 class="font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] leading-[1.1] text-white">
+            <h2 class="mf-as-h1 font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] leading-[1.1] text-white">
               Perfis de Criadores de Motion Design
-            </h1>
+            </h2>
             <p class="mf-prose text-sm sm:text-base text-slate-300">
               Conheça quem está por trás das melhores referências do mercado: sua identidade visual, assinatura de curvas no Graph Editor, especialidades técnicas e portfólio individual.
             </p>
@@ -477,9 +772,9 @@
           <div class="mf-eyebrow text-indigo-300">
             <span>Enciclopédia de Estilos Visuais & Direção de Arte</span>
           </div>
-          <h1 class="font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] leading-[1.1] text-white">
+          <h2 class="mf-as-h1 font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] leading-[1.1] text-white">
             Referências separadas por estilo de motion
-          </h1>
+          </h2>
           <p class="mf-prose text-sm sm:text-base text-slate-300">
             Cada estilo possui sua própria gramática visual, iluminação, curvas de aceleração no Graph Editor e aplicação prática. Selecione um estilo abaixo ou explore todas as seções especificadas.
           </p>
@@ -509,10 +804,10 @@
           <div class="mf-eyebrow text-rose-300">
             <span>Catálogo Geral · Aulas e exemplos</span>
           </div>
-          <h1 id="grid-view-title" class="font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] leading-[1.1] text-white flex flex-wrap items-center gap-x-3 gap-y-1">
+          <h2 id="grid-view-title" class="mf-as-h1 font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] leading-[1.1] text-white flex flex-wrap items-center gap-x-3 gap-y-1">
             <span>Explorar o catálogo completo</span>
             <span id="grid-count-badge" class="font-sans text-[13px] px-2.5 py-0.5 rounded-full bg-brand-red text-white font-bold mf-tabular">126</span>
-          </h1>
+          </h2>
           <p id="grid-view-subtitle" class="mf-prose text-sm sm:text-base text-slate-300">Explore e filtre todas as aulas e exemplos práticos em uma única grade.</p>
         </div>
         <div class="space-y-4">
@@ -656,7 +951,7 @@
               <span id="modal-duration">20 min</span>
             </div>
 
-            <h1 id="modal-title" class="font-display font-black text-2xl sm:text-3xl lg:text-4xl text-white tracking-tight leading-tight break-words">Título</h1>
+            <h2 id="modal-title" class="mf-as-h1 font-display font-black text-2xl sm:text-3xl lg:text-4xl text-white tracking-tight leading-tight break-words">Título</h2>
             <p class="text-[13px] sm:text-sm text-slate-200">Criador: <strong id="modal-creator" class="text-white font-semibold">Criador</strong></p>
 
             <div class="flex flex-wrap items-center gap-2 pt-2">
@@ -830,19 +1125,7 @@
         }
       }
 
-      // Scroll listener for sticky header styling
-      window.addEventListener('scroll', () => {
-        const header = document.getElementById('main-header');
-        if (header) {
-          if (window.scrollY > 40) {
-            header.classList.add('bg-brand-dark/95', 'shadow-2xl');
-            header.classList.remove('bg-brand-dark/90');
-          } else {
-            header.classList.remove('bg-brand-dark/95', 'shadow-2xl');
-            header.classList.add('bg-brand-dark/90');
-          }
-        }
-      });
+      // O cabeçalho glass (Motion 5.0) troca de densidade via site-chrome.js (.is-scrolled).
     }
 
     function dismissProtocolBanner() {
@@ -911,7 +1194,7 @@
       "Escuro com neon": {
         icon: "lightning",
         gradient: "from-purple-600 via-fuchsia-600 to-cyan-500",
-        aesthetic: "Backgrounds profundos (#0B0C10) contrastados por luzes emissivas (Deep Glow), refração de vidro escuro, feixes de luz e estética cyber-tech.",
+        aesthetic: "Backgrounds profundos (#050507) contrastados por luzes emissivas (Deep Glow), refração de vidro escuro, feixes de luz e estética cyber-tech.",
         physics: "Movimentos de câmera 3D imersivos no eixo Z (dolly zoom), brilhos pulsantes reativos e revelações de borda luminosa (trim paths + glow).",
         useCase: "Produtos de IA, cripto/web3, games, dashboards dark-mode e trailers tecnológicos."
       },
@@ -1739,7 +2022,12 @@
       const progressPercent = document.getElementById('progress-percent');
       if (progressPercent) progressPercent.innerText = `${percent}%`;
 
+      const progressBar = document.getElementById('progress-bar');
+      if (progressBar) progressBar.style.setProperty('--pct', `${percent}%`);
+
       const savedCount = savedList.length;
+      const savedLabel = document.getElementById('saved-count-label');
+      if (savedLabel) savedLabel.innerText = savedCount;
       const savedPill = document.getElementById('saved-count-pill');
       if (savedPill) {
         if (savedCount > 0) {
@@ -1754,6 +2042,18 @@
       if (mobileBadge) {
         if (savedCount > 0) mobileBadge.classList.remove('hidden');
         else mobileBadge.classList.add('hidden');
+      }
+    }
+
+    // Poster 16:9 do bloco "Em destaque" acompanha o backdrop (Motion 5.0)
+    function setFeaturedThumb(url) {
+      const img = document.getElementById('hero-featured-thumb');
+      if (!img) return;
+      if (url) {
+        img.src = url;
+        img.classList.remove('hidden');
+      } else {
+        img.classList.add('hidden');
       }
     }
 
@@ -1772,6 +2072,7 @@
 
       const backdrop = document.getElementById('hero-backdrop');
       backdrop.style.backgroundImage = "url('https://www.gstatic.com/aitestkitchen/website/flow/social/og-flow-1200x627.png')";
+      setFeaturedThumb('https://www.gstatic.com/aitestkitchen/website/flow/social/og-flow-1200x627.png');
 
       const stylesContainer = document.getElementById('hero-styles');
       stylesContainer.innerHTML = ['Google AI Pro', 'Antigravity', 'Google Flow & MCP'].map(s =>
@@ -1826,10 +2127,13 @@
       const backdrop = document.getElementById('hero-backdrop');
       if (item.youtube_id) {
         backdrop.style.backgroundImage = `url('https://img.youtube.com/vi/${item.youtube_id}/maxresdefault.jpg')`;
+        setFeaturedThumb(`https://img.youtube.com/vi/${item.youtube_id}/maxresdefault.jpg`);
       } else if (item.thumbnail) {
         backdrop.style.backgroundImage = `url('${item.thumbnail}')`;
+        setFeaturedThumb(item.thumbnail);
       } else {
         backdrop.style.backgroundImage = `linear-gradient(135deg, #1e1b4b 0%, #0f172a 100%)`;
+        setFeaturedThumb('');
       }
 
       // Styles
@@ -2440,9 +2744,8 @@
         const mobEl = document.getElementById(t.mob);
         const active = (t.key === view);
         if (el) {
-          el.className = active
-            ? 'px-3.5 py-2 min-h-[40px] rounded-full text-[13px] transition-all inline-flex items-center gap-1.5 whitespace-nowrap bg-brand-red text-white border border-brand-red shadow-lg shadow-brand-red/25 font-bold'
-            : 'px-3.5 py-2 min-h-[40px] rounded-full text-[13px] font-semibold transition-all inline-flex items-center gap-1.5 whitespace-nowrap bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/10';
+          el.classList.add('mf-nav-link');
+          el.classList.toggle('is-active', active);
         }
         if (mobEl) {
           mobEl.className = active
@@ -2450,6 +2753,9 @@
             : 'flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl bg-white/5 text-slate-200 hover:bg-white/10 font-semibold text-[13px] text-left';
         }
       });
+
+      // Avisa o motor de scroll (Lenis/ScrollTrigger) que a altura da página mudou.
+      try { window.dispatchEvent(new CustomEvent('mf:viewchange', { detail: { view } })); } catch (e) {}
 
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
@@ -2946,5 +3252,11 @@
     });
     window.addEventListener('hashchange', handleIndexHash);
   </script>
+
+  <!-- Motion 5.0 · Motor de scrollytelling (GSAP + ScrollTrigger + Lenis vendorizados; só na Home) -->
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/vendor/lenis.min.js"></script>
+  <script src="assets/scrollytelling.js"></script>
 </body>
 </html>

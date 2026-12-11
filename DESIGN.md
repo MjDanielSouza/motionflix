@@ -2,20 +2,25 @@
 
 > Guided by [Impeccable](https://impeccable.style/), [robsonbarbosa.dev/IA/impeccable](https://www.robsonbarbosa.dev/IA/impeccable), and [Phosphor Icons](https://phosphoricons.com/).
 
-## 1. Color Palette & OKLCH Tinted Neutrals
+## 1. Color Palette · Dark Mode Cinematográfico (Motion 5.0)
 
-Never use pure `#000` or pure `#fff`. Neutrals are subtly tinted in **OKLCH** with Motionflix's cool cinema-slate hue (`260deg`), keeping contrast `>= 4.5:1` (WCAG AA) across every surface:
+High-contrast cinematic dark mode, inspired by product-film landing pages (Insta360 X6). Deep black canvas, dark graphite surfaces, **thin translucent borders instead of solid ones**, and a single subtle glow allowed only behind the main media. Contrast stays `>= 4.5:1` (WCAG AA) on every surface. Accents keep their OKLCH definitions.
 
-| Token | OKLCH Value | Fallback | Role |
-| --- | --- | --- | --- |
-| `--mf-bg` | `oklch(0.145 0.012 260)` | `#0B0C10` | Primary canvas (tinted obsidian) |
-| `--mf-surface` | `oklch(0.195 0.016 262)` | `#14161F` | Elevated cards & panels |
-| `--mf-surface-hover` | `oklch(0.232 0.018 262)` | `#1B1E2B` | Subtle interactive hover surface |
-| `--mf-hairline` | `oklch(0.96 0.006 250 / 0.09)` | `rgba(255,255,255,0.09)` | Quiet 1px structural divider |
-| `--mf-hairline-strong` | `oklch(0.96 0.006 250 / 0.16)` | `rgba(255,255,255,0.16)` | Interactive control border |
-| `--mf-text-primary` | `oklch(0.972 0.006 250)` | `#F8FAFC` | Headings & primary reading copy |
-| `--mf-text-secondary` | `oklch(0.865 0.014 252)` | `#CBD5E1` | Supporting descriptions |
-| `--mf-text-muted` | `oklch(0.715 0.022 254)` | `#94A3B8` | Metadata, eyebrows, timestamps |
+| Token | Value | Role |
+| --- | --- | --- |
+| `--mf-bg` | `#050507` | Primary canvas (deep black) |
+| `--mf-surface` | `#0E0E12` | Cards, panels, bento tiles (dark graphite) |
+| `--mf-surface-hover` | `#15151B` | Interactive hover surface |
+| `--mf-border` | `#1F1F26` | Tailwind `brand.border` (form controls) |
+| `--mf-hairline` | `rgba(255,255,255,0.08)` | **The** card/section border: `1px solid` translucent |
+| `--mf-hairline-strong` | `rgba(255,255,255,0.14)` | Interactive control border / hover |
+| `--mf-text-primary` | `#FFFFFF` | Headings & primary copy (pure white) |
+| `--mf-text-secondary` | `#D4D4D8` | Supporting descriptions |
+| `--mf-text-muted` / `--mf-text-metal` | `#A1A1AA` | Metadata, eyebrows, and the end of the display gradient |
+
+- **Glow:** only `.mf-hero__glow` (behind the hero video) and `.mf-media-glow` (behind the featured poster / sticky story frame). Never behind text, cards or buttons.
+- **Glass:** `#main-header.mf-glass` = `rgba(5,5,7,0.75)` + `backdrop-filter: blur(12px)`; denser (`0.86`) after 24px of scroll (`.is-scrolled`).
+- **Tailwind:** every page's `tailwind.config` carries the same hex values (`brand.dark #050507`, `brand.card #0E0E12`, `brand.cardHover #15151B`, `brand.border #1F1F26`), kept in step with the tokens and with `_tools/build_style_pages.mjs`.
 
 ### Section Accents (1 Accent per Context)
 - **Catálogo / Marca:** `oklch(0.577 0.235 27)` (`#E50914`, hover `#C20812`)
@@ -42,7 +47,8 @@ One family per role, loaded once (same Google Fonts URL on every page) and expos
 | Long-form reading | **Newsreader** (optical size `6–72`) | `--mf-font-serif` · Tailwind `font-serif` | Only the running text (`p`, `li`, `blockquote`) of Radar IA articles: `.article-body` (static pages) and `#modal-html-content` (reader modal). Callouts, cards, tables, `details` and links keep Geist. `font-size-adjust: 0.5` matches its x-height to Geist. |
 | Code & prompts | **Geist Mono** (`400–600`) | `--mf-font-mono` · Tailwind `font-mono` | `pre`, `code`, `kbd`, copy-ready prompts; ligatures off so commands copy exactly as seen. |
 
-- **Tracking:** `-0.025em` on `h1` (condensed `h1`: `-0.012em`), `-0.015em` on `h2`; `text-wrap: balance` on headings, `text-wrap: pretty` on paragraphs.
+- **Tracking:** `-0.03em` on `h1` and on every display title (`.mf-display-xl` / `.mf-display-lg`, Archivo 700–800, `line-height 0.98–1.02`); condensed `h1`: `-0.012em`; `-0.015em` on plain `h2`; `text-wrap: balance` on headings, `text-wrap: pretty` on paragraphs.
+- **Display gradient (Home only):** the key phrase of a display title may sit in `<span class="mf-text-gradient">` (white `#FFFFFF` → metallic grey `#A1A1AA`, vertical). Never the whole headline, never on body copy, never on `#hero-title` (the word-by-word mask would break the gradient).
 - **Reading measure:** `65–72ch` via `.mf-prose`, `line-height: 1.65` (serif article text: `1.7`).
 - **Numbers & Counters:** `font-variant-numeric: tabular-nums` on all counters, metrics, and tables.
 - **Minimum Interface Size:** `13px` (`0.8125rem`) floor.
@@ -69,13 +75,15 @@ One family per role, loaded once (same Google Fonts URL on every page) and expos
   - *Grid → detail:* the article hero (`figure img[fetchpriority="high"]`) is named `mf-cover` in CSS; `site-chrome.js` gives the same name to the clicked card image on `pageswap` and to the origin card on `pagereveal` (Back). **One `mf-cover` per document** — a duplicated name cancels the whole transition. List pages that render cards with JS need `<link rel="expect" href="#mf-list-ready" blocking="render">` + the marker at the end of `<body>`, otherwise the card doesn't exist yet when the browser captures the new page.
   - *Flip filter:* `MotionflixChrome.flip(renderFn, scope)` wraps a re-render in `document.startViewTransition`. Items carry `data-vt="unique-css-ident"`; names are applied only while the transition runs (cheap, and they never leak into page transitions). Use it for discrete filter clicks, not for per-keystroke search.
   - *Budget:* `380–420ms` ease-out for travelling elements, never bounce. Keep named elements to a few dozen per transition.
-- **GSAP policy:** the site doesn't load GSAP — everything above is native CSS. Add GSAP/ScrollTrigger only for a *timeline* that CSS can't express (pinning + scrub of several sequenced elements), loaded only on that page.
+- **GSAP + Lenis policy (Motion 5.0):** only `index.html` loads `assets/vendor/gsap.min.js`, `ScrollTrigger.min.js` and `lenis.min.js` (vendored from npm via `npm run vendor`; never from a CDN) plus `assets/scrollytelling.js`. They drive exactly four things on the Home: hero stagger + parallax, `[data-reveal]` text reveals, the sticky scrollytelling (`#mf-story`, chapter sync + progress rail scrub) and the bento count-up. Every other page stays CSS-only (View Transitions, scroll-driven CSS, the opening sequence). Lenis runs only with a fine pointer at `>= 1024px`; phones keep native scroll. `prefers-reduced-motion` turns all of it off and hides the hero video.
+- **Home architecture (scrollytelling):** `#hero-section` (100svh video loop, centered headline, 2 CTAs) → `#mf-featured` (the dynamic featured reference: all `hero-*` ids live here) → `#mf-story` (sticky media left, 5 chapters right in the editorial order **IA News → Ferramentas → Estilos → Criadores → Catálogo**; on `< 1024px` each chapter carries its own inline media) → `#mf-bento` (asymmetric 6-column grid in the same order, big tabular numbers, pointer-tracked border glow; all counts derived from `MOTION_DATA`) → `#mf-portfolio` (7 playable references, muted hover preview, click opens the existing detail view) → Coleções (the six curated carousels + filter pills). `creators / styles / grid` views are untouched.
+- **Media rules:** `<video>` always has `preload="metadata"`, `poster`, `muted loop playsinline`; it pauses when off-screen and is replaced by the featured backdrop if the file fails (`.mf-hero--no-video`). Hover previews are created on demand (YouTube muted embed / mp4) and destroyed on leave; on touch they only start from the "Prévia" button.
 - **Phones (< 640px):** the header search shows the short placeholder `Buscar` and, on focus or with text, takes over the wordmark and global-search button (`:has()`), so the query is readable. Meta rows never end on an orphan `·`: mark the separator `.mf-sep-sm-hide` and the lead item `.mf-break-sm`. Card style tags sit in `.mf-chip-row`, which only shows whole chips. The opening sequence and section cascade run on a shorter clock below `768px` (bars open at `180ms`, cards travel `36px`) because the hero fills the whole screen there.
 - **Responsive (web.dev/learn/design):** touch targets `≥ 44px` under `pointer: coarse`; hover effects only under `hover: hover`; mobile modals use `dvh` instead of `vh`.
 
 ## 5. Forbidden Patterns (Anti-Slop Guardrails)
 
-1. No gradient text fills (`bg-clip-text text-transparent`) on headlines.
+1. No gradient text fills on a whole headline or on body copy — only the single key phrase of a display title via `.mf-text-gradient` (see §3), nothing else.
 2. No biscuit pills above `h1` — use plain `.mf-eyebrow` typography.
 3. No colored side-tab borders (`border-l-2` / `border-l-4`) on callouts — use a subtle Phosphor icon + clean typography. (Pull quotes editoriais em `<blockquote>` são a exceção.)
 4. No pulsing status dots (`animate-ping`, `animate-pulse`, `animate-bounce`) on static elements.

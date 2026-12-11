@@ -60,4 +60,4 @@ Esta skill transforma o assistente em um **editor técnico de motion design e in
      git push origin gh-pages
      git checkout main
      ```
-   - Confirme a Daniel que a matéria já está publicada no ar em `https://mjdanielsouza.github.io/motionflix/insights.html`.
+   - Confirme a Daniel que a matéria já está publicada no ar em `https://motionflix.pro/insights.html`.

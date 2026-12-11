@@ -28,7 +28,7 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SITE = "https://mjdanielsouza.github.io/motionflix"
+SITE = "https://motionflix.pro"
 IG_ID = os.getenv("INSTAGRAM_BUSINESS_ID", "17841401841523774")  # @7danielsouza
 API = f"https://graph.facebook.com/{os.getenv('META_API_VERSION', 'v21.0')}"
 TOKEN = os.getenv("INSTAGRAM_ACCESS_TOKEN", "proxy-injected")  # o proxy substitui o placeholder

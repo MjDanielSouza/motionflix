@@ -44,7 +44,7 @@
     {
       goatcounterCode: '',
       plausibleDomain: '',
-      siteUrl: 'https://mjdanielsouza.github.io/motionflix/',
+      siteUrl: 'https://motionflix.pro/',
       radarCadence: 'Semanal'
     },
     window.MOTIONFLIX_CONFIG || {}
@@ -234,15 +234,12 @@
     var isSkills = opts.page === 'skills';
     var newMenu = isNewMenuActive();
 
-    var baseNavCls = 'mf-btn-tactile px-3 2xl:px-3.5 py-2 min-h-[40px] rounded-full text-[13px] font-semibold inline-flex items-center gap-1.5 whitespace-nowrap';
-    var inactiveCls = baseNavCls + ' bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/10';
-    var activeBrandCls = baseNavCls + ' bg-brand-red text-white border border-brand-red font-bold';
-    var radarCls = isRadar
-      ? baseNavCls + ' bg-indigo-600/35 text-white border border-indigo-400/60 font-bold'
-      : baseNavCls + ' bg-indigo-500/10 hover:bg-indigo-500/20 text-indigo-200 hover:text-white border border-indigo-400/25';
-    var skillsCls = isSkills
-      ? baseNavCls + ' bg-emerald-600/35 text-white border border-emerald-400/60 font-bold'
-      : baseNavCls + ' bg-emerald-500/10 hover:bg-emerald-500/20 text-emerald-200 hover:text-white border border-emerald-400/25';
+    // Motion 5.0: links âncora limpos (texto + traço ativo), sem pílulas.
+    var baseNavCls = 'mf-nav-link';
+    var inactiveCls = baseNavCls;
+    var activeBrandCls = baseNavCls + ' is-active';
+    var radarCls = baseNavCls + ' mf-nav-link--radar' + (isRadar ? ' is-active' : '');
+    var skillsCls = baseNavCls + ' mf-nav-link--tools' + (isSkills ? ' is-active' : '');
 
     var logoHref = isIndex ? '#' : withMenuParam(p + 'index.html', newMenu);
     var logoOnClick = isIndex ? ' onclick="setView(\'home\'); return false;"' : '';
@@ -257,18 +254,18 @@
         ? `
           <button type="button" onclick="showCatalogView()" id="tab-grid" class="${inactiveCls}" data-menu-v2="explorar">
             ${ICONS.compass}<span>Explorar</span>
-            <span id="showcase-nav-count" class="hidden 2xl:inline-block text-[13px] px-1.5 py-0.5 rounded-full bg-white/10 text-slate-200 font-bold">126</span>
+            <span id="showcase-nav-count" class="mf-nav-count hidden 2xl:inline-block">126</span>
           </button>
           <button type="button" onclick="showCreatorsView()" id="tab-creators" class="${inactiveCls}" data-menu-v2="criadores">
             ${ICONS.creators}<span>Criadores</span>
-            <span class="hidden 2xl:inline-block text-[13px] px-1.5 py-0.5 rounded-full bg-white/10 text-slate-200 font-bold">50</span>
+            <span class="mf-nav-count hidden 2xl:inline-block">50</span>
           </button>
           <a href="${withMenuParam(p + 'skills.html', true)}" id="tab-skills" class="${skillsCls}" data-menu-v2="aprender">
             ${ICONS.tools}<span>Aprender</span>
           </a>
           <a href="${withMenuParam(p + 'insights.html', true)}" id="tab-insights" class="${radarCls}" data-menu-v2="radar">
-            ${ICONS.radar}<span>Radar</span>
-            <span class="hidden 2xl:inline-block text-[13px] px-1.5 py-0.5 rounded-full bg-indigo-500/35 text-indigo-100 border border-indigo-400/45 font-bold">${window.MOTIONFLIX_CONFIG.radarCadence}</span>
+            ${ICONS.radar}<span>IA News</span>
+            <span class="mf-nav-count hidden 2xl:inline-block">${window.MOTIONFLIX_CONFIG.radarCadence}</span>
           </a>
         `
         : `
@@ -282,140 +279,159 @@
             ${ICONS.tools}<span>Aprender</span>
           </a>
           <a href="${withMenuParam(p + 'insights.html', true)}" id="tab-insights" class="${radarCls}" data-menu-v2="radar">
-            ${ICONS.radar}<span>Radar</span>
+            ${ICONS.radar}<span>IA News</span>
           </a>
         `;
 
       mobileNavHtml = isIndex
         ? `
-          <button type="button" onclick="showCatalogView(); MotionflixChrome.closeMobileDrawer();" id="mobile-nav-grid" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl bg-white/5 text-slate-200 hover:bg-white/10 font-semibold text-[13px] text-left">
+          <button type="button" onclick="showCatalogView(); MotionflixChrome.closeMobileDrawer();" id="mobile-nav-grid" class="mf-drawer-link text-left">
             ${ICONS.compass}<span>Explorar (126)</span>
           </button>
-          <button type="button" onclick="showCreatorsView(); MotionflixChrome.closeMobileDrawer();" id="mobile-nav-creators" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl bg-white/5 text-slate-200 hover:bg-white/10 font-semibold text-[13px] text-left">
+          <button type="button" onclick="showCreatorsView(); MotionflixChrome.closeMobileDrawer();" id="mobile-nav-creators" class="mf-drawer-link text-left">
             ${ICONS.creators}<span>Criadores (50)</span>
           </button>
-          <a href="${withMenuParam(p + 'skills.html', true)}" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl bg-emerald-500/15 text-emerald-100 hover:bg-emerald-500/25 font-semibold text-[13px]">
+          <a href="${withMenuParam(p + 'skills.html', true)}" class="mf-drawer-link">
             ${ICONS.tools}<span>Aprender</span>
           </a>
-          <a href="${withMenuParam(p + 'insights.html', true)}" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl bg-indigo-500/15 text-indigo-100 hover:bg-indigo-500/25 font-semibold text-[13px]">
-            ${ICONS.radar}<span>Radar</span>
+          <a href="${withMenuParam(p + 'insights.html', true)}" class="mf-drawer-link">
+            ${ICONS.radar}<span>IA News</span>
           </a>
-          <a href="${withMenuParam(p + 'minha-lista.html', true)}" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl bg-rose-500/15 text-rose-100 hover:bg-rose-500/25 font-semibold text-[13px]">
+          <a href="${withMenuParam(p + 'minha-lista.html', true)}" class="mf-drawer-link">
             ${ICONS.bookmark}<span>Minha Lista</span>
           </a>
-          <a href="${withMenuParam(p + 'sobre.html', true)}" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl bg-white/5 text-slate-200 hover:bg-white/10 font-semibold text-[13px]">
+          <a href="${withMenuParam(p + 'sobre.html', true)}" class="mf-drawer-link">
             ${ICONS.info}<span>Sobre &amp; Contato</span>
           </a>
         `
         : `
-          <a href="${withMenuParam(p + 'index.html?view=grid', true)}" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl bg-white/5 text-slate-200 hover:bg-white/10 font-semibold text-[13px]">
+          <a href="${withMenuParam(p + 'index.html?view=grid', true)}" class="mf-drawer-link">
             ${ICONS.compass}<span>Explorar (126)</span>
           </a>
-          <a href="${withMenuParam(p + 'index.html?view=creators', true)}" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl bg-white/5 text-slate-200 hover:bg-white/10 font-semibold text-[13px]">
+          <a href="${withMenuParam(p + 'index.html?view=creators', true)}" class="mf-drawer-link">
             ${ICONS.creators}<span>Criadores (50)</span>
           </a>
-          <a href="${withMenuParam(p + 'skills.html', true)}" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl ${isSkills ? 'bg-emerald-600/35 text-white border border-emerald-400/60 font-bold' : 'bg-emerald-500/15 text-emerald-100 font-semibold'} text-[13px]">
+          <a href="${withMenuParam(p + 'skills.html', true)}" class="mf-drawer-link${isSkills ? ' is-active' : ''}">
             ${ICONS.tools}<span>Aprender</span>
           </a>
-          <a href="${withMenuParam(p + 'insights.html', true)}" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl ${isRadar ? 'bg-indigo-600/35 text-white border border-indigo-400/60 font-bold' : 'bg-indigo-500/15 text-indigo-100 font-semibold'} text-[13px]">
-            ${ICONS.radar}<span>Radar</span>
+          <a href="${withMenuParam(p + 'insights.html', true)}" class="mf-drawer-link${isRadar ? ' is-active' : ''}">
+            ${ICONS.radar}<span>IA News</span>
           </a>
-          <a href="${withMenuParam(p + 'minha-lista.html', true)}" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl ${opts.page === 'mylist' ? 'bg-rose-600/35 text-white border border-rose-400/60 font-bold' : 'bg-rose-500/15 text-rose-100 hover:bg-rose-500/25 font-semibold'} text-[13px]">
+          <a href="${withMenuParam(p + 'minha-lista.html', true)}" class="mf-drawer-link${opts.page === 'mylist' ? ' is-active' : ''}">
             ${ICONS.bookmark}<span>Minha Lista</span>
           </a>
-          <a href="${withMenuParam(p + 'sobre.html', true)}" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl bg-white/5 text-slate-200 hover:bg-white/10 font-semibold text-[13px]">
+          <a href="${withMenuParam(p + 'sobre.html', true)}" class="mf-drawer-link">
             ${ICONS.info}<span>Sobre &amp; Contato</span>
           </a>
         `;
     } else {
       // ==================== MENU PADRÃO EM 6 ITENS (PROTEGIDO) ====================
-      var desktopItems = isIndex
+      // Ordem editorial (Motion 5.0): Início → IA News → Ferramentas → Estilos → Criadores → Catálogo.
+      // Mesmos ids, mesmas rotas e mesmos handlers de sempre; só a ordem mudou.
+      var desktopHome = isIndex
         ? `
           <button type="button" onclick="setView('home')" id="tab-home" class="${activeBrandCls}">
             ${ICONS.home}<span>Início</span>
-          </button>
-          <button type="button" onclick="showCreatorsView()" id="tab-creators" class="${inactiveCls}">
-            ${ICONS.creators}<span>Criadores</span>
-            <span class="hidden 2xl:inline-block text-[13px] px-1.5 py-0.5 rounded-full bg-white/10 text-slate-200 font-bold">50</span>
-          </button>
-          <button type="button" onclick="showStylesView()" id="tab-styles" class="${inactiveCls}">
-            ${ICONS.styles}<span>Estilos</span>
-            <span class="hidden 2xl:inline-block text-[13px] px-1.5 py-0.5 rounded-full bg-white/10 text-slate-200 font-bold">17</span>
-          </button>
-          <button type="button" onclick="showCatalogView()" id="tab-grid" class="${inactiveCls}">
-            ${ICONS.grid}<span>Catálogo</span>
-            <span id="showcase-nav-count" class="hidden 2xl:inline-block text-[13px] px-1.5 py-0.5 rounded-full bg-white/10 text-slate-200 font-bold">126</span>
           </button>
         `
         : `
           <a href="${p}index.html?view=home" id="tab-home" class="${inactiveCls}">
             ${ICONS.home}<span>Início</span>
           </a>
-          <a href="${p}index.html?view=creators" id="tab-creators" class="${inactiveCls}">
-            ${ICONS.creators}<span>Criadores</span>
-            <span class="hidden 2xl:inline-block text-[13px] px-1.5 py-0.5 rounded-full bg-white/10 text-slate-200 font-bold">50</span>
-          </a>
-          <a href="${p}index.html?view=styles" id="tab-styles" class="${inactiveCls}">
-            ${ICONS.styles}<span>Estilos</span>
-            <span class="hidden 2xl:inline-block text-[13px] px-1.5 py-0.5 rounded-full bg-white/10 text-slate-200 font-bold">17</span>
-          </a>
-          <a href="${p}index.html?view=grid" id="tab-grid" class="${inactiveCls}">
-            ${ICONS.grid}<span>Catálogo</span>
-            <span id="showcase-nav-count" class="hidden 2xl:inline-block text-[13px] px-1.5 py-0.5 rounded-full bg-white/10 text-slate-200 font-bold">126</span>
-          </a>
         `;
 
-      desktopNavHtml = desktopItems + `
+      var desktopEditorial = `
         <a href="${p}insights.html" id="tab-insights" class="${radarCls}">
-          ${ICONS.radar}<span>Radar IA</span>
-          <span class="hidden 2xl:inline-block text-[13px] px-1.5 py-0.5 rounded-full bg-indigo-500/35 text-indigo-100 border border-indigo-400/45 font-bold">${window.MOTIONFLIX_CONFIG.radarCadence}</span>
+          ${ICONS.radar}<span>IA News</span>
+          <span class="mf-nav-count hidden 2xl:inline-block">${window.MOTIONFLIX_CONFIG.radarCadence}</span>
         </a>
         <a href="${p}skills.html" id="tab-skills" class="${skillsCls}">
           ${ICONS.tools}<span>Ferramentas</span>
         </a>
       `;
 
-      var mobileItems = isIndex
+      var desktopCatalog = isIndex
         ? `
-          <button type="button" onclick="setView('home'); MotionflixChrome.closeMobileDrawer();" id="mobile-nav-home" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl bg-brand-red text-white font-bold text-[13px] text-left">
+          <button type="button" onclick="showStylesView()" id="tab-styles" class="${inactiveCls}">
+            ${ICONS.styles}<span>Estilos</span>
+            <span class="mf-nav-count hidden 2xl:inline-block">17</span>
+          </button>
+          <button type="button" onclick="showCreatorsView()" id="tab-creators" class="${inactiveCls}">
+            ${ICONS.creators}<span>Criadores</span>
+            <span class="mf-nav-count hidden 2xl:inline-block">50</span>
+          </button>
+          <button type="button" onclick="showCatalogView()" id="tab-grid" class="${inactiveCls}">
+            ${ICONS.grid}<span>Catálogo</span>
+            <span id="showcase-nav-count" class="mf-nav-count hidden 2xl:inline-block">126</span>
+          </button>
+        `
+        : `
+          <a href="${p}index.html?view=styles" id="tab-styles" class="${inactiveCls}">
+            ${ICONS.styles}<span>Estilos</span>
+            <span class="mf-nav-count hidden 2xl:inline-block">17</span>
+          </a>
+          <a href="${p}index.html?view=creators" id="tab-creators" class="${inactiveCls}">
+            ${ICONS.creators}<span>Criadores</span>
+            <span class="mf-nav-count hidden 2xl:inline-block">50</span>
+          </a>
+          <a href="${p}index.html?view=grid" id="tab-grid" class="${inactiveCls}">
+            ${ICONS.grid}<span>Catálogo</span>
+            <span id="showcase-nav-count" class="mf-nav-count hidden 2xl:inline-block">126</span>
+          </a>
+        `;
+
+      desktopNavHtml = desktopHome + desktopEditorial + desktopCatalog;
+
+      var mobileHome = isIndex
+        ? `
+          <button type="button" onclick="setView('home'); MotionflixChrome.closeMobileDrawer();" id="mobile-nav-home" class="mf-drawer-link text-left">
             ${ICONS.home}<span>Início</span>
           </button>
-          <button type="button" onclick="showCreatorsView(); MotionflixChrome.closeMobileDrawer();" id="mobile-nav-creators" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl bg-white/5 text-slate-200 hover:bg-white/10 font-semibold text-[13px] text-left">
-            ${ICONS.creators}<span>Criadores (50)</span>
-          </button>
-          <button type="button" onclick="showStylesView(); MotionflixChrome.closeMobileDrawer();" id="mobile-nav-styles" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl bg-white/5 text-slate-200 hover:bg-white/10 font-semibold text-[13px] text-left">
+        `
+        : `
+          <a href="${p}index.html?view=home" class="mf-drawer-link">
+            ${ICONS.home}<span>Início</span>
+          </a>
+        `;
+
+      var mobileEditorial = `
+        <a href="${p}insights.html" class="mf-drawer-link${isRadar ? ' is-active' : ''}">
+          ${ICONS.radar}<span>IA News</span>
+        </a>
+        <a href="${p}skills.html" class="mf-drawer-link${isSkills ? ' is-active' : ''}">
+          ${ICONS.tools}<span>Ferramentas</span>
+        </a>
+      `;
+
+      var mobileCatalog = isIndex
+        ? `
+          <button type="button" onclick="showStylesView(); MotionflixChrome.closeMobileDrawer();" id="mobile-nav-styles" class="mf-drawer-link text-left">
             ${ICONS.styles}<span>Estilos (17)</span>
           </button>
-          <button type="button" onclick="showCatalogView(); MotionflixChrome.closeMobileDrawer();" id="mobile-nav-grid" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl bg-white/5 text-slate-200 hover:bg-white/10 font-semibold text-[13px] text-left">
+          <button type="button" onclick="showCreatorsView(); MotionflixChrome.closeMobileDrawer();" id="mobile-nav-creators" class="mf-drawer-link text-left">
+            ${ICONS.creators}<span>Criadores (50)</span>
+          </button>
+          <button type="button" onclick="showCatalogView(); MotionflixChrome.closeMobileDrawer();" id="mobile-nav-grid" class="mf-drawer-link text-left">
             ${ICONS.grid}<span>Catálogo (126)</span>
           </button>
         `
         : `
-          <a href="${p}index.html?view=home" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl bg-white/5 text-slate-200 hover:bg-white/10 font-semibold text-[13px]">
-            ${ICONS.home}<span>Início</span>
-          </a>
-          <a href="${p}index.html?view=creators" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl bg-white/5 text-slate-200 hover:bg-white/10 font-semibold text-[13px]">
-            ${ICONS.creators}<span>Criadores (50)</span>
-          </a>
-          <a href="${p}index.html?view=styles" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl bg-white/5 text-slate-200 hover:bg-white/10 font-semibold text-[13px]">
+          <a href="${p}index.html?view=styles" class="mf-drawer-link">
             ${ICONS.styles}<span>Estilos (17)</span>
           </a>
-          <a href="${p}index.html?view=grid" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl bg-white/5 text-slate-200 hover:bg-white/10 font-semibold text-[13px]">
+          <a href="${p}index.html?view=creators" class="mf-drawer-link">
+            ${ICONS.creators}<span>Criadores (50)</span>
+          </a>
+          <a href="${p}index.html?view=grid" class="mf-drawer-link">
             ${ICONS.grid}<span>Catálogo (126)</span>
           </a>
         `;
 
-      mobileNavHtml = mobileItems + `
-        <a href="${p}insights.html" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl ${isRadar ? 'bg-indigo-600/35 text-white border border-indigo-400/60 font-bold' : 'bg-indigo-500/15 text-indigo-100 hover:bg-indigo-500/25 font-semibold'} text-[13px]">
-          ${ICONS.radar}<span>Radar IA</span>
-        </a>
-        <a href="${p}skills.html" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl ${isSkills ? 'bg-emerald-600/35 text-white border border-emerald-400/60 font-bold' : 'bg-emerald-500/15 text-emerald-100 hover:bg-emerald-500/25 font-semibold'} text-[13px]">
-          ${ICONS.tools}<span>Ferramentas</span>
-        </a>
-        <a href="${p}minha-lista.html" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl ${opts.page === 'mylist' ? 'bg-rose-600/35 text-white border border-rose-400/60 font-bold' : 'bg-rose-500/15 text-rose-100 hover:bg-rose-500/25 font-semibold'} text-[13px]">
+      mobileNavHtml = mobileHome + mobileEditorial + mobileCatalog + `
+        <a href="${p}minha-lista.html" class="mf-drawer-link${opts.page === 'mylist' ? ' is-active' : ''}">
           ${ICONS.bookmark}<span>Minha Lista</span>
         </a>
-        <a href="${p}sobre.html" class="flex items-center gap-2 px-3.5 min-h-[44px] rounded-xl bg-white/5 text-slate-200 hover:bg-white/10 font-semibold text-[13px] sm:col-span-2">
+        <a href="${p}sobre.html" class="mf-drawer-link sm:col-span-2">
           ${ICONS.info}<span>Sobre, Curadoria &amp; Contato</span>
         </a>
       `;
@@ -425,7 +441,7 @@
       ? `
         <div id="mf-new-menu-banner" class="bg-sky-950/95 border-b border-sky-500/40 px-3 sm:px-6 py-1.5 text-[13px] text-sky-100">
           <div class="max-w-[1720px] mx-auto flex flex-wrap items-center justify-between gap-2">
-            <span><strong>Modo Teste (?menu=novo):</strong> navegação enxuta em 4 itens (Explorar, Criadores, Aprender, Radar).</span>
+            <span><strong>Modo Teste (?menu=novo):</strong> navegação enxuta em 4 itens (Explorar, Criadores, Aprender, IA News).</span>
             <a href="${getExitNewMenuUrl()}" class="px-2.5 py-0.5 rounded-full bg-white/10 hover:bg-white/20 text-white font-semibold text-[13px]">Voltar ao menu padrão</a>
           </div>
         </div>
@@ -492,13 +508,19 @@
       `
       : '';
 
+    // CTA principal de alto contraste (direita). Na Home abre o Catálogo na
+    // própria SPA; nas outras páginas leva à rota limpa /explorar/.
+    var ctaHtml = isIndex
+      ? `<button type="button" onclick="showCatalogView()" class="mf-cta mf-cta--sm hidden lg:inline-flex" aria-label="Explorar o catálogo de referências"><span>Explorar catálogo</span><i class="ph ph-arrow-right text-[15px]" aria-hidden="true"></i></button>`
+      : `<a href="${withMenuParam(p + 'explorar/', newMenu)}" class="mf-cta mf-cta--sm hidden lg:inline-flex" aria-label="Explorar o catálogo de referências"><span>Explorar catálogo</span><i class="ph ph-arrow-right text-[15px]" aria-hidden="true"></i></a>`;
+
     mount.innerHTML = `
       <a href="${opts.skipTarget}" class="mf-skip-link">Pular para o conteúdo principal</a>
-      <header id="main-header" class="fixed ${opts.topClass} left-0 right-0 z-40 transition-all duration-300 bg-brand-dark/95 backdrop-blur-md border-b border-brand-border/70">
+      <header id="main-header" class="mf-glass fixed ${opts.topClass} left-0 right-0 z-40">
         ${newMenuBannerHtml}
         ${protocolBannerHtml}
         <div class="max-w-[1720px] mx-auto px-3 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-2 sm:gap-3">
-          <div class="flex items-center gap-2 sm:gap-3 lg:gap-5 min-w-0">
+          <div class="flex items-center gap-2 sm:gap-3 lg:gap-6 min-w-0">
             <a href="${logoHref}"${logoOnClick} class="flex items-center gap-1.5 sm:gap-2.5 min-h-[44px] group shrink-0" aria-label="Motionflix · Página inicial">
               <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-lg bg-gradient-to-tr from-brand-red to-rose-600 flex items-center justify-center shadow-lg shadow-brand-red/30 group-hover:scale-105 transition-transform">
                 <svg class="w-4 h-4 text-white fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4l4 7-4 7H4l4-7-4-7zm12 0h4l-4 7 4 7h-4l-4-7 4-7z"/></svg>
@@ -511,7 +533,7 @@
               </div>
             </a>
 
-            <nav aria-label="Navegação principal" class="hidden xl:flex items-center gap-1.5 text-[13px] font-semibold text-slate-200">
+            <nav aria-label="Navegação principal" class="hidden xl:flex items-center gap-0.5 text-[13px] font-semibold text-slate-200">
               ${desktopNavHtml}
             </nav>
           </div>
@@ -520,13 +542,14 @@
             ${searchHtml}
             ${globalSearchBtnHtml}
             ${shareBtnHtml}
+            ${ctaHtml}
             <button type="button" id="mf-mobile-menu-btn" onclick="MotionflixChrome.toggleMobileDrawer()" aria-expanded="false" aria-controls="mf-mobile-drawer" aria-label="Abrir menu de navegação" class="xl:hidden inline-flex items-center justify-center w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-white/5 hover:bg-white/10 text-slate-100 border border-white/15 transition-colors">
               ${ICONS.menu}
             </button>
           </div>
         </div>
 
-        <nav id="mf-mobile-drawer" aria-label="Menu de navegação móvel" class="hidden xl:hidden border-t border-white/10 bg-brand-dark/98 backdrop-blur-xl px-4 py-3.5 shadow-2xl">
+        <nav id="mf-mobile-drawer" aria-label="Menu de navegação móvel" class="mf-drawer hidden xl:hidden px-4 py-3.5">
           <div class="max-w-[1720px] mx-auto grid grid-cols-2 sm:grid-cols-3 gap-2">
             ${mobileNavHtml}
           </div>
@@ -540,6 +563,17 @@
     var headerSearch = opts.showSearch ? document.getElementById(opts.searchId) : null;
     if (headerSearch && window.matchMedia && window.matchMedia('(max-width: 639px)').matches) {
       headerSearch.placeholder = 'Buscar';
+    }
+
+    // Glass mais denso depois da dobra (classe, nunca estilo inline).
+    var headerEl = document.getElementById('main-header');
+    if (headerEl && !headerEl.hasAttribute('data-mf-scrollwatch')) {
+      headerEl.setAttribute('data-mf-scrollwatch', '');
+      var onScroll = function () {
+        headerEl.classList.toggle('is-scrolled', (window.scrollY || window.pageYOffset || 0) > 24);
+      };
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
     }
   }
 
@@ -585,7 +619,7 @@
                 <li><a href="${p}minha-lista.html" class="text-rose-200 hover:text-white transition-colors">Minha Lista (Salvos &amp; Estudados)</a></li>
                 <li><a href="${p}criadores/" class="text-slate-300 hover:text-white transition-colors">Perfis de Criadores (50)</a></li>
                 <li><a href="${p}estilos/" class="text-slate-300 hover:text-white transition-colors">Enciclopédia de Estilos (17)</a></li>
-                <li><a href="${p}insights.html" class="text-indigo-200 hover:text-white transition-colors">Radar IA (${window.MOTIONFLIX_CONFIG.radarCadence})</a></li>
+                <li><a href="${p}insights.html" class="text-indigo-200 hover:text-white transition-colors">IA News (${window.MOTIONFLIX_CONFIG.radarCadence})</a></li>
                 <li><a href="${p}skills.html" class="text-emerald-200 hover:text-white transition-colors">Aprender · Ferramentas &amp; Repos</a></li>
               </ul>
             </div>
@@ -597,7 +631,7 @@
                 <li><a href="${p}sobre.html#curadoria" class="text-slate-300 hover:text-white transition-colors">Como curamos o conteúdo</a></li>
                 <li><a href="${p}sobre.html#contato" class="text-slate-300 hover:text-white transition-colors">Contato &amp; sugestões</a></li>
                 <li><a href="${p}sobre.html#remocao" class="text-rose-200 hover:text-white transition-colors">Pedido de remoção de conteúdo</a></li>
-                <li><a href="${p}feed.xml" target="_blank" rel="noopener noreferrer" class="text-amber-200 hover:text-white transition-colors">Assinar Radar IA via RSS (feed.xml)</a></li>
+                <li><a href="${p}feed.xml" target="_blank" rel="noopener noreferrer" class="text-amber-200 hover:text-white transition-colors">Assinar IA News via RSS (feed.xml)</a></li>
               </ul>
               <p class="pt-2 text-[13px] text-slate-300 leading-relaxed">
                 Todos os vídeos, reels e templates pertencem aos seus criadores originais e apontam diretamente para as fontes oficiais.

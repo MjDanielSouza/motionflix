@@ -2,7 +2,7 @@
 
 > **Regra de ouro dos redirecionamentos:** Nenhuma URL listada abaixo pode deixar de abrir ou retornar 404 nas próximas fases. Qualquer rota nova na Fase 2 deve rodar em paralelo ou redirecionar a partir destas URLs.
 >
-> **Base pública (GitHub Pages):** `https://mjdanielsouza.github.io/motionflix/`  
+> **Base pública (GitHub Pages):** `https://motionflix.pro/`  
 > **Tag de backup pré-melhorias:** `pre-melhorias-2026-12`  
 > **Data do inventário:** 2026-12-02
 

@@ -1,0 +1,23 @@
+{
+  "extends": [
+    "html-validate:recommended"
+  ],
+  "rules": {
+    "no-trailing-whitespace": "off",
+    "no-inline-style": "off",
+    "long-title": "off",
+    "no-autoplay": "off",
+    "no-raw-characters": [
+      "warn",
+      {
+        "relaxed": true
+      }
+    ],
+    "no-implicit-button-type": "warn",
+    "aria-label-misuse": "warn",
+    "wcag/h30": "warn",
+    "wcag/h37": "warn",
+    "prefer-native-element": "warn",
+    "element-permitted-content": "error"
+  }
+}

@@ -75,7 +75,7 @@
     });
 
     wrap.innerHTML = [
-      '<div class="w-full max-w-2xl rounded-2xl bg-[#14161F] border border-[#272A38] shadow-2xl overflow-hidden flex flex-col max-h-[82vh]">',
+      '<div class="w-full max-w-2xl rounded-2xl bg-[#0E0E12] border border-[#1F1F26] shadow-2xl overflow-hidden flex flex-col max-h-[82vh]">',
       '  <div class="p-4 border-b border-white/10 space-y-3">',
       '    <div class="flex items-center justify-between gap-2">',
       '      <h2 id="mf-gs-title" class="text-[13px] font-bold uppercase tracking-wider text-slate-200 flex items-center gap-2">',
@@ -87,7 +87,7 @@
       '    </div>',
       '    <div class="relative flex items-center">',
       '      <i class="ph ph-magnifying-glass text-[16px] text-slate-300 absolute left-3.5 pointer-events-none" aria-hidden="true"></i>',
-      '      <input type="search" id="mf-gs-input" autocomplete="off" placeholder="Busque referências, estilos, criadores, Radar IA ou ferramentas..." aria-label="Termo de busca global" class="w-full pl-10 pr-4 py-3 rounded-xl bg-[#0B0C10] border border-[#272A38] focus:border-sky-400 text-sm text-white placeholder-slate-300 focus:outline-none">',
+      '      <input type="search" id="mf-gs-input" autocomplete="off" placeholder="Busque referências, estilos, criadores, Radar IA ou ferramentas..." aria-label="Termo de busca global" class="w-full pl-10 pr-4 py-3 rounded-xl bg-[#050507] border border-[#1F1F26] focus:border-sky-400 text-sm text-white placeholder-slate-300 focus:outline-none">',
       '    </div>',
       '    <div id="mf-gs-tabs" class="flex items-center gap-1.5 overflow-x-auto pb-0.5 text-[13px]">',
       '      <button type="button" data-gs-kind="todos" class="mf-gs-tab px-3 py-1 rounded-full bg-brand-red text-white font-bold whitespace-nowrap">Todos</button>',
@@ -99,7 +99,7 @@
       '    </div>',
       '  </div>',
       '  <div id="mf-gs-results" class="overflow-y-auto p-3 space-y-1.5 flex-1" role="listbox" aria-label="Resultados da busca global"></div>',
-      '  <div class="px-4 py-2.5 border-t border-white/10 bg-[#0B0C10]/80 flex flex-wrap items-center justify-between gap-2 text-[13px] text-slate-300">',
+      '  <div class="px-4 py-2.5 border-t border-white/10 bg-[#050507]/80 flex flex-wrap items-center justify-between gap-2 text-[13px] text-slate-300">',
       '    <span id="mf-gs-status">Digite para buscar em todo o site</span>',
       '    <span class="hidden sm:inline">↑↓ navegar · Enter abrir · Esc fechar</span>',
       '  </div>',
@@ -252,7 +252,7 @@
       var meta = KIND_META[item.kind] || { label: item.kind, cls: 'bg-white/10 text-slate-200 border-white/20' };
       var href = resolveUrl(item.url);
       return (
-        '<a href="' + escHtml(href) + '" data-gs-idx="' + idx + '" role="option" aria-selected="' + (idx === selectedIdx ? 'true' : 'false') + '" class="block p-3 rounded-xl border border-white/5 hover:bg-white/10 hover:border-white/20 transition-colors ' + (idx === selectedIdx ? 'bg-white/10 border-sky-400/60' : 'bg-[#0B0C10]/60') + '">' +
+        '<a href="' + escHtml(href) + '" data-gs-idx="' + idx + '" role="option" aria-selected="' + (idx === selectedIdx ? 'true' : 'false') + '" class="block p-3 rounded-xl border border-white/5 hover:bg-white/10 hover:border-white/20 transition-colors ' + (idx === selectedIdx ? 'bg-white/10 border-sky-400/60' : 'bg-[#050507]/60') + '">' +
         '  <div class="flex items-start justify-between gap-2">' +
         '    <div class="min-w-0">' +
         '      <div class="text-sm font-bold text-white line-clamp-1">' + escHtml(item.title) + '</div>' +

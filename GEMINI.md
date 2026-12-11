@@ -1,7 +1,7 @@
 # MOTIONFLIX & RADAR INSIGHTS · Instruções do Repositório
 
 Bem-vindo ao projeto **Motionflix** (`https://github.com/MjDanielSouza/motionflix`), mantido por Daniel.
-Este repositório hospeda duas frentes cinematográficas e responsivas via GitHub Pages (`https://mjdanielsouza.github.io/motionflix/`):
+Este repositório hospeda duas frentes cinematográficas e responsivas via GitHub Pages (`https://motionflix.pro/`):
 1. **Catálogo de Aulas & Tutoriais (`index.html`)**: Catálogo estilo Netflix com player de vídeo, filtros por estilo e rastreamento de aprendizado (alimentado por `motion_data.js`).
 2. **Portal de Matérias & Insights (`insights.html`)**: Revista editorial diária de novidades em Motion Design, Inteligência Artificial (Kling, Runway, Sora, ComfyUI), repositórios open-source e tendências de mercado (alimentado por `insights_data.js`).
 

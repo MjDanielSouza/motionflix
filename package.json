@@ -1,0 +1,33 @@
+{
+  "name": "motionflix",
+  "version": "2.0.0",
+  "description": "Motionflix · site estático (GitHub Pages) com scrollytelling cinematográfico",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "vendor": "node -e \"const fs=require('fs');fs.mkdirSync('assets/vendor',{recursive:true});for(const [s,d] of [['node_modules/gsap/dist/gsap.min.js','gsap.min.js'],['node_modules/gsap/dist/ScrollTrigger.min.js','ScrollTrigger.min.js'],['node_modules/lenis/dist/lenis.min.js','lenis.min.js']])fs.copyFileSync(s,'assets/vendor/'+d);console.log('vendor ok')\"",
+    "lint:html": "html-validate index.html insights.html skills.html minha-lista.html sobre.html 404.html",
+    "lint:js": "node --check assets/site-chrome.js && node --check assets/scrollytelling.js && node --check assets/global-search.js && node --check motion_data.js && node --check insights_data.js && node --check skills_data.js",
+    "lint": "npm run lint:js && npm run lint:html",
+    "check": "npm run lint",
+    "serve": "python -m http.server 3000"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MjDanielSouza/motionflix.git"
+  },
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/MjDanielSouza/motionflix/issues"
+  },
+  "homepage": "https://github.com/MjDanielSouza/motionflix#readme",
+  "dependencies": {
+    "gsap": "^3.15.1",
+    "lenis": "^1.3.30"
+  },
+  "devDependencies": {
+    "html-validate": "^11.28.0"
+  },
+  "private": true
+}

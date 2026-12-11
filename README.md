@@ -22,7 +22,7 @@ Uma plataforma de streaming e aprendizado com visual cinematográfico no estilo 
 ## 🚀 Acesse a Plataforma Online (GitHub Pages)
 
 Acesse diretamente pelo navegador no seu computador ou celular:
-👉 **[https://mjdanielsouza.github.io/motionflix/](https://mjdanielsouza.github.io/motionflix/)**
+👉 **[https://motionflix.pro/](https://motionflix.pro/)**
 
 ---
 
