@@ -914,7 +914,7 @@ html.lenis,
   align-items: center;
   gap: 0.4rem;
   min-height: 40px;
-  padding: 0.5rem 0.7rem;
+  padding: 0.5rem 0.6rem;
   border-radius: 0.5rem;
   border: 1px solid transparent;
   background: transparent;
@@ -943,19 +943,51 @@ html.lenis,
   bottom: 3px;
   height: 2px;
   border-radius: 2px;
-  background: var(--mf-accent-brand);
+  background: #FFFFFF;
 }
 
-.mf-nav-link--radar.is-active::after { background: var(--mf-accent-radar); }
-.mf-nav-link--tools.is-active::after { background: var(--mf-accent-tools); }
-.mf-nav-link--radar { color: #C7D2FE; }
-.mf-nav-link--tools { color: #A7F3D0; }
+/* Um só padrão para todas as seções: nenhum item do menu tem cor própria.
+   (.mf-nav-link--radar / --tools ficam como ganchos sem estilo.) */
 
 .mf-nav-count {
   font-size: var(--mf-font-min);
   font-weight: 600;
   color: var(--mf-text-muted);
   font-variant-numeric: tabular-nums;
+  display: none;
+}
+
+/* Contadores só quando o cabeçalho tem folga: a classe é medida em JS
+   (site-chrome.js) para o menu nunca invadir o campo de busca. */
+#main-header.has-room .mf-nav-count { display: inline-block; }
+
+#main-header .mf-nav {
+  flex: 0 1 auto;
+  min-width: 0;
+  overflow: hidden;
+}
+
+/* Até 1699px o menu vive só de texto (como no site de referência):
+   os ícones voltam quando há largura de sobra. */
+@media (max-width: 1699.98px) {
+  .mf-nav .mf-nav-link > i,
+  .mf-nav .mf-nav-link > svg { display: none; }
+}
+
+/* Badge de contexto ao lado do logo: o mesmo chip neutro em todas as páginas. */
+.mf-page-badge {
+  display: inline-block;
+  padding: 0.15rem 0.5rem;
+  border-radius: 0.35rem;
+  border: 1px solid var(--mf-hairline-strong);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--mf-text-secondary);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  line-height: 1.4;
+  white-space: nowrap;
 }
 
 /* CTA principal de alto contraste (branco sobre preto) */

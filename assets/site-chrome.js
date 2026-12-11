@@ -254,18 +254,18 @@
         ? `
           <button type="button" onclick="showCatalogView()" id="tab-grid" class="${inactiveCls}" data-menu-v2="explorar">
             ${ICONS.compass}<span>Explorar</span>
-            <span id="showcase-nav-count" class="mf-nav-count hidden 2xl:inline-block">126</span>
+            <span id="showcase-nav-count" class="mf-nav-count">126</span>
           </button>
           <button type="button" onclick="showCreatorsView()" id="tab-creators" class="${inactiveCls}" data-menu-v2="criadores">
             ${ICONS.creators}<span>Criadores</span>
-            <span class="mf-nav-count hidden 2xl:inline-block">50</span>
+            <span class="mf-nav-count">50</span>
           </button>
           <a href="${withMenuParam(p + 'skills.html', true)}" id="tab-skills" class="${skillsCls}" data-menu-v2="aprender">
             ${ICONS.tools}<span>Aprender</span>
           </a>
           <a href="${withMenuParam(p + 'insights.html', true)}" id="tab-insights" class="${radarCls}" data-menu-v2="radar">
             ${ICONS.radar}<span>IA News</span>
-            <span class="mf-nav-count hidden 2xl:inline-block">${window.MOTIONFLIX_CONFIG.radarCadence}</span>
+            <span class="mf-nav-count">${window.MOTIONFLIX_CONFIG.radarCadence}</span>
           </a>
         `
         : `
@@ -343,7 +343,7 @@
       var desktopEditorial = `
         <a href="${p}insights.html" id="tab-insights" class="${radarCls}">
           ${ICONS.radar}<span>IA News</span>
-          <span class="mf-nav-count hidden 2xl:inline-block">${window.MOTIONFLIX_CONFIG.radarCadence}</span>
+          <span class="mf-nav-count">${window.MOTIONFLIX_CONFIG.radarCadence}</span>
         </a>
         <a href="${p}skills.html" id="tab-skills" class="${skillsCls}">
           ${ICONS.tools}<span>Ferramentas</span>
@@ -354,29 +354,29 @@
         ? `
           <button type="button" onclick="showStylesView()" id="tab-styles" class="${inactiveCls}">
             ${ICONS.styles}<span>Estilos</span>
-            <span class="mf-nav-count hidden 2xl:inline-block">17</span>
+            <span class="mf-nav-count">17</span>
           </button>
           <button type="button" onclick="showCreatorsView()" id="tab-creators" class="${inactiveCls}">
             ${ICONS.creators}<span>Criadores</span>
-            <span class="mf-nav-count hidden 2xl:inline-block">50</span>
+            <span class="mf-nav-count">50</span>
           </button>
           <button type="button" onclick="showCatalogView()" id="tab-grid" class="${inactiveCls}">
             ${ICONS.grid}<span>Catálogo</span>
-            <span id="showcase-nav-count" class="mf-nav-count hidden 2xl:inline-block">126</span>
+            <span id="showcase-nav-count" class="mf-nav-count">126</span>
           </button>
         `
         : `
           <a href="${p}index.html?view=styles" id="tab-styles" class="${inactiveCls}">
             ${ICONS.styles}<span>Estilos</span>
-            <span class="mf-nav-count hidden 2xl:inline-block">17</span>
+            <span class="mf-nav-count">17</span>
           </a>
           <a href="${p}index.html?view=creators" id="tab-creators" class="${inactiveCls}">
             ${ICONS.creators}<span>Criadores</span>
-            <span class="mf-nav-count hidden 2xl:inline-block">50</span>
+            <span class="mf-nav-count">50</span>
           </a>
           <a href="${p}index.html?view=grid" id="tab-grid" class="${inactiveCls}">
             ${ICONS.grid}<span>Catálogo</span>
-            <span id="showcase-nav-count" class="mf-nav-count hidden 2xl:inline-block">126</span>
+            <span id="showcase-nav-count" class="mf-nav-count">126</span>
           </a>
         `;
 
@@ -464,11 +464,7 @@
       `
       : '';
 
-    var focusBorder = isRadar
-      ? 'focus:border-indigo-400'
-      : isSkills
-        ? 'focus:border-emerald-400'
-        : 'focus:border-brand-red';
+    var focusBorder = 'focus:border-white/40';
 
     var searchHtml = opts.showSearch
       ? `
@@ -480,7 +476,7 @@
             aria-label="${opts.searchAriaLabel}"
             placeholder="${opts.searchPlaceholder}"
             oninput="${opts.searchHandler}"
-            class="bg-brand-card/90 text-[13px] sm:text-sm text-white placeholder-slate-300 pl-8 sm:pl-9 ${opts.showClearBtn ? 'pr-7 sm:pr-9' : 'pr-2.5 sm:pr-3.5'} min-h-[40px] rounded-full w-[104px] xs:w-36 sm:w-52 md:w-56 xl:w-48 2xl:w-64 border border-brand-border ${focusBorder} focus:outline-none transition-all duration-300"
+            class="bg-brand-card/90 text-[13px] sm:text-sm text-white placeholder-slate-300 pl-8 sm:pl-9 ${opts.showClearBtn ? 'pr-7 sm:pr-9' : 'pr-2.5 sm:pr-3.5'} min-h-[40px] rounded-full w-[104px] xs:w-36 sm:w-52 md:w-56 xl:w-44 2xl:w-56 border border-brand-border ${focusBorder} focus:outline-none transition-all duration-300"
           >
           ${opts.showClearBtn ? `
             <button type="button" id="clear-search-btn" onclick="clearSearch()" aria-label="Limpar busca" class="hidden absolute right-2 p-1 text-slate-300 hover:text-white">
@@ -533,7 +529,7 @@
               </div>
             </a>
 
-            <nav aria-label="Navegação principal" class="hidden xl:flex items-center gap-0.5 text-[13px] font-semibold text-slate-200">
+            <nav aria-label="Navegação principal" class="mf-nav hidden xl:flex items-center gap-0.5 text-[13px] font-semibold text-slate-200">
               ${desktopNavHtml}
             </nav>
           </div>
@@ -574,6 +570,19 @@
       };
       window.addEventListener('scroll', onScroll, { passive: true });
       onScroll();
+
+      // Contadores do menu (50, 17, 126…) só quando cabem sem encostar na busca.
+      var navEl = headerEl.querySelector('.mf-nav');
+      var fitCounts = function () {
+        if (!navEl) return;
+        headerEl.classList.add('has-room');
+        if (navEl.scrollWidth > navEl.clientWidth + 1) headerEl.classList.remove('has-room');
+      };
+      window.addEventListener('resize', fitCounts, { passive: true });
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitCounts);
+      window.addEventListener('load', fitCounts);
+      setTimeout(fitCounts, 600); // Tailwind CDN injeta o CSS depois do primeiro layout
+      fitCounts();
     }
   }
 
