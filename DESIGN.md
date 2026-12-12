@@ -22,11 +22,12 @@ High-contrast cinematic dark mode, inspired by product-film landing pages (Insta
 - **Glass:** `#main-header.mf-glass` = `rgba(5,5,7,0.75)` + `backdrop-filter: blur(12px)`; denser (`0.86`) after 24px of scroll (`.is-scrolled`).
 - **Tailwind:** every page's `tailwind.config` carries the same hex values (`brand.dark #050507`, `brand.card #0E0E12`, `brand.cardHover #15151B`, `brand.border #1F1F26`), kept in step with the tokens and with `_tools/build_style_pages.mjs`.
 
-### Section Accents (1 Accent per Context)
-- **Catálogo / Marca:** `oklch(0.577 0.235 27)` (`#E50914`, hover `#C20812`)
-- **Radar IA:** `oklch(0.68 0.16 276)` (`#818CF8`)
-- **Ferramentas & Repos:** `oklch(0.76 0.15 162)` (`#34D399`)
-- **Focus Ring (WCAG AA):** `oklch(0.77 0.14 230)` (`#38BDF8`)
+### One Accent, Everything Else Neutral
+- **Marca (único acento):** `oklch(0.577 0.235 27)` (`#E50914`, hover `#C20812`). Only on the logo, the primary action of a view (play / abrir / ver ficha), the scroll-story timeline and active filter chips.
+- **Tudo o mais é neutro:** white `#FFFFFF`, `slate-200/300/400`, hairlines `white/10–15`, surfaces `white/5` and `#15151B`. Eyebrows are `text-slate-300`; selected pills and primary buttons inside IA News / Ferramentas are **white with dark text** (`bg-white text-[#050507]`), never a section colour.
+- **Sem acento por seção:** IA News, Ferramentas, Estilos, Criadores and Catálogo share the same chrome. The former índigo / verde section accents were removed (tokens `--mf-accent-radar` / `--mf-accent-tools` no longer exist).
+- **Cor com significado, só aqui:** emerald for the "estudado / concluído" state (check icon, progress bar in Minha Lista) and the focus ring `oklch(0.77 0.14 230)` (`#38BDF8`). Nothing else may carry colour.
+- **Conteúdo autoral:** inside `contentHtml` use `.mf-callout` for highlight boxes, `<strong>` (white) for emphasis, `.mf-chip` for categories / levels / tool types, and `text-slate-200` for code. A scoped CSS safety net in `site-theme.css` neutralises any coloured utility that still reaches `.mf-prose`, `#main-article` or `#main-style`. Category gradients (`badgeColor`, `accent`) are kept as fields for compatibility and all resolve to graphite `from-[#1F1F26] to-[#0E0E12]`.
 
 ## 2. Single Icon System — Phosphor Icons
 

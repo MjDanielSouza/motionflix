@@ -88,7 +88,7 @@
     #modal-html-content img, #modal-html-content video, #modal-html-content iframe { max-width: 100%; }
   </style>
 </head>
-<body class="bg-brand-dark text-slate-100 font-sans min-h-screen antialiased selection:bg-indigo-500 selection:text-white overflow-x-hidden">
+<body class="bg-brand-dark text-slate-100 font-sans min-h-screen antialiased selection:bg-white selection:text-[#050507] overflow-x-hidden">
 
   <!-- ==================== HEADER COMPARTILHADO ==================== -->
   <div id="site-header-mount"></div>
@@ -117,7 +117,7 @@
             Notícias, análises e tendências de IA
           </h1>
           <p class="mf-prose text-sm sm:text-base text-slate-300">
-            Matérias e análises técnicas com fontes verificadas sobre o que molda o Motion Design e a IA generativa. Para tutoriais com comandos prontos, acesse <a href="skills.html" class="text-emerald-300 hover:text-emerald-200 underline underline-offset-4 font-semibold">Ferramentas &amp; Repos</a>.
+            Matérias e análises técnicas com fontes verificadas sobre o que molda o Motion Design e a IA generativa. Para tutoriais com comandos prontos, acesse <a href="skills.html" class="text-slate-300 hover:text-white underline underline-offset-4 font-semibold">Ferramentas &amp; Repos</a>.
           </p>
         </div>
 
@@ -133,7 +133,7 @@
               <span class="text-[13px] text-slate-300">periodicidade</span>
             </div>
           </div>
-          <a href="feed.xml" target="_blank" rel="noopener noreferrer" aria-label="Assinar a IA News via Feed RSS" class="mf-btn-tactile inline-flex items-center gap-2 px-4 py-2.5 min-h-[44px] rounded-xl bg-white/5 hover:bg-white/10 text-amber-200 hover:text-white border border-white/15 text-[13px] font-semibold">
+          <a href="feed.xml" target="_blank" rel="noopener noreferrer" aria-label="Assinar a IA News via Feed RSS" class="mf-btn-tactile inline-flex items-center gap-2 px-4 py-2.5 min-h-[44px] rounded-xl bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/15 text-[13px] font-semibold">
             <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg>
             <span>Assinar RSS</span>
           </a>
@@ -145,7 +145,7 @@
         
         <!-- Category Pills -->
         <div class="flex items-center gap-2 overflow-x-auto pb-1 -mx-4 px-4 sm:mx-0 sm:px-0 scrollbar-none" id="category-pills">
-          <button onclick="filterCategory('all')" data-cat="all" class="cat-pill active px-4 min-h-[44px] rounded-full text-[13px] font-bold transition-all bg-indigo-600 text-white whitespace-nowrap">
+          <button onclick="filterCategory('all')" data-cat="all" class="cat-pill active px-4 min-h-[44px] rounded-full text-[13px] font-bold transition-all bg-white text-[#050507] whitespace-nowrap">
             Todas
           </button>
           <button onclick="filterCategory('Inteligência Artificial')" data-cat="Inteligência Artificial" class="cat-pill px-4 min-h-[44px] rounded-full text-[13px] font-semibold transition-all bg-white/5 hover:bg-white/10 text-slate-200 border border-white/10 whitespace-nowrap">
@@ -170,7 +170,7 @@
             id="search-input" 
             oninput="handleSearch(this.value)"
             placeholder="Buscar matéria, tag ou ferramenta..." 
-            class="w-full pl-9 pr-4 min-h-[44px] bg-brand-card/90 border border-brand-border rounded-xl text-sm text-slate-100 placeholder-slate-400 focus:outline-none focus:border-indigo-500 focus:ring-1 focus:ring-indigo-500 transition-all">
+            class="w-full pl-9 pr-4 min-h-[44px] bg-brand-card/90 border border-brand-border rounded-xl text-sm text-slate-100 placeholder-slate-400 focus:outline-none focus:border-white/40 transition-all">
         </div>
       </div>
     </div>
@@ -202,7 +202,7 @@
         <i class="ph ph-magnifying-glass text-4xl block mb-2 text-slate-400" aria-hidden="true"></i>
         <h3 class="text-lg font-bold text-white">Nenhuma matéria encontrada</h3>
         <p class="text-sm text-slate-400 mt-1 max-w-md mx-auto">Tente buscar por outro termo ou selecione outra categoria.</p>
-        <button onclick="filterCategory('all'); document.getElementById('search-input').value='';" class="mt-4 px-4 py-2 rounded-xl bg-indigo-600 text-white text-xs font-semibold hover:bg-indigo-500 transition-colors">
+        <button onclick="filterCategory('all'); document.getElementById('search-input').value='';" class="mt-4 px-4 py-2 rounded-xl bg-white text-[#050507] text-xs font-semibold hover:bg-slate-200 transition-colors">
           Ver todas as matérias
         </button>
       </div>
@@ -212,14 +212,14 @@
   <!-- ==================== DEDICATED ARTICLE PAGE VIEW (SKILLS.HTML FULL-BLEED PATTERN) ==================== -->
   <section id="reading-modal" class="hidden">
     <!-- Full-bleed Hero Header -->
-    <div class="py-8 sm:py-12 border-b border-white/10 bg-gradient-to-br from-indigo-950/35 via-brand-dark to-brand-dark">
+    <div class="py-8 sm:py-12 border-b border-white/10 bg-gradient-to-b from-[#0E0E12] to-brand-dark">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex flex-wrap items-center justify-between gap-3 mb-6">
           <button onclick="closeReadingModal()" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/10 text-xs sm:text-sm font-semibold transition-all">
             <span>←</span>
             <span>Voltar para todas as matérias</span>
           </button>
-          <button id="modal-share-btn" onclick="shareInsight(currentModalId, event)" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-indigo-600/20 hover:bg-indigo-600 text-indigo-300 hover:text-white text-xs sm:text-sm font-bold border border-indigo-500/35 transition-all">
+          <button id="modal-share-btn" onclick="shareInsight(currentModalId, event)" class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-white/5 hover:bg-white/10 text-slate-300 hover:text-white text-xs sm:text-sm font-bold border border-white/15 transition-all">
             <i class="ph ph-share-network text-[15px]" aria-hidden="true"></i>
             <span>Compartilhar matéria</span>
           </button>
@@ -228,7 +228,7 @@
         <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-center">
           <div class="lg:col-span-7 space-y-4 min-w-0">
             <div class="flex flex-wrap items-center gap-2">
-              <span id="modal-category" class="px-2.5 py-1 rounded-full text-[11px] font-bold text-white bg-indigo-600">Categoria</span>
+              <span id="modal-category" class="px-2.5 py-1 rounded-full text-[11px] font-bold text-[#050507] bg-white">Categoria</span>
               <span id="modal-read-time" class="text-xs text-slate-300 font-medium">4 min de leitura</span>
               <span class="text-slate-500">•</span>
               <span id="modal-date" class="text-xs text-slate-400">Data</span>
@@ -252,7 +252,7 @@
         <!-- Left Main Column (8 cols) -->
         <div class="lg:col-span-8 min-w-0">
           <div class="p-5 rounded-2xl bg-brand-card border border-white/10 mb-8">
-            <h2 class="mf-eyebrow text-indigo-300 mb-3">
+            <h2 class="mf-eyebrow text-slate-300 mb-3">
               Principais insights e conclusões
             </h2>
             <ul id="modal-takeaways" class="space-y-2 text-sm text-slate-300"></ul>
@@ -274,16 +274,16 @@
 
           <div id="modal-author-box" class="p-5 rounded-2xl bg-brand-card border border-brand-border flex flex-col gap-4">
             <div class="flex items-center gap-3.5">
-              <img id="modal-author-avatar" src="assets/daniel_souza.jpg" alt="Daniel Souza" class="w-12 h-12 rounded-full object-cover border-2 border-indigo-500/50 shadow-md shadow-indigo-500/20">
+              <img id="modal-author-avatar" src="assets/daniel_souza.jpg" alt="Daniel Souza" class="w-12 h-12 rounded-full object-cover border-2 border-white/15 shadow-md">
               <div>
                 <div class="text-sm font-bold text-white flex items-center gap-1.5 flex-wrap">
                   <span id="modal-author-name">Daniel Souza</span>
-                  <span class="text-[10px] px-1.5 py-0.2 rounded bg-indigo-500/20 text-indigo-300 font-semibold border border-indigo-500/30">Autor &amp; Curador</span>
+                  <span class="text-[10px] px-1.5 py-0.2 rounded bg-white/5 text-slate-300 font-semibold border border-white/15">Autor &amp; Curador</span>
                 </div>
                 <div class="text-xs text-slate-400 mt-0.5">Motion Design, UI &amp; Inteligência Artificial</div>
               </div>
             </div>
-            <a id="modal-author-instagram" href="https://www.instagram.com/7danielsouza/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-3.5 py-2 rounded-xl bg-gradient-to-r from-pink-600 via-rose-600 to-amber-600 hover:opacity-90 text-white text-xs font-bold shadow-lg shadow-pink-600/20 transition-all">
+            <a id="modal-author-instagram" href="https://www.instagram.com/7danielsouza/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 px-3.5 py-2 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-white text-xs font-bold shadow-lg transition-all">
               <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
               <span>Instagram: @7danielsouza</span>
             </a>
@@ -294,7 +294,7 @@
   </section>
 
   <!-- Toast -->
-  <div id="toast" class="fixed bottom-8 left-1/2 -translate-x-1/2 z-[60] px-4 py-2 rounded-xl bg-indigo-600 text-white text-[13px] font-bold shadow-2xl shadow-indigo-600/30 opacity-0 pointer-events-none transition-opacity duration-300">Link da matéria copiado</div>
+  <div id="toast" class="fixed bottom-8 left-1/2 -translate-x-1/2 z-[60] px-4 py-2 rounded-xl bg-white text-[#050507] text-[13px] font-bold shadow-2xl opacity-0 pointer-events-none transition-opacity duration-300">Link da matéria copiado</div>
 
   <!-- ==================== RODAPÉ COMPARTILHADO ==================== -->
   <div id="site-footer-mount"></div>
@@ -366,22 +366,22 @@
       const igHandle = hasPersonal ? '@' + item.authorInstagram.replace(/\/$/, '').split('/').pop() : '';
       const sizePx = compact ? '20' : '24';
       const avatar = item.authorAvatar
-        ? `<img src="${item.authorAvatar}" alt="Foto de ${author}" width="${sizePx}" height="${sizePx}" loading="lazy" decoding="async" class="${compact ? 'w-5 h-5' : 'w-6 h-6'} rounded-full object-cover border border-indigo-400/50">`
-        : `<span class="${compact ? 'w-5 h-5' : 'w-6 h-6'} text-[13px] rounded-full bg-indigo-600/30 border border-indigo-400/40 flex items-center justify-center font-bold text-indigo-200" aria-hidden="true">M</span>`;
+        ? `<img src="${item.authorAvatar}" alt="Foto de ${author}" width="${sizePx}" height="${sizePx}" loading="lazy" decoding="async" class="${compact ? 'w-5 h-5' : 'w-6 h-6'} rounded-full object-cover border border-white/15">`
+        : `<span class="${compact ? 'w-5 h-5' : 'w-6 h-6'} text-[13px] rounded-full bg-white/5 border border-white/15 flex items-center justify-center font-bold text-slate-200" aria-hidden="true">M</span>`;
 
       if (compact) {
         return `
           <div class="flex items-center gap-1.5">
             ${avatar}
             <span class="font-bold text-white text-[13px]">${author}</span>
-            ${hasPersonal ? `<a href="${item.authorInstagram}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation();" class="text-[13px] text-pink-300 hover:text-pink-200 font-semibold transition-colors">${igHandle} ↗</a>` : ''}
+            ${hasPersonal ? `<a href="${item.authorInstagram}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation();" class="text-[13px] text-slate-300 hover:text-white font-semibold transition-colors">${igHandle} ↗</a>` : ''}
           </div>`;
       }
       return `
         <div class="flex flex-wrap items-center gap-2 text-[13px] text-slate-200 font-medium bg-white/5 px-3 py-1.5 rounded-xl border border-white/10">
           ${avatar}
           <span>Por <strong>${author}</strong></span>
-          ${hasPersonal ? `<a href="${item.authorInstagram}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation();" class="px-2 py-0.5 rounded-full bg-gradient-to-r from-pink-600/30 to-amber-600/30 border border-pink-400/40 text-pink-200 hover:text-white text-[13px] font-bold transition-colors flex items-center gap-1"><span>${igHandle}</span><span>↗</span></a>` : ''}
+          ${hasPersonal ? `<a href="${item.authorInstagram}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation();" class="px-2 py-0.5 rounded-full bg-white/5 border border-white/15 text-slate-200 hover:text-white text-[13px] font-bold transition-colors flex items-center gap-1"><span>${igHandle}</span><span>↗</span></a>` : ''}
           <span class="text-slate-400">•</span>
           <span class="text-slate-300">${item.date}</span>
         </div>`;
@@ -429,19 +429,19 @@
         <article data-vt="${vtName(featured)}" class="rounded-2xl overflow-hidden border border-white/10 hover:border-white/20 bg-brand-card p-6 sm:p-9 lg:p-10 flex flex-col lg:flex-row items-center gap-8 group transition-colors">
           <div class="w-full lg:w-1/2 flex flex-col justify-center">
             <div class="flex flex-wrap items-center gap-2.5 mb-3 text-[13px]">
-              <span class="mf-break-sm mf-eyebrow text-indigo-300">Destaque · ${featured.category}</span>
+              <span class="mf-break-sm mf-eyebrow text-slate-300">Destaque · ${featured.category}</span>
               <span class="mf-sep-sm-hide text-slate-400" aria-hidden="true">·</span>
               <span class="text-slate-300">${featured.readTime}</span>
             </div>
             <h2 class="text-2xl sm:text-3xl lg:text-[2.1rem] font-bold font-display text-white leading-[1.15]">
-              <a href="${href}" class="hover:text-indigo-200 transition-colors">${featured.title}</a>
+              <a href="${href}" class="hover:text-white transition-colors">${featured.title}</a>
             </h2>
             <p class="mt-3 mf-prose text-sm sm:text-base text-slate-300 line-clamp-3">
               ${featured.summary}
             </p>
 
             <div class="mt-6 flex flex-wrap items-center gap-3">
-              <a href="${href}" class="mf-btn-tactile px-5 min-h-[44px] rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-sm inline-flex items-center gap-2">
+              <a href="${href}" class="mf-btn-tactile px-5 min-h-[44px] rounded-xl bg-white hover:bg-slate-200 text-[#050507] font-bold text-sm inline-flex items-center gap-2">
                 <span>Ler Matéria Completa</span>
                 <span aria-hidden="true">→</span>
               </a>
@@ -485,7 +485,7 @@
                 <span class="text-[13px] text-slate-300">${item.date}</span>
               </div>
               <h3 class="text-base sm:text-lg font-bold font-display text-white leading-snug line-clamp-2">
-                <a href="${href}" class="hover:text-indigo-300 transition-colors">${item.title}</a>
+                <a href="${href}" class="hover:text-white transition-colors">${item.title}</a>
               </h3>
               <p class="mt-2 text-sm text-slate-300 leading-relaxed line-clamp-3">
                 ${item.summary}
@@ -493,9 +493,9 @@
 
               ${item.keyTakeaways && item.keyTakeaways.length > 0 ? `
                 <div class="mt-4 pt-3 border-t border-white/5 space-y-1.5">
-                  <div class="text-[13px] font-bold uppercase tracking-wider text-indigo-300">Resumo rápido:</div>
+                  <div class="text-[13px] font-bold uppercase tracking-wider text-slate-300">Resumo rápido:</div>
                   <div class="text-[13px] text-slate-300 flex items-start gap-1.5">
-                    <span class="text-indigo-300 shrink-0" aria-hidden="true">▸</span>
+                    <span class="text-slate-300 shrink-0" aria-hidden="true">▸</span>
                     <span class="line-clamp-2">${item.keyTakeaways[0]}</span>
                   </div>
                 </div>
@@ -508,7 +508,7 @@
               </div>
               <div class="flex items-center gap-3 shrink-0">
                 <button type="button" onclick="shareInsight('${item.id}', event)" class="min-h-[44px] px-2 text-[13px] text-slate-200 hover:text-white font-semibold transition-colors" title="Compartilhar matéria">Compartilhar</button>
-                <a href="${href}" class="min-h-[44px] px-2 text-[13px] text-indigo-300 hover:text-indigo-200 font-bold inline-flex items-center gap-1">
+                <a href="${href}" class="min-h-[44px] px-2 text-[13px] text-slate-300 hover:text-white font-bold inline-flex items-center gap-1">
                   <span>Ler</span>
                   <span aria-hidden="true">→</span>
                 </a>
@@ -523,7 +523,7 @@
       currentCategory = cat;
       document.querySelectorAll('.cat-pill').forEach(btn => {
         if (btn.getAttribute('data-cat') === cat) {
-          btn.className = "cat-pill active px-4 min-h-[44px] rounded-full text-[13px] font-bold transition-all bg-indigo-600 text-white whitespace-nowrap";
+          btn.className = "cat-pill active px-4 min-h-[44px] rounded-full text-[13px] font-bold transition-all bg-white text-[#050507] whitespace-nowrap";
         } else {
           btn.className = "cat-pill px-4 min-h-[44px] rounded-full text-[13px] font-semibold transition-all bg-white/5 hover:bg-white/10 text-slate-200 border border-white/10 whitespace-nowrap";
         }

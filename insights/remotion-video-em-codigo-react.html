@@ -70,11 +70,11 @@
   <link rel="stylesheet" href="../assets/site-theme.css">
   <script src="../assets/site-chrome.js"></script>
 </head>
-<body class="bg-brand-dark text-slate-100 font-sans min-h-screen antialiased selection:bg-indigo-500 selection:text-white overflow-x-hidden">
+<body class="bg-brand-dark text-slate-100 font-sans min-h-screen antialiased selection:bg-white selection:text-[#050507] overflow-x-hidden">
 
   <!-- Top Reading Progress Bar -->
   <div class="fixed top-0 left-0 right-0 z-50 h-[3px] bg-white/5 pointer-events-none">
-    <div id="top-progress" class="h-full w-0 bg-gradient-to-r from-indigo-500 via-amber-400 to-rose-500"></div>
+    <div id="top-progress" class="h-full w-0 bg-white"></div>
   </div>
 
   <!-- Header Compartilhado Motionflix -->
@@ -91,7 +91,7 @@
   </script>
 
   <!-- Editorial Hero -->
-  <section class="border-b border-white/10 bg-gradient-to-b from-indigo-950/25 via-brand-dark to-brand-dark py-8 sm:py-12">
+  <section class="border-b border-white/10 bg-gradient-to-b from-[#0E0E12] to-brand-dark py-8 sm:py-12">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="mb-6">
         <a href="../insights.html" class="inline-flex items-center gap-2 px-4 min-h-[44px] rounded-full bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/15 text-sm font-semibold transition-colors">
@@ -102,7 +102,7 @@
 
       <div class="max-w-4xl">
         <div class="flex flex-wrap items-center gap-2.5 text-[13px] font-medium text-slate-300 mb-4">
-          <span class="px-3 py-1 rounded-full font-bold text-white bg-gradient-to-r from-emerald-500 to-teal-600">Repositórios Open Source</span>
+          <span class="px-3 py-1 rounded-full font-bold text-white bg-gradient-to-r from-[#1F1F26] to-[#0E0E12]">Repositórios Open Source</span>
           <span>5 min de leitura</span>
           <span aria-hidden="true" class="text-slate-500">•</span>
           <time datetime="2026-11-10">10 de Novembro de 2026</time>
@@ -140,8 +140,8 @@
       <!-- Main Reading Column (~68ch comfort width) -->
       <article class="lg:col-span-8 min-w-0 max-w-[68ch]">
         
-    <details class="group my-8 rounded-2xl border border-indigo-400/30 bg-indigo-950/30 open:bg-indigo-950/40 transition-colors">
-      <summary class="list-none cursor-pointer flex items-center justify-between gap-3 px-5 py-4 min-h-[52px] text-[15px] font-bold text-indigo-200 select-none">
+    <details class="group my-8 rounded-2xl border border-white/15 bg-[#15151B] open:bg-white/[0.07] transition-colors">
+      <summary class="list-none cursor-pointer flex items-center justify-between gap-3 px-5 py-4 min-h-[52px] text-[15px] font-bold text-slate-200 select-none">
         <span>Resumo em 30 segundos (3 pontos-chave)</span>
         <svg class="w-4 h-4 shrink-0 transition-transform group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
       </summary>
@@ -149,17 +149,17 @@
         <ul class="space-y-3 text-[15px] text-slate-200 leading-relaxed mt-3">
           
             <li class="flex items-start gap-2.5">
-              <svg class="w-4 h-4 shrink-0 text-amber-300 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <svg class="w-4 h-4 shrink-0 text-slate-300 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
               <span>Permite renderização em massa na nuvem (AWS Lambda) para vídeos hiperpersonalizados.</span>
             </li>
           
             <li class="flex items-start gap-2.5">
-              <svg class="w-4 h-4 shrink-0 text-amber-300 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <svg class="w-4 h-4 shrink-0 text-slate-300 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
               <span>Uso de CSS transitions, física de mola (spring animations) e componentes reutilizáveis.</span>
             </li>
           
             <li class="flex items-start gap-2.5">
-              <svg class="w-4 h-4 shrink-0 text-amber-300 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <svg class="w-4 h-4 shrink-0 text-slate-300 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
               <span>Perfeito para gráficos de finanças (estilo Spotify Wrapped), placares esportivos e dashboards interativos.</span>
             </li>
           
@@ -178,7 +178,7 @@
       <h3 id="codigo-e-fisica-de-movimento" class="text-xl font-bold text-white mt-8 mb-4 scroll-mt-24">Código e Física de Movimento</h3>
       <p class="text-slate-300 leading-relaxed mb-4">O Remotion possui funções nativas como <code>spring()</code> e <code>interpolate()</code> que simulam a mesma suavidade do Graph Editor do After Effects:</p>
       
-      <pre class="bg-black/70 p-4 rounded-xl border border-slate-800 text-xs text-emerald-400 font-mono overflow-x-auto mb-6">
+      <pre class="bg-black/70 p-4 rounded-xl border border-slate-800 text-xs text-slate-300 font-mono overflow-x-auto mb-6">
 const frame = useCurrentFrame();
 const { fps } = useVideoConfig();
 
@@ -189,7 +189,7 @@ const scale = spring({
 });
       </pre>
       
-      <div class="p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-200 my-6">
+      <div class="p-4 rounded-xl bg-white/5 border border-white/15 text-white my-6">
         <strong>⚡ Repositório GitHub:</strong> O projeto é 100% open-source com mais de 20k estrelas no GitHub. Excelente para quem quer aprender motion programático.
       </div>
     
@@ -201,14 +201,14 @@ const scale = spring({
       <ul class="space-y-2.5 text-[14px] text-slate-200">
         
           <li>
-            <a href="https://github.com/remotion-dev/remotion" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-indigo-300 hover:text-white hover:underline py-1">
+            <a href="https://github.com/remotion-dev/remotion" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-slate-300 hover:text-white hover:underline py-1">
               <span>GitHub · Remotion</span>
               <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
             </a>
           </li>
         
           <li>
-            <a href="https://www.remotion.dev" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-indigo-300 hover:text-white hover:underline py-1">
+            <a href="https://www.remotion.dev" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-slate-300 hover:text-white hover:underline py-1">
               <span>Documentação Oficial</span>
               <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
             </a>
@@ -223,7 +223,7 @@ const scale = spring({
           <div class="mt-12 pt-8 border-t border-white/10">
             <h2 class="text-[13px] font-mono font-semibold uppercase tracking-wider text-slate-300 mb-3">Tópicos desta matéria</h2>
             <div class="flex flex-wrap gap-2">
-              <a href="../insights.html?q=Open%20Source" class="inline-flex items-center px-3.5 min-h-[40px] rounded-full text-[13px] bg-white/5 hover:bg-indigo-600/25 text-slate-200 hover:text-white border border-white/10 font-medium transition-colors">#Open Source</a><a href="../insights.html?q=React" class="inline-flex items-center px-3.5 min-h-[40px] rounded-full text-[13px] bg-white/5 hover:bg-indigo-600/25 text-slate-200 hover:text-white border border-white/10 font-medium transition-colors">#React</a><a href="../insights.html?q=TypeScript" class="inline-flex items-center px-3.5 min-h-[40px] rounded-full text-[13px] bg-white/5 hover:bg-indigo-600/25 text-slate-200 hover:text-white border border-white/10 font-medium transition-colors">#TypeScript</a><a href="../insights.html?q=C%C3%B3digo" class="inline-flex items-center px-3.5 min-h-[40px] rounded-full text-[13px] bg-white/5 hover:bg-indigo-600/25 text-slate-200 hover:text-white border border-white/10 font-medium transition-colors">#Código</a><a href="../insights.html?q=Automa%C3%A7%C3%A3o" class="inline-flex items-center px-3.5 min-h-[40px] rounded-full text-[13px] bg-white/5 hover:bg-indigo-600/25 text-slate-200 hover:text-white border border-white/10 font-medium transition-colors">#Automação</a>
+              <a href="../insights.html?q=Open%20Source" class="inline-flex items-center px-3.5 min-h-[40px] rounded-full text-[13px] bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/10 font-medium transition-colors">#Open Source</a><a href="../insights.html?q=React" class="inline-flex items-center px-3.5 min-h-[40px] rounded-full text-[13px] bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/10 font-medium transition-colors">#React</a><a href="../insights.html?q=TypeScript" class="inline-flex items-center px-3.5 min-h-[40px] rounded-full text-[13px] bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/10 font-medium transition-colors">#TypeScript</a><a href="../insights.html?q=C%C3%B3digo" class="inline-flex items-center px-3.5 min-h-[40px] rounded-full text-[13px] bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/10 font-medium transition-colors">#Código</a><a href="../insights.html?q=Automa%C3%A7%C3%A3o" class="inline-flex items-center px-3.5 min-h-[40px] rounded-full text-[13px] bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/10 font-medium transition-colors">#Automação</a>
             </div>
           </div>
         
@@ -231,16 +231,16 @@ const scale = spring({
         <!-- Author Bio & CTA -->
         <section aria-label="Sobre o autor" class="mt-10 rounded-2xl border border-white/15 bg-brand-card p-6 sm:p-7 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5">
           <div class="flex items-center gap-4">
-            <img src="../assets/daniel_souza.jpg" width="64" height="64" alt="Foto de Daniel Souza" class="w-16 h-16 rounded-full object-cover border-2 border-amber-400/60 shrink-0" decoding="async">
+            <img src="../assets/daniel_souza.jpg" width="64" height="64" alt="Foto de Daniel Souza" class="w-16 h-16 rounded-full object-cover border-2 border-white/15 shrink-0" decoding="async">
             <div>
-              <div class="text-[13px] font-mono uppercase tracking-wider text-amber-300">Autor</div>
+              <div class="text-[13px] font-mono uppercase tracking-wider text-slate-300">Autor</div>
               <div class="text-lg font-bold font-display text-white">Daniel Souza</div>
               <p class="text-[14px] text-slate-300 mt-1 leading-relaxed">Editor de vídeo, motion designer e curador editorial do Motionflix — conectando 28 anos de ilha com os novos fluxos de IA.</p>
             </div>
           </div>
           <div class="flex flex-wrap items-center gap-2.5 shrink-0 w-full sm:w-auto">
             
-              <a href="https://www.instagram.com/7danielsouza/" target="_blank" rel="noopener noreferrer" class="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-4 min-h-[44px] rounded-xl bg-gradient-to-r from-pink-600 to-purple-600 hover:opacity-95 text-white text-sm font-bold transition-opacity">
+              <a href="https://www.instagram.com/7danielsouza/" target="_blank" rel="noopener noreferrer" class="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-4 min-h-[44px] rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-white text-sm font-bold transition-opacity">
                 <span>@7danielsouza</span>
                 <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
               </a>
@@ -256,44 +256,44 @@ const scale = spring({
         <section aria-label="Matérias relacionadas" class="mt-12 pt-10 border-t border-white/10">
           <div class="flex items-center justify-between gap-4 mb-6">
             <h2 class="text-xl font-bold font-display text-white">Continue lendo no Motionflix</h2>
-            <a href="../insights.html" class="text-[14px] font-semibold text-indigo-300 hover:text-white hover:underline min-h-[44px] inline-flex items-center">Ver todas →</a>
+            <a href="../insights.html" class="text-[14px] font-semibold text-slate-300 hover:text-white hover:underline min-h-[44px] inline-flex items-center">Ver todas →</a>
           </div>
           <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
             
-                <a href="./remotion-vs-hyperframes-duelo-motores-video-codigo-benchmarks-tokens-comunidade-comandos.html" class="group rounded-2xl overflow-hidden border border-white/10 hover:border-indigo-400/50 bg-brand-card flex flex-col transition-colors">
+                <a href="./remotion-vs-hyperframes-duelo-motores-video-codigo-benchmarks-tokens-comunidade-comandos.html" class="group rounded-2xl overflow-hidden border border-white/10 hover:border-white/25 bg-brand-card flex flex-col transition-colors">
                   <div class="aspect-video w-full overflow-hidden bg-slate-900">
                     <img src="../assets/capa-remotion-vs-hyperframes.webp" alt="Remotion vs. HyperFrames: O Duelo dos Motores Open-Source de Vídeo por Código — Benchmarks, Tokens, Comunidade, Licenças e Comandos" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" width="1200" height="675" decoding="async">
                   </div>
                   <div class="p-4 flex-1 flex flex-col justify-between">
                     <div>
-                      <span class="text-[12px] font-semibold text-indigo-300">Repositórios Open Source</span>
-                      <h3 class="mt-1 text-[15px] font-bold text-white group-hover:text-indigo-200 leading-snug line-clamp-2">Remotion vs. HyperFrames: O Duelo dos Motores Open-Source de Vídeo por Código — Benchmarks, Tokens, Comunidade, Licenças e Comandos</h3>
+                      <span class="text-[12px] font-semibold text-slate-300">Repositórios Open Source</span>
+                      <h3 class="mt-1 text-[15px] font-bold text-white group-hover:text-white leading-snug line-clamp-2">Remotion vs. HyperFrames: O Duelo dos Motores Open-Source de Vídeo por Código — Benchmarks, Tokens, Comunidade, Licenças e Comandos</h3>
                     </div>
                     <span class="mt-3 text-[13px] text-slate-400">11 min de leitura</span>
                   </div>
                 </a>
               
-                <a href="./theatre-js-timeline-motion-no-navegador.html" class="group rounded-2xl overflow-hidden border border-white/10 hover:border-indigo-400/50 bg-brand-card flex flex-col transition-colors">
+                <a href="./theatre-js-timeline-motion-no-navegador.html" class="group rounded-2xl overflow-hidden border border-white/10 hover:border-white/25 bg-brand-card flex flex-col transition-colors">
                   <div class="aspect-video w-full overflow-hidden bg-slate-900">
                     <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=1200&amp;auto=format&amp;fit=crop&amp;q=80" alt="Theatre.js: A biblioteca de animação JavaScript que traz a timeline do After Effects para o navegador" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" width="1200" height="675" decoding="async">
                   </div>
                   <div class="p-4 flex-1 flex flex-col justify-between">
                     <div>
-                      <span class="text-[12px] font-semibold text-indigo-300">Repositórios Open Source</span>
-                      <h3 class="mt-1 text-[15px] font-bold text-white group-hover:text-indigo-200 leading-snug line-clamp-2">Theatre.js: A biblioteca de animação JavaScript que traz a timeline do After Effects para o navegador</h3>
+                      <span class="text-[12px] font-semibold text-slate-300">Repositórios Open Source</span>
+                      <h3 class="mt-1 text-[15px] font-bold text-white group-hover:text-white leading-snug line-clamp-2">Theatre.js: A biblioteca de animação JavaScript que traz a timeline do After Effects para o navegador</h3>
                     </div>
                     <span class="mt-3 text-[13px] text-slate-400">4 min de leitura</span>
                   </div>
                 </a>
               
-                <a href="./da-ilha-de-fita-a-era-da-ia-revolucao-edicao-mercado.html" class="group rounded-2xl overflow-hidden border border-white/10 hover:border-indigo-400/50 bg-brand-card flex flex-col transition-colors">
+                <a href="./da-ilha-de-fita-a-era-da-ia-revolucao-edicao-mercado.html" class="group rounded-2xl overflow-hidden border border-white/10 hover:border-white/25 bg-brand-card flex flex-col transition-colors">
                   <div class="aspect-video w-full overflow-hidden bg-slate-900">
                     <img src="../assets/capa-fita-para-ia.jpg" alt="Ilustração editorial evolutiva da edição de vídeo em bancada de estúdio: deck Sony Betacam SP e fitas lineares à esquerda, monitor de edição não-linear no computador ao centro e estação contemporânea com storyboard e fluxo de IA à direita." class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" width="1200" height="675" decoding="async">
                   </div>
                   <div class="p-4 flex-1 flex flex-col justify-between">
                     <div>
-                      <span class="text-[12px] font-semibold text-indigo-300">Mercado &amp; Tendências</span>
-                      <h3 class="mt-1 text-[15px] font-bold text-white group-hover:text-indigo-200 leading-snug line-clamp-2">Da Ilha de Fita à Era da IA: O Futuro do Editor Criativo</h3>
+                      <span class="text-[12px] font-semibold text-slate-300">Mercado &amp; Tendências</span>
+                      <h3 class="mt-1 text-[15px] font-bold text-white group-hover:text-white leading-snug line-clamp-2">Da Ilha de Fita à Era da IA: O Futuro do Editor Criativo</h3>
                     </div>
                     <span class="mt-3 text-[13px] text-slate-400">13 min de leitura</span>
                   </div>
@@ -312,10 +312,10 @@ const scale = spring({
           <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="8" x2="21" y1="6" y2="6"/><line x1="8" x2="21" y1="12" y2="12"/><line x1="8" x2="21" y1="18" y2="18"/><line x1="3" x2="3.01" y1="6" y2="6"/><line x1="3" x2="3.01" y1="12" y2="12"/><line x1="3" x2="3.01" y1="18" y2="18"/></svg>
           <span>Neste artigo</span>
         </span>
-        <span id="reading-pct" class="text-[13px] font-mono font-semibold text-amber-300">0%</span>
+        <span id="reading-pct" class="text-[13px] font-mono font-semibold text-slate-300">0%</span>
       </div>
       <div class="h-1.5 w-full rounded-full bg-white/10 overflow-hidden mb-4">
-        <div id="sidebar-progress" class="h-full w-0 bg-gradient-to-r from-indigo-400 via-amber-400 to-rose-400 transition-all duration-150"></div>
+        <div id="sidebar-progress" class="h-full w-0 bg-white transition-all duration-150"></div>
       </div>
       <ol class="space-y-1.5 text-[14px]">
         
@@ -336,7 +336,7 @@ const scale = spring({
   
         <div class="rounded-2xl border border-white/10 bg-brand-card/90 p-5 space-y-3">
           <div class="text-[13px] font-bold uppercase tracking-wider text-slate-300">Ações rápidas</div>
-          <button type="button" onclick="shareArticle()" class="w-full inline-flex items-center justify-center gap-2 px-4 min-h-[44px] rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-bold transition-colors">
+          <button type="button" onclick="shareArticle()" class="w-full inline-flex items-center justify-center gap-2 px-4 min-h-[44px] rounded-xl bg-white hover:bg-slate-200 text-[#050507] text-sm font-bold transition-colors">
             <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg>
             <span>Copiar link da matéria</span>
           </button>
@@ -356,7 +356,7 @@ const scale = spring({
   </script>
 
   <!-- Toast Notification -->
-  <div id="toast" role="status" aria-live="polite" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-5 py-3 rounded-full bg-indigo-600 text-white text-sm font-semibold shadow-2xl opacity-0 pointer-events-none transition-opacity duration-200">
+  <div id="toast" role="status" aria-live="polite" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-5 py-3 rounded-full bg-white text-[#050507] text-sm font-semibold shadow-2xl opacity-0 pointer-events-none transition-opacity duration-200">
     Link da matéria copiado!
   </div>
 

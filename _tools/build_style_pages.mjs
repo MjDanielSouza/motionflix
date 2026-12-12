@@ -75,7 +75,7 @@ function renderRefCard(item) {
   const thumbUrl = item.thumbnail
     ? (item.thumbnail.startsWith('http') ? item.thumbnail : '../' + item.thumbnail)
     : (item.youtube_id ? `https://img.youtube.com/vi/${item.youtube_id}/mqdefault.jpg` : '');
-  const typeBadgeCls = item.type === 'Tutorial' ? 'bg-indigo-600/95 text-white' : 'bg-amber-600/95 text-white';
+  const typeBadgeCls = item.type === 'Tutorial' ? 'bg-black/70 border border-white/15 text-white' : 'bg-black/70 border border-white/15 text-white';
   const typeLabel = item.type === 'Tutorial'
     ? '<i class="ph ph-graduation-cap text-[14px]" aria-hidden="true"></i><span>Tutorial</span>'
     : '<i class="ph ph-play-circle text-[14px]" aria-hidden="true"></i><span>Exemplo</span>';
@@ -89,7 +89,7 @@ function renderRefCard(item) {
       <a href="../index.html#/ref/${item.id}" class="card--v2__thumb block w-full shrink-0" aria-label="Abrir ficha técnica de ${escHtml(item.title)}">
         ${thumbUrl
           ? `<img src="${escHtml(thumbUrl)}" alt="${safeAlt}" width="320" height="180" loading="lazy" decoding="async" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500">`
-          : `<div class="w-full h-full bg-gradient-to-br from-indigo-950 via-slate-900 to-rose-950 flex items-center justify-center p-4 text-center"><span class="text-[13px] font-bold text-slate-200">${escHtml(item.creator)}</span></div>`
+          : `<div class="w-full h-full bg-gradient-to-br from-[#15151B] via-[#0E0E12] to-[#15151B] flex items-center justify-center p-4 text-center"><span class="text-[13px] font-bold text-slate-200">${escHtml(item.creator)}</span></div>`
         }
         <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
         <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-md ${typeBadgeCls} text-[13px] font-bold backdrop-blur-sm shadow inline-flex items-center gap-1">${typeLabel}</span>
@@ -98,17 +98,17 @@ function renderRefCard(item) {
       <div class="p-4 flex flex-col justify-between flex-1 gap-3">
         <div class="space-y-1.5">
           <div class="flex items-center justify-between gap-2">
-            <a href="../index.html#/creator/${encodeURIComponent(item.creator || '')}" class="text-[13px] font-bold text-rose-300 hover:text-white line-clamp-1 transition-colors">${escHtml(item.creator)}</a>
+            <a href="../index.html#/creator/${encodeURIComponent(item.creator || '')}" class="text-[13px] font-bold text-slate-300 hover:text-white line-clamp-1 transition-colors">${escHtml(item.creator)}</a>
             ${item.url ? `<a href="${escHtml(item.url)}" target="_blank" rel="noopener noreferrer" class="shrink-0 text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2">Fonte ↗</a>` : ''}
           </div>
           <h3 class="card--v2__title text-[15px] font-bold text-white leading-snug">
-            <a href="../index.html#/ref/${item.id}" class="hover:text-rose-200 transition-colors">${escHtml(item.title)}</a>
+            <a href="../index.html#/ref/${item.id}" class="hover:text-white transition-colors">${escHtml(item.title)}</a>
           </h3>
           <p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">${escHtml(item.description || item.techniques || '')}</p>
         </div>
         <div class="pt-2.5 border-t border-white/10 flex items-center justify-between gap-2">
           <div class="flex items-center gap-1.5 overflow-hidden">${styleTags}</div>
-          <a href="../index.html#/ref/${item.id}" class="shrink-0 text-[13px] font-bold text-indigo-300 hover:text-white">Ver ficha →</a>
+          <a href="../index.html#/ref/${item.id}" class="shrink-0 text-[13px] font-bold text-slate-300 hover:text-white">Ver ficha →</a>
         </div>
       </div>
     </article>`;
@@ -251,7 +251,7 @@ for (const st of stylesList) {
               <span class="text-[13px] text-slate-300">referências</span>
             </div>
             <div class="pl-5">
-              <span class="block text-2xl font-bold text-indigo-300 font-display mf-tabular">${st.tutorialsCount}</span>
+              <span class="block text-2xl font-bold text-white font-display mf-tabular">${st.tutorialsCount}</span>
               <span class="text-[13px] text-slate-300">tutoriais</span>
             </div>
           </div>
@@ -266,15 +266,15 @@ for (const st of stylesList) {
     <!-- Ficha Técnica: Direção de Arte, Graph Editor e Onde Aplicar -->
     <section aria-label="Especificação técnica do estilo" class="grid grid-cols-1 md:grid-cols-3 gap-5">
       <div class="rounded-2xl bg-brand-card border border-white/10 p-6 space-y-2.5">
-        <h2 class="mf-eyebrow text-rose-300">Direção de Arte &amp; Estética</h2>
+        <h2 class="mf-eyebrow text-slate-300">Direção de Arte &amp; Estética</h2>
         <p class="text-sm sm:text-[15px] text-slate-200 leading-relaxed">${escHtml(st.spec.aesthetic)}</p>
       </div>
       <div class="rounded-2xl bg-brand-card border border-white/10 p-6 space-y-2.5">
-        <h2 class="mf-eyebrow text-indigo-300">Curvas no Graph Editor &amp; Física</h2>
+        <h2 class="mf-eyebrow text-slate-300">Curvas no Graph Editor &amp; Física</h2>
         <p class="text-sm sm:text-[15px] text-slate-200 leading-relaxed">${escHtml(st.spec.physics)}</p>
       </div>
       <div class="rounded-2xl bg-brand-card border border-white/10 p-6 space-y-2.5">
-        <h2 class="mf-eyebrow text-emerald-300">Onde Aplicar</h2>
+        <h2 class="mf-eyebrow text-slate-300">Onde Aplicar</h2>
         <p class="text-sm sm:text-[15px] text-slate-200 leading-relaxed">${escHtml(st.spec.useCase)}</p>
       </div>
     </section>
@@ -293,7 +293,7 @@ for (const st of stylesList) {
         <h2 class="font-display font-bold text-2xl sm:text-3xl text-white">
           Referências dissecadas de ${escHtml(st.name)} <span class="text-slate-300 text-lg font-sans">(${st.items.length})</span>
         </h2>
-        <a href="../minha-lista.html" class="text-[13px] font-semibold text-indigo-300 hover:text-white underline underline-offset-2">Ver Minha Lista →</a>
+        <a href="../minha-lista.html" class="text-[13px] font-semibold text-slate-300 hover:text-white underline underline-offset-2">Ver Minha Lista →</a>
       </div>
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5">
         ${st.items.map(renderRefCard).join('\n')}

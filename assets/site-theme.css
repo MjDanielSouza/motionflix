@@ -19,11 +19,10 @@
   --mf-text-muted: #A1A1AA;
   --mf-text-metal: #A1A1AA;
 
-  /* Cores por seção (1 acento por contexto) */
+  /* Um único acento de marca. Todo o resto do site é neutro (branco, cinzas,
+     hairlines). Verde só em estado semântico "estudado"; azul só no anel de foco. */
   --mf-accent-brand: #E50914;
   --mf-accent-brand-hover: #C20812;
-  --mf-accent-radar: #818CF8;
-  --mf-accent-tools: #34D399;
   --mf-focus-ring: #38BDF8;
 
   /* Piso mínimo legível de tipografia (13px) */
@@ -53,8 +52,6 @@
   :root {
     --mf-accent-brand: oklch(0.577 0.235 27);
     --mf-accent-brand-hover: oklch(0.505 0.21 27);
-    --mf-accent-radar: oklch(0.68 0.16 276);
-    --mf-accent-tools: oklch(0.76 0.15 162);
     --mf-focus-ring: oklch(0.77 0.14 230);
   }
 }
@@ -990,6 +987,116 @@ html.lenis,
   white-space: nowrap;
 }
 
+/* --- Componentes neutros de conteúdo (categoria, nível, destaque) ---
+   Chip: o mesmo para categoria de matéria, nível de tutorial e tipo de ferramenta.
+   Só o texto muda; a cor nunca carrega significado. */
+.mf-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  border: 1px solid var(--mf-hairline-strong);
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--mf-text-secondary);
+  font-size: var(--mf-font-min);
+  font-weight: 700;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.mf-chip--solid {
+  background: #FFFFFF;
+  border-color: #FFFFFF;
+  color: var(--mf-bg);
+}
+
+.mf-chip--media {
+  background: rgba(0, 0, 0, 0.7);
+  color: #FFFFFF;
+  backdrop-filter: blur(4px);
+}
+
+/* Caixa de destaque dentro das matérias e tutoriais: grafite + hairline,
+   com um filete branco à esquerda. Substitui as caixas coloridas antigas. */
+.mf-callout {
+  padding: 1rem 1.25rem;
+  border-radius: 0.75rem;
+  border: 1px solid var(--mf-hairline-strong);
+  border-left: 3px solid rgba(255, 255, 255, 0.55);
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--mf-text-secondary);
+}
+
+.mf-callout strong,
+.mf-callout b {
+  color: var(--mf-text-primary);
+}
+
+/* Rede de segurança: dentro do corpo de matérias (.mf-prose, páginas em
+   insights/) e de estilos, qualquer utilitário de cor decorativa que ainda
+   apareça no HTML autoral cai para a paleta neutra. Mantém o padrão mesmo
+   quando um texto novo chega com classes coloridas. */
+.mf-prose [class*="text-amber-"], #main-article [class*="text-amber-"], #main-style [class*="text-amber-"],
+.mf-prose [class*="text-emerald-"], #main-article [class*="text-emerald-"], #main-style [class*="text-emerald-"],
+.mf-prose [class*="text-indigo-"], #main-article [class*="text-indigo-"], #main-style [class*="text-indigo-"],
+.mf-prose [class*="text-rose-"], #main-article [class*="text-rose-"], #main-style [class*="text-rose-"],
+.mf-prose [class*="text-pink-"], #main-article [class*="text-pink-"], #main-style [class*="text-pink-"],
+.mf-prose [class*="text-blue-"], #main-article [class*="text-blue-"], #main-style [class*="text-blue-"],
+.mf-prose [class*="text-sky-"], #main-article [class*="text-sky-"], #main-style [class*="text-sky-"],
+.mf-prose [class*="text-cyan-"], #main-article [class*="text-cyan-"], #main-style [class*="text-cyan-"],
+.mf-prose [class*="text-teal-"], #main-article [class*="text-teal-"], #main-style [class*="text-teal-"],
+.mf-prose [class*="text-purple-"], #main-article [class*="text-purple-"], #main-style [class*="text-purple-"],
+.mf-prose [class*="text-violet-"], #main-article [class*="text-violet-"], #main-style [class*="text-violet-"],
+.mf-prose [class*="text-fuchsia-"], #main-article [class*="text-fuchsia-"], #main-style [class*="text-fuchsia-"],
+.mf-prose [class*="text-orange-"], #main-article [class*="text-orange-"], #main-style [class*="text-orange-"],
+.mf-prose [class*="text-yellow-"], #main-article [class*="text-yellow-"], #main-style [class*="text-yellow-"],
+.mf-prose [class*="text-lime-"], #main-article [class*="text-lime-"], #main-style [class*="text-lime-"],
+.mf-prose [class*="text-green-"], #main-article [class*="text-green-"], #main-style [class*="text-green-"],
+.mf-prose [class*="text-red-"], #main-article [class*="text-red-"], #main-style [class*="text-red-"] {
+  color: var(--mf-text-primary);
+}
+
+.mf-prose [class*="bg-amber-"], #main-article [class*="bg-amber-"], #main-style [class*="bg-amber-"],
+.mf-prose [class*="bg-emerald-"], #main-article [class*="bg-emerald-"], #main-style [class*="bg-emerald-"],
+.mf-prose [class*="bg-indigo-"], #main-article [class*="bg-indigo-"], #main-style [class*="bg-indigo-"],
+.mf-prose [class*="bg-rose-"], #main-article [class*="bg-rose-"], #main-style [class*="bg-rose-"],
+.mf-prose [class*="bg-pink-"], #main-article [class*="bg-pink-"], #main-style [class*="bg-pink-"],
+.mf-prose [class*="bg-blue-"], #main-article [class*="bg-blue-"], #main-style [class*="bg-blue-"],
+.mf-prose [class*="bg-sky-"], #main-article [class*="bg-sky-"], #main-style [class*="bg-sky-"],
+.mf-prose [class*="bg-cyan-"], #main-article [class*="bg-cyan-"], #main-style [class*="bg-cyan-"],
+.mf-prose [class*="bg-teal-"], #main-article [class*="bg-teal-"], #main-style [class*="bg-teal-"],
+.mf-prose [class*="bg-purple-"], #main-article [class*="bg-purple-"], #main-style [class*="bg-purple-"],
+.mf-prose [class*="bg-violet-"], #main-article [class*="bg-violet-"], #main-style [class*="bg-violet-"],
+.mf-prose [class*="bg-fuchsia-"], #main-article [class*="bg-fuchsia-"], #main-style [class*="bg-fuchsia-"],
+.mf-prose [class*="bg-orange-"], #main-article [class*="bg-orange-"], #main-style [class*="bg-orange-"],
+.mf-prose [class*="bg-yellow-"], #main-article [class*="bg-yellow-"], #main-style [class*="bg-yellow-"],
+.mf-prose [class*="bg-lime-"], #main-article [class*="bg-lime-"], #main-style [class*="bg-lime-"],
+.mf-prose [class*="bg-green-"], #main-article [class*="bg-green-"], #main-style [class*="bg-green-"],
+.mf-prose [class*="bg-red-"], #main-article [class*="bg-red-"], #main-style [class*="bg-red-"] {
+  background-color: rgba(255, 255, 255, 0.05);
+}
+
+.mf-prose [class*="border-amber-"], #main-article [class*="border-amber-"], #main-style [class*="border-amber-"],
+.mf-prose [class*="border-emerald-"], #main-article [class*="border-emerald-"], #main-style [class*="border-emerald-"],
+.mf-prose [class*="border-indigo-"], #main-article [class*="border-indigo-"], #main-style [class*="border-indigo-"],
+.mf-prose [class*="border-rose-"], #main-article [class*="border-rose-"], #main-style [class*="border-rose-"],
+.mf-prose [class*="border-pink-"], #main-article [class*="border-pink-"], #main-style [class*="border-pink-"],
+.mf-prose [class*="border-blue-"], #main-article [class*="border-blue-"], #main-style [class*="border-blue-"],
+.mf-prose [class*="border-sky-"], #main-article [class*="border-sky-"], #main-style [class*="border-sky-"],
+.mf-prose [class*="border-cyan-"], #main-article [class*="border-cyan-"], #main-style [class*="border-cyan-"],
+.mf-prose [class*="border-teal-"], #main-article [class*="border-teal-"], #main-style [class*="border-teal-"],
+.mf-prose [class*="border-purple-"], #main-article [class*="border-purple-"], #main-style [class*="border-purple-"],
+.mf-prose [class*="border-violet-"], #main-article [class*="border-violet-"], #main-style [class*="border-violet-"],
+.mf-prose [class*="border-fuchsia-"], #main-article [class*="border-fuchsia-"], #main-style [class*="border-fuchsia-"],
+.mf-prose [class*="border-orange-"], #main-article [class*="border-orange-"], #main-style [class*="border-orange-"],
+.mf-prose [class*="border-yellow-"], #main-article [class*="border-yellow-"], #main-style [class*="border-yellow-"],
+.mf-prose [class*="border-lime-"], #main-article [class*="border-lime-"], #main-style [class*="border-lime-"],
+.mf-prose [class*="border-green-"], #main-article [class*="border-green-"], #main-style [class*="border-green-"],
+.mf-prose [class*="border-red-"], #main-article [class*="border-red-"], #main-style [class*="border-red-"] {
+  border-color: var(--mf-hairline-strong);
+}
+
 /* CTA principal de alto contraste (branco sobre preto) */
 .mf-cta {
   display: inline-flex;
@@ -1844,7 +1951,7 @@ h2.mf-as-h1.font-display {
   height: 100%;
   width: var(--pct, 0%);
   border-radius: inherit;
-  background: linear-gradient(90deg, #FFFFFF, var(--mf-accent-tools));
+  background: linear-gradient(90deg, #FFFFFF, var(--mf-text-metal));
   transition: width 900ms var(--mf-ease-out);
 }
 

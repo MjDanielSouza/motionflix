@@ -15,10 +15,10 @@ import subprocess
 INSIGHTS_FILE = os.path.join(os.path.dirname(__file__), "..", "insights_data.js")
 
 CATEGORIES = {
-    "1": ("Inteligência Artificial", "from-purple-500 to-indigo-600"),
-    "2": ("Repositórios Open Source", "from-emerald-500 to-teal-600"),
-    "3": ("Workflows & Ferramentas", "from-cyan-500 to-blue-600"),
-    "4": ("Mercado & Tendências", "from-amber-500 to-rose-600")
+    "1": ("Inteligência Artificial", "from-[#1F1F26] to-[#0E0E12]"),
+    "2": ("Repositórios Open Source", "from-[#1F1F26] to-[#0E0E12]"),
+    "3": ("Workflows & Ferramentas", "from-[#1F1F26] to-[#0E0E12]"),
+    "4": ("Mercado & Tendências", "from-[#1F1F26] to-[#0E0E12]")
 }
 
 def prompt_input(label, default=""):
@@ -91,7 +91,7 @@ def main():
         "keyTakeaways": takeaways if takeaways else [summary],
         "contentHtml": f"""
       <p class="text-lg text-slate-300 leading-relaxed mb-6 font-medium">{summary}</p>
-      <div class="p-4 rounded-xl bg-indigo-500/10 border border-indigo-500/20 text-indigo-200 my-4">
+      <div class="p-4 rounded-xl bg-white/5 border border-white/15 text-slate-200 my-4">
         {content}
       </div>
         """.strip(),

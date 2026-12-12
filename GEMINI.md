@@ -16,7 +16,7 @@ Sempre que Daniel abrir uma conversa neste repositório enviando um link (YouTub
    - `id`: `"ins-" + timestamp` ou sequencial.
    - `title`: Título chamativo, estilo Tech Radar / The Verge.
    - `category`: Uma das 4 principais (`"Inteligência Artificial"`, `"Repositórios Open Source"`, `"Workflows & Ferramentas"`, `"Mercado & Tendências"`).
-   - `badgeColor`: Gradiente Tailwind (ex.: `"from-purple-500 to-indigo-600"`).
+   - `badgeColor`: Sempre o grafite neutro `"from-[#1F1F26] to-[#0E0E12]"` (a paleta do site tem um único acento, o vermelho; categorias não têm cor própria).
    - `readTime`: Ex.: `"4 min de leitura"`.
    - **Regra de Autoria & Assinatura**:
      - **Autoria de Daniel**: Quando o tema, estudo ou texto for produzido, revisado ou idealizado em conjunto com Daniel, atribua:
@@ -27,7 +27,7 @@ Sempre que Daniel abrir uma conversa neste repositório enviando um link (YouTub
        - `author`: `"Redação Motionflix"` (sem foto pessoal e sem link do Instagram pessoal).
    - `summary`: Resumo em 1 ou 2 frases (lide forte).
    - `keyTakeaways`: Array com 3 bullet points de aprendizados rápidos e acionáveis.
-   - `contentHtml`: Texto rico do artigo com subtítulos (`<h3>`), parágrafos explicativos, blocos de código/prompts (`<pre>`) e caixas de destaque (`<div class="p-4 rounded-xl bg-indigo-500/10...">`).
+   - `contentHtml`: Texto rico do artigo com subtítulos (`<h3>`), parágrafos explicativos, blocos de código/prompts (`<pre>`) e caixas de destaque neutras (`<div class="mf-callout my-6">`). **Sem classes de cor decorativa** (`text-amber-*`, `bg-indigo-*`, `text-emerald-*` etc.): ênfase é `<strong>` branco, código em `text-slate-200`, e um `.mf-prose` com rede de segurança em CSS neutraliza qualquer cor que escape.
    - `relatedLinks`: Links oficiais (GitHub, demo, artigo original).
    - `tags`: Array de palavras-chave.
 3. **Apresentação & Aprovação no Chat (Fluxo Obrigatório)**:

@@ -88,7 +88,7 @@
     code, a { overflow-wrap: anywhere; }
   </style>
 </head>
-<body class="bg-brand-dark text-slate-100 font-sans min-h-screen antialiased selection:bg-emerald-500 selection:text-white overflow-x-hidden">
+<body class="bg-brand-dark text-slate-100 font-sans min-h-screen antialiased selection:bg-white selection:text-[#050507] overflow-x-hidden">
 
   <!-- ==================== HEADER COMPARTILHADO ==================== -->
   <div id="site-header-mount"></div>
@@ -112,7 +112,7 @@
       <div class="max-w-[1720px] mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
           <div class="max-w-2xl space-y-2.5">
-            <p class="mf-eyebrow text-emerald-300">
+            <p class="mf-eyebrow text-slate-300">
               Do Reels para o passo a passo
             </p>
             <h1 data-mf-title class="font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] leading-[1.1] text-white">
@@ -130,7 +130,7 @@
               <span class="text-[13px] text-slate-300">tutoriais</span>
             </div>
             <div class="pl-4 sm:pl-5">
-              <span class="block text-xl font-bold text-emerald-300 font-display mf-tabular" id="stat-tools">0</span>
+              <span class="block text-xl font-bold text-white font-display mf-tabular" id="stat-tools">0</span>
               <span class="text-[13px] text-slate-300">ferramentas</span>
             </div>
           </div>
@@ -139,7 +139,7 @@
         <!-- View switch + category pills -->
         <div class="mt-8 flex flex-col lg:flex-row gap-3 lg:items-center justify-between">
           <div class="inline-flex p-1 rounded-xl bg-brand-card border border-white/10 self-start">
-            <button type="button" id="mode-tutorials" onclick="setMode('tutorials')" class="mf-btn-tactile px-4 py-2 rounded-lg text-[13px] sm:text-sm font-bold bg-emerald-600 text-white">Tutoriais</button>
+            <button type="button" id="mode-tutorials" onclick="setMode('tutorials')" class="mf-btn-tactile px-4 py-2 rounded-lg text-[13px] sm:text-sm font-bold bg-white text-[#050507]">Tutoriais</button>
             <button type="button" id="mode-toolbox" onclick="setMode('toolbox')" class="mf-btn-tactile px-4 py-2 rounded-lg text-[13px] sm:text-sm font-semibold text-slate-200 hover:text-white">Caixa de Ferramentas</button>
           </div>
           <div class="flex items-center gap-1.5 overflow-x-auto pb-1 -mx-4 px-4 sm:mx-0 sm:px-0 scrollbar-none" id="filter-pills">
@@ -174,7 +174,7 @@
         <i class="ph ph-toolbox text-4xl block mb-2 text-slate-400" aria-hidden="true"></i>
         <h3 class="text-lg font-bold text-white">Nada encontrado</h3>
         <p class="text-sm text-slate-400 mt-1 max-w-md mx-auto">Tente outro termo ou limpe os filtros.</p>
-        <button onclick="resetFilters()" class="mt-4 px-4 py-2 rounded-xl bg-emerald-600 text-white text-xs font-semibold hover:bg-emerald-500 transition-colors">Limpar filtros</button>
+        <button onclick="resetFilters()" class="mt-4 px-4 py-2 rounded-xl bg-white text-[#050507] text-xs font-semibold hover:bg-slate-200 transition-colors">Limpar filtros</button>
       </div>
     </main>
   </div>
@@ -187,12 +187,12 @@
     <div class="relative w-full max-w-4xl bg-brand-card border border-white/15 rounded-2xl overflow-hidden shadow-2xl">
       <div class="flex items-center justify-between gap-3 px-4 sm:px-5 py-3 border-b border-white/10 bg-black/40">
         <div class="min-w-0 flex items-center gap-2">
-          <span class="w-2 h-2 rounded-full bg-rose-500 shrink-0"></span>
+          <span class="w-2 h-2 rounded-full bg-brand-red shrink-0"></span>
           <h3 id="yt-modal-title" class="font-display font-bold text-white text-sm sm:text-base truncate">Referência em vídeo</h3>
         </div>
         <div class="flex items-center gap-2 shrink-0">
           <a id="yt-modal-ext" href="#" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white/5 hover:bg-white/15 text-slate-300 hover:text-white text-[11px] font-semibold transition-colors">YouTube ↗</a>
-          <button onclick="closeYouTubeModal()" class="w-8 h-8 rounded-lg bg-white/10 hover:bg-rose-600 text-white flex items-center justify-center text-sm font-bold transition-colors" aria-label="Fechar vídeo"><i class="ph ph-x text-[16px]" aria-hidden="true"></i></button>
+          <button onclick="closeYouTubeModal()" class="w-8 h-8 rounded-lg bg-white/10 hover:bg-white/20 text-white flex items-center justify-center text-sm font-bold transition-colors" aria-label="Fechar vídeo"><i class="ph ph-x text-[16px]" aria-hidden="true"></i></button>
         </div>
       </div>
       <div id="yt-modal-player" class="w-full aspect-video bg-black"></div>
@@ -200,7 +200,7 @@
   </div>
 
   <!-- Copy toast -->
-  <div id="toast" class="fixed bottom-8 left-1/2 -translate-x-1/2 z-50 px-4 py-2 rounded-xl bg-emerald-600 text-white text-[13px] font-bold shadow-2xl shadow-emerald-600/30 opacity-0 pointer-events-none transition-opacity duration-300">Copiado</div>
+  <div id="toast" class="fixed bottom-8 left-1/2 -translate-x-1/2 z-50 px-4 py-2 rounded-xl bg-white text-[#050507] text-[13px] font-bold shadow-2xl opacity-0 pointer-events-none transition-opacity duration-300">Copiado</div>
 
   <!-- ==================== RODAPÉ COMPARTILHADO ==================== -->
   <div id="site-footer-mount"></div>
@@ -221,16 +221,16 @@
     const TOOL_TYPES = ['all', 'Repositório', 'Skill', 'Ferramenta', 'Plataforma', 'Biblioteca', 'Documentação'];
     const TYPE_STYLE = {
       'Repositório': { icon: '<i class="ph ph-package" aria-hidden="true"></i>', cls: 'bg-slate-500/15 text-slate-200 border-slate-400/30' },
-      'Skill': { icon: '<i class="ph ph-brain" aria-hidden="true"></i>', cls: 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30' },
-      'Ferramenta': { icon: '<i class="ph ph-wrench" aria-hidden="true"></i>', cls: 'bg-sky-500/15 text-sky-300 border-sky-500/30' },
-      'Plataforma': { icon: '<i class="ph ph-cloud" aria-hidden="true"></i>', cls: 'bg-violet-500/15 text-violet-300 border-violet-500/30' },
-      'Biblioteca': { icon: '<i class="ph ph-books" aria-hidden="true"></i>', cls: 'bg-amber-500/15 text-amber-300 border-amber-500/30' },
-      'Documentação': { icon: '<i class="ph ph-file-text" aria-hidden="true"></i>', cls: 'bg-cyan-500/15 text-cyan-300 border-cyan-500/30' }
+      'Skill': { icon: '<i class="ph ph-brain" aria-hidden="true"></i>', cls: 'bg-white/5 text-slate-300 border-white/15' },
+      'Ferramenta': { icon: '<i class="ph ph-wrench" aria-hidden="true"></i>', cls: 'bg-white/5 text-slate-300 border-white/15' },
+      'Plataforma': { icon: '<i class="ph ph-cloud" aria-hidden="true"></i>', cls: 'bg-white/5 text-slate-300 border-white/15' },
+      'Biblioteca': { icon: '<i class="ph ph-books" aria-hidden="true"></i>', cls: 'bg-white/5 text-slate-300 border-white/15' },
+      'Documentação': { icon: '<i class="ph ph-file-text" aria-hidden="true"></i>', cls: 'bg-white/5 text-slate-300 border-white/15' }
     };
     const DIFF_STYLE = {
-      'Iniciante': 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30',
-      'Intermediário': 'bg-amber-500/15 text-amber-300 border-amber-500/30',
-      'Avançado': 'bg-rose-500/15 text-rose-300 border-rose-500/30'
+      'Iniciante': 'bg-white/5 text-slate-300 border-white/15',
+      'Intermediário': 'bg-white/5 text-slate-300 border-white/15',
+      'Avançado': 'bg-white/5 text-slate-300 border-white/15'
     };
 
     let allTutorials = [];
@@ -257,9 +257,9 @@
           <img src="https://img.youtube.com/vi/${ytId}/hqdefault.jpg" alt="Miniatura do vídeo: ${safeTitle}" width="480" height="360" decoding="async" class="w-full h-full object-cover group-hover/yt:scale-105 transition-transform duration-500" loading="lazy">
           <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/25 to-black/30 group-hover/yt:via-black/15 transition-colors"></div>
           <span class="absolute top-2.5 left-2.5 px-2 py-0.5 rounded-md text-[13px] font-mono font-bold bg-black/75 text-slate-100 border border-white/15">${numLabel}</span>
-          ${badge ? `<span class="absolute top-2.5 right-2.5 text-[13px] px-2 py-0.5 rounded-full font-bold bg-black/75 text-emerald-200 border border-emerald-400/35 backdrop-blur-sm">${esc(badge)}</span>` : ''}
+          ${badge ? `<span class="absolute top-2.5 right-2.5 text-[13px] px-2 py-0.5 rounded-full font-bold bg-black/75 text-slate-200 border border-white/15 backdrop-blur-sm">${esc(badge)}</span>` : ''}
           <span class="absolute inset-0 flex items-center justify-center">
-            <span class="w-12 h-12 rounded-full bg-emerald-500/95 group-hover/yt:bg-emerald-400 text-slate-950 flex items-center justify-center shadow-2xl shadow-black/60 group-hover/yt:scale-110 transition-all">
+            <span class="w-12 h-12 rounded-full bg-white group-hover/yt:bg-slate-200 text-[#050507] flex items-center justify-center shadow-2xl shadow-black/60 group-hover/yt:scale-110 transition-all">
               <svg class="w-5 h-5 ml-0.5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
             </span>
           </span>
@@ -363,14 +363,14 @@
         ? CATEGORIES
         : TOOL_TYPES.map(t => ({ id: t, label: t === 'all' ? 'Todos' : `<span class="inline-flex items-center gap-1">${typeStyle(t).icon} ${t}</span>` }));
       el.innerHTML = opts.map(o => `
-        <button onclick="setFilter('${o.id.replace(/'/g, "\\'")}')" class="px-3.5 py-1.5 rounded-full text-xs whitespace-nowrap transition-all ${currentFilter === o.id ? 'bg-emerald-600 text-white font-bold' : 'bg-white/5 hover:bg-white/10 text-slate-300 font-semibold'}">${o.label}</button>
+        <button onclick="setFilter('${o.id.replace(/'/g, "\\'")}')" class="px-3.5 py-1.5 rounded-full text-xs whitespace-nowrap transition-all ${currentFilter === o.id ? 'bg-white text-[#050507] font-bold' : 'bg-white/5 hover:bg-white/10 text-slate-300 font-semibold'}">${o.label}</button>
       `).join('');
     }
     function setFilter(id) { currentFilter = id; renderPills(); renderList(); }
     function setMode(m) {
       mode = m; currentFilter = 'all';
-      document.getElementById('mode-tutorials').className = `px-4 py-1.5 rounded-lg text-xs sm:text-sm transition-all ${m === 'tutorials' ? 'font-bold bg-emerald-600 text-white' : 'font-semibold text-slate-300 hover:text-white'}`;
-      document.getElementById('mode-toolbox').className = `px-4 py-1.5 rounded-lg text-xs sm:text-sm transition-all ${m === 'toolbox' ? 'font-bold bg-emerald-600 text-white' : 'font-semibold text-slate-300 hover:text-white'}`;
+      document.getElementById('mode-tutorials').className = `px-4 py-1.5 rounded-lg text-xs sm:text-sm transition-all ${m === 'tutorials' ? 'font-bold bg-white text-[#050507]' : 'font-semibold text-slate-300'}`;
+      document.getElementById('mode-toolbox').className = `px-4 py-1.5 rounded-lg text-xs sm:text-sm transition-all ${m === 'toolbox' ? 'font-bold bg-white text-[#050507]' : 'font-semibold text-slate-300'}`;
       renderPills(); renderList();
     }
     function handleSearch(v) {
@@ -419,7 +419,7 @@
       return `
         <div class="mf-editorial-cover relative w-full ${h} p-5 flex flex-col justify-end overflow-hidden">
           <div class="space-y-1.5 relative z-10">
-            <p class="font-mono text-[13px] text-emerald-300 tracking-wide uppercase">Stack do guia</p>
+            <p class="font-mono text-[13px] text-slate-300 tracking-wide uppercase">Stack do guia</p>
             <p class="font-display font-bold ${size === 'card' ? 'text-lg' : 'text-2xl sm:text-3xl'} text-white leading-snug line-clamp-2">${topTools || esc(t.title)}</p>
             <p class="text-[13px] text-slate-300 mf-tabular">${stepsCount} passos práticos · ${toolsCount} links verificados</p>
           </div>
@@ -441,7 +441,7 @@
               <span>${(t.steps || []).length} passos</span><span class="text-slate-500" aria-hidden="true">·</span>
               <span>${tools.length} links</span>
             </div>
-            <h3 class="text-base sm:text-lg font-bold font-display text-white group-hover:text-emerald-300 transition-colors leading-snug line-clamp-2">${esc(t.title)}</h3>
+            <h3 class="text-base sm:text-lg font-bold font-display text-white group-hover:text-white transition-colors leading-snug line-clamp-2">${esc(t.title)}</h3>
             <p class="mt-2 text-[13px] sm:text-sm text-slate-300 leading-relaxed line-clamp-3">${esc(t.summary)}</p>
             <div class="mt-4 flex flex-wrap gap-1.5">
               ${tools.slice(0, 3).map(x => `<span class="text-[13px] px-2 py-0.5 rounded-md border font-medium ${typeStyle(x.type).cls}">${esc(x.name)}</span>`).join('')}
@@ -451,7 +451,7 @@
               <span class="text-slate-300 truncate">${t.source?.creator ? `Via <strong class="text-white">${esc(t.source.creator)}</strong>` : esc(t.date || '')}</span>
               <div class="flex items-center gap-3 shrink-0">
                 <button type="button" onclick="shareTutorial('${esc(t.slug)}', event)" class="text-slate-300 hover:text-white font-semibold transition-colors" title="Compartilhar tutorial">Compartilhar</button>
-                <span class="text-emerald-300 font-bold group-hover:translate-x-0.5 transition-transform">Abrir →</span>
+                <span class="text-slate-300 font-bold group-hover:translate-x-0.5 transition-transform">Abrir →</span>
               </div>
             </div>
           </div>
@@ -468,8 +468,8 @@
           </div>
           <h3 class="font-display font-bold text-white text-base leading-tight">${esc(tool.name)}</h3>
           <p class="text-[13px] text-slate-300 leading-relaxed flex-1">${esc(tool.description || '')}</p>
-          <div class="text-[13px] text-slate-300">Citado em: ${tool.from.map(f => `<a href="#/${esc(f.slug)}" class="text-emerald-300 hover:text-emerald-200 underline underline-offset-2">${esc(f.title.length > 38 ? f.title.slice(0, 38) + '…' : f.title)}</a>`).join(', ')}</div>
-          ${tool.url ? `<a href="${esc(tool.url)}" target="_blank" rel="noopener noreferrer" class="mf-btn-tactile mt-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-white/5 hover:bg-emerald-600 text-emerald-200 hover:text-white border border-white/15 text-[13px] font-semibold">Abrir link ↗</a>` : ''}
+          <div class="text-[13px] text-slate-300">Citado em: ${tool.from.map(f => `<a href="#/${esc(f.slug)}" class="text-slate-300 hover:text-white underline underline-offset-2">${esc(f.title.length > 38 ? f.title.slice(0, 38) + '…' : f.title)}</a>`).join(', ')}</div>
+          ${tool.url ? `<a href="${esc(tool.url)}" target="_blank" rel="noopener noreferrer" class="mf-btn-tactile mt-1 inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/15 text-[13px] font-semibold">Abrir link ↗</a>` : ''}
         </div>`;
     }
 
@@ -499,16 +499,16 @@
       el.innerHTML = `
         <!-- Hero -->
         <section class="relative border-b border-white/5 overflow-hidden">
-          <div class="absolute inset-0 bg-gradient-to-br ${t.accent || 'from-emerald-500 to-cyan-500'} opacity-[0.12]"></div>
+          <div class="absolute inset-0 bg-gradient-to-br ${t.accent || 'from-[#1F1F26] to-[#0E0E12]'} opacity-[0.12]"></div>
           <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-10">
             <div class="mb-5 flex flex-wrap items-center gap-2">
               <button type="button" onclick="backToList()" class="inline-flex items-center gap-1.5 text-[13px] font-semibold text-slate-200 hover:text-white px-3.5 py-2 rounded-full bg-white/5 border border-white/15 hover:bg-white/10 transition-all">← Todos os tutoriais</button>
-              <button type="button" onclick="shareTutorial('${esc(t.slug)}', event)" class="inline-flex items-center gap-1.5 text-[13px] font-bold text-emerald-200 hover:text-white px-3.5 py-2 rounded-full bg-emerald-600/20 border border-emerald-400/40 hover:bg-emerald-600 transition-all"><i class="ph ph-share-network text-[15px]" aria-hidden="true"></i> Compartilhar</button>
+              <button type="button" onclick="shareTutorial('${esc(t.slug)}', event)" class="inline-flex items-center gap-1.5 text-[13px] font-bold text-slate-200 hover:text-white px-3.5 py-2 rounded-full bg-white/5 border border-white/15 hover:bg-white/10 transition-all"><i class="ph ph-share-network text-[15px]" aria-hidden="true"></i> Compartilhar</button>
             </div>
             <div class="flex flex-col lg:flex-row gap-8 items-start">
               <div class="flex-1 min-w-0">
                 <div class="flex flex-wrap items-center gap-2 mb-3 text-[13px]">
-                  <span class="px-2.5 py-1 rounded-full font-bold text-white bg-gradient-to-r ${t.accent || 'from-emerald-500 to-cyan-500'}">${esc(t.category)}</span>
+                  <span class="px-2.5 py-1 rounded-full font-bold text-white bg-gradient-to-r ${t.accent || 'from-[#1F1F26] to-[#0E0E12]'}">${esc(t.category)}</span>
                   <span class="px-2.5 py-0.5 rounded-full font-bold border ${DIFF_STYLE[t.difficulty] || ''}">${esc(t.difficulty || '')}</span>
                   <span class="text-slate-200">⏱ ${esc(t.duration || '')}</span>
                   <span class="text-slate-400">•</span>
@@ -518,14 +518,14 @@
                 <p class="mt-3 text-sm sm:text-lg text-slate-300 leading-relaxed max-w-3xl">${esc(t.summary)}</p>
                 <div class="mt-5 flex flex-wrap items-center gap-2 text-[13px]">
                   <div class="flex items-center gap-2 bg-white/5 border border-white/10 px-3 py-1.5 rounded-xl">
-                    ${t.authorAvatar ? `<img src="${esc(t.authorAvatar)}" alt="Foto de ${esc(t.author)}" width="24" height="24" decoding="async" class="w-6 h-6 rounded-full object-cover border border-emerald-400/50">` : `<span class="w-6 h-6 rounded-full bg-emerald-600/30 flex items-center justify-center text-[13px]">M</span>`}
+                    ${t.authorAvatar ? `<img src="${esc(t.authorAvatar)}" alt="Foto de ${esc(t.author)}" width="24" height="24" decoding="async" class="w-6 h-6 rounded-full object-cover border border-white/15">` : `<span class="w-6 h-6 rounded-full bg-white/5 flex items-center justify-center text-[13px]">M</span>`}
                     <span class="text-slate-300">Por <strong class="text-white">${esc(t.author || 'Redação Motionflix')}</strong></span>
-                    ${hasAuthorProfile ? `<a href="${esc(t.authorInstagram)}" target="_blank" rel="noopener noreferrer" class="text-pink-400 hover:text-pink-300 font-semibold">${esc(igHandle(t.authorInstagram))} ↗</a>` : ''}
+                    ${hasAuthorProfile ? `<a href="${esc(t.authorInstagram)}" target="_blank" rel="noopener noreferrer" class="text-slate-400 hover:text-white font-semibold">${esc(igHandle(t.authorInstagram))} ↗</a>` : ''}
                   </div>
                   ${src.creator ? `
-                  <div class="flex items-center gap-2 bg-pink-500/10 border border-pink-500/25 px-3 py-1.5 rounded-xl text-pink-200">
+                  <div class="flex items-center gap-2 bg-white/5 border border-white/15 px-3 py-1.5 rounded-xl text-slate-200">
                     <i class="ph ph-instagram-logo text-[15px] shrink-0" aria-hidden="true"></i>
-                    <span>Dica original de <strong class="text-white">${esc(src.creator)}</strong>${src.handle ? ` <span class="text-pink-300">${esc(src.handle)}</span>` : ''}</span>
+                    <span>Dica original de <strong class="text-white">${esc(src.creator)}</strong>${src.handle ? ` <span class="text-slate-300">${esc(src.handle)}</span>` : ''}</span>
                     ${src.postUrl ? `<a href="${esc(src.postUrl)}" target="_blank" rel="noopener noreferrer" class="font-bold hover:text-white">ver post ↗</a>` : ''}
                   </div>` : ''}
                 </div>
@@ -542,7 +542,7 @@
 
             ${tocItems.length > 2 ? `
             <nav class="lg:hidden flex gap-2 overflow-x-auto scrollbar-none -mx-4 px-4">
-              <a href="javascript:void(0)" onclick="scrollToSec('sec-tools')" class="whitespace-nowrap text-[11px] px-3 py-1.5 rounded-full bg-emerald-600/20 border border-emerald-500/40 text-emerald-200 font-bold inline-flex items-center gap-1"><i class="ph ph-link-simple" aria-hidden="true"></i> Links (${(t.tools || []).length})</a>
+              <a href="javascript:void(0)" onclick="scrollToSec('sec-tools')" class="whitespace-nowrap text-[11px] px-3 py-1.5 rounded-full bg-white/5 border border-white/15 text-slate-200 font-bold inline-flex items-center gap-1"><i class="ph ph-link-simple" aria-hidden="true"></i> Links (${(t.tools || []).length})</a>
               ${tocItems.map(([id, label]) => `<a href="javascript:void(0)" onclick="scrollToSec('${id}')" class="whitespace-nowrap text-[11px] px-3 py-1.5 rounded-full bg-white/5 border border-white/10 text-slate-300">${esc(label)}</a>`).join('')}
             </nav>` : ''}
 
@@ -550,31 +550,31 @@
             <section id="sec-intro" class="tut-rich text-sm sm:text-base">${t.intro}</section>` : ''}
 
             ${(t.requirements || []).length ? `
-            <section id="sec-req" class="p-5 rounded-2xl bg-amber-500/[0.06] border border-amber-500/20">
-              <h2 class="text-xs font-bold uppercase tracking-wider text-amber-300 flex items-center gap-1.5 mb-3"><i class="ph ph-warning text-[15px]" aria-hidden="true"></i> Antes de começar, você precisa de:</h2>
+            <section id="sec-req" class="p-5 rounded-2xl bg-white/5 border border-white/15">
+              <h2 class="text-xs font-bold uppercase tracking-wider text-slate-300 flex items-center gap-1.5 mb-3"><i class="ph ph-warning text-[15px]" aria-hidden="true"></i> Antes de começar, você precisa de:</h2>
               <ul class="grid sm:grid-cols-2 gap-2 text-sm text-slate-200">
-                ${t.requirements.map(r => `<li class="flex items-start gap-2"><span class="text-amber-400 shrink-0">▸</span><span>${esc(r)}</span></li>`).join('')}
+                ${t.requirements.map(r => `<li class="flex items-start gap-2"><span class="text-slate-400 shrink-0">▸</span><span>${esc(r)}</span></li>`).join('')}
               </ul>
             </section>` : ''}
 
             ${steps.length ? `
             <section id="sec-steps">
-              <h2 class="font-display font-bold text-xl sm:text-2xl text-white mb-6 flex items-center gap-2"><i class="ph ph-list-numbers text-emerald-400" aria-hidden="true"></i> Passo a passo</h2>
-              <ol class="relative space-y-6 before:content-[''] before:absolute before:left-[17px] before:top-2 before:bottom-2 before:w-px before:bg-gradient-to-b before:from-emerald-500/60 before:via-emerald-500/20 before:to-transparent">
+              <h2 class="font-display font-bold text-xl sm:text-2xl text-white mb-6 flex items-center gap-2"><i class="ph ph-list-numbers text-slate-400" aria-hidden="true"></i> Passo a passo</h2>
+              <ol class="relative space-y-6 before:content-[''] before:absolute before:left-[17px] before:top-2 before:bottom-2 before:w-px before:bg-gradient-to-b before:from-white/30 before:via-white/10 before:to-transparent">
                 ${steps.map((s, i) => `
                 <li class="relative pl-12">
-                  <span class="absolute left-0 top-0 w-9 h-9 rounded-full bg-brand-dark border-2 border-emerald-500 text-emerald-300 font-display font-black text-sm flex items-center justify-center shadow-lg shadow-emerald-500/20">${i + 1}</span>
+                  <span class="absolute left-0 top-0 w-9 h-9 rounded-full bg-brand-dark border-2 border-white/40 text-white font-display font-black text-sm flex items-center justify-center shadow-lg">${i + 1}</span>
                   <h3 class="font-display font-bold text-white text-base sm:text-lg leading-snug pt-1.5">${esc(s.title)}</h3>
                   ${s.body ? `<div class="tut-rich text-sm mt-2">${s.body}</div>` : ''}
                   ${s.code ? codeBlock(s.code, s.codeLabel || 'Código', `step-${i}`) : ''}
-                  ${s.tip ? `<div class="mt-3 p-3 rounded-xl bg-emerald-500/[0.07] border border-emerald-500/20 text-xs sm:text-sm text-emerald-100/90 flex gap-2"><i class="ph ph-lightbulb text-[16px] text-emerald-300 shrink-0 mt-px" aria-hidden="true"></i><span>${esc(s.tip)}</span></div>` : ''}
+                  ${s.tip ? `<div class="mt-3 p-3 rounded-xl bg-white/5 border border-white/15 text-xs sm:text-sm text-slate-200 flex gap-2"><i class="ph ph-lightbulb text-[16px] text-slate-300 shrink-0 mt-px" aria-hidden="true"></i><span>${esc(s.tip)}</span></div>` : ''}
                 </li>`).join('')}
               </ol>
             </section>` : ''}
 
             ${lib && (lib.items || []).length ? `
             <section id="sec-lib">
-              <h2 class="font-display font-bold text-xl sm:text-2xl text-white mb-1 flex items-center gap-2"><i class="ph ph-folders text-emerald-400" aria-hidden="true"></i> ${esc(lib.title)}</h2>
+              <h2 class="font-display font-bold text-xl sm:text-2xl text-white mb-1 flex items-center gap-2"><i class="ph ph-folders text-slate-400" aria-hidden="true"></i> ${esc(lib.title)}</h2>
               ${lib.description ? `<p class="text-sm text-slate-400 mb-5">${esc(lib.description)}</p>` : ''}
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 ${lib.items.map((it, i) => {
@@ -585,7 +585,7 @@
                     const encTitle = encodeURIComponent(it.name || '');
                     const encBadge = encodeURIComponent(it.badge || '');
                     return `
-                <div class="rounded-xl overflow-hidden bg-brand-card border border-brand-border hover:border-emerald-500/50 transition-all flex flex-col shadow-lg">
+                <div class="rounded-xl overflow-hidden bg-brand-card border border-brand-border hover:border-white/25 transition-all flex flex-col shadow-lg">
                   <div id="${slotId}" class="relative w-full aspect-video bg-black overflow-hidden border-b border-white/5">
                     ${renderYtThumbHtml(slotId, ytId, it.name, it.badge, numLabel)}
                   </div>
@@ -594,7 +594,7 @@
                     <p class="text-xs text-slate-400 leading-relaxed flex-1">${esc(it.description || '')}</p>
                     <div class="pt-2 mt-1 border-t border-white/5 flex items-center justify-between gap-2 text-[11px]">
                       <div class="flex items-center gap-2">
-                        <button type="button" onclick="playInlineYouTube('${slotId}', '${ytId}', decodeURIComponent('${encTitle}'), decodeURIComponent('${encBadge}'), '${numLabel}')" class="px-2.5 py-1 rounded-lg bg-emerald-600/20 hover:bg-emerald-600 text-emerald-300 hover:text-white border border-emerald-500/35 font-bold transition-colors">▶ Dar play</button>
+                        <button type="button" onclick="playInlineYouTube('${slotId}', '${ytId}', decodeURIComponent('${encTitle}'), decodeURIComponent('${encBadge}'), '${numLabel}')" class="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-white/10 text-slate-300 hover:text-white border border-white/15 font-bold transition-colors">▶ Dar play</button>
                         <button type="button" onclick="openYouTubeModal('${ytId}', decodeURIComponent('${encTitle}'))" class="px-2.5 py-1 rounded-lg inline-flex items-center gap-1 bg-white/5 hover:bg-white/15 text-slate-300 hover:text-white border border-white/10 font-semibold transition-colors"><i class="ph ph-arrows-out text-[13px]" aria-hidden="true"></i> Ampliar</button>
                       </div>
                       <a href="${esc(it.link)}" target="_blank" rel="noopener noreferrer" class="text-slate-500 hover:text-slate-300 font-medium transition-colors" title="Abrir no YouTube">YouTube ↗</a>
@@ -603,13 +603,13 @@
                 </div>`;
                   }
                   return `
-                <div class="p-4 rounded-xl bg-brand-card border border-brand-border hover:border-emerald-500/40 transition-all flex flex-col gap-1.5">
+                <div class="p-4 rounded-xl bg-brand-card border border-brand-border hover:border-white/25 transition-all flex flex-col gap-1.5">
                   <div class="flex items-center justify-between gap-2">
                     <h4 class="font-display font-bold text-white text-sm"><span class="text-slate-500 font-mono text-xs mr-1">${numLabel}</span>${esc(it.name)}</h4>
-                    ${it.badge ? `<span class="text-[10px] px-2 py-0.5 rounded-full font-bold border ${/c[oó]digo/i.test(it.badge) ? 'bg-emerald-500/15 text-emerald-300 border-emerald-500/30' : 'bg-violet-500/15 text-violet-300 border-violet-500/30'}">${esc(it.badge)}</span>` : ''}
+                    ${it.badge ? `<span class="text-[10px] px-2 py-0.5 rounded-full font-bold border ${/c[oó]digo/i.test(it.badge) ? 'bg-white/5 text-slate-300 border-white/15' : 'bg-white/5 text-slate-300 border-white/15'}">${esc(it.badge)}</span>` : ''}
                   </div>
                   <p class="text-xs text-slate-400 leading-relaxed flex-1">${esc(it.description || '')}</p>
-                  ${it.link ? `<a href="${esc(it.link)}" target="_blank" rel="noopener noreferrer" class="text-[11px] text-emerald-400 hover:text-emerald-300 font-semibold self-start">Referência ↗</a>` : ''}
+                  ${it.link ? `<a href="${esc(it.link)}" target="_blank" rel="noopener noreferrer" class="text-[11px] text-slate-400 hover:text-white font-semibold self-start">Referência ↗</a>` : ''}
                 </div>`;
                 }).join('')}
               </div>
@@ -617,11 +617,11 @@
 
             ${prompts.length ? `
             <section id="sec-prompts">
-              <h2 class="font-display font-bold text-xl sm:text-2xl text-white mb-1 flex items-center gap-2"><i class="ph ph-chat-text text-emerald-400" aria-hidden="true"></i> Prompts prontos para copiar</h2>
+              <h2 class="font-display font-bold text-xl sm:text-2xl text-white mb-1 flex items-center gap-2"><i class="ph ph-chat-text text-slate-400" aria-hidden="true"></i> Prompts prontos para copiar</h2>
               <p class="text-sm text-slate-400 mb-5">Troque tudo que está entre [colchetes] pelo seu contexto.</p>
               <div class="space-y-4">
                 ${prompts.map((p, i) => `
-                <details class="group/p rounded-2xl bg-brand-card border border-brand-border open:border-emerald-500/40 overflow-hidden" ${i === 0 ? 'open' : ''}>
+                <details class="group/p rounded-2xl bg-brand-card border border-brand-border open:border-white/25 overflow-hidden" ${i === 0 ? 'open' : ''}>
                   <summary class="cursor-pointer list-none p-4 sm:p-5 flex items-start justify-between gap-3">
                     <div>
                       <h4 class="font-display font-bold text-white text-sm sm:text-base">${esc(p.title)}</h4>
@@ -635,8 +635,8 @@
             </section>` : ''}
 
             ${(t.checklist || []).length ? `
-            <section id="sec-check" class="p-5 sm:p-6 rounded-2xl bg-gradient-to-br from-emerald-950/40 to-brand-card border border-emerald-500/20">
-              <h2 class="font-display font-bold text-lg sm:text-xl text-white mb-4 flex items-center gap-2"><i class="ph ph-list-checks text-emerald-400" aria-hidden="true"></i> Checklist final</h2>
+            <section id="sec-check" class="p-5 sm:p-6 rounded-2xl bg-brand-card border border-white/15">
+              <h2 class="font-display font-bold text-lg sm:text-xl text-white mb-4 flex items-center gap-2"><i class="ph ph-list-checks text-slate-400" aria-hidden="true"></i> Checklist final</h2>
               <ul class="space-y-2.5">
                 ${t.checklist.map((c, i) => `
                 <li><label class="flex items-start gap-3 cursor-pointer text-sm text-slate-200 hover:text-white">
@@ -653,7 +653,7 @@
 
             <div class="pt-6 border-t border-white/10 flex flex-wrap items-center justify-between gap-3">
               <button onclick="backToList()" class="px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 text-white text-xs font-semibold transition-colors">← Voltar para Skills &amp; Repos</button>
-              <a href="insights.html" class="text-xs text-indigo-400 hover:text-indigo-300 font-semibold">Ler matérias no AI Insights →</a>
+              <a href="insights.html" class="text-xs text-slate-400 hover:text-white font-semibold">Ler matérias no AI Insights →</a>
             </div>
           </article>
 
@@ -661,7 +661,7 @@
           <aside id="sec-tools" class="space-y-5 lg:sticky lg:top-24 self-start">
             <div class="rounded-2xl bg-brand-card border border-brand-border overflow-hidden">
               <div class="px-5 py-4 border-b border-white/5 flex items-center justify-between">
-                <h3 class="font-display font-bold text-white text-sm flex items-center gap-1.5"><i class="ph ph-link-simple text-emerald-400" aria-hidden="true"></i> Ferramentas &amp; Links</h3>
+                <h3 class="font-display font-bold text-white text-sm flex items-center gap-1.5"><i class="ph ph-link-simple text-slate-400" aria-hidden="true"></i> Ferramentas &amp; Links</h3>
                 <span class="text-[10px] px-2 py-0.5 rounded bg-white/10 text-slate-300 font-bold">${(t.tools || []).length}</span>
               </div>
               <div class="divide-y divide-white/5 max-h-[60vh] overflow-y-auto">
@@ -670,8 +670,8 @@
                   return `
                   <a href="${esc(tool.url || '#')}" target="_blank" rel="noopener noreferrer" class="block px-5 py-3.5 hover:bg-white/[0.03] transition-colors group/tool">
                     <div class="flex items-center justify-between gap-2">
-                      <span class="font-semibold text-sm text-white group-hover/tool:text-emerald-300 transition-colors">${esc(tool.name)}</span>
-                      <span class="text-slate-500 group-hover/tool:text-emerald-400 text-xs">↗</span>
+                      <span class="font-semibold text-sm text-white group-hover/tool:text-white transition-colors">${esc(tool.name)}</span>
+                      <span class="text-slate-500 group-hover/tool:text-white text-xs">↗</span>
                     </div>
                     <div class="mt-1 flex flex-wrap items-center gap-1.5">
                       <span class="text-[10px] px-1.5 py-0.5 rounded border font-bold inline-flex items-center gap-1 ${st.cls}">${st.icon} ${esc(tool.type || 'Link')}</span>
@@ -685,13 +685,13 @@
             </div>
 
             ${src.creator || src.postUrl || src.materialUrl ? `
-            <div class="rounded-2xl p-5 bg-gradient-to-br from-pink-600/10 via-rose-600/5 to-amber-600/10 border border-pink-500/20">
-              <h3 class="font-display font-bold text-white text-sm mb-2 flex items-center gap-1.5"><i class="ph ph-instagram-logo text-pink-400" aria-hidden="true"></i> Fonte original</h3>
+            <div class="rounded-2xl p-5 bg-white/[0.04] border border-white/10">
+              <h3 class="font-display font-bold text-white text-sm mb-2 flex items-center gap-1.5"><i class="ph ph-instagram-logo text-slate-400" aria-hidden="true"></i> Fonte original</h3>
               <p class="text-xs text-slate-300 leading-relaxed">Este tutorial foi escrito a partir de uma publicação ${src.platform ? `no <strong>${esc(src.platform)}</strong>` : ''}${src.creator ? ` de <strong class="text-white">${esc(src.creator)}</strong>` : ''}${src.handle ? ` (${esc(src.handle)})` : ''}. Todos os créditos da dica ao autor original.</p>
               <div class="mt-3 flex flex-wrap gap-2">
                 ${src.postUrl ? (extractYouTubeId(src.postUrl)
-                  ? `<button type="button" onclick="openYouTubeModal('${extractYouTubeId(src.postUrl)}', decodeURIComponent('${encodeURIComponent(t.title || 'Vídeo original')}'))" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-[11px] font-bold transition-colors">▶ Assistir vídeo aqui</button>`
-                  : `<a href="${esc(src.postUrl)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-gradient-to-r from-pink-600 via-rose-600 to-amber-600 text-white text-[11px] font-bold hover:opacity-90">Ver post ↗</a>`) : ''}
+                  ? `<button type="button" onclick="openYouTubeModal('${extractYouTubeId(src.postUrl)}', decodeURIComponent('${encodeURIComponent(t.title || 'Vídeo original')}'))" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-white hover:bg-slate-200 text-[#050507] text-[11px] font-bold transition-colors">▶ Assistir vídeo aqui</button>`
+                  : `<a href="${esc(src.postUrl)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-white/5 hover:bg-white/10 border border-white/15 text-white text-[11px] font-bold hover:opacity-90">Ver post ↗</a>`) : ''}
                 ${src.materialUrl ? `<a href="${esc(src.materialUrl)}" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-white text-[11px] font-bold">Material do autor ↗</a>` : ''}
               </div>
             </div>` : ''}
@@ -700,7 +700,7 @@
             <div class="hidden lg:block rounded-2xl p-5 bg-brand-card/60 border border-brand-border">
               <h3 class="text-[11px] font-bold uppercase tracking-wider text-slate-400 mb-3">Neste tutorial</h3>
               <ul class="space-y-1.5 text-sm">
-                ${tocItems.map(([id, label]) => `<li><a href="javascript:void(0)" onclick="scrollToSec('${id}')" class="text-slate-300 hover:text-emerald-300 transition-colors">${esc(label)}</a></li>`).join('')}
+                ${tocItems.map(([id, label]) => `<li><a href="javascript:void(0)" onclick="scrollToSec('${id}')" class="text-slate-300 hover:text-white transition-colors">${esc(label)}</a></li>`).join('')}
               </ul>
             </div>` : ''}
           </aside>
@@ -710,14 +710,14 @@
 
     function codeBlock(text, label, key, isPrompt = false) {
       return `
-        <div class="mt-3 rounded-xl overflow-hidden border ${isPrompt ? 'border-emerald-500/20' : 'border-white/10'} bg-black/50">
+        <div class="mt-3 rounded-xl overflow-hidden border ${isPrompt ? 'border-white/15' : 'border-white/10'} bg-black/50">
           <div class="flex items-center justify-between px-3.5 py-1.5 bg-white/[0.04] border-b border-white/5">
             <span class="text-[10px] uppercase tracking-wider font-bold text-slate-400 flex items-center gap-1.5">
-              ${isPrompt ? '<i class="ph ph-chat-text text-[13px]" aria-hidden="true"></i>' : '<span class="flex gap-1"><span class="w-2 h-2 rounded-full bg-rose-500/70"></span><span class="w-2 h-2 rounded-full bg-amber-500/70"></span><span class="w-2 h-2 rounded-full bg-emerald-500/70"></span></span>'} ${esc(label)}
+              ${isPrompt ? '<i class="ph ph-chat-text text-[13px]" aria-hidden="true"></i>' : '<span class="flex gap-1"><span class="w-2 h-2 rounded-full bg-white/25"></span><span class="w-2 h-2 rounded-full bg-white/25"></span><span class="w-2 h-2 rounded-full bg-white/25"></span></span>'} ${esc(label)}
             </span>
-            <button onclick="copyBlock('${key}', this)" class="text-[11px] font-bold text-emerald-300 hover:text-white px-2 py-0.5 rounded-md hover:bg-emerald-600/40 transition-all">Copiar</button>
+            <button onclick="copyBlock('${key}', this)" class="text-[11px] font-bold text-slate-300 hover:text-white px-2 py-0.5 rounded-md hover:bg-white/10 transition-all">Copiar</button>
           </div>
-          <pre class="code-block p-4 text-[12px] sm:text-[13px] leading-relaxed ${isPrompt ? 'text-slate-200 whitespace-pre-wrap' : 'text-emerald-200 overflow-x-auto'} max-h-[460px] overflow-y-auto">${esc(text)}</pre>
+          <pre class="code-block p-4 text-[12px] sm:text-[13px] leading-relaxed ${isPrompt ? 'text-slate-200 whitespace-pre-wrap' : 'text-slate-200 overflow-x-auto'} max-h-[460px] overflow-y-auto">${esc(text)}</pre>
         </div>`;
     }
 

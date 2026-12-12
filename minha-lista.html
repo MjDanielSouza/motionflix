@@ -79,7 +79,7 @@
     <section class="space-y-8 border-b border-white/10 pb-8">
       <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
         <div class="space-y-2.5 max-w-2xl">
-          <p class="mf-eyebrow text-rose-300">
+          <p class="mf-eyebrow text-slate-300">
             Espaço pessoal · Salvo no seu navegador
           </p>
           <h1 class="font-display font-bold text-3xl sm:text-4xl lg:text-[2.75rem] text-white leading-[1.1]">
@@ -120,7 +120,7 @@
               <span class="text-[13px] text-slate-300">Salvos para estudar</span>
               <span id="stat-saved" class="block text-2xl sm:text-3xl font-bold font-display text-white mt-0.5 mf-tabular">0</span>
             </div>
-            <svg class="w-5 h-5 text-rose-300 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3a2 2 0 0 0-2 2v16l9-4 9 4V5a2 2 0 0 0-2-2H5z"/></svg>
+            <svg class="w-5 h-5 text-slate-300 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 3a2 2 0 0 0-2 2v16l9-4 9 4V5a2 2 0 0 0-2-2H5z"/></svg>
           </div>
           <div class="px-5 py-4 flex items-center justify-between">
             <div>
@@ -171,7 +171,7 @@
           </p>
         </div>
         <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
-          <a href="index.html?view=grid" class="px-5 py-3 min-h-[44px] rounded-xl bg-brand-red hover:bg-rose-600 text-white font-bold text-[14px] transition-colors">
+          <a href="index.html?view=grid" class="px-5 py-3 min-h-[44px] rounded-xl bg-brand-red hover:bg-[#C20812] text-white font-bold text-[14px] transition-colors">
             Explorar Catálogo (126 referências)
           </a>
           <a href="index.html?view=styles" class="px-5 py-3 min-h-[44px] rounded-xl bg-white/5 hover:bg-white/10 text-slate-100 border border-white/15 font-semibold text-[14px] transition-colors">
@@ -183,7 +183,7 @@
   </main>
 
   <!-- Toast -->
-  <div id="mylist-toast" role="status" aria-live="polite" class="fixed bottom-6 right-6 z-50 hidden px-4 py-3 rounded-xl bg-brand-card border border-emerald-400/50 text-white text-sm font-semibold shadow-2xl"></div>
+  <div id="mylist-toast" role="status" aria-live="polite" class="fixed bottom-6 right-6 z-50 hidden px-4 py-3 rounded-xl bg-brand-card border border-white/20 text-white text-sm font-semibold shadow-2xl"></div>
 
   <!-- ==================== FOOTER COMPARTILHADO ==================== -->
   <div id="site-footer-mount"></div>
@@ -311,7 +311,7 @@
           var isSaved = savedSet.has(id);
           var isCompleted = completedSet.has(id);
           var thumb = getThumb(item);
-          var typeBadgeCls = item.type === 'Tutorial' ? 'bg-indigo-600/95 text-white' : 'bg-amber-600/95 text-white';
+          var typeBadgeCls = item.type === 'Tutorial' ? 'bg-black/70 border border-white/15 text-white' : 'bg-black/70 border border-white/15 text-white';
           var typeLabel = item.type === 'Tutorial'
             ? '<i class="ph ph-graduation-cap text-[14px]" aria-hidden="true"></i><span>Tutorial</span>'
             : '<i class="ph ph-play-circle text-[14px]" aria-hidden="true"></i><span>Exemplo</span>';
@@ -328,7 +328,7 @@
               '</a>' +
               '<span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-md text-[13px] font-bold shadow inline-flex items-center gap-1 ' + typeBadgeCls + '">' + typeLabel + '</span>' +
               '<div class="absolute top-2.5 right-2.5 flex items-center gap-1.5">' +
-                '<button type="button" onclick="toggleMyListSave(' + id + ')" aria-pressed="' + (isSaved ? 'true' : 'false') + '" aria-label="' + (isSaved ? 'Remover dos salvos' : 'Salvar referência') + '" title="' + (isSaved ? 'Remover dos salvos' : 'Salvar referência') + '" class="mf-btn-tactile w-9 h-9 rounded-full flex items-center justify-center border ' + (isSaved ? 'bg-brand-red text-white border-rose-300/60' : 'bg-black/75 text-slate-200 border-white/20 hover:bg-black') + '">' +
+                '<button type="button" onclick="toggleMyListSave(' + id + ')" aria-pressed="' + (isSaved ? 'true' : 'false') + '" aria-label="' + (isSaved ? 'Remover dos salvos' : 'Salvar referência') + '" title="' + (isSaved ? 'Remover dos salvos' : 'Salvar referência') + '" class="mf-btn-tactile w-9 h-9 rounded-full flex items-center justify-center border ' + (isSaved ? 'bg-brand-red text-white border-white/15' : 'bg-black/75 text-slate-200 border-white/20 hover:bg-black') + '">' +
                   '<i class="' + (isSaved ? 'ph-fill' : 'ph') + ' ph-bookmark-simple text-[16px]" aria-hidden="true"></i>' +
                 '</button>' +
                 '<button type="button" onclick="toggleMyListCompleted(' + id + ')" aria-pressed="' + (isCompleted ? 'true' : 'false') + '" aria-label="' + (isCompleted ? 'Desmarcar como estudado' : 'Marcar como estudado') + '" title="' + (isCompleted ? 'Desmarcar como estudado' : 'Marcar como estudado') + '" class="mf-btn-tactile w-9 h-9 rounded-full flex items-center justify-center border ' + (isCompleted ? 'bg-emerald-600 text-white border-emerald-300/60' : 'bg-black/75 text-slate-200 border-white/20 hover:bg-black') + '">' +
@@ -339,7 +339,7 @@
             '<div class="p-4 flex-1 flex flex-col justify-between gap-3">' +
               '<div class="space-y-2">' +
                 '<a href="index.html#/ref/' + id + '" class="block">' +
-                  '<h2 class="card--v2__title font-bold text-[15px] text-white group-hover:text-rose-300 transition-colors leading-snug">' + escHtml(item.title) + '</h2>' +
+                  '<h2 class="card--v2__title font-bold text-[15px] text-white group-hover:text-white transition-colors leading-snug">' + escHtml(item.title) + '</h2>' +
                 '</a>' +
                 '<p class="card--v2__desc text-[13px] text-slate-300 leading-relaxed">' + escHtml(item.description || item.techniques || '') + '</p>' +
               '</div>' +
@@ -349,7 +349,7 @@
                   (firstStyle ? '<span class="hidden sm:inline-block px-2 py-0.5 rounded bg-white/5 border border-white/10 text-slate-300 text-[13px] truncate">' + escHtml(firstStyle) + '</span>' : '') +
                 '</div>' +
                 (item.url
-                  ? '<a href="' + escHtml(item.url) + '" target="_blank" rel="noopener noreferrer" class="text-sky-300 hover:text-sky-200 font-semibold shrink-0" aria-label="Abrir fonte original de ' + escHtml(item.title) + '">Fonte ↗</a>'
+                  ? '<a href="' + escHtml(item.url) + '" target="_blank" rel="noopener noreferrer" class="text-slate-300 hover:text-white font-semibold shrink-0" aria-label="Abrir fonte original de ' + escHtml(item.title) + '">Fonte ↗</a>'
                   : '') +
               '</div>' +
             '</div>';

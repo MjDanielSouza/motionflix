@@ -8,7 +8,7 @@ const DEFAULT_INSIGHTS = [
     title: "Nano Banana 3: a IA do Google Agora Desmonta a Imagem em Peças (e Você Mexe em Cada Uma)",
     slug: "nano-banana-3-google-desmonta-imagem-em-pecas-camadas-teste",
     category: "Inteligência Artificial",
-    badgeColor: "from-yellow-500 to-amber-600",
+    badgeColor: "from-[#1F1F26] to-[#0E0E12]",
     date: "08 de Dezembro de 2026",
     isoDate: "2026-12-08",
     readTime: "6 min de leitura",
@@ -104,7 +104,7 @@ const DEFAULT_INSIGHTS = [
         </div>
       </figure>
 
-      <div class="p-4 rounded-xl bg-amber-500/10 border border-amber-500/30 text-sm text-amber-200 mb-6">
+      <div class="p-4 rounded-xl bg-white/5 border border-white/15 text-sm text-white mb-6">
         <strong>O que o teste também mostrou:</strong> no arquivo editável, só os textos e o botão são "vivos"; a ilustração é imagem comum embutida, e o arquivo passou de 3 MB. E a separação em camadas, na plataforma que usamos (Higgsfield), devolveu o fundo limpo, mas não os objetos soltos.
       </div>
 
@@ -144,7 +144,7 @@ const DEFAULT_INSIGHTS = [
         <p class="px-4 py-3 text-xs text-slate-400 border-t border-white/5"><strong>Vídeo oficial do Google:</strong> a nova experiência de imagem no app do Gemini.</p>
       </div>
 
-      <div class="p-4 rounded-xl bg-indigo-500/10 border border-indigo-500/30 text-sm text-indigo-200">
+      <div class="p-4 rounded-xl bg-white/5 border border-white/15 text-sm text-white">
         <strong>Leitura do Motionflix:</strong> a novidade não é a imagem mais bonita. É a imagem que chega desmontada, pronta para virar arte, animação ou vídeo. Quanto menos tempo no recorte, mais tempo na criação.
       </div>
     `,
@@ -163,7 +163,7 @@ const DEFAULT_INSIGHTS = [
     title: "Envato Lança MCP Oficial: O Banco de Assets do Editor Agora Responde Dentro do Chat da IA",
     slug: "envato-mcp-assets-dentro-do-chat-ia-editores-de-video",
     category: "Workflows & Ferramentas",
-    badgeColor: "from-emerald-500 to-teal-600",
+    badgeColor: "from-[#1F1F26] to-[#0E0E12]",
     date: "05 de Dezembro de 2026",
     isoDate: "2026-12-05",
     readTime: "7 min de leitura",
@@ -187,7 +187,7 @@ const DEFAULT_INSIGHTS = [
       <h3 class="text-xl font-bold text-white mt-8 mb-4">MCP em Português Claro</h3>
       <p class="text-slate-300 leading-relaxed mb-4">O <strong>MCP (Model Context Protocol)</strong> é um padrão de conexão entre a inteligência artificial e outros softwares. Pense nele como um adaptador universal: em vez de cada ferramenta inventar o seu próprio jeito de conversar com a IA, todas falam a mesma língua. Uma vez conectada, a IA deixa de apenas responder texto e passa a <strong>usar a ferramenta por você</strong> — consultar um catálogo, ler uma pasta, mexer em um projeto.</p>
       <p class="text-slate-300 leading-relaxed mb-4">No caso da Envato, a conexão dá ao <strong>Claude</strong>, ao <strong>ChatGPT</strong> ou ao <strong>Gemini</strong> uma busca estruturada no catálogo inteiro: você descreve a cena, a IA devolve opções com link direto para cada item. No Claude, por exemplo, a configuração é esta:</p>
-      <pre class="bg-slate-900/80 border border-white/10 rounded-xl p-4 text-sm text-emerald-200 mb-6"><code>Endereço do servidor: https://mcp.envato.com/mcp
+      <pre class="bg-slate-900/80 border border-white/10 rounded-xl p-4 text-sm text-white mb-6"><code>Endereço do servidor: https://mcp.envato.com/mcp
 Onde adicionar: Personalizar → Conectores → Adicionar conector personalizado
 Configurações avançadas (OAuth): deixe em branco</code></pre>
 
@@ -205,18 +205,18 @@ Configurações avançadas (OAuth): deixe em branco</code></pre>
       </ol>
       <p class="text-slate-300 leading-relaxed mb-4">Os filtros do MCP deixam a curadoria bem mais fina. Na música, dá para pedir andamento (BPM), clima, gênero, faixas com stems separados e <strong>trilhas livres de reivindicação do Content ID do YouTube</strong>. No vídeo, resolução 4K, orientação vertical, canal alfa, loop e duração.</p>
       <pre class="bg-slate-900/80 border border-white/10 rounded-xl p-4 text-sm text-slate-200 mb-6 whitespace-pre-wrap"><code>Busque na Envato 3 trilhas corporativas inspiradoras entre 90 e 110 BPM, livres de Content ID, e 2 tomadas aéreas verticais em 4K de cidade ao amanhecer. Depois que eu aprovar, abra cada link no Chrome e baixe registrando o projeto "Institucional Construtora".</code></pre>
-      <div class="p-4 rounded-xl bg-indigo-500/10 border border-indigo-500/30 text-sm text-indigo-200 mb-6">
+      <div class="p-4 rounded-xl bg-white/5 border border-white/15 text-sm text-white mb-6">
         <strong>A diferença para outras ferramentas:</strong> na Storyblocks, o próprio MCP já baixa o arquivo. Na Envato, o download depende dessa manobra pelo navegador — funciona bem, mas exige o Chrome aberto, a extensão instalada e a sua sessão logada.
       </div>
 
       <h3 class="text-xl font-bold text-white mt-8 mb-4">Do Chat Para a Pasta: Um Banco Local Licenciado</h3>
       <p class="text-slate-300 leading-relaxed mb-4">O passo seguinte é transformar essas buscas em um <strong>banco de assets local</strong>, organizado e com a licença de cada arquivo registrada. Com um agente que tem acesso às suas pastas, a IA pode padronizar nomes, separar por tipo e manter uma planilha de controle — e, antes de buscar algo novo, conferir se você já tem um asset parecido.</p>
-      <pre class="bg-slate-900/80 border border-white/10 rounded-xl p-4 text-sm text-emerald-200 mb-6"><code>/ASSETS_LICENCIADOS
+      <pre class="bg-slate-900/80 border border-white/10 rounded-xl p-4 text-sm text-white mb-6"><code>/ASSETS_LICENCIADOS
   /musica    2026-12_corporativo-otimista_envato.wav
   /broll     2026-12_cidade-amanhecer-aerea_envato.mp4
   /sfx       2026-12_whoosh-transicao_envato.wav
   licencas.csv   item | fonte | link | projeto | data | certificado</code></pre>
-      <div class="p-4 rounded-xl bg-amber-500/10 border border-amber-500/30 text-sm text-amber-200 mb-6">
+      <div class="p-4 rounded-xl bg-white/5 border border-white/15 text-sm text-white mb-6">
         <strong>Atenção à licença:</strong> no Envato Elements, cada download é licenciado para um projeto específico. Para usar o mesmo asset em outro trabalho, é preciso gerar uma nova licença para o novo projeto — sem custo extra, mas com a assinatura ativa. Projetos finalizados durante a assinatura continuam cobertos depois do cancelamento. Por isso o banco local é uma biblioteca de trabalho, não um estoque livre — e a coluna "projeto" da planilha é o que protege você. Guarde também o certificado de licença: é ele que resolve uma reivindicação de direitos autorais no YouTube.
       </div>
 
@@ -244,7 +244,7 @@ Configurações avançadas (OAuth): deixe em branco</code></pre>
         <li><strong>Artlist:</strong> também tem MCP em beta, mas voltado às ferramentas de geração por IA, não à busca no catálogo de stock.</li>
       </ul>
 
-      <div class="p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/30 text-sm text-emerald-200">
+      <div class="p-4 rounded-xl bg-white/5 border border-white/15 text-sm text-white">
         <strong>Leitura do Motionflix:</strong> o ganho não está em baixar um arquivo mais rápido. Está em a IA montar a lista de mídia a partir do roteiro e manter o seu acervo organizado e licenciado. As horas que iam para a busca voltam para a edição. A curadoria — escolher a trilha que respira com o corte — continua sendo sua.
       </div>
     `,
@@ -263,7 +263,7 @@ Configurações avançadas (OAuth): deixe em branco</code></pre>
     subtitle: "O que a transição analógica dos anos 90 e os fotógrafos de filme nos eventos ensinam sobre sobreviver, escalar e manter autoria artística na Revolução Industrial das IAs.",
     slug: "da-ilha-de-fita-a-era-da-ia-revolucao-edicao-mercado",
     category: "Mercado & Tendências",
-    badgeColor: "from-amber-500 via-orange-600 to-rose-700",
+    badgeColor: "from-[#1F1F26] to-[#0E0E12]",
     date: "02 de Dezembro de 2026",
     isoDate: "2026-12-02",
     readTime: "13 min de leitura",
@@ -292,9 +292,9 @@ Configurações avançadas (OAuth): deixe em branco</code></pre>
         <p>Eu saí de uma empresa de edição em fita exatamente no meio dessa travessia. Quando fui me realocar no mercado, veio o choque que moldou minha visão de tecnologia para sempre: <strong>quem estava contratando não buscava mais quem editava em fita — buscava quem editava no computador.</strong> Eu dominava a fita. Não dominava o computador.</p>
 
         <figure class="my-10">
-          <div class="max-w-2xl mx-auto rounded-2xl border border-amber-500/25 bg-slate-900/90 p-3 sm:p-4 shadow-2xl">
+          <div class="max-w-2xl mx-auto rounded-2xl border border-white/15 bg-slate-900/90 p-3 sm:p-4 shadow-2xl">
             <div class="flex items-center justify-between gap-2 pb-2.5 mb-2.5 border-b border-white/10">
-              <span class="text-[13px] font-mono font-semibold uppercase tracking-wider text-amber-300">Arquivo Real · 1998</span>
+              <span class="text-[13px] font-mono font-semibold uppercase tracking-wider text-white">Arquivo Real · 1998</span>
               <span class="text-[13px] text-slate-300">Acervo pessoal de Daniel Souza</span>
             </div>
             <div class="rounded-xl overflow-hidden bg-black/60">
@@ -312,7 +312,7 @@ Configurações avançadas (OAuth): deixe em branco</code></pre>
         <hr class="border-white/10 my-12">
 
         <header class="mt-12 mb-6">
-          <span class="block text-[13px] font-mono font-semibold uppercase tracking-[0.16em] text-amber-300 mb-2">01 · A Virada Tecnológica</span>
+          <span class="block text-[13px] font-mono font-semibold uppercase tracking-[0.16em] text-white mb-2">01 · A Virada Tecnológica</span>
           <h2 id="sec-01" class="scroll-mt-24 text-[clamp(1.5rem,2.8vw,2.1rem)] font-bold font-display text-white tracking-tight leading-snug">"Todo Início É Assim": Dos Fotógrafos de Filme nos Eventos à Era da IA</h2>
         </header>
 
@@ -320,7 +320,7 @@ Configurações avançadas (OAuth): deixe em branco</code></pre>
 
         <p>Isso não aconteceu apenas na ilha de edição. Eu presenciei a mesma cena de perto <strong>quando trabalhava fotografando eventos</strong>. Naquela virada da fotografia analógica para a digital, era rotina ouvir os fotógrafos veteranos de rolo de filme fotográfico olhando com desdém para as primeiras máquinas digitais de cartão de memória:</p>
 
-        <blockquote class="border-l-4 border-amber-400 pl-5 py-1 my-8 text-[18px] sm:text-[20px] text-white leading-relaxed italic">
+        <blockquote class="border-l-4 border-white/40 pl-5 py-1 my-8 text-[18px] sm:text-[20px] text-white leading-relaxed italic">
           "Nunca que essa máquina de cartão vai superar a qualidade de um filme fotográfico!"
         </blockquote>
 
@@ -335,7 +335,7 @@ Configurações avançadas (OAuth): deixe em branco</code></pre>
               <img src="assets/ilustracao-fotografos-filme-vs-digital.jpg" width="1376" height="768" alt="Ilustração editorial comparando uma câmera analógica 35mm com rolos de filme fotográfico e mesa de luz à esquerda, e uma câmera digital com foto de evento na tela LCD e cartão SD à direita" class="w-full h-auto block" loading="lazy">
             </picture>
           </div>
-          <figcaption class="mt-3 text-[13px] sm:text-sm text-slate-300 leading-relaxed"><span class="inline-block px-2 py-0.5 mr-2 rounded bg-white/10 text-amber-300 font-mono text-[12px] font-semibold">ILUSTRAÇÃO EDITORIAL</span> Do rolo de 36 poses ao cartão de memória: na cobertura de eventos, quem julgou a fotografia digital pela geração 1.0 subestimou a rapidez com que o mercado abandonaria o laboratório químico.</figcaption>
+          <figcaption class="mt-3 text-[13px] sm:text-sm text-slate-300 leading-relaxed"><span class="inline-block px-2 py-0.5 mr-2 rounded bg-white/10 text-white font-mono text-[12px] font-semibold">ILUSTRAÇÃO EDITORIAL</span> Do rolo de 36 poses ao cartão de memória: na cobertura de eventos, quem julgou a fotografia digital pela geração 1.0 subestimou a rapidez com que o mercado abandonaria o laboratório químico.</figcaption>
         </figure>
 
         <div class="my-9 grid grid-cols-1 md:grid-cols-3 gap-4">
@@ -344,26 +344,26 @@ Configurações avançadas (OAuth): deixe em branco</code></pre>
             <div class="text-base font-bold text-white mb-2">Fita Linear → NLE</div>
             <p class="text-[14px] text-slate-300 leading-relaxed">Avid (1989), Premiere (1991), Oscar no Avid (1996) e migração acelerada das ilhas no Brasil entre 1997 e 1999.</p>
           </div>
-          <div class="rounded-xl border border-amber-500/30 bg-slate-900/60 p-5">
-            <div class="text-[13px] font-mono font-semibold text-amber-300 mb-1.5">1998 – 2004 · ~6 anos</div>
+          <div class="rounded-xl border border-white/15 bg-slate-900/60 p-5">
+            <div class="text-[13px] font-mono font-semibold text-white mb-1.5">1998 – 2004 · ~6 anos</div>
             <div class="text-base font-bold text-white mb-2">Filme 35mm → Digital</div>
-            <p class="text-[14px] text-slate-300 leading-relaxed">Estimativas da InfoTrends apontaram virada global em 2004 (53M digitais vs. 36M filme) quando a Kodak encerrou câmeras 35mm nos EUA.<a href="#fonte-1" class="text-amber-300 hover:underline font-mono text-xs ml-1">[1]</a></p>
+            <p class="text-[14px] text-slate-300 leading-relaxed">Estimativas da InfoTrends apontaram virada global em 2004 (53M digitais vs. 36M filme) quando a Kodak encerrou câmeras 35mm nos EUA.<a href="#fonte-1" class="text-white hover:underline font-mono text-xs ml-1">[1]</a></p>
           </div>
-          <div class="rounded-xl border border-rose-500/40 bg-rose-950/20 p-5">
-            <div class="text-[13px] font-mono font-semibold text-rose-300 mb-1.5">2023 – 2026 · Semestres</div>
+          <div class="rounded-xl border border-white/15 bg-[#15151B] p-5">
+            <div class="text-[13px] font-mono font-semibold text-white mb-1.5">2023 – 2026 · Semestres</div>
             <div class="text-base font-bold text-white mb-2">Manual → Pipeline IA</div>
             <p class="text-[14px] text-slate-200 leading-relaxed">IA nativa em NLEs, vídeo generativo consistente, código animado e agentes renovando fluxos em ciclos de poucos meses.</p>
           </div>
         </div>
 
-        <div class="p-5 sm:p-6 rounded-2xl bg-amber-500/10 border border-amber-500/30 text-[15px] sm:text-base text-amber-50 leading-relaxed my-8">
-          <strong class="text-amber-300">O fator velocidade:</strong> nos anos 90, você ainda tinha anos para perceber que o computador estava dominando as ilhas. Hoje, ficar <strong>seis meses fora do ritmo</strong> já significa voltar para um mercado muito diferente. Segundo o <strong>PwC 2025 Global AI Jobs Barometer</strong>, as habilidades exigidas pelos empregadores em profissões mais expostas à IA já mudavam <strong>66% mais rápido</strong> do que no restante do mercado.<a href="#fonte-3" class="text-amber-300 hover:underline font-mono text-xs ml-1">[3]</a> Na minha avaliação de quem atravessou a virada dos anos 90, em 12 meses o fluxo padrão de edição tende a estar profundamente transformado.
+        <div class="p-5 sm:p-6 rounded-2xl bg-white/5 border border-white/15 text-[15px] sm:text-base text-white leading-relaxed my-8">
+          <strong class="text-white">O fator velocidade:</strong> nos anos 90, você ainda tinha anos para perceber que o computador estava dominando as ilhas. Hoje, ficar <strong>seis meses fora do ritmo</strong> já significa voltar para um mercado muito diferente. Segundo o <strong>PwC 2025 Global AI Jobs Barometer</strong>, as habilidades exigidas pelos empregadores em profissões mais expostas à IA já mudavam <strong>66% mais rápido</strong> do que no restante do mercado.<a href="#fonte-3" class="text-white hover:underline font-mono text-xs ml-1">[3]</a> Na minha avaliação de quem atravessou a virada dos anos 90, em 12 meses o fluxo padrão de edição tende a estar profundamente transformado.
         </div>
 
         <hr class="border-white/10 my-12">
 
         <header class="mt-12 mb-6">
-          <span class="block text-[13px] font-mono font-semibold uppercase tracking-[0.16em] text-amber-300 mb-2">02 · Competitividade &amp; Mercado</span>
+          <span class="block text-[13px] font-mono font-semibold uppercase tracking-[0.16em] text-white mb-2">02 · Competitividade &amp; Mercado</span>
           <h2 id="sec-02" class="scroll-mt-24 text-[clamp(1.5rem,2.8vw,2.1rem)] font-bold font-display text-white tracking-tight leading-snug">Por Que Nenhum Setor Fica de Fora</h2>
         </header>
 
@@ -373,14 +373,14 @@ Configurações avançadas (OAuth): deixe em branco</code></pre>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-8">
           <div class="rounded-xl border border-white/15 bg-slate-900/60 p-5 sm:p-6">
-            <div class="text-3xl font-black font-display text-amber-300 mb-1">+62%</div>
+            <div class="text-3xl font-black font-display text-white mb-1">+62%</div>
             <div class="text-base font-bold text-white mb-2">Prêmio salarial em vagas que pedem IA</div>
-            <p class="text-[14px] text-slate-300 leading-relaxed">Segundo o <strong>PwC 2026 Global AI Jobs Barometer</strong> (+1 bilhão de anúncios de vagas em 27 países), funções que exigem habilidades em IA anunciam salários em média <strong>62% mais altos</strong> do que cargos equivalentes sem IA — e o volume dessas vagas cresceu <strong>69%</strong>, contra 9% no mercado total.<a href="#fonte-2" class="text-amber-300 hover:underline font-mono text-xs ml-1">[2]</a></p>
+            <p class="text-[14px] text-slate-300 leading-relaxed">Segundo o <strong>PwC 2026 Global AI Jobs Barometer</strong> (+1 bilhão de anúncios de vagas em 27 países), funções que exigem habilidades em IA anunciam salários em média <strong>62% mais altos</strong> do que cargos equivalentes sem IA — e o volume dessas vagas cresceu <strong>69%</strong>, contra 9% no mercado total.<a href="#fonte-2" class="text-white hover:underline font-mono text-xs ml-1">[2]</a></p>
           </div>
           <div class="rounded-xl border border-white/15 bg-slate-900/60 p-5 sm:p-6">
-            <div class="text-3xl font-black font-display text-emerald-300 mb-1">+34% / hora</div>
+            <div class="text-3xl font-black font-display text-white mb-1">+34% / hora</div>
             <div class="text-base font-bold text-white mb-2">Ganho de quem une IA + repertório técnico</div>
-            <p class="text-[14px] text-slate-300 leading-relaxed">No relatório <strong>OpenAI "Work at the Frontier"</strong> com dados do Upwork (nov/2026), freelancers que combinam IA com especialização de área ganham <strong>34% mais por hora</strong>, enquanto contratos genéricos de produção criativa com IA caíram <strong>13%</strong> em valor médio por contrato.<a href="#fonte-4" class="text-amber-300 hover:underline font-mono text-xs ml-1">[4]</a></p>
+            <p class="text-[14px] text-slate-300 leading-relaxed">No relatório <strong>OpenAI "Work at the Frontier"</strong> com dados do Upwork (nov/2026), freelancers que combinam IA com especialização de área ganham <strong>34% mais por hora</strong>, enquanto contratos genéricos de produção criativa com IA caíram <strong>13%</strong> em valor médio por contrato.<a href="#fonte-4" class="text-white hover:underline font-mono text-xs ml-1">[4]</a></p>
           </div>
         </div>
 
@@ -389,7 +389,7 @@ Configurações avançadas (OAuth): deixe em branco</code></pre>
         <hr class="border-white/10 my-12">
 
         <header class="mt-12 mb-6">
-          <span class="block text-[13px] font-mono font-semibold uppercase tracking-[0.16em] text-amber-300 mb-2">03 · Artesanal vs. Escala</span>
+          <span class="block text-[13px] font-mono font-semibold uppercase tracking-[0.16em] text-white mb-2">03 · Artesanal vs. Escala</span>
           <h2 id="sec-03" class="scroll-mt-24 text-[clamp(1.5rem,2.8vw,2.1rem)] font-bold font-display text-white tracking-tight leading-snug">O Dilema do Trabalho Artesanal e o Volume nos VTs</h2>
         </header>
 
@@ -401,7 +401,7 @@ Configurações avançadas (OAuth): deixe em branco</code></pre>
 
         <p>Em uma conversa recente com um amigo editor que enfrentava justamente esse gargalo em VTs manuais, chegamos a uma virada simples de mentalidade:</p>
 
-        <blockquote class="border-l-4 border-orange-400 pl-5 py-1 my-8 text-[18px] sm:text-[20px] text-white leading-relaxed italic">
+        <blockquote class="border-l-4 border-white/40 pl-5 py-1 my-8 text-[18px] sm:text-[20px] text-white leading-relaxed italic">
           "Mesmo quando o mercado pressiona o valor unitário de um VT, o jogo muda totalmente se você estruturar um fluxo com IA. Em vez de travar sua agenda em pouquíssimos clientes hiper-manuais, você entrega 20, 30 ou 50 VTs no mês com padrão consistente — e o seu lucro real por hora trabalhada é muito maior."
         </blockquote>
 
@@ -409,7 +409,7 @@ Configurações avançadas (OAuth): deixe em branco</code></pre>
 
         <div class="my-9">
           <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-            <span class="text-[13px] font-mono font-semibold uppercase tracking-wider text-amber-300">Cenário Ilustrativo · Estimativa do Autor</span>
+            <span class="text-[13px] font-mono font-semibold uppercase tracking-wider text-white">Cenário Ilustrativo · Estimativa do Autor</span>
             <span class="text-[13px] text-slate-300">Comparação prática baseada em rotina de VTs curtos</span>
           </div>
 
@@ -427,22 +427,22 @@ Configurações avançadas (OAuth): deixe em branco</code></pre>
                 <tr>
                   <td class="p-4 font-semibold text-white">Tempo médio por VT*</td>
                   <td class="p-4">4h a 6h (assets, corte, áudio e grafismos do zero)</td>
-                  <td class="p-4 text-emerald-300 font-medium">20 a 35 min (templates + etapas aceleradas por IA)</td>
+                  <td class="p-4 text-white font-medium">20 a 35 min (templates + etapas aceleradas por IA)</td>
                 </tr>
                 <tr>
                   <td class="p-4 font-semibold text-white">Capacidade mensal*</td>
                   <td class="p-4">Poucas entregas, agenda travada e alto desgaste</td>
-                  <td class="p-4 text-emerald-300 font-medium">20, 30 até 50+ VTs/mês com previsibilidade</td>
+                  <td class="p-4 text-white font-medium">20, 30 até 50+ VTs/mês com previsibilidade</td>
                 </tr>
                 <tr>
                   <td class="p-4 font-semibold text-white">Margem por hora</td>
                   <td class="p-4">Baixa — o trabalho braçal consome o lucro</td>
-                  <td class="p-4 text-emerald-300 font-medium">Multiplicada — menos atrito operacional por entrega</td>
+                  <td class="p-4 text-white font-medium">Multiplicada — menos atrito operacional por entrega</td>
                 </tr>
                 <tr>
                   <td class="p-4 font-semibold text-white">Papel humano</td>
                   <td class="p-4">Preso em tarefa repetitiva</td>
-                  <td class="p-4 text-emerald-300 font-medium">Direção criativa, ritmo, curadoria e marca</td>
+                  <td class="p-4 text-white font-medium">Direção criativa, ritmo, curadoria e marca</td>
                 </tr>
               </tbody>
             </table>
@@ -453,22 +453,22 @@ Configurações avançadas (OAuth): deixe em branco</code></pre>
             <div class="rounded-xl border border-white/15 bg-slate-900/60 p-4 space-y-2 text-[15px]">
               <div class="font-bold text-white">Tempo médio por VT*</div>
               <div class="text-slate-300"><strong class="text-slate-100">Manual:</strong> 4h a 6h (do zero)</div>
-              <div class="text-emerald-300"><strong>Híbrido com IA:</strong> 20 a 35 min (templates + IA)</div>
+              <div class="text-white"><strong>Híbrido com IA:</strong> 20 a 35 min (templates + IA)</div>
             </div>
             <div class="rounded-xl border border-white/15 bg-slate-900/60 p-4 space-y-2 text-[15px]">
               <div class="font-bold text-white">Capacidade mensal*</div>
               <div class="text-slate-300"><strong class="text-slate-100">Manual:</strong> Poucas entregas e agenda travada</div>
-              <div class="text-emerald-300"><strong>Híbrido com IA:</strong> 20, 30 até 50+ VTs/mês</div>
+              <div class="text-white"><strong>Híbrido com IA:</strong> 20, 30 até 50+ VTs/mês</div>
             </div>
             <div class="rounded-xl border border-white/15 bg-slate-900/60 p-4 space-y-2 text-[15px]">
               <div class="font-bold text-white">Margem por hora</div>
               <div class="text-slate-300"><strong class="text-slate-100">Manual:</strong> Baixa — trabalho braçal consome o lucro</div>
-              <div class="text-emerald-300"><strong>Híbrido com IA:</strong> Multiplicada — menos atrito por entrega</div>
+              <div class="text-white"><strong>Híbrido com IA:</strong> Multiplicada — menos atrito por entrega</div>
             </div>
             <div class="rounded-xl border border-white/15 bg-slate-900/60 p-4 space-y-2 text-[15px]">
               <div class="font-bold text-white">Papel humano</div>
               <div class="text-slate-300"><strong class="text-slate-100">Manual:</strong> Preso em tarefa repetitiva</div>
-              <div class="text-emerald-300"><strong>Híbrido com IA:</strong> Direção criativa, ritmo e curadoria</div>
+              <div class="text-white"><strong>Híbrido com IA:</strong> Direção criativa, ritmo e curadoria</div>
             </div>
           </div>
           <p class="mt-2.5 text-[13px] text-slate-400">*Números estimativos ilustrativos do autor para fins didáticos; variam conforme complexidade do roteiro, revisões e infraestrutura.</p>
@@ -477,35 +477,35 @@ Configurações avançadas (OAuth): deixe em branco</code></pre>
         <hr class="border-white/10 my-12">
 
         <header class="mt-12 mb-6">
-          <span class="block text-[13px] font-mono font-semibold uppercase tracking-[0.16em] text-amber-300 mb-2">04 · Nova Profissão</span>
+          <span class="block text-[13px] font-mono font-semibold uppercase tracking-[0.16em] text-white mb-2">04 · Nova Profissão</span>
           <h2 id="sec-04" class="scroll-mt-24 text-[clamp(1.5rem,2.8vw,2.1rem)] font-bold font-display text-white tracking-tight leading-snug">O Implementador de IA: Da Produtora à Padaria de Bairro</h2>
         </header>
 
         <p>O impacto da Inteligência Artificial não para na ilha de edição. Nos Estados Unidos, uma nova profissão se consolidou rapidamente porque as empresas perceberam um gargalo óbvio: <strong>as ferramentas já existem, mas o dono do negócio comum não sabe colocá-las na própria operação.</strong></p>
 
-        <ul class="space-y-3.5 my-6 pl-5 list-disc marker:text-amber-400">
-          <li><strong>OpenAI Academy &amp; Jobs Platform (set/2025):</strong> certificações oficiais com meta de formar <strong>10 milhões de trabalhadores nos EUA até 2030</strong>, conectando profissionais fluentes em IA tanto a grandes corporações quanto a negócios locais.<a href="#fonte-5" class="text-amber-300 hover:underline font-mono text-xs ml-1">[5]</a></li>
-          <li><strong>OpenAI Partner Network (jun/2026):</strong> investimento de <strong>US$ 150 milhões</strong> voltado a treinar e habilitar <strong>300.000 consultores certificados em IA até o fim de 2026</strong>.<a href="#fonte-6" class="text-amber-300 hover:underline font-mono text-xs ml-1">[6]</a></li>
-          <li><strong>Remuneração no mercado americano (2026):</strong> guias de preços para <strong>PMEs</strong> (pequenas e médias empresas) apontam <em>retainers</em> (contratos fixos mensais de recorrência) de <strong>US$ 1.500 a US$ 8.000/mês</strong> por cliente — enquanto consultores de IA contratados em tempo integral recebem em média de <strong>US$ 95 mil a US$ 160 mil/ano</strong> (cerca de <strong>US$ 7.900 a US$ 13.300/mês</strong>).<a href="#fonte-7" class="text-amber-300 hover:underline font-mono text-xs ml-1">[7]</a></li>
+        <ul class="space-y-3.5 my-6 pl-5 list-disc marker:text-slate-400">
+          <li><strong>OpenAI Academy &amp; Jobs Platform (set/2025):</strong> certificações oficiais com meta de formar <strong>10 milhões de trabalhadores nos EUA até 2030</strong>, conectando profissionais fluentes em IA tanto a grandes corporações quanto a negócios locais.<a href="#fonte-5" class="text-white hover:underline font-mono text-xs ml-1">[5]</a></li>
+          <li><strong>OpenAI Partner Network (jun/2026):</strong> investimento de <strong>US$ 150 milhões</strong> voltado a treinar e habilitar <strong>300.000 consultores certificados em IA até o fim de 2026</strong>.<a href="#fonte-6" class="text-white hover:underline font-mono text-xs ml-1">[6]</a></li>
+          <li><strong>Remuneração no mercado americano (2026):</strong> guias de preços para <strong>PMEs</strong> (pequenas e médias empresas) apontam <em>retainers</em> (contratos fixos mensais de recorrência) de <strong>US$ 1.500 a US$ 8.000/mês</strong> por cliente — enquanto consultores de IA contratados em tempo integral recebem em média de <strong>US$ 95 mil a US$ 160 mil/ano</strong> (cerca de <strong>US$ 7.900 a US$ 13.300/mês</strong>).<a href="#fonte-7" class="text-white hover:underline font-mono text-xs ml-1">[7]</a></li>
         </ul>
 
         <p>E isso não vale só para gigantes de tecnologia. Pense em um exemplo cotidiano: <strong>o dono de uma padaria de bairro</strong>. Ele não quer aprender código nem engenharia de prompt — ele quer vender mais e desperdiçar menos. Um implementador de IA consegue estruturar ali soluções imediatas:</p>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 my-8">
           <div class="rounded-xl border border-white/15 bg-slate-900/60 p-5">
-            <div class="text-[13px] font-mono font-semibold uppercase tracking-wider text-amber-300 mb-2">Produtoras &amp; Agências</div>
+            <div class="text-[13px] font-mono font-semibold uppercase tracking-wider text-white mb-2">Produtoras &amp; Agências</div>
             <p class="text-[15px] text-slate-200 leading-relaxed">Padronização de pipelines de VTs, corte assistido, templates modulares e automação de versões por formato.</p>
           </div>
           <div class="rounded-xl border border-white/15 bg-slate-900/60 p-5">
-            <div class="text-[13px] font-mono font-semibold uppercase tracking-wider text-orange-300 mb-2">Vitrine Local (Ex: Padaria)</div>
+            <div class="text-[13px] font-mono font-semibold uppercase tracking-wider text-white mb-2">Vitrine Local (Ex: Padaria)</div>
             <p class="text-[15px] text-slate-200 leading-relaxed">Fluxo simples para transformar fornadas e produtos do dia em vídeos semanais constantes para o bairro.</p>
           </div>
           <div class="rounded-xl border border-white/15 bg-slate-900/60 p-5">
-            <div class="text-[13px] font-mono font-semibold uppercase tracking-wider text-indigo-300 mb-2">Atendimento &amp; Encomendas</div>
+            <div class="text-[13px] font-mono font-semibold uppercase tracking-wider text-white mb-2">Atendimento &amp; Encomendas</div>
             <p class="text-[15px] text-slate-200 leading-relaxed">Automação inteligente no WhatsApp para cardápio do dia, bolos e kits de festa sem perder o calor humano.</p>
           </div>
           <div class="rounded-xl border border-white/15 bg-slate-900/60 p-5">
-            <div class="text-[13px] font-mono font-semibold uppercase tracking-wider text-emerald-300 mb-2">Gestão &amp; Previsão</div>
+            <div class="text-[13px] font-mono font-semibold uppercase tracking-wider text-white mb-2">Gestão &amp; Previsão</div>
             <p class="text-[15px] text-slate-200 leading-relaxed">Análise simples de vendas por dia da semana e clima para reduzir desperdício de produção e proteger margem.</p>
           </div>
         </div>
@@ -513,7 +513,7 @@ Configurações avançadas (OAuth): deixe em branco</code></pre>
         <hr class="border-white/10 my-12">
 
         <header class="mt-12 mb-6">
-          <span class="block text-[13px] font-mono font-semibold uppercase tracking-[0.16em] text-amber-300 mb-2">05 · Direção Criativa</span>
+          <span class="block text-[13px] font-mono font-semibold uppercase tracking-[0.16em] text-white mb-2">05 · Direção Criativa</span>
           <h2 id="sec-05" class="scroll-mt-24 text-[clamp(1.5rem,2.8vw,2.1rem)] font-bold font-display text-white tracking-tight leading-snug">O Motorista da Inteligência: Como Criar Arte em Vez de Conteúdo Genérico</h2>
         </header>
 
@@ -528,12 +528,12 @@ Configurações avançadas (OAuth): deixe em branco</code></pre>
               <img src="assets/ilustracao-direcao-humana-arte.jpg" width="1376" height="768" alt="Ilustração editorial em close de mãos humanas desenhando storyboards à mão com caneta tinteiro sobre mesa de estúdio com folhas de contato, cartelas de cor e monitor de referência ao fundo" class="w-full h-auto block" loading="lazy">
             </picture>
           </div>
-          <figcaption class="mt-3 text-[13px] sm:text-sm text-slate-300 leading-relaxed"><span class="inline-block px-2 py-0.5 mr-2 rounded bg-white/10 text-amber-300 font-mono text-[12px] font-semibold">ILUSTRAÇÃO EDITORIAL</span> A IA é o motor de escala; a mão, o olhar e o repertório humano continuam no volante definindo o que tem intenção artística e verdade.</figcaption>
+          <figcaption class="mt-3 text-[13px] sm:text-sm text-slate-300 leading-relaxed"><span class="inline-block px-2 py-0.5 mr-2 rounded bg-white/10 text-white font-mono text-[12px] font-semibold">ILUSTRAÇÃO EDITORIAL</span> A IA é o motor de escala; a mão, o olhar e o repertório humano continuam no volante definindo o que tem intenção artística e verdade.</figcaption>
         </figure>
 
         <p>Nessa equação, <strong>a IA é o motor; você é o motorista e o mentor criativo do processo.</strong> Quatro pilares sustentam esse posicionamento:</p>
 
-        <ul class="space-y-4 my-6 pl-5 list-disc marker:text-amber-400">
+        <ul class="space-y-4 my-6 pl-5 list-disc marker:text-slate-400">
           <li><strong>Direção de arte em vez de prompt genérico:</strong> quem tem bagagem não pede "um vídeo bonito". Dirige a máquina com vocabulário real de ofício — ritmo de corte, lente, luz, tipografia, silêncio e intenção emocional.</li>
           <li><strong>Referências e DNA próprio:</strong> em vez de partir do vazio genérico do modelo, você alimenta o fluxo com seu repertório, paletas, enquadramentos e linguagem narrativa.</li>
           <li><strong>Curadoria impiedosa:</strong> a IA encurta o rascunho e as variações para que você concentre energia no que define uma obra memorável — saber o que cortar, o que refazer e quando um frame tem verdade.</li>
@@ -543,26 +543,26 @@ Configurações avançadas (OAuth): deixe em branco</code></pre>
         <hr class="border-white/10 my-12">
 
         <header class="mt-12 mb-6">
-          <span class="block text-[13px] font-mono font-semibold uppercase tracking-[0.16em] text-rose-300 mb-2">06 · O Outro Lado</span>
+          <span class="block text-[13px] font-mono font-semibold uppercase tracking-[0.16em] text-white mb-2">06 · O Outro Lado</span>
           <h2 id="sec-06" class="scroll-mt-24 text-[clamp(1.5rem,2.8vw,2.1rem)] font-bold font-display text-white tracking-tight leading-snug">O Que a IA Não Resolve: Os Riscos Reais da Transição</h2>
         </header>
 
         <p>Para adotar a Inteligência Artificial de forma madura, é preciso enxergar com honestidade onde ela falha ou cria novos riscos comerciais:</p>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-8">
-          <div class="rounded-xl border border-rose-500/25 bg-slate-900/60 p-5">
+          <div class="rounded-xl border border-white/15 bg-slate-900/60 p-5">
             <div class="text-[15px] font-bold text-white mb-1.5">Direitos autorais e compliance</div>
             <p class="text-[14px] text-slate-300 leading-relaxed">A legislação sobre obras geradas por IA segue em disputa em vários países. Agências e grandes anunciantes já exigem transparência sobre quais ferramentas foram usadas e modelos com indenização comercial clara.</p>
           </div>
-          <div class="rounded-xl border border-rose-500/25 bg-slate-900/60 p-5">
+          <div class="rounded-xl border border-white/15 bg-slate-900/60 p-5">
             <div class="text-[15px] font-bold text-white mb-1.5">O risco de a escala virar commodity</div>
-            <p class="text-[14px] text-slate-300 leading-relaxed">Se qualquer pessoa roda o mesmo fluxo automatizado, o preço unitário desaba — como já indica a queda de 13% em contratos genéricos no Upwork.<a href="#fonte-4" class="text-amber-300 hover:underline font-mono text-xs ml-1">[4]</a> Sem direção autoral, volume sozinho vira corrida para o fundo.</p>
+            <p class="text-[14px] text-slate-300 leading-relaxed">Se qualquer pessoa roda o mesmo fluxo automatizado, o preço unitário desaba — como já indica a queda de 13% em contratos genéricos no Upwork.<a href="#fonte-4" class="text-white hover:underline font-mono text-xs ml-1">[4]</a> Sem direção autoral, volume sozinho vira corrida para o fundo.</p>
           </div>
-          <div class="rounded-xl border border-rose-500/25 bg-slate-900/60 p-5">
+          <div class="rounded-xl border border-white/15 bg-slate-900/60 p-5">
             <div class="text-[15px] font-bold text-white mb-1.5">Percepção do cliente e fadiga do público</div>
             <p class="text-[14px] text-slate-300 leading-relaxed">O público já identifica em segundos vídeos com textura artificial ou roteiros robóticos. Para marcas que vivem de confiança, publicar material "com cara de IA barata" pode desgastar a reputação em vez de gerar vendas.</p>
           </div>
-          <div class="rounded-xl border border-rose-500/25 bg-slate-900/60 p-5">
+          <div class="rounded-xl border border-white/15 bg-slate-900/60 p-5">
             <div class="text-[15px] font-bold text-white mb-1.5">Controle fino e fidelidade de produto</div>
             <p class="text-[14px] text-slate-300 leading-relaxed">Embalagens, logotipos exatos, cor fiel e coerência de personagem entre cenas ainda sofrem com artefatos. Em entregas críticas, o olhar experiente e a pós-produção tradicional continuam insubstituíveis.</p>
           </div>
@@ -571,20 +571,20 @@ Configurações avançadas (OAuth): deixe em branco</code></pre>
         <hr class="border-white/10 my-12">
 
         <header class="mt-12 mb-6">
-          <span class="block text-[13px] font-mono font-semibold uppercase tracking-[0.16em] text-amber-300 mb-2">07 · Reflexão Final</span>
+          <span class="block text-[13px] font-mono font-semibold uppercase tracking-[0.16em] text-white mb-2">07 · Reflexão Final</span>
           <h2 id="sec-07" class="scroll-mt-24 text-[clamp(1.5rem,2.8vw,2.1rem)] font-bold font-display text-white tracking-tight leading-snug">Quem Sou Eu Nessa Revolução Industrial das IAs?</h2>
         </header>
 
         <p>A fita linear não desapareceu porque era ruim para a época dela; o filme fotográfico nos eventos não saiu de cena por falta de beleza. Eles foram superados porque surgiu uma forma muito mais ágil e competitiva de entregar valor.</p>
 
-        <div class="p-6 sm:p-7 rounded-2xl bg-slate-900/80 border border-amber-500/35 my-8 space-y-4">
+        <div class="p-6 sm:p-7 rounded-2xl bg-slate-900/80 border border-white/15 my-8 space-y-4">
           <p class="text-white font-semibold">Diante desta Revolução Industrial das IAs, cada profissional está escolhendo — consciente ou inconscientemente — um de três lugares:</p>
-          <ul class="space-y-3 text-[15px] sm:text-base text-slate-200 pl-5 list-disc marker:text-amber-400">
+          <ul class="space-y-3 text-[15px] sm:text-base text-slate-200 pl-5 list-disc marker:text-slate-400">
             <li><strong class="text-white">O resistente nostálgico:</strong> que julga a tecnologia pela versão 1.0, repete <em>"nunca vai funcionar"</em> e acorda tarde demais em um mercado que já virou a página.</li>
             <li><strong class="text-white">O apertador de botão genérico:</strong> que coloca a máquina no piloto automático e disputa espaço em um mar de conteúdo sem alma, fácil de substituir.</li>
-            <li><strong class="text-amber-300">O Motorista e Mentor Criativo:</strong> que soma anos de <em>know-how</em>, sensibilidade artística e domínio de processo ao poder da IA — entregando em escala competitiva, com identidade e alto valor humano.</li>
+            <li><strong class="text-white">O Motorista e Mentor Criativo:</strong> que soma anos de <em>know-how</em>, sensibilidade artística e domínio de processo ao poder da IA — entregando em escala competitiva, com identidade e alto valor humano.</li>
           </ul>
-          <p class="text-base sm:text-lg text-white font-semibold pt-4 border-t border-white/15">A tecnologia já está ligada e na pista. A pergunta que fica para cada editor, motion designer e criador é simples e inevitável: <em class="text-amber-300">quem sou eu nessa Revolução Industrial das IAs?</em></p>
+          <p class="text-base sm:text-lg text-white font-semibold pt-4 border-t border-white/15">A tecnologia já está ligada e na pista. A pergunta que fica para cada editor, motion designer e criador é simples e inevitável: <em class="text-white">quem sou eu nessa Revolução Industrial das IAs?</em></p>
         </div>
 
         <hr class="border-white/10 my-12">
@@ -592,13 +592,13 @@ Configurações avançadas (OAuth): deixe em branco</code></pre>
         <section id="fontes" class="scroll-mt-24 rounded-2xl border border-white/10 bg-slate-900/50 p-5 sm:p-6">
           <h2 class="text-lg font-bold font-display text-white mb-4">Referências &amp; Fontes Primárias</h2>
           <ol class="space-y-2.5 text-[14px] text-slate-300 list-decimal pl-5 leading-relaxed">
-            <li id="fonte-1" class="scroll-mt-24"><strong class="text-slate-100">CNET / InfoTrends Research Group (jan/2004):</strong> <a href="https://www.cnet.com/culture/kodak-to-stop-selling-traditional-cameras-in-u-s/" target="_blank" rel="noopener noreferrer" class="text-indigo-300 hover:underline">Kodak to stop selling traditional cameras in U.S.</a> — encerramento de vendas de câmeras 35mm tradicionais nos EUA, Canadá e Europa Ocidental e projeção InfoTrends (53M digitais vs. 36M filme em 2004).</li>
-            <li id="fonte-2" class="scroll-mt-24"><strong class="text-slate-100">PwC (jun/2026):</strong> <a href="https://www.pwc.com/gx/en/news-room/press-releases/2026/pwc-2026-ai-jobs-barometer.html" target="_blank" rel="noopener noreferrer" class="text-indigo-300 hover:underline">PwC 2026 Global AI Jobs Barometer</a> — análise de +1 bilhão de vagas em 27 países (prêmio salarial médio de 62% e crescimento de 69% vs. 9%).</li>
-            <li id="fonte-3" class="scroll-mt-24"><strong class="text-slate-100">PwC (jun/2025):</strong> <a href="https://www.pwc.com/gx/en/news-room/press-releases/2025/ai-linked-to-a-fourfold-increase-in-productivity-growth.html" target="_blank" rel="noopener noreferrer" class="text-indigo-300 hover:underline">PwC 2025 Global AI Jobs Barometer</a> — habilidades em ocupações mais expostas à IA mudando 66% mais rápido.</li>
-            <li id="fonte-4" class="scroll-mt-24"><strong class="text-slate-100">OpenAI (nov/2026):</strong> <a href="https://openai.com/index/ai-effect-on-freelance-work/" target="_blank" rel="noopener noreferrer" class="text-indigo-300 hover:underline">Work at the Frontier: AI's effect on freelance work</a> — análise do mercado freelancer (Upwork: +34%/hora para especialistas com IA vs. -13% em contratos genéricos).</li>
-            <li id="fonte-5" class="scroll-mt-24"><strong class="text-slate-100">OpenAI (set/2025):</strong> <a href="https://openai.com/index/expanding-economic-opportunity-with-ai/" target="_blank" rel="noopener noreferrer" class="text-indigo-300 hover:underline">Expanding economic opportunity with AI</a> — anúncio da OpenAI Jobs Platform e certificações via OpenAI Academy (meta de 10M de trabalhadores nos EUA até 2030).</li>
-            <li id="fonte-6" class="scroll-mt-24"><strong class="text-slate-100">EdTech Innovation Hub (jun/2026):</strong> <a href="https://www.edtechinnovationhub.com/news/openai-launches-150-million-network-to-train-and-enable-300000-ai-consultants" target="_blank" rel="noopener noreferrer" class="text-indigo-300 hover:underline">OpenAI targets 300,000 consultants in AI training push</a> — investimento de US$ 150M no OpenAI Partner Network.</li>
-            <li id="fonte-7" class="scroll-mt-24"><strong class="text-slate-100">Pareto Talent / Guias de Consultoria em IA para PMEs nos EUA (out/2026):</strong> <a href="https://paretotalent.com/guides/ai-consultant-for-small-business/" target="_blank" rel="noopener noreferrer" class="text-indigo-300 hover:underline">AI Consultant for Small Business: Costs &amp; Options (2026)</a> — faixas de retainers mensais (US$ 1.500–8.000/mês) e salários anuais de consultores (US$ 95k–160k/ano).</li>
+            <li id="fonte-1" class="scroll-mt-24"><strong class="text-slate-100">CNET / InfoTrends Research Group (jan/2004):</strong> <a href="https://www.cnet.com/culture/kodak-to-stop-selling-traditional-cameras-in-u-s/" target="_blank" rel="noopener noreferrer" class="text-white hover:underline">Kodak to stop selling traditional cameras in U.S.</a> — encerramento de vendas de câmeras 35mm tradicionais nos EUA, Canadá e Europa Ocidental e projeção InfoTrends (53M digitais vs. 36M filme em 2004).</li>
+            <li id="fonte-2" class="scroll-mt-24"><strong class="text-slate-100">PwC (jun/2026):</strong> <a href="https://www.pwc.com/gx/en/news-room/press-releases/2026/pwc-2026-ai-jobs-barometer.html" target="_blank" rel="noopener noreferrer" class="text-white hover:underline">PwC 2026 Global AI Jobs Barometer</a> — análise de +1 bilhão de vagas em 27 países (prêmio salarial médio de 62% e crescimento de 69% vs. 9%).</li>
+            <li id="fonte-3" class="scroll-mt-24"><strong class="text-slate-100">PwC (jun/2025):</strong> <a href="https://www.pwc.com/gx/en/news-room/press-releases/2025/ai-linked-to-a-fourfold-increase-in-productivity-growth.html" target="_blank" rel="noopener noreferrer" class="text-white hover:underline">PwC 2025 Global AI Jobs Barometer</a> — habilidades em ocupações mais expostas à IA mudando 66% mais rápido.</li>
+            <li id="fonte-4" class="scroll-mt-24"><strong class="text-slate-100">OpenAI (nov/2026):</strong> <a href="https://openai.com/index/ai-effect-on-freelance-work/" target="_blank" rel="noopener noreferrer" class="text-white hover:underline">Work at the Frontier: AI's effect on freelance work</a> — análise do mercado freelancer (Upwork: +34%/hora para especialistas com IA vs. -13% em contratos genéricos).</li>
+            <li id="fonte-5" class="scroll-mt-24"><strong class="text-slate-100">OpenAI (set/2025):</strong> <a href="https://openai.com/index/expanding-economic-opportunity-with-ai/" target="_blank" rel="noopener noreferrer" class="text-white hover:underline">Expanding economic opportunity with AI</a> — anúncio da OpenAI Jobs Platform e certificações via OpenAI Academy (meta de 10M de trabalhadores nos EUA até 2030).</li>
+            <li id="fonte-6" class="scroll-mt-24"><strong class="text-slate-100">EdTech Innovation Hub (jun/2026):</strong> <a href="https://www.edtechinnovationhub.com/news/openai-launches-150-million-network-to-train-and-enable-300000-ai-consultants" target="_blank" rel="noopener noreferrer" class="text-white hover:underline">OpenAI targets 300,000 consultants in AI training push</a> — investimento de US$ 150M no OpenAI Partner Network.</li>
+            <li id="fonte-7" class="scroll-mt-24"><strong class="text-slate-100">Pareto Talent / Guias de Consultoria em IA para PMEs nos EUA (out/2026):</strong> <a href="https://paretotalent.com/guides/ai-consultant-for-small-business/" target="_blank" rel="noopener noreferrer" class="text-white hover:underline">AI Consultant for Small Business: Costs &amp; Options (2026)</a> — faixas de retainers mensais (US$ 1.500–8.000/mês) e salários anuais de consultores (US$ 95k–160k/ano).</li>
           </ol>
         </section>
       </div>
@@ -618,7 +618,7 @@ Configurações avançadas (OAuth): deixe em branco</code></pre>
     title: "11 Fundamentos de UI Motion em Código: Como Dirigir Claude Code, Codex ou Antigravity para Criar Animações Profissionais no Remotion",
     slug: "guia-ui-motion-profissional-remotion-claude-code-codex-antigravity",
     category: "Workflows & Ferramentas",
-    badgeColor: "from-red-600 via-rose-600 to-red-800",
+    badgeColor: "from-[#1F1F26] to-[#0E0E12]",
     date: "01 de Dezembro de 2026",
     readTime: "14 min de leitura",
     author: "Daniel Souza",
@@ -657,7 +657,7 @@ Configurações avançadas (OAuth): deixe em branco</code></pre>
       <h3 class="text-xl font-bold text-white mt-8 mb-4">2. Setup em 3 Minutos: Claude Code vs. OpenAI Codex vs. Google Antigravity</h3>
       <p class="text-slate-300 leading-relaxed mb-4">O erro nº 1 de quem tenta gerar motion com IA é abrir o chat em uma pasta vazia sem instalar as <strong>Remotion Agent Skills</strong>. Sem essas regras oficiais, o modelo mistura animações CSS comuns com código React — o que quebra ou pisca no render quadro a quadro.</p>
 
-      <pre class="p-4 rounded-xl bg-black/60 border border-white/10 text-xs text-rose-200 overflow-x-auto leading-relaxed mb-6"># 1. Cria um projeto Remotion já com as Agent Skills oficiais (/remotion-best-practices, etc.)
+      <pre class="p-4 rounded-xl bg-black/60 border border-white/10 text-xs text-white overflow-x-auto leading-relaxed mb-6"># 1. Cria um projeto Remotion já com as Agent Skills oficiais (/remotion-best-practices, etc.)
 npx create-video@latest --skills
 
 # (Ou adicione as skills em um projeto já existente:)
@@ -701,7 +701,7 @@ npx remotion add @remotion/motion-blur @remotion/transitions @remotion/paths @re
         </table>
       </div>
 
-      <div class="p-4 rounded-xl bg-red-500/10 border border-red-500/30 text-sm text-rose-100 mb-6">
+      <div class="p-4 rounded-xl bg-white/5 border border-white/15 text-sm text-white mb-6">
         <strong>Workflow de Estúdio:</strong> mantenha sempre o <strong>Remotion Studio</strong> aberto em um terminal (<code>npx remotion studio</code>) enquanto conversa com o agente em outro. A cada bloco criado, dê play na timeline para validar ritmo e espaçamento <em>antes</em> de avançar para o próximo bloco.
       </div>
 
@@ -804,7 +804,7 @@ Vamos criar um vídeo vertical (1080x1920, 60fps, ~45-55s) em estilo Dark Cinema
 
       <h3 class="text-xl font-bold text-white mt-8 mb-4">6. Prompts de Segunda Passada: Do "Bom" ao "Impecável"</h3>
       <p class="text-slate-300 leading-relaxed mb-4">Assim como no After Effects, a mágica acontece no refinamento. Depois de ver o primeiro preview no <strong>Remotion Studio</strong>, aplique prompts curtos de direção:</p>
-      <div class="p-5 rounded-2xl bg-amber-500/10 border border-amber-500/30 mb-6 space-y-3 text-sm text-amber-100">
+      <div class="p-5 rounded-2xl bg-white/5 border border-white/15 mb-6 space-y-3 text-sm text-white">
         <p><strong>1. Ajustar física e tirar a cara de robô:</strong> <em>"As entradas da Cena 02 e Cena 04 estão lentas demais no início. Troque para <code>Easing.bezier(0.16, 1, 0.3, 1)</code>, encurte o tempo morto entre cenas para 6 frames e adicione um overshoot leve com <code>spring({ damping: 14, stiffness: 190 })</code> nos badges."</em></p>
         <p><strong>2. Sincronizar tudo com sua voz real:</strong> <em>"Coloquei minha locução em <code>public/voz.wav</code>. Transcreva com <code>@remotion/install-whisper-cpp</code>, gere timestamps palavra por palavra com <code>createTikTokStyleCaptions()</code> e ajuste automaticamente o <code>from</code> e <code>durationInFrames</code> de cada cena para casar com a fala."</em></p>
         <p><strong>3. QA Visual Automatizado antes do Render Final:</strong> <em>"Renderize 6 stills (<code>npx remotion still</code>) nos frames de pico das Cenas 01, 02, 04, 06, 09 e 10. Verifique legibilidade no celular e safe zones 9:16; corrija qualquer texto próximo das bordas antes de exportar o MP4 final em 1080×1920 a 60fps."</em></p>
@@ -819,8 +819,8 @@ Vamos criar um vídeo vertical (1080x1920, 60fps, ~45-55s) em estilo Dark Cinema
 
       <h3 class="text-xl font-bold text-white mt-8 mb-4">📚 Leituras Complementares no Motionflix</h3>
       <ul class="list-disc list-inside space-y-2 text-slate-300">
-        <li><a href="insights.html#/remotion-vs-hyperframes-duelo-motores-video-codigo-benchmarks-tokens-comunidade-comandos" class="text-indigo-400 hover:underline">Remotion vs. HyperFrames: O Duelo dos Motores Open-Source de Vídeo por Código</a></li>
-        <li><a href="insights.html#/por-onde-comecar-ia-video-motion-google-ai-pro-antigravity-flow-mcp" class="text-indigo-400 hover:underline">Por Onde Começar na IA Para Vídeo &amp; Motion: Manual Prático do Editor Copiloto</a></li>
+        <li><a href="insights.html#/remotion-vs-hyperframes-duelo-motores-video-codigo-benchmarks-tokens-comunidade-comandos" class="text-slate-300 hover:underline">Remotion vs. HyperFrames: O Duelo dos Motores Open-Source de Vídeo por Código</a></li>
+        <li><a href="insights.html#/por-onde-comecar-ia-video-motion-google-ai-pro-antigravity-flow-mcp" class="text-slate-300 hover:underline">Por Onde Começar na IA Para Vídeo &amp; Motion: Manual Prático do Editor Copiloto</a></li>
       </ul>
     `,
     relatedLinks: [
@@ -840,7 +840,7 @@ Vamos criar um vídeo vertical (1080x1920, 60fps, ~45-55s) em estilo Dark Cinema
     title: "Por Onde Começar na IA Para Vídeo & Motion: O Manual Prático do Editor Copiloto (Google AI Pro, Antigravity, Flow e MCP)",
     slug: "por-onde-comecar-ia-video-motion-google-ai-pro-antigravity-flow-mcp",
     category: "Workflows & Ferramentas",
-    badgeColor: "from-sky-500 via-indigo-500 to-violet-600",
+    badgeColor: "from-[#1F1F26] to-[#0E0E12]",
     date: "29 de Novembro de 2026",
     readTime: "12 min de leitura",
     author: "Daniel Souza",
@@ -866,30 +866,30 @@ Vamos criar um vídeo vertical (1080x1920, 60fps, ~45-55s) em estilo Dark Cinema
 
       <h3 class="text-xl font-bold text-white mt-8 mb-4">2. Passo 0 — Organize Suas Pastas Antes de Começar (Zero Bagunça)</h3>
       <p class="text-slate-300 leading-relaxed mb-4">Como você já tem seu próprio fluxo de trabalho, a regra de ouro para o Antigravity não espalhar arquivos soltos é começar com uma estrutura de pastas padronizada:</p>
-      <pre class="p-4 rounded-xl bg-black/60 border border-white/10 text-xs text-emerald-300 overflow-x-auto leading-relaxed mb-4">meu-projeto-video/
+      <pre class="p-4 rounded-xl bg-black/60 border border-white/10 text-xs text-white overflow-x-auto leading-relaxed mb-4">meu-projeto-video/
 ├── 01-brutos/          # suas gravações principais (talking-head / câmera)
 ├── 02-brolls/          # cenas de apoio (suas + geradas no Flow / Flow Music)
 ├── 03-audio-trilhas/   # trilhas geradas no Flow Music e efeitos sonoros
 ├── 04-transcricoes/    # arquivos .srt e .json gerados pelo Whisper
 ├── 05-scripts-jsx/     # scripts e plugins gerados para After Effects / Premiere
 └── 06-exports/         # proxies rápidos e renders finais</pre>
-      <div class="p-4 rounded-xl bg-indigo-500/10 border border-indigo-500/30 text-sm text-indigo-200 mb-6">
+      <div class="p-4 rounded-xl bg-white/5 border border-white/15 text-sm text-white mb-6">
         <strong>Prompt inicial de organização:</strong> <em>"Crie essa estrutura de pastas dentro do projeto (01-brutos até 06-exports). A partir de agora, nunca salve arquivos soltos na raiz — respeite sempre cada pasta e me avise onde salvou."</em>
       </div>
 
       <h3 class="text-xl font-bold text-white mt-8 mb-4">3. Passo 1 — Instale o Antigravity e Deixe Ele Preparar Sua Máquina</h3>
       <p class="text-slate-300 leading-relaxed mb-4">Acesse <code>antigravity.google/download</code>, baixe o instalador para Windows, macOS ou Linux e instale como qualquer programa comum. Ao abrir, clique em <strong>Continue with Google</strong> usando a mesma conta da sua assinatura.</p>
       <p class="text-slate-300 leading-relaxed mb-4">Você não precisa decorar comandos para instalar ferramentas gratuitas de vídeo. Abra a pasta do projeto no Antigravity e cole este pedido:</p>
-      <pre class="p-4 rounded-xl bg-black/60 border border-white/10 text-xs text-sky-300 overflow-x-auto leading-relaxed mb-6">Sou editor de vídeo e motion designer. Estou montando meu ambiente de copiloto na máquina. Verifique o que falta e instale gratuitamente Python, Node.js, FFmpeg, yt-dlp e Whisper para que eu consiga transcrever vídeos, analisar pastas de B-roll e automatizar edições.</pre>
+      <pre class="p-4 rounded-xl bg-black/60 border border-white/10 text-xs text-white overflow-x-auto leading-relaxed mb-6">Sou editor de vídeo e motion designer. Estou montando meu ambiente de copiloto na máquina. Verifique o que falta e instale gratuitamente Python, Node.js, FFmpeg, yt-dlp e Whisper para que eu consiga transcrever vídeos, analisar pastas de B-roll e automatizar edições.</pre>
 
       <h3 class="text-xl font-bold text-white mt-8 mb-4">4. Passo 2 — Analise Uma Pasta Inteira de Brutos &amp; B-Rolls e Ilustre Cada Fala</h3>
       <p class="text-slate-300 leading-relaxed mb-4">Tem uma pasta cheia de arquivos sem nome? Coloque suas falas em <code>01-brutos/</code> e suas cenas de apoio em <code>02-brolls/</code> e peça ao copiloto:</p>
-      <pre class="p-4 rounded-xl bg-black/60 border border-white/10 text-xs text-sky-300 overflow-x-auto leading-relaxed mb-6">Transcreva todos os vídeos da pasta 01-brutos/ com o Whisper salvando os tempos em 04-transcricoes/. Depois, extraia quadros-chave dos arquivos em 02-brolls/, descreva o que aparece em cada um e monte um mapa dizendo qual B-roll ilustra melhor cada frase da fala principal.</pre>
+      <pre class="p-4 rounded-xl bg-black/60 border border-white/10 text-xs text-white overflow-x-auto leading-relaxed mb-6">Transcreva todos os vídeos da pasta 01-brutos/ com o Whisper salvando os tempos em 04-transcricoes/. Depois, extraia quadros-chave dos arquivos em 02-brolls/, descreva o que aparece em cada um e monte um mapa dizendo qual B-roll ilustra melhor cada frase da fala principal.</pre>
 
       <h3 class="text-xl font-bold text-white mt-8 mb-4">5. Passo 3 — Google Flow &amp; Flow Music Dentro do Browser Integrado do Antigravity</h3>
       <p class="text-slate-300 leading-relaxed mb-4">Tanto o <strong>Google Flow</strong> quanto o <strong>Flow Music</strong> contam com um <strong>Assistente de IA integrado</strong> onde você pede imagens, vídeos e trilhas em português simples, sem precisar ser especialista em prompt.</p>
       <p class="text-slate-300 leading-relaxed mb-4"><strong>O segredo para não ficar baixando e arrastando arquivo de um lado para o outro:</strong> faça login com sua conta Google <strong>dentro do Browser integrado do próprio Antigravity</strong>. A partir daí, você pede no chat e ele mesmo comanda o navegador, gera a imagem estática ou o vídeo (inclusive pelo Flow Music para economizar créditos) e já salva tudo organizado nas pastas <code>02-brolls/</code> e <code>03-audio-trilhas/</code>.</p>
-      <pre class="p-4 rounded-xl bg-black/60 border border-white/10 text-xs text-sky-300 overflow-x-auto leading-relaxed mb-6">Abra o Google Flow no seu navegador integrado (já estou logado na minha conta Google). Gere 3 imagens estáticas de apoio para ilustrar os trechos sobre [TEMA] e anime a primeira em um vídeo de 8 segundos (ou gere pelo Flow Music para economizar créditos). Salve tudo direto na pasta 02-brolls/ com nomes organizados.</pre>
+      <pre class="p-4 rounded-xl bg-black/60 border border-white/10 text-xs text-white overflow-x-auto leading-relaxed mb-6">Abra o Google Flow no seu navegador integrado (já estou logado na minha conta Google). Gere 3 imagens estáticas de apoio para ilustrar os trechos sobre [TEMA] e anime a primeira em um vídeo de 8 segundos (ou gere pelo Flow Music para economizar créditos). Salve tudo direto na pasta 02-brolls/ com nomes organizados.</pre>
 
       <h3 class="text-xl font-bold text-white mt-8 mb-4">6. Passo 4 — Controlando Premiere Pro e After Effects (MCP + Scripts .jsx)</h3>
       <p class="text-slate-300 leading-relaxed mb-4">Antes, automatizar a Adobe exigia escrever manualmente scripts em <strong>ExtendScript (<code>.jsx</code>)</strong>. Hoje, além de gerar esses scripts sob medida na pasta <code>05-scripts-jsx/</code>, o <strong>MCP (Model Context Protocol)</strong> funciona como uma ponte direta entre o Antigravity e os softwares abertos:</p>
@@ -900,8 +900,8 @@ Vamos criar um vídeo vertical (1080x1920, 60fps, ~45-55s) em estilo Dark Cinema
       </ul>
 
       <h3 class="text-xl font-bold text-white mt-8 mb-4">7. Boas Práticas Para Não Ficar Enrolado no Dia a Dia</h3>
-      <div class="p-5 rounded-2xl bg-amber-500/10 border border-amber-500/30 mb-6">
-        <ul class="list-disc list-inside space-y-2 text-sm text-amber-100">
+      <div class="p-5 rounded-2xl bg-white/5 border border-white/15 mb-6">
+        <ul class="list-disc list-inside space-y-2 text-sm text-white">
           <li><strong>Chat ficou lento ou começou a "viajar"? Abra uma nova conversa!</strong> Como todos os seus arquivos, transcrições e scripts já estão salvos na pasta, basta abrir um novo chat na mesma pasta — o Antigravity lê tudo de novo com a memória limpa e rápida.</li>
           <li><strong>Use um diário de bordo (<code>STATUS.md</code>):</strong> antes de trocar de chat, peça: <em>"Salve o resumo do que já fizemos e o próximo passo em STATUS.md"</em>. No novo chat, diga apenas: <em>"Leia o STATUS.md e continue"</em>.</li>
           <li><strong>Um objetivo por pedido:</strong> faça em etapas curtas (1º transcrever → 2º gerar B-rolls → 3º montar timeline/AE) em vez de pedir tudo de uma vez.</li>
@@ -911,10 +911,10 @@ Vamos criar um vídeo vertical (1080x1920, 60fps, ~45-55s) em estilo Dark Cinema
 
       <h3 class="text-xl font-bold text-white mt-8 mb-4">📚 Próximos Tutoriais Recomendados no Motionflix</h3>
       <ul class="list-disc list-inside space-y-2 text-slate-300">
-        <li><a href="https://motionflix.pro/skills.html#/stack-video-ia-14-repositorios-claude-code-ffmpeg-motion" class="text-indigo-400 hover:underline">Stack Completa de Vídeo com IA: 14 Repositórios Open Source</a></li>
-        <li><a href="https://motionflix.pro/skills.html#/hyperframes-claude-code-17-efeitos" class="text-indigo-400 hover:underline">HyperFrames + IA: 17 Efeitos de Reels Feitos Só com Prompt</a></li>
-        <li><a href="https://motionflix.pro/skills.html#/motion-graphics-3d-claude-code-threejs" class="text-indigo-400 hover:underline">Motion Graphics 3D com Three.js Sem Assinaturas</a></li>
-        <li><a href="https://motionflix.pro/skills.html#/skill-watch-claude-assistir-qualquer-video" class="text-indigo-400 hover:underline">Skill Watch: Faça a IA Assistir Qualquer Vídeo com Minuto Exato</a></li>
+        <li><a href="https://motionflix.pro/skills.html#/stack-video-ia-14-repositorios-claude-code-ffmpeg-motion" class="text-slate-300 hover:underline">Stack Completa de Vídeo com IA: 14 Repositórios Open Source</a></li>
+        <li><a href="https://motionflix.pro/skills.html#/hyperframes-claude-code-17-efeitos" class="text-slate-300 hover:underline">HyperFrames + IA: 17 Efeitos de Reels Feitos Só com Prompt</a></li>
+        <li><a href="https://motionflix.pro/skills.html#/motion-graphics-3d-claude-code-threejs" class="text-slate-300 hover:underline">Motion Graphics 3D com Three.js Sem Assinaturas</a></li>
+        <li><a href="https://motionflix.pro/skills.html#/skill-watch-claude-assistir-qualquer-video" class="text-slate-300 hover:underline">Skill Watch: Faça a IA Assistir Qualquer Vídeo com Minuto Exato</a></li>
       </ul>
     `,
     relatedLinks: [
@@ -931,7 +931,7 @@ Vamos criar um vídeo vertical (1080x1920, 60fps, ~45-55s) em estilo Dark Cinema
     title: "Remotion vs. HyperFrames: O Duelo dos Motores Open-Source de Vídeo por Código — Benchmarks, Tokens, Comunidade, Licenças e Comandos",
     slug: "remotion-vs-hyperframes-duelo-motores-video-codigo-benchmarks-tokens-comunidade-comandos",
     category: "Repositórios Open Source",
-    badgeColor: "from-blue-500 via-cyan-500 to-emerald-500",
+    badgeColor: "from-[#1F1F26] to-[#0E0E12]",
     date: "30 de Novembro de 2026",
     readTime: "11 min de leitura",
     author: "Daniel Souza",
@@ -963,8 +963,8 @@ Vamos criar um vídeo vertical (1080x1920, 60fps, ~45-55s) em estilo Dark Cinema
           <thead>
             <tr class="bg-white/5 text-slate-200 border-b border-white/10">
               <th class="p-3 font-semibold">Critério (Nov/2026)</th>
-              <th class="p-3 font-semibold text-blue-300">Remotion</th>
-              <th class="p-3 font-semibold text-emerald-300">HyperFrames (HeyGen)</th>
+              <th class="p-3 font-semibold text-white">Remotion</th>
+              <th class="p-3 font-semibold text-white">HyperFrames (HeyGen)</th>
             </tr>
           </thead>
           <tbody class="divide-y divide-white/5 text-slate-300">
@@ -976,17 +976,17 @@ Vamos criar um vídeo vertical (1080x1920, 60fps, ~45-55s) em estilo Dark Cinema
             <tr>
               <td class="p-3 font-medium text-white">GitHub Stars (30/11/2026)</td>
               <td class="p-3">~76.700 stars (6.604 forks)</td>
-              <td class="p-3 text-emerald-400 font-semibold">~93.000 stars (8.691 forks)</td>
+              <td class="p-3 text-slate-300 font-semibold">~93.000 stars (8.691 forks)</td>
             </tr>
             <tr>
               <td class="p-3 font-medium text-white">Downloads no npm</td>
-              <td class="p-3 text-blue-300 font-semibold">~2,2M / semana (produção consolidada)</td>
+              <td class="p-3 text-white font-semibold">~2,2M / semana (produção consolidada)</td>
               <td class="p-3">~1,4M / semana (crescimento acelerado)</td>
             </tr>
             <tr>
               <td class="p-3 font-medium text-white">Licença</td>
               <td class="p-3">Remotion License (grátis até 3 pessoas)</td>
-              <td class="p-3 text-emerald-400 font-semibold">Apache 2.0 (grátis para qualquer empresa)</td>
+              <td class="p-3 text-slate-300 font-semibold">Apache 2.0 (grátis para qualquer empresa)</td>
             </tr>
             <tr>
               <td class="p-3 font-medium text-white">Pré-requisitos</td>
@@ -1000,7 +1000,7 @@ Vamos criar um vídeo vertical (1080x1920, 60fps, ~45-55s) em estilo Dark Cinema
             </tr>
             <tr>
               <td class="p-3 font-medium text-white">Render na Nuvem</td>
-              <td class="p-3 text-blue-300 font-semibold">Remotion Lambda (AWS, ultra maduro)</td>
+              <td class="p-3 text-white font-semibold">Remotion Lambda (AWS, ultra maduro)</td>
               <td class="p-3">HeyGen Cloud, AWS Lambda, Cloud Run ou Docker</td>
             </tr>
           </tbody>
@@ -1021,8 +1021,8 @@ Vamos criar um vídeo vertical (1080x1920, 60fps, ~45-55s) em estilo Dark Cinema
           <thead>
             <tr class="bg-white/5 text-slate-200 border-b border-white/10">
               <th class="p-3 font-semibold">Cenário Testado (Nov/2026)</th>
-              <th class="p-3 font-semibold text-blue-300">Remotion (v4.0.543)</th>
-              <th class="p-3 font-semibold text-emerald-300">HyperFrames (v0.9.38–43)</th>
+              <th class="p-3 font-semibold text-white">Remotion (v4.0.543)</th>
+              <th class="p-3 font-semibold text-white">HyperFrames (v0.9.38–43)</th>
               <th class="p-3 font-semibold">Vencedor</th>
             </tr>
           </thead>
@@ -1030,38 +1030,38 @@ Vamos criar um vídeo vertical (1080x1920, 60fps, ~45-55s) em estilo Dark Cinema
             <tr>
               <td class="p-3 font-medium text-white">Setup de projeto novo (Orkas, M4 Max)</td>
               <td class="p-3">1m 34s (338 pacotes)</td>
-              <td class="p-3 text-emerald-400 font-semibold">19,7s (sem npm install local)</td>
-              <td class="p-3 text-emerald-300">HyperFrames (~4,8×)</td>
+              <td class="p-3 text-slate-300 font-semibold">19,7s (sem npm install local)</td>
+              <td class="p-3 text-white">HyperFrames (~4,8×)</td>
             </tr>
             <tr>
               <td class="p-3 font-medium text-white">Espaço em disco por projeto (Orkas)</td>
               <td class="p-3">771 MB a 950 MB por projeto</td>
-              <td class="p-3 text-emerald-400 font-semibold">119 MB (+ 193 MB browser compartilhado)</td>
-              <td class="p-3 text-emerald-300">HyperFrames (~6,5× menor)</td>
+              <td class="p-3 text-slate-300 font-semibold">119 MB (+ 193 MB browser compartilhado)</td>
+              <td class="p-3 text-white">HyperFrames (~6,5× menor)</td>
             </tr>
             <tr>
               <td class="p-3 font-medium text-white">Motion puro 8s 1080p30 — 1º / 2º render</td>
-              <td class="p-3 text-blue-300 font-semibold">4,4s / 2,8s (CRF 18 padrão)</td>
+              <td class="p-3 text-white font-semibold">4,4s / 2,8s (CRF 18 padrão)</td>
               <td class="p-3">14,3s / 7,3s (CRF 16 + cold start npx)</td>
-              <td class="p-3 text-blue-300">Remotion (2,6× a 3,3×)</td>
+              <td class="p-3 text-white">Remotion (2,6× a 3,3×)</td>
             </tr>
             <tr>
               <td class="p-3 font-medium text-white">Footage + Overlays 1080×1920 (StaffOS, 8 vCPUs)</td>
               <td class="p-3">11,2 fps (13,2 fps em chunk 30s)</td>
-              <td class="p-3 text-emerald-400 font-semibold">17,7 fps (23,1 fps em chunk 30s)</td>
-              <td class="p-3 text-emerald-300">HyperFrames (1,3× a 1,75×)</td>
+              <td class="p-3 text-slate-300 font-semibold">17,7 fps (23,1 fps em chunk 30s)</td>
+              <td class="p-3 text-white">HyperFrames (1,3× a 1,75×)</td>
             </tr>
             <tr>
               <td class="p-3 font-medium text-white">Vídeo com Canal Alpha atrás do speaker</td>
               <td class="p-3">6,4 fps (extrai alpha como PNG/frame)</td>
-              <td class="p-3 text-emerald-400 font-semibold">12,7 fps</td>
-              <td class="p-3 text-emerald-300">HyperFrames (~2×)</td>
+              <td class="p-3 text-slate-300 font-semibold">12,7 fps</td>
+              <td class="p-3 text-white">HyperFrames (~2×)</td>
             </tr>
           </tbody>
         </table>
       </div>
 
-      <div class="p-4 rounded-xl bg-indigo-500/10 border border-indigo-500/30 text-sm text-indigo-200 mb-6">
+      <div class="p-4 rounded-xl bg-white/5 border border-white/15 text-sm text-white mb-6">
         <strong>Resumo do render:</strong> para <strong>motion graphics puros e curtos rodando localmente</strong>, o <strong>Remotion</strong> entrega renders mais rápidos (e evita o cold-start do <code>npx</code>). Já quando entra <strong>vídeo real (talking-head / UGC) com legendas, callouts e canal alpha</strong>, o <strong>HyperFrames</strong> vira o jogo. <em>Bônus:</em> aceleradores open-source como <strong>Strobe</strong> e <strong>ultrafast.mov</strong> já estão surgindo para acelerar ambos entre 3× e 11×.
       </div>
 
@@ -1073,30 +1073,30 @@ Vamos criar um vídeo vertical (1080x1920, 60fps, ~45-55s) em estilo Dark Cinema
           <thead>
             <tr class="bg-white/5 text-slate-200 border-b border-white/10">
               <th class="p-3 font-semibold">Métrica com Agente de IA</th>
-              <th class="p-3 font-semibold text-blue-300">Remotion</th>
-              <th class="p-3 font-semibold text-emerald-300">HyperFrames</th>
+              <th class="p-3 font-semibold text-white">Remotion</th>
+              <th class="p-3 font-semibold text-white">HyperFrames</th>
             </tr>
           </thead>
           <tbody class="divide-y divide-white/5 text-slate-300">
             <tr>
               <td class="p-3 font-medium text-white">Tempo de construção (1 promo — teste HeyGen)</td>
               <td class="p-3">12 min 30 s (10 arquivos TS / 1.037 linhas)</td>
-              <td class="p-3 text-emerald-400 font-semibold">11 min 50 s (4 arquivos HTML / 822 linhas)</td>
+              <td class="p-3 text-slate-300 font-semibold">11 min 50 s (4 arquivos HTML / 822 linhas)</td>
             </tr>
             <tr>
               <td class="p-3 font-medium text-white">Volume de código em clipe de 8s (Orkas)</td>
               <td class="p-3">138 linhas (React/TSX)</td>
-              <td class="p-3 text-emerald-400 font-semibold">91 linhas (HTML/CSS/GSAP)</td>
+              <td class="p-3 text-slate-300 font-semibold">91 linhas (HTML/CSS/GSAP)</td>
             </tr>
             <tr>
               <td class="p-3 font-medium text-white">Tokens em peças curtas (5s a 20s)</td>
               <td class="p-3">Moderado (mais boilerplate de React)</td>
-              <td class="p-3 text-emerald-400 font-semibold">Leve vantagem (menos arquivos e zero build)</td>
+              <td class="p-3 text-slate-300 font-semibold">Leve vantagem (menos arquivos e zero build)</td>
             </tr>
             <tr>
               <td class="p-3 font-medium text-white">Tokens em vídeos longos/complexos (1 min+)</td>
-              <td class="p-3 text-blue-300 font-semibold">Mais previsível e econômico (TypeScript trava bugs)</td>
-              <td class="p-3 text-amber-300">Mais "token-hungry" (skills pesadas + loops visuais)</td>
+              <td class="p-3 text-white font-semibold">Mais previsível e econômico (TypeScript trava bugs)</td>
+              <td class="p-3 text-white">Mais "token-hungry" (skills pesadas + loops visuais)</td>
             </tr>
           </tbody>
         </table>
@@ -1109,7 +1109,7 @@ Vamos criar um vídeo vertical (1080x1920, 60fps, ~45-55s) em estilo Dark Cinema
       </ul>
 
       <h3 class="text-xl font-bold text-white mt-8 mb-4">5. A Pegadinha da Licença e Custos (Leia Antes de Escolher para sua Produtora)</h3>
-      <div class="p-5 rounded-2xl bg-amber-500/10 border border-amber-500/30 mb-6 text-sm text-amber-100 space-y-2">
+      <div class="p-5 rounded-2xl bg-white/5 border border-white/15 mb-6 text-sm text-white space-y-2">
         <p><strong>HyperFrames (Apache 2.0):</strong> 100% gratuito para rodar localmente ou no seu próprio servidor/Docker/AWS — seja você freelancer solo ou uma agência com 50 pessoas, sem royalties. Só há custo se você optar pela nuvem da HeyGen (créditos) ou pelo plano Pro do Studio (US$ 25/mês para modelos pagos de vídeo/voz).</p>
         <p><strong>Remotion (Remotion License):</strong> gratuito para <strong>indivíduos, ONGs e empresas de até 3 funcionários</strong>. A partir do <strong>4º funcionário</strong>, exige licença comercial: <strong>Creators</strong> a US$ 25/mês por pessoa que cria vídeos; <strong>Automators</strong> (SaaS, pipelines automáticos ou Player embutido) a US$ 0,01/render com mínimo de US$ 100/mês; ou <strong>Enterprise</strong> a partir de US$ 500/mês.</p>
       </div>
@@ -1122,8 +1122,8 @@ Vamos criar um vídeo vertical (1080x1920, 60fps, ~45-55s) em estilo Dark Cinema
 
       <h3 class="text-xl font-bold text-white mt-8 mb-4">7. Como Instalar e Usar na Prática (Comandos Oficiais)</h3>
 
-      <p class="text-blue-300 font-bold mb-2">🔵 Começando com o Remotion</p>
-      <pre class="p-4 rounded-xl bg-black/60 border border-white/10 text-xs text-sky-300 overflow-x-auto leading-relaxed mb-6"># 1. Crie um novo projeto (abre o assistente de templates)
+      <p class="text-white font-bold mb-2">🔵 Começando com o Remotion</p>
+      <pre class="p-4 rounded-xl bg-black/60 border border-white/10 text-xs text-white overflow-x-auto leading-relaxed mb-6"># 1. Crie um novo projeto (abre o assistente de templates)
 npx create-video@latest
 
 # 2. Entre na pasta do projeto
@@ -1139,8 +1139,8 @@ npx remotion studio
 # 5. Renderize o vídeo final em MP4
 npx remotion render</pre>
 
-      <p class="text-emerald-300 font-bold mb-2">🟢 Começando com o HyperFrames <span class="text-xs font-normal text-slate-400">(requer Node.js 22.19+ e FFmpeg instalados)</span></p>
-      <pre class="p-4 rounded-xl bg-black/60 border border-white/10 text-xs text-emerald-300 overflow-x-auto leading-relaxed mb-6"># 1. Instale as skills oficiais para seu agente de IA (Antigravity, Claude Code, Codex, Cursor)
+      <p class="text-white font-bold mb-2">🟢 Começando com o HyperFrames <span class="text-xs font-normal text-slate-400">(requer Node.js 22.19+ e FFmpeg instalados)</span></p>
+      <pre class="p-4 rounded-xl bg-black/60 border border-white/10 text-xs text-white overflow-x-auto leading-relaxed mb-6"># 1. Instale as skills oficiais para seu agente de IA (Antigravity, Claude Code, Codex, Cursor)
 npx skills add heygen-com/hyperframes
 
 # 2. Crie um projeto novo (rápido e sem node_modules gigante)
@@ -1180,7 +1180,7 @@ claude plugin install hyperframes@hyperframes</pre>
     title: "O Futuro do Editor de Vídeo e do Motion Designer na Era dos Agentes (2026–2027)",
     slug: "futuro-editor-de-video-motion-designer-era-dos-agentes",
     category: "Mercado & Tendências",
-    badgeColor: "from-rose-500 via-fuchsia-500 to-indigo-600",
+    badgeColor: "from-[#1F1F26] to-[#0E0E12]",
     date: "29 de Novembro de 2026",
     readTime: "8 min de leitura",
     author: "Daniel Souza",
@@ -1212,19 +1212,19 @@ claude plugin install hyperframes@hyperframes</pre>
           </thead>
           <tbody class="divide-y divide-white/5 text-slate-300">
             <tr>
-              <td class="p-3 font-medium text-red-300">1. Operador de Timeline</td>
+              <td class="p-3 font-medium text-white">1. Operador de Timeline</td>
               <td class="p-3">Cortes secos, legendas padrão, templates prontos sem direção.</td>
-              <td class="p-3 text-red-400">Em queda: substituído por skills e automação.</td>
+              <td class="p-3 text-slate-300">Em queda: substituído por skills e automação.</td>
             </tr>
             <tr>
-              <td class="p-3 font-medium text-indigo-300">2. Diretor de Ritmo &amp; Gosto (Taste)</td>
+              <td class="p-3 font-medium text-white">2. Diretor de Ritmo &amp; Gosto (Taste)</td>
               <td class="p-3">Gancho dos primeiros 3s, tensão narrativa, sound design, física de curvas no Graph Editor.</td>
-              <td class="p-3 text-emerald-400">Em alta: IA gera opções, mas não tem critério cultural nem intenção.</td>
+              <td class="p-3 text-slate-300">Em alta: IA gera opções, mas não tem critério cultural nem intenção.</td>
             </tr>
             <tr>
-              <td class="p-3 font-medium text-amber-300">3. Arquiteto de Pipeline com IA</td>
+              <td class="p-3 font-medium text-white">3. Arquiteto de Pipeline com IA</td>
               <td class="p-3">Conecta MCP no After Effects, Whisper, FFmpeg, Three.js e modelos de vídeo para escalar entregas.</td>
-              <td class="p-3 text-emerald-400">Altíssima demanda: entrega velocidade de agência operando sozinho.</td>
+              <td class="p-3 text-slate-300">Altíssima demanda: entrega velocidade de agência operando sozinho.</td>
             </tr>
           </tbody>
         </table>
@@ -1233,8 +1233,8 @@ claude plugin install hyperframes@hyperframes</pre>
       <h3 class="text-xl font-bold text-white mt-8 mb-4">💡 O efeito "OpenWorks" no Audiovisual</h3>
       <p class="text-slate-300 leading-relaxed mb-4">Quando a OpenAI lança um programa pagando até US$ 8 mil/mês para implementadores levarem IA a pequenas empresas, ela confirma uma regra de ouro: <strong>ferramentas sozinhas não geram resultado</strong>. Uma marca ou criador não quer comprar "um prompt de Kling ou MAGI-2"; ela quer um sistema confiável que transforme ideias brutas em vídeos consistentes, on-brand e que retenham audiência.</p>
 
-      <div class="p-5 rounded-2xl bg-indigo-500/10 border border-indigo-500/30 my-6">
-        <h4 class="text-base font-bold text-indigo-300 mb-2">🛡️ 4 Pilares para se Blindar em 2027</h4>
+      <div class="p-5 rounded-2xl bg-white/5 border border-white/15 my-6">
+        <h4 class="text-base font-bold text-white mb-2">🛡️ 4 Pilares para se Blindar em 2027</h4>
         <ul class="list-disc list-inside space-y-2 text-sm text-slate-300">
           <li><strong>Refine seu repertório visual (Taste):</strong> estude referências reais de cinema, tipografia e ritmo — é isso que diferencia uma cena genérica de IA de uma peça memorável.</li>
           <li><strong>Domine física de movimento:</strong> entender antecipação, overshoot, easing exponencial e micro-interações permite dirigir tanto o After Effects quanto agentes de código (HyperFrames/Three.js).</li>
@@ -1254,7 +1254,7 @@ claude plugin install hyperframes@hyperframes</pre>
     title: "Claude Duet Chega ao Brasil: O Agente Proativo que Trabalha Mesmo Com o App Fechado",
     slug: "claude-duet-chega-ao-brasil-agente-proativo-anthropic",
     category: "Inteligência Artificial",
-    badgeColor: "from-violet-500 to-purple-600",
+    badgeColor: "from-[#1F1F26] to-[#0E0E12]",
     date: "29 de Novembro de 2026",
     readTime: "6 min de leitura",
     author: "Redação Motionflix",
@@ -1279,7 +1279,7 @@ claude plugin install hyperframes@hyperframes</pre>
         <li><strong>Ponto de atenção:</strong> por ainda estar em <em>research preview</em>, a própria Anthropic alerta que o agente pode interpretar mal a urgência de uma thread e ainda não oferece visualização ao vivo do navegador em nuvem.</li>
       </ul>
 
-      <div class="p-4 rounded-xl bg-purple-500/10 border border-purple-500/30 text-sm text-purple-200">
+      <div class="p-4 rounded-xl bg-white/5 border border-white/15 text-sm text-white">
         <strong>Para criadores e estúdios:</strong> o Duet brilha na triagem matinal de briefings, cobranças de clientes e acompanhamento de aprovações — liberando seu foco criativo para a edição e o design.
       </div>
     `,
@@ -1294,7 +1294,7 @@ claude plugin install hyperframes@hyperframes</pre>
     title: "MAGI-2 (Sand AI) vs. Seedance 2.5: Vídeo de 30 Segundos com Som Nativo 7,5x Mais Barato",
     slug: "magi-2-sand-ai-vs-seedance-2-5-benchmark-preco",
     category: "Inteligência Artificial",
-    badgeColor: "from-cyan-500 to-blue-600",
+    badgeColor: "from-[#1F1F26] to-[#0E0E12]",
     date: "29 de Novembro de 2026",
     readTime: "7 min de leitura",
     author: "Redação Motionflix",
@@ -1323,33 +1323,33 @@ claude plugin install hyperframes@hyperframes</pre>
           <tbody class="divide-y divide-white/5 text-slate-300">
             <tr>
               <td class="p-3 font-medium text-slate-400">Preço por segundo (1080p)</td>
-              <td class="p-3 text-emerald-400 font-bold">US$ 0,08 / seg</td>
-              <td class="p-3 text-amber-300">US$ 0,597 / seg</td>
+              <td class="p-3 text-slate-300 font-bold">US$ 0,08 / seg</td>
+              <td class="p-3 text-white">US$ 0,597 / seg</td>
             </tr>
             <tr>
               <td class="p-3 font-medium text-slate-400">Clipe de 8 segundos (1080p)</td>
-              <td class="p-3 text-emerald-400 font-bold">US$ 0,64</td>
+              <td class="p-3 text-slate-300 font-bold">US$ 0,64</td>
               <td class="p-3">US$ 4,80 (7,5x mais caro)</td>
             </tr>
             <tr>
               <td class="p-3 font-medium text-slate-400">Clipe de 30 segundos (1080p)</td>
-              <td class="p-3 text-emerald-400 font-bold">US$ 2,40</td>
+              <td class="p-3 text-slate-300 font-bold">US$ 2,40</td>
               <td class="p-3">~US$ 17,94</td>
             </tr>
             <tr>
               <td class="p-3 font-medium text-slate-400">Resolução máxima</td>
               <td class="p-3">1080p fixo</td>
-              <td class="p-3 text-emerald-400">Até 4K (via BytePlus / OpenArt)</td>
+              <td class="p-3 text-slate-300">Até 4K (via BytePlus / OpenArt)</td>
             </tr>
             <tr>
               <td class="p-3 font-medium text-slate-400">Referências (Ref-to-Video)</td>
               <td class="p-3">Até 20 arquivos (10 imgs, 5 vídeos, 5 áudios)</td>
-              <td class="p-3 text-emerald-400">Até 50 arquivos + extensão de clipe</td>
+              <td class="p-3 text-slate-300">Até 50 arquivos + extensão de clipe</td>
             </tr>
             <tr>
               <td class="p-3 font-medium text-slate-400">Tempo médio (8s @ 1080p)</td>
               <td class="p-3">~5m00s</td>
-              <td class="p-3 text-emerald-400">~3m21s</td>
+              <td class="p-3 text-slate-300">~3m21s</td>
             </tr>
           </tbody>
         </table>
@@ -1369,7 +1369,7 @@ claude plugin install hyperframes@hyperframes</pre>
     title: "Claude Apps: Como Transformar Qualquer Artifact em Aplicativo Nativo no Mac e Windows",
     slug: "claude-apps-transformar-artifacts-em-apps-nativos-mac-windows",
     category: "Workflows & Ferramentas",
-    badgeColor: "from-indigo-500 to-cyan-500",
+    badgeColor: "from-[#1F1F26] to-[#0E0E12]",
     date: "29 de Novembro de 2026",
     readTime: "5 min de leitura",
     author: "Redação Motionflix",
@@ -1394,7 +1394,7 @@ claude plugin install hyperframes@hyperframes</pre>
         <li><strong class="text-white">Banco Local de Prompts de Vídeo IA:</strong> organize suas estruturas de câmera, lentes e iluminação para Kling, MAGI-2 e Runway em um app sempre aberto ao lado da timeline.</li>
       </ol>
 
-      <div class="p-4 rounded-xl bg-amber-500/10 border border-amber-500/30 text-sm text-amber-200">
+      <div class="p-4 rounded-xl bg-white/5 border border-white/15 text-sm text-white">
         <strong>Detalhe importante:</strong> os Claude Apps instalados continuam usando os limites de consumo do seu plano Claude (Free, Pro, Max ou Ultra) sempre que chamam o modelo por dentro do aplicativo.
       </div>
     `,
@@ -1409,7 +1409,7 @@ claude plugin install hyperframes@hyperframes</pre>
     title: "OpenAI OpenWorks: Por Que a OpenAI Está Pagando Até US$ 8 Mil/Mês Para Implementadores de IA",
     slug: "openai-openworks-paga-8-mil-por-mes-implementadores-ia",
     category: "Mercado & Tendências",
-    badgeColor: "from-emerald-500 to-teal-600",
+    badgeColor: "from-[#1F1F26] to-[#0E0E12]",
     date: "29 de Novembro de 2026",
     readTime: "6 min de leitura",
     author: "Redação Motionflix",
@@ -1441,7 +1441,7 @@ claude plugin install hyperframes@hyperframes</pre>
     title: "A Reviravolta na NVIDIA: Jensen Huang Volta ao Cargo de CEO 11 Dias Após Renunciar",
     slug: "reviravolta-nvidia-jensen-huang-volta-ceo-11-dias",
     category: "Mercado & Tendências",
-    badgeColor: "from-lime-500 to-emerald-600",
+    badgeColor: "from-[#1F1F26] to-[#0E0E12]",
     date: "29 de Novembro de 2026",
     readTime: "5 min de leitura",
     author: "Redação Motionflix",
@@ -1473,7 +1473,7 @@ claude plugin install hyperframes@hyperframes</pre>
     title: "Adobe MAX 2026: O 'USB-C da IA' chega à Creative Cloud com MCP no After Effects, Premiere, Photoshop e Hub Multi-Modelo",
     slug: "adobe-max-2026-mcp-creative-cloud-after-effects",
     category: "Workflows & Ferramentas",
-    badgeColor: "from-amber-500 via-orange-500 to-red-600",
+    badgeColor: "from-[#1F1F26] to-[#0E0E12]",
     date: "11 de Novembro de 2026",
     readTime: "8 min de leitura",
     author: "Redação Motionflix",
@@ -1504,23 +1504,23 @@ claude plugin install hyperframes@hyperframes</pre>
           <tbody class="divide-y divide-white/5 text-slate-300">
             <tr>
               <td class="p-3 font-medium text-slate-400">Comunicação</td>
-              <td class="p-3 text-red-300/80">Scripts JSX frágeis, painéis CEP pesados ou pontes manuais de socket.</td>
-              <td class="p-3 text-emerald-400">Protocolo JSON-RPC direto, leve e nativo suportado pela máquina.</td>
+              <td class="p-3 text-white">Scripts JSX frágeis, painéis CEP pesados ou pontes manuais de socket.</td>
+              <td class="p-3 text-slate-300">Protocolo JSON-RPC direto, leve e nativo suportado pela máquina.</td>
             </tr>
             <tr>
               <td class="p-3 font-medium text-slate-400">Visão da Cena</td>
-              <td class="p-3 text-red-300/80">Cega: o usuário precisava digitar manualmente nomes de camadas e propriedades.</td>
-              <td class="p-3 text-emerald-400">Contextual: o agente inspeciona nomes de layers, timecodes, parenting e expressões.</td>
+              <td class="p-3 text-white">Cega: o usuário precisava digitar manualmente nomes de camadas e propriedades.</td>
+              <td class="p-3 text-slate-300">Contextual: o agente inspeciona nomes de layers, timecodes, parenting e expressões.</td>
             </tr>
             <tr>
               <td class="p-3 font-medium text-slate-400">Controle de Erro</td>
-              <td class="p-3 text-red-300/80">Se o script travasse, o After Effects congelava ou corrompia o projeto.</td>
-              <td class="p-3 text-emerald-400">Operações atômicas agrupadas em Undo Groups: um único <code>Ctrl+Z</code> reverte tudo.</td>
+              <td class="p-3 text-white">Se o script travasse, o After Effects congelava ou corrompia o projeto.</td>
+              <td class="p-3 text-slate-300">Operações atômicas agrupadas em Undo Groups: um único <code>Ctrl+Z</code> reverte tudo.</td>
             </tr>
             <tr>
               <td class="p-3 font-medium text-slate-400">Feedback Visual</td>
-              <td class="p-3 text-red-300/80">Nenhum. A IA não sabia se o resultado gráfico ficou esteticamente agradável.</td>
-              <td class="p-3 text-emerald-400">Render de frame único via IPC: o agente "olha" para o frame gerado e faz ajustes finos.</td>
+              <td class="p-3 text-white">Nenhum. A IA não sabia se o resultado gráfico ficou esteticamente agradável.</td>
+              <td class="p-3 text-slate-300">Render de frame único via IPC: o agente "olha" para o frame gerado e faz ajustes finos.</td>
             </tr>
           </tbody>
         </table>
@@ -1559,20 +1559,20 @@ claude plugin install hyperframes@hyperframes</pre>
 
       <h3 class="text-xl font-bold text-white mt-8 mb-4">🎨 O Ecossistema MCP nos 4 Pilares da Creative Cloud</h3>
       <div class="grid grid-cols-1 md:grid-cols-2 gap-4 my-6">
-        <div class="p-5 rounded-xl bg-slate-900/70 border border-amber-500/20">
-          <h4 class="font-bold text-amber-400 mb-2">🎬 After Effects</h4>
+        <div class="p-5 rounded-xl bg-slate-900/70 border border-white/15">
+          <h4 class="font-bold text-slate-300 mb-2">🎬 After Effects</h4>
           <p class="text-xs text-slate-300 leading-relaxed">Criação automatizada de shape layers, text animators, rigging básico, aplicação de efeitos visuais e manipulação de curvas de velocidade no Graph Editor.</p>
         </div>
-        <div class="p-5 rounded-xl bg-slate-900/70 border border-orange-500/20">
-          <h4 class="font-bold text-orange-400 mb-2">🎞️ Premiere Pro</h4>
+        <div class="p-5 rounded-xl bg-slate-900/70 border border-white/15">
+          <h4 class="font-bold text-slate-300 mb-2">🎞️ Premiere Pro</h4>
           <p class="text-xs text-slate-300 leading-relaxed">Montagem de cortes brutos por comando de voz, organização inteligente de bins, sincronização multicâmera e uso da nova ferramenta <em>Generative Media</em> para SFX e soundscapes.</p>
         </div>
-        <div class="p-5 rounded-xl bg-slate-900/70 border border-blue-500/20">
-          <h4 class="font-bold text-blue-400 mb-2">🖼️ Photoshop</h4>
+        <div class="p-5 rounded-xl bg-slate-900/70 border border-white/15">
+          <h4 class="font-bold text-slate-300 mb-2">🖼️ Photoshop</h4>
           <p class="text-xs text-slate-300 leading-relaxed">Edição não-destrutiva de arquivos PSD: o agente cria camadas de ajuste, máscaras de recorte, iluminação direcional (Generative Relight) sem nunca achatar o arquivo.</p>
         </div>
-        <div class="p-5 rounded-xl bg-slate-900/70 border border-yellow-500/20">
-          <h4 class="font-bold text-yellow-400 mb-2">📐 Illustrator</h4>
+        <div class="p-5 rounded-xl bg-slate-900/70 border border-white/15">
+          <h4 class="font-bold text-slate-300 mb-2">📐 Illustrator</h4>
           <p class="text-xs text-slate-300 leading-relaxed">Manipulação programática de caminhos vetoriais (paths), alinhamento de grids matemáticos, tradução de pranchetas em dezenas de idiomas e exportação em lote.</p>
         </div>
       </div>
@@ -1582,7 +1582,7 @@ claude plugin install hyperframes@hyperframes</pre>
       
       <p class="text-slate-300 leading-relaxed mb-4">Com ferramentas como o <strong>Claude Desktop, Cursor ou Antigravity</strong>, a configuração é feita adicionando o servidor local ao seu arquivo JSON de configuração:</p>
 
-      <pre class="bg-black/70 p-4 rounded-xl border border-slate-800 text-xs text-orange-400 font-mono overflow-x-auto mb-6">
+      <pre class="bg-black/70 p-4 rounded-xl border border-slate-800 text-xs text-slate-300 font-mono overflow-x-auto mb-6">
 // Exemplo de configuração de MCP no Claude Desktop ou Antigravity:
 {
   "mcpServers": {
@@ -1598,7 +1598,7 @@ claude plugin install hyperframes@hyperframes</pre>
 }
       </pre>
 
-      <div class="p-4 rounded-xl bg-gradient-to-r from-orange-500/10 to-amber-500/10 border border-orange-500/30 text-orange-200 my-6">
+      <div class="p-4 rounded-xl bg-white/5 border border-white/15 text-white my-6">
         <strong>💡 A Mudança de Papel:</strong> O motion designer não está sendo substituído; ele está sendo promovido. O trabalho braçal de caçar keyframes perdidos, converter formatos de tela e renomear dezenas de camadas passa para os agentes. O talento humano agora foca onde sempre deveria ter estado: na <strong>direção de arte, ritmo, narrativa visual e sensibilidade estética</strong>.
       </div>
     `,
@@ -1616,7 +1616,7 @@ claude plugin install hyperframes@hyperframes</pre>
     title: "Kling AI vs Runway Gen-3: Como a IA Generativa está revolucionando comerciais de Motion Design",
     slug: "kling-vs-runway-gen3-motion-design",
     category: "Inteligência Artificial",
-    badgeColor: "from-purple-500 to-indigo-600",
+    badgeColor: "from-[#1F1F26] to-[#0E0E12]",
     date: "11 de Novembro de 2026",
     readTime: "4 min de leitura",
     author: "Daniel Souza",
@@ -1643,7 +1643,7 @@ claude plugin install hyperframes@hyperframes</pre>
         <li><strong>Etapa 3:</strong> Composição de texto, logos vetoriais e animações UI com controle milimétrico de curvas (Graph Editor).</li>
       </ul>
       
-      <div class="p-4 rounded-xl bg-purple-500/10 border border-purple-500/20 text-purple-200 my-6">
+      <div class="p-4 rounded-xl bg-white/5 border border-white/15 text-white my-6">
         <strong>💡 Insight Prático:</strong> Ao solicitar gerações para motion, utilize prompts com termos técnicos de cinema como <em>"cinematic 24fps, shallow depth of field, anamorphic flare, smooth gimbal roll"</em> para facilitar a pós-produção.
       </div>
     `,
@@ -1658,7 +1658,7 @@ claude plugin install hyperframes@hyperframes</pre>
     title: "Remotion: Criando vídeos e animações de Motion através de código React e TypeScript",
     slug: "remotion-video-em-codigo-react",
     category: "Repositórios Open Source",
-    badgeColor: "from-emerald-500 to-teal-600",
+    badgeColor: "from-[#1F1F26] to-[#0E0E12]",
     date: "10 de Novembro de 2026",
     readTime: "5 min de leitura",
     author: "Daniel Souza",
@@ -1680,7 +1680,7 @@ claude plugin install hyperframes@hyperframes</pre>
       <h3 class="text-xl font-bold text-white mt-8 mb-4">Código e Física de Movimento</h3>
       <p class="text-slate-300 leading-relaxed mb-4">O Remotion possui funções nativas como <code>spring()</code> e <code>interpolate()</code> que simulam a mesma suavidade do Graph Editor do After Effects:</p>
       
-      <pre class="bg-black/70 p-4 rounded-xl border border-slate-800 text-xs text-emerald-400 font-mono overflow-x-auto mb-6">
+      <pre class="bg-black/70 p-4 rounded-xl border border-slate-800 text-xs text-slate-300 font-mono overflow-x-auto mb-6">
 const frame = useCurrentFrame();
 const { fps } = useVideoConfig();
 
@@ -1691,7 +1691,7 @@ const scale = spring({
 });
       </pre>
       
-      <div class="p-4 rounded-xl bg-emerald-500/10 border border-emerald-500/20 text-emerald-200 my-6">
+      <div class="p-4 rounded-xl bg-white/5 border border-white/15 text-white my-6">
         <strong>⚡ Repositório GitHub:</strong> O projeto é 100% open-source com mais de 20k estrelas no GitHub. Excelente para quem quer aprender motion programático.
       </div>
     `,
@@ -1706,7 +1706,7 @@ const scale = spring({
     title: "A Revolução do 3D Web Interativo: Spline 3D + Shaders no Motion Design Moderno",
     slug: "spline-3d-shaders-motion-moderno",
     category: "Workflows & Ferramentas",
-    badgeColor: "from-cyan-500 to-blue-600",
+    badgeColor: "from-[#1F1F26] to-[#0E0E12]",
     date: "09 de Novembro de 2026",
     readTime: "3 min de leitura",
     author: "Daniel Souza",
@@ -1725,7 +1725,7 @@ const scale = spring({
       <h3 class="text-xl font-bold text-white mt-8 mb-4">O que tornou o Spline tão popular?</h3>
       <p class="text-slate-300 leading-relaxed mb-4">Diferente do Blender ou Cinema 4D, onde você precisa esperar horas de render com Octane ou Cycles, o Spline renderiza com shaders nativos do navegador. Você cria materiais de vidro (glassmorphism), metal cromado e luzes volumétricas que rodam a 60fps no celular do usuário.</p>
       
-      <div class="p-4 rounded-xl bg-cyan-500/10 border border-cyan-500/20 text-cyan-200 my-6">
+      <div class="p-4 rounded-xl bg-white/5 border border-white/15 text-white my-6">
         <strong>🎯 Dica de Estudo:</strong> Pratique criar interações em que o objeto 3D gira conforme o cursor do usuário se desloca pela tela. Isso gera uma retenção de atenção 3x maior em sites de produtos tech.
       </div>
     `,
@@ -1740,7 +1740,7 @@ const scale = spring({
     title: "O Retorno da Tipografia Suíça e Kinetic Type em Campanhas Digitais de 2026",
     slug: "tipografia-suica-kinetic-type-2026",
     category: "Mercado & Tendências",
-    badgeColor: "from-amber-500 to-rose-600",
+    badgeColor: "from-[#1F1F26] to-[#0E0E12]",
     date: "08 de Novembro de 2026",
     readTime: "4 min de leitura",
     author: "Daniel Souza",
@@ -1773,7 +1773,7 @@ const scale = spring({
     title: "Theatre.js: A biblioteca de animação JavaScript que traz a timeline do After Effects para o navegador",
     slug: "theatre-js-timeline-motion-no-navegador",
     category: "Repositórios Open Source",
-    badgeColor: "from-blue-500 to-indigo-600",
+    badgeColor: "from-[#1F1F26] to-[#0E0E12]",
     date: "07 de Novembro de 2026",
     readTime: "4 min de leitura",
     author: "Daniel Souza",
@@ -1803,7 +1803,7 @@ const scale = spring({
     title: "ComfyUI para Animadores: Construindo fluxos de IA controláveis sem loteria de prompts",
     slug: "comfyui-para-motion-designers",
     category: "Inteligência Artificial",
-    badgeColor: "from-rose-500 to-amber-600",
+    badgeColor: "from-[#1F1F26] to-[#0E0E12]",
     date: "06 de Novembro de 2026",
     readTime: "5 min de leitura",
     author: "Daniel Souza",

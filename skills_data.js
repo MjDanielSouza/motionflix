@@ -16,7 +16,7 @@
  *   duration: "40 min",                         // tempo para executar o tutorial
  *   date: "29 de novembro de 2026",
  *   icon: "🎬",                                 // emoji da capa
- *   accent: "from-emerald-500 to-cyan-500",     // gradiente Tailwind da capa
+ *   accent: "from-[#1F1F26] to-[#0E0E12]",     // gradiente Tailwind da capa
  *   coverImage: "",                             // opcional (URL). Vazio = capa em gradiente
  *   author / authorAvatar / authorInstagram,    // segue a Regra de Autoria do AGENTS.md
  *   source: {                                   // crédito obrigatório do post original
@@ -46,7 +46,7 @@ const DEFAULT_SKILL_TUTORIALS = [
     duration: "35 min",
     date: "2 de dezembro de 2026",
     icon: "⚙️",
-    accent: "from-emerald-500 via-teal-500 to-cyan-500",
+    accent: "from-[#1F1F26] to-[#0E0E12]",
     coverImage: "assets/capa-pipeline-edicao-claude-code.webp",
     author: "Daniel Souza",
     authorAvatar: "assets/daniel_souza.jpg",
@@ -221,7 +221,7 @@ Crie um componente de legenda vertical (1080x1920, 30 fps) que:
     duration: "25 min",
     date: "2 de dezembro de 2026",
     icon: "🐦‍⬛",
-    accent: "from-sky-500 via-blue-600 to-indigo-700",
+    accent: "from-[#1F1F26] to-[#0E0E12]",
     coverImage: "assets/capa-craft-anything-claude-code.webp",
     author: "Daniel Souza",
     authorAvatar: "assets/daniel_souza.jpg",
@@ -379,7 +379,7 @@ Crie um componente de legenda vertical (1080x1920, 30 fps) que:
     duration: "60 min",
     date: "30 de novembro de 2026",
     icon: "🗞️",
-    accent: "from-amber-400 via-yellow-500 to-orange-600",
+    accent: "from-[#1F1F26] to-[#0E0E12]",
     coverImage: "assets/capa-remotion-estilo-vox.webp",
     author: "Daniel Souza",
     authorAvatar: "assets/daniel_souza.jpg",
@@ -611,7 +611,7 @@ Crie um componente de legenda vertical (1080x1920, 30 fps) que:
     duration: "15 min",
     date: "29 de novembro de 2026",
     icon: "👁️",
-    accent: "from-orange-500 via-amber-500 to-rose-500",
+    accent: "from-[#1F1F26] to-[#0E0E12]",
     coverImage: "",
     author: "Daniel Souza",
     authorAvatar: "assets/daniel_souza.jpg",
@@ -713,7 +713,7 @@ Crie um componente de legenda vertical (1080x1920, 30 fps) que:
     duration: "20 min",
     date: "29 de novembro de 2026",
     icon: "⚡",
-    accent: "from-emerald-500 via-teal-500 to-sky-600",
+    accent: "from-[#1F1F26] to-[#0E0E12]",
     coverImage: "",
     author: "Daniel Souza",
     authorAvatar: "assets/daniel_souza.jpg",
@@ -815,7 +815,7 @@ Crie um componente de legenda vertical (1080x1920, 30 fps) que:
     duration: "10 min",
     date: "29 de novembro de 2026",
     icon: "🗣️",
-    accent: "from-indigo-500 via-purple-500 to-pink-500",
+    accent: "from-[#1F1F26] to-[#0E0E12]",
     coverImage: "",
     author: "Daniel Souza",
     authorAvatar: "assets/daniel_souza.jpg",
@@ -900,7 +900,7 @@ Crie um componente de legenda vertical (1080x1920, 30 fps) que:
     duration: "35 min",
     date: "29 de novembro de 2026",
     icon: "🧊",
-    accent: "from-cyan-500 via-blue-500 to-indigo-600",
+    accent: "from-[#1F1F26] to-[#0E0E12]",
     coverImage: "",
     author: "Redação Motionflix",
     source: {
@@ -1040,7 +1040,7 @@ Crie um componente de legenda vertical (1080x1920, 30 fps) que:
     duration: "60 min",
     date: "29 de novembro de 2026",
     icon: "🎞️",
-    accent: "from-amber-500 via-orange-500 to-rose-600",
+    accent: "from-[#1F1F26] to-[#0E0E12]",
     coverImage: "",
     author: "Redação Motionflix",
     source: {
@@ -1167,7 +1167,7 @@ Crie um componente de legenda vertical (1080x1920, 30 fps) que:
     duration: "15 min",
     date: "29 de novembro de 2026",
     icon: "🎬",
-    accent: "from-violet-500 to-fuchsia-600",
+    accent: "from-[#1F1F26] to-[#0E0E12]",
     coverImage: "",
     author: "Redação Motionflix",
     source: {
@@ -1413,7 +1413,7 @@ Crie um componente de legenda vertical (1080x1920, 30 fps) que:
     duration: "45 min",
     date: "29 de novembro de 2026",
     icon: "🎬",
-    accent: "from-emerald-500 via-teal-500 to-cyan-500",
+    accent: "from-[#1F1F26] to-[#0E0E12]",
     coverImage: "",
     author: "Daniel Souza",
     authorAvatar: "assets/daniel_souza.jpg",

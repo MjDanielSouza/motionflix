@@ -15,12 +15,12 @@
   var basePath = '';
 
   var KIND_META = {
-    referencia: { label: 'Referência', cls: 'bg-brand-red/20 text-rose-200 border-brand-red/40' },
-    estilo: { label: 'Estilo', cls: 'bg-amber-500/20 text-amber-200 border-amber-400/40' },
-    criador: { label: 'Criador', cls: 'bg-sky-500/20 text-sky-200 border-sky-400/40' },
-    radar: { label: 'IA News', cls: 'bg-indigo-500/25 text-indigo-100 border-indigo-400/45' },
-    aprender: { label: 'Tutorial', cls: 'bg-emerald-500/20 text-emerald-200 border-emerald-400/40' },
-    ferramenta: { label: 'Ferramenta', cls: 'bg-teal-500/20 text-teal-200 border-teal-400/40' }
+    referencia: { label: 'Referência', cls: 'bg-brand-red/20 text-slate-200 border-brand-red/40' },
+    estilo: { label: 'Estilo', cls: 'bg-white/5 text-slate-200 border-white/15' },
+    criador: { label: 'Criador', cls: 'bg-white/5 text-slate-200 border-white/15' },
+    radar: { label: 'IA News', cls: 'bg-white/5 text-slate-200 border-white/15' },
+    aprender: { label: 'Tutorial', cls: 'bg-white/5 text-slate-200 border-white/15' },
+    ferramenta: { label: 'Ferramenta', cls: 'bg-white/5 text-slate-200 border-white/15' }
   };
 
   function normalize(str) {
@@ -79,15 +79,15 @@
       '  <div class="p-4 border-b border-white/10 space-y-3">',
       '    <div class="flex items-center justify-between gap-2">',
       '      <h2 id="mf-gs-title" class="text-[13px] font-bold uppercase tracking-wider text-slate-200 flex items-center gap-2">',
-      '        <i class="ph ph-magnifying-glass text-[16px] text-indigo-300" aria-hidden="true"></i>',
+      '        <i class="ph ph-magnifying-glass text-[16px] text-slate-300" aria-hidden="true"></i>',
       '        <span>Busca Global · Motionflix</span>',
-      '        <span id="mf-gs-total-badge" class="px-2 py-0.5 rounded bg-indigo-500/20 text-indigo-200 border border-indigo-400/35 text-[13px] font-semibold mf-tabular">…</span>',
+      '        <span id="mf-gs-total-badge" class="px-2 py-0.5 rounded bg-white/5 text-slate-200 border border-white/15 text-[13px] font-semibold mf-tabular">…</span>',
       '      </h2>',
       '      <button type="button" id="mf-gs-close" aria-label="Fechar busca global" class="px-2.5 py-1 rounded-lg bg-white/5 hover:bg-white/15 text-slate-200 hover:text-white text-[13px] font-semibold inline-flex items-center gap-1"><span>Esc</span><i class="ph ph-x text-[14px]" aria-hidden="true"></i></button>',
       '    </div>',
       '    <div class="relative flex items-center">',
       '      <i class="ph ph-magnifying-glass text-[16px] text-slate-300 absolute left-3.5 pointer-events-none" aria-hidden="true"></i>',
-      '      <input type="search" id="mf-gs-input" autocomplete="off" placeholder="Busque referências, estilos, criadores, IA News ou ferramentas..." aria-label="Termo de busca global" class="w-full pl-10 pr-4 py-3 rounded-xl bg-[#050507] border border-[#1F1F26] focus:border-sky-400 text-sm text-white placeholder-slate-300 focus:outline-none">',
+      '      <input type="search" id="mf-gs-input" autocomplete="off" placeholder="Busque referências, estilos, criadores, IA News ou ferramentas..." aria-label="Termo de busca global" class="w-full pl-10 pr-4 py-3 rounded-xl bg-[#050507] border border-[#1F1F26] focus:border-white/40 text-sm text-white placeholder-slate-300 focus:outline-none">',
       '    </div>',
       '    <div id="mf-gs-tabs" class="flex items-center gap-1.5 overflow-x-auto pb-0.5 text-[13px]">',
       '      <button type="button" data-gs-kind="todos" class="mf-gs-tab px-3 py-1 rounded-full bg-brand-red text-white font-bold whitespace-nowrap">Todos</button>',
@@ -172,7 +172,7 @@
       var idx = parseInt(el.getAttribute('data-gs-idx'), 10);
       var on = idx === selectedIdx;
       el.classList.toggle('bg-white/10', on);
-      el.classList.toggle('border-sky-400/60', on);
+      el.classList.toggle('border-white/40', on);
       el.setAttribute('aria-selected', on ? 'true' : 'false');
       if (on) el.scrollIntoView({ block: 'nearest' });
     });
@@ -252,7 +252,7 @@
       var meta = KIND_META[item.kind] || { label: item.kind, cls: 'bg-white/10 text-slate-200 border-white/20' };
       var href = resolveUrl(item.url);
       return (
-        '<a href="' + escHtml(href) + '" data-gs-idx="' + idx + '" role="option" aria-selected="' + (idx === selectedIdx ? 'true' : 'false') + '" class="block p-3 rounded-xl border border-white/5 hover:bg-white/10 hover:border-white/20 transition-colors ' + (idx === selectedIdx ? 'bg-white/10 border-sky-400/60' : 'bg-[#050507]/60') + '">' +
+        '<a href="' + escHtml(href) + '" data-gs-idx="' + idx + '" role="option" aria-selected="' + (idx === selectedIdx ? 'true' : 'false') + '" class="block p-3 rounded-xl border border-white/5 hover:bg-white/10 hover:border-white/20 transition-colors ' + (idx === selectedIdx ? 'bg-white/10 border-white/40' : 'bg-[#050507]/60') + '">' +
         '  <div class="flex items-start justify-between gap-2">' +
         '    <div class="min-w-0">' +
         '      <div class="text-sm font-bold text-white line-clamp-1">' + escHtml(item.title) + '</div>' +

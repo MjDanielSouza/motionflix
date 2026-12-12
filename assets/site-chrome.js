@@ -432,7 +432,7 @@
 
     var newMenuBannerHtml = newMenu
       ? `
-        <div id="mf-new-menu-banner" class="bg-sky-950/95 border-b border-sky-500/40 px-3 sm:px-6 py-1.5 text-[13px] text-sky-100">
+        <div id="mf-new-menu-banner" class="bg-[#15151B] border-b border-white/15 px-3 sm:px-6 py-1.5 text-[13px] text-slate-200">
           <div class="max-w-[1720px] mx-auto flex flex-wrap items-center justify-between gap-2">
             <span><strong>Modo Teste (?menu=novo):</strong> navegação enxuta em 4 itens (Explorar, Criadores, Aprender, IA News).</span>
             <a href="${getExitNewMenuUrl()}" class="px-2.5 py-0.5 rounded-full bg-white/10 hover:bg-white/20 text-white font-semibold text-[13px]">Voltar ao menu padrão</a>
@@ -443,14 +443,14 @@
 
     var protocolBannerHtml = opts.showProtocolBanner
       ? `
-        <div id="file-protocol-banner" class="hidden bg-gradient-to-r from-amber-950 via-rose-950 to-amber-950 border-b border-amber-600/40 px-3 sm:px-6 py-2 text-[13px] text-amber-100">
+        <div id="file-protocol-banner" class="hidden bg-gradient-to-r from-[#1F1F26] to-[#0E0E12] border-b border-white/15 px-3 sm:px-6 py-2 text-[13px] text-slate-200">
           <div class="max-w-[1720px] mx-auto flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2">
             <div class="flex items-center gap-2">
               <i class="ph ph-warning text-[18px] shrink-0" aria-hidden="true"></i>
-              <span><strong>Como evitar o "Erro 153" do YouTube:</strong> O YouTube bloqueia vídeos em arquivos locais (<code class="bg-black/40 px-1 py-0.5 rounded text-amber-200">file:///</code>). Para assistir sem esse erro, abra o arquivo <strong>INICIAR_MOTIONFLIX.bat</strong> na pasta.</span>
+              <span><strong>Como evitar o "Erro 153" do YouTube:</strong> O YouTube bloqueia vídeos em arquivos locais (<code class="bg-black/40 px-1 py-0.5 rounded text-slate-200">file:///</code>). Para assistir sem esse erro, abra o arquivo <strong>INICIAR_MOTIONFLIX.bat</strong> na pasta.</span>
             </div>
             <div class="flex items-center gap-2 shrink-0">
-              <button type="button" onclick="dismissProtocolBanner()" class="text-amber-200 hover:text-white px-3 py-1.5 rounded bg-white/10 text-[13px] font-semibold whitespace-nowrap">Dispensar</button>
+              <button type="button" onclick="dismissProtocolBanner()" class="text-slate-200 hover:text-white px-3 py-1.5 rounded bg-white/10 text-[13px] font-semibold whitespace-nowrap">Dispensar</button>
             </div>
           </div>
         </div>
@@ -490,7 +490,7 @@
 
     var shareBtnHtml = opts.showShareButton
       ? `
-        <button type="button" onclick="shareArticle()" class="inline-flex items-center gap-2 px-3 sm:px-3.5 min-h-[40px] rounded-full bg-indigo-600/20 hover:bg-indigo-600 text-indigo-100 hover:text-white border border-indigo-400/40 text-[13px] font-semibold transition-colors" aria-label="Compartilhar esta matéria">
+        <button type="button" onclick="shareArticle()" class="inline-flex items-center gap-2 px-3 sm:px-3.5 min-h-[40px] rounded-full bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/15 text-[13px] font-semibold transition-colors" aria-label="Compartilhar esta matéria">
           ${ICONS.share}
           <span class="hidden sm:inline">Compartilhar</span>
         </button>
@@ -511,7 +511,7 @@
         <div class="max-w-[1720px] mx-auto px-3 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-2 sm:gap-3">
           <div class="flex items-center gap-2 sm:gap-3 lg:gap-6 min-w-0">
             <a href="${logoHref}"${logoOnClick} class="flex items-center gap-1.5 sm:gap-2.5 min-h-[44px] group shrink-0" aria-label="Motionflix · Página inicial">
-              <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-lg bg-gradient-to-tr from-brand-red to-rose-600 flex items-center justify-center shadow-lg shadow-brand-red/30 group-hover:scale-105 transition-transform">
+              <div class="w-8 h-8 sm:w-9 sm:h-9 rounded-lg bg-gradient-to-tr from-brand-red to-[#C20812] flex items-center justify-center shadow-lg shadow-brand-red/30 group-hover:scale-105 transition-transform">
                 <svg class="w-4 h-4 text-white fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4l4 7-4 7H4l4-7-4-7zm12 0h4l-4 7 4 7h-4l-4-7 4-7z"/></svg>
               </div>
               <div class="mf-wordmark flex items-center gap-1.5">
@@ -598,7 +598,7 @@
           <div class="grid grid-cols-1 md:grid-cols-12 gap-8">
             <div class="md:col-span-5 space-y-3">
               <a href="${p}index.html" class="inline-flex items-center gap-2.5 group">
-                <div class="w-8 h-8 rounded-lg bg-gradient-to-tr from-brand-red to-rose-600 flex items-center justify-center shadow-md shadow-brand-red/25">
+                <div class="w-8 h-8 rounded-lg bg-gradient-to-tr from-brand-red to-[#C20812] flex items-center justify-center shadow-md shadow-brand-red/25">
                   <svg class="w-4 h-4 text-white fill-current" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h4l4 7-4 7H4l4-7-4-7zm12 0h4l-4 7 4 7h-4l-4-7 4-7z"/></svg>
                 </div>
                 <span class="font-display font-black text-lg tracking-wider text-white">
@@ -609,7 +609,7 @@
                 Palácio Mental do Motion Design: IA News semanal, tutoriais práticos de ferramentas e IA, dicas de edição e motion, enciclopédia de estilos, perfis de criadores e referências técnicas.
               </p>
               <p class="text-[13px] text-slate-300">
-                Curadoria independente por <a href="https://www.instagram.com/7danielsouza/" target="_blank" rel="noopener noreferrer" class="text-white hover:text-rose-300 font-semibold underline underline-offset-2">Daniel Souza (@7danielsouza)</a>.
+                Curadoria independente por <a href="https://www.instagram.com/7danielsouza/" target="_blank" rel="noopener noreferrer" class="text-white hover:text-white font-semibold underline underline-offset-2">Daniel Souza (@7danielsouza)</a>.
               </p>
             </div>
 
@@ -618,11 +618,11 @@
               <ul class="space-y-2 text-[14px]">
                 <li><a href="${p}index.html?view=home" class="text-slate-300 hover:text-white transition-colors">Início</a></li>
                 <li><a href="${p}explorar/" class="text-slate-300 hover:text-white transition-colors">Explorar Catálogo (126)</a></li>
-                <li><a href="${p}minha-lista.html" class="text-rose-200 hover:text-white transition-colors">Minha Lista (Salvos &amp; Estudados)</a></li>
+                <li><a href="${p}minha-lista.html" class="text-slate-200 hover:text-white transition-colors">Minha Lista (Salvos &amp; Estudados)</a></li>
                 <li><a href="${p}criadores/" class="text-slate-300 hover:text-white transition-colors">Perfis de Criadores (50)</a></li>
                 <li><a href="${p}estilos/" class="text-slate-300 hover:text-white transition-colors">Enciclopédia de Estilos (17)</a></li>
                 <li><a href="${p}insights.html" class="hover:text-white transition-colors">IA News (${window.MOTIONFLIX_CONFIG.radarCadence})</a></li>
-                <li><a href="${p}skills.html" class="text-emerald-200 hover:text-white transition-colors">Aprender · Ferramentas &amp; Repos</a></li>
+                <li><a href="${p}skills.html" class="text-slate-200 hover:text-white transition-colors">Aprender · Ferramentas &amp; Repos</a></li>
               </ul>
             </div>
 
@@ -632,8 +632,8 @@
                 <li><a href="${p}sobre.html#sobre" class="text-slate-300 hover:text-white transition-colors">Sobre o Motionflix</a></li>
                 <li><a href="${p}sobre.html#curadoria" class="text-slate-300 hover:text-white transition-colors">Como curamos o conteúdo</a></li>
                 <li><a href="${p}sobre.html#contato" class="text-slate-300 hover:text-white transition-colors">Contato &amp; sugestões</a></li>
-                <li><a href="${p}sobre.html#remocao" class="text-rose-200 hover:text-white transition-colors">Pedido de remoção de conteúdo</a></li>
-                <li><a href="${p}feed.xml" target="_blank" rel="noopener noreferrer" class="text-amber-200 hover:text-white transition-colors">Assinar IA News via RSS (feed.xml)</a></li>
+                <li><a href="${p}sobre.html#remocao" class="text-slate-200 hover:text-white transition-colors">Pedido de remoção de conteúdo</a></li>
+                <li><a href="${p}feed.xml" target="_blank" rel="noopener noreferrer" class="text-slate-200 hover:text-white transition-colors">Assinar IA News via RSS (feed.xml)</a></li>
               </ul>
               <p class="pt-2 text-[13px] text-slate-300 leading-relaxed">
                 Todos os vídeos, reels e templates pertencem aos seus criadores originais e apontam diretamente para as fontes oficiais.
@@ -643,7 +643,7 @@
 
           <div class="mt-8 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-[13px] text-slate-300">
             <span>© 2026 Motionflix · Curadoria de Motion Design &amp; IA</span>
-            <span>Sem cookies de rastreamento invasivos · <a href="${p}index.html?menu=novo" class="text-sky-200 hover:text-white underline underline-offset-2">Testar menu em 4 itens</a> · <a href="https://github.com/MjDanielSouza/motionflix" target="_blank" rel="noopener noreferrer" class="text-white hover:text-rose-300 underline underline-offset-2">GitHub</a></span>
+            <span>Sem cookies de rastreamento invasivos · <a href="${p}index.html?menu=novo" class="text-slate-200 hover:text-white underline underline-offset-2">Testar menu em 4 itens</a> · <a href="https://github.com/MjDanielSouza/motionflix" target="_blank" rel="noopener noreferrer" class="text-white hover:text-white underline underline-offset-2">GitHub</a></span>
           </div>
         </div>
       </footer>

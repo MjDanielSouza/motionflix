@@ -70,11 +70,11 @@
   <link rel="stylesheet" href="../assets/site-theme.css">
   <script src="../assets/site-chrome.js"></script>
 </head>
-<body class="bg-brand-dark text-slate-100 font-sans min-h-screen antialiased selection:bg-indigo-500 selection:text-white overflow-x-hidden">
+<body class="bg-brand-dark text-slate-100 font-sans min-h-screen antialiased selection:bg-white selection:text-[#050507] overflow-x-hidden">
 
   <!-- Top Reading Progress Bar -->
   <div class="fixed top-0 left-0 right-0 z-50 h-[3px] bg-white/5 pointer-events-none">
-    <div id="top-progress" class="h-full w-0 bg-gradient-to-r from-indigo-500 via-amber-400 to-rose-500"></div>
+    <div id="top-progress" class="h-full w-0 bg-white"></div>
   </div>
 
   <!-- Header Compartilhado Motionflix -->
@@ -91,7 +91,7 @@
   </script>
 
   <!-- Editorial Hero -->
-  <section class="border-b border-white/10 bg-gradient-to-b from-indigo-950/25 via-brand-dark to-brand-dark py-8 sm:py-12">
+  <section class="border-b border-white/10 bg-gradient-to-b from-[#0E0E12] to-brand-dark py-8 sm:py-12">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="mb-6">
         <a href="../insights.html" class="inline-flex items-center gap-2 px-4 min-h-[44px] rounded-full bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/15 text-sm font-semibold transition-colors">
@@ -102,7 +102,7 @@
 
       <div class="max-w-4xl">
         <div class="flex flex-wrap items-center gap-2.5 text-[13px] font-medium text-slate-300 mb-4">
-          <span class="px-3 py-1 rounded-full font-bold text-white bg-gradient-to-r from-blue-500 via-cyan-500 to-emerald-500">Repositórios Open Source</span>
+          <span class="px-3 py-1 rounded-full font-bold text-white bg-gradient-to-r from-[#1F1F26] to-[#0E0E12]">Repositórios Open Source</span>
           <span>11 min de leitura</span>
           <span aria-hidden="true" class="text-slate-500">•</span>
           <time datetime="2026-11-30">30 de Novembro de 2026</time>
@@ -140,8 +140,8 @@
       <!-- Main Reading Column (~68ch comfort width) -->
       <article class="lg:col-span-8 min-w-0 max-w-[68ch]">
         
-    <details class="group my-8 rounded-2xl border border-indigo-400/30 bg-indigo-950/30 open:bg-indigo-950/40 transition-colors">
-      <summary class="list-none cursor-pointer flex items-center justify-between gap-3 px-5 py-4 min-h-[52px] text-[15px] font-bold text-indigo-200 select-none">
+    <details class="group my-8 rounded-2xl border border-white/15 bg-[#15151B] open:bg-white/[0.07] transition-colors">
+      <summary class="list-none cursor-pointer flex items-center justify-between gap-3 px-5 py-4 min-h-[52px] text-[15px] font-bold text-slate-200 select-none">
         <span>Resumo em 30 segundos (3 pontos-chave)</span>
         <svg class="w-4 h-4 shrink-0 transition-transform group-open:rotate-180" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
       </summary>
@@ -149,17 +149,17 @@
         <ul class="space-y-3 text-[15px] text-slate-200 leading-relaxed mt-3">
           
             <li class="flex items-start gap-2.5">
-              <svg class="w-4 h-4 shrink-0 text-amber-300 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <svg class="w-4 h-4 shrink-0 text-slate-300 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
               <span>Arquitetura define o fluxo: o Remotion transforma componentes React/TSX em frames (ideal para devs e players embutidos), enquanto o HyperFrames renderiza HTML + CSS + GSAP puro sem build step (feito sob medida para agentes de IA e criadores visuais).</span>
             </li>
           
             <li class="flex items-start gap-2.5">
-              <svg class="w-4 h-4 shrink-0 text-amber-300 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <svg class="w-4 h-4 shrink-0 text-slate-300 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
               <span>Cada um vence em uma arena de performance: o Remotion é 2,6× a 3,3× mais rápido no render local de motion graphics puros, mas o HyperFrames vira o jogo em vídeos reais com footage/overlays (1,3× a 1,75× mais FPS) e ocupa ~6,5× menos espaço em disco.</span>
             </li>
           
             <li class="flex items-start gap-2.5">
-              <svg class="w-4 h-4 shrink-0 text-amber-300 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+              <svg class="w-4 h-4 shrink-0 text-slate-300 mt-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
               <span>Olho no bolso (licença e tokens): o HyperFrames já passou de 93k stars no GitHub com licença Apache 2.0 (grátis para qualquer empresa), mas tende a consumir mais tokens em vídeos longos por usar loops visuais de QA — enquanto o Remotion é mais econômico nas revisões graças ao TypeScript, porém cobra licença a partir de 4 funcionários.</span>
             </li>
           
@@ -188,8 +188,8 @@
           <thead>
             <tr class="bg-white/5 text-slate-200 border-b border-white/10">
               <th class="p-3 font-semibold">Critério (Nov/2026)</th>
-              <th class="p-3 font-semibold text-blue-300">Remotion</th>
-              <th class="p-3 font-semibold text-emerald-300">HyperFrames (HeyGen)</th>
+              <th class="p-3 font-semibold text-white">Remotion</th>
+              <th class="p-3 font-semibold text-white">HyperFrames (HeyGen)</th>
             </tr>
           </thead>
           <tbody class="divide-y divide-white/5 text-slate-300">
@@ -201,17 +201,17 @@
             <tr>
               <td class="p-3 font-medium text-white">GitHub Stars (30/11/2026)</td>
               <td class="p-3">~76.700 stars (6.604 forks)</td>
-              <td class="p-3 text-emerald-400 font-semibold">~93.000 stars (8.691 forks)</td>
+              <td class="p-3 text-slate-300 font-semibold">~93.000 stars (8.691 forks)</td>
             </tr>
             <tr>
               <td class="p-3 font-medium text-white">Downloads no npm</td>
-              <td class="p-3 text-blue-300 font-semibold">~2,2M / semana (produção consolidada)</td>
+              <td class="p-3 text-white font-semibold">~2,2M / semana (produção consolidada)</td>
               <td class="p-3">~1,4M / semana (crescimento acelerado)</td>
             </tr>
             <tr>
               <td class="p-3 font-medium text-white">Licença</td>
               <td class="p-3">Remotion License (grátis até 3 pessoas)</td>
-              <td class="p-3 text-emerald-400 font-semibold">Apache 2.0 (grátis para qualquer empresa)</td>
+              <td class="p-3 text-slate-300 font-semibold">Apache 2.0 (grátis para qualquer empresa)</td>
             </tr>
             <tr>
               <td class="p-3 font-medium text-white">Pré-requisitos</td>
@@ -225,7 +225,7 @@
             </tr>
             <tr>
               <td class="p-3 font-medium text-white">Render na Nuvem</td>
-              <td class="p-3 text-blue-300 font-semibold">Remotion Lambda (AWS, ultra maduro)</td>
+              <td class="p-3 text-white font-semibold">Remotion Lambda (AWS, ultra maduro)</td>
               <td class="p-3">HeyGen Cloud, AWS Lambda, Cloud Run ou Docker</td>
             </tr>
           </tbody>
@@ -246,8 +246,8 @@
           <thead>
             <tr class="bg-white/5 text-slate-200 border-b border-white/10">
               <th class="p-3 font-semibold">Cenário Testado (Nov/2026)</th>
-              <th class="p-3 font-semibold text-blue-300">Remotion (v4.0.543)</th>
-              <th class="p-3 font-semibold text-emerald-300">HyperFrames (v0.9.38–43)</th>
+              <th class="p-3 font-semibold text-white">Remotion (v4.0.543)</th>
+              <th class="p-3 font-semibold text-white">HyperFrames (v0.9.38–43)</th>
               <th class="p-3 font-semibold">Vencedor</th>
             </tr>
           </thead>
@@ -255,38 +255,38 @@
             <tr>
               <td class="p-3 font-medium text-white">Setup de projeto novo (Orkas, M4 Max)</td>
               <td class="p-3">1m 34s (338 pacotes)</td>
-              <td class="p-3 text-emerald-400 font-semibold">19,7s (sem npm install local)</td>
-              <td class="p-3 text-emerald-300">HyperFrames (~4,8×)</td>
+              <td class="p-3 text-slate-300 font-semibold">19,7s (sem npm install local)</td>
+              <td class="p-3 text-white">HyperFrames (~4,8×)</td>
             </tr>
             <tr>
               <td class="p-3 font-medium text-white">Espaço em disco por projeto (Orkas)</td>
               <td class="p-3">771 MB a 950 MB por projeto</td>
-              <td class="p-3 text-emerald-400 font-semibold">119 MB (+ 193 MB browser compartilhado)</td>
-              <td class="p-3 text-emerald-300">HyperFrames (~6,5× menor)</td>
+              <td class="p-3 text-slate-300 font-semibold">119 MB (+ 193 MB browser compartilhado)</td>
+              <td class="p-3 text-white">HyperFrames (~6,5× menor)</td>
             </tr>
             <tr>
               <td class="p-3 font-medium text-white">Motion puro 8s 1080p30 — 1º / 2º render</td>
-              <td class="p-3 text-blue-300 font-semibold">4,4s / 2,8s (CRF 18 padrão)</td>
+              <td class="p-3 text-white font-semibold">4,4s / 2,8s (CRF 18 padrão)</td>
               <td class="p-3">14,3s / 7,3s (CRF 16 + cold start npx)</td>
-              <td class="p-3 text-blue-300">Remotion (2,6× a 3,3×)</td>
+              <td class="p-3 text-white">Remotion (2,6× a 3,3×)</td>
             </tr>
             <tr>
               <td class="p-3 font-medium text-white">Footage + Overlays 1080×1920 (StaffOS, 8 vCPUs)</td>
               <td class="p-3">11,2 fps (13,2 fps em chunk 30s)</td>
-              <td class="p-3 text-emerald-400 font-semibold">17,7 fps (23,1 fps em chunk 30s)</td>
-              <td class="p-3 text-emerald-300">HyperFrames (1,3× a 1,75×)</td>
+              <td class="p-3 text-slate-300 font-semibold">17,7 fps (23,1 fps em chunk 30s)</td>
+              <td class="p-3 text-white">HyperFrames (1,3× a 1,75×)</td>
             </tr>
             <tr>
               <td class="p-3 font-medium text-white">Vídeo com Canal Alpha atrás do speaker</td>
               <td class="p-3">6,4 fps (extrai alpha como PNG/frame)</td>
-              <td class="p-3 text-emerald-400 font-semibold">12,7 fps</td>
-              <td class="p-3 text-emerald-300">HyperFrames (~2×)</td>
+              <td class="p-3 text-slate-300 font-semibold">12,7 fps</td>
+              <td class="p-3 text-white">HyperFrames (~2×)</td>
             </tr>
           </tbody>
         </table>
       </div>
 
-      <div class="p-4 rounded-xl bg-indigo-500/10 border border-indigo-500/30 text-sm text-indigo-200 mb-6">
+      <div class="p-4 rounded-xl bg-white/5 border border-white/15 text-sm text-white mb-6">
         <strong>Resumo do render:</strong> para <strong>motion graphics puros e curtos rodando localmente</strong>, o <strong>Remotion</strong> entrega renders mais rápidos (e evita o cold-start do <code>npx</code>). Já quando entra <strong>vídeo real (talking-head / UGC) com legendas, callouts e canal alpha</strong>, o <strong>HyperFrames</strong> vira o jogo. <em>Bônus:</em> aceleradores open-source como <strong>Strobe</strong> e <strong>ultrafast.mov</strong> já estão surgindo para acelerar ambos entre 3× e 11×.
       </div>
 
@@ -298,30 +298,30 @@
           <thead>
             <tr class="bg-white/5 text-slate-200 border-b border-white/10">
               <th class="p-3 font-semibold">Métrica com Agente de IA</th>
-              <th class="p-3 font-semibold text-blue-300">Remotion</th>
-              <th class="p-3 font-semibold text-emerald-300">HyperFrames</th>
+              <th class="p-3 font-semibold text-white">Remotion</th>
+              <th class="p-3 font-semibold text-white">HyperFrames</th>
             </tr>
           </thead>
           <tbody class="divide-y divide-white/5 text-slate-300">
             <tr>
               <td class="p-3 font-medium text-white">Tempo de construção (1 promo — teste HeyGen)</td>
               <td class="p-3">12 min 30 s (10 arquivos TS / 1.037 linhas)</td>
-              <td class="p-3 text-emerald-400 font-semibold">11 min 50 s (4 arquivos HTML / 822 linhas)</td>
+              <td class="p-3 text-slate-300 font-semibold">11 min 50 s (4 arquivos HTML / 822 linhas)</td>
             </tr>
             <tr>
               <td class="p-3 font-medium text-white">Volume de código em clipe de 8s (Orkas)</td>
               <td class="p-3">138 linhas (React/TSX)</td>
-              <td class="p-3 text-emerald-400 font-semibold">91 linhas (HTML/CSS/GSAP)</td>
+              <td class="p-3 text-slate-300 font-semibold">91 linhas (HTML/CSS/GSAP)</td>
             </tr>
             <tr>
               <td class="p-3 font-medium text-white">Tokens em peças curtas (5s a 20s)</td>
               <td class="p-3">Moderado (mais boilerplate de React)</td>
-              <td class="p-3 text-emerald-400 font-semibold">Leve vantagem (menos arquivos e zero build)</td>
+              <td class="p-3 text-slate-300 font-semibold">Leve vantagem (menos arquivos e zero build)</td>
             </tr>
             <tr>
               <td class="p-3 font-medium text-white">Tokens em vídeos longos/complexos (1 min+)</td>
-              <td class="p-3 text-blue-300 font-semibold">Mais previsível e econômico (TypeScript trava bugs)</td>
-              <td class="p-3 text-amber-300">Mais "token-hungry" (skills pesadas + loops visuais)</td>
+              <td class="p-3 text-white font-semibold">Mais previsível e econômico (TypeScript trava bugs)</td>
+              <td class="p-3 text-white">Mais "token-hungry" (skills pesadas + loops visuais)</td>
             </tr>
           </tbody>
         </table>
@@ -334,7 +334,7 @@
       </ul>
 
       <h3 id="5-a-pegadinha-da-licenca-e-custos-leia-antes-de-escolher-para-sua-produtora" class="text-xl font-bold text-white mt-8 mb-4 scroll-mt-24">5. A Pegadinha da Licença e Custos (Leia Antes de Escolher para sua Produtora)</h3>
-      <div class="p-5 rounded-2xl bg-amber-500/10 border border-amber-500/30 mb-6 text-sm text-amber-100 space-y-2">
+      <div class="p-5 rounded-2xl bg-white/5 border border-white/15 mb-6 text-sm text-white space-y-2">
         <p><strong>HyperFrames (Apache 2.0):</strong> 100% gratuito para rodar localmente ou no seu próprio servidor/Docker/AWS — seja você freelancer solo ou uma agência com 50 pessoas, sem royalties. Só há custo se você optar pela nuvem da HeyGen (créditos) ou pelo plano Pro do Studio (US$ 25/mês para modelos pagos de vídeo/voz).</p>
         <p><strong>Remotion (Remotion License):</strong> gratuito para <strong>indivíduos, ONGs e empresas de até 3 funcionários</strong>. A partir do <strong>4º funcionário</strong>, exige licença comercial: <strong>Creators</strong> a US$ 25/mês por pessoa que cria vídeos; <strong>Automators</strong> (SaaS, pipelines automáticos ou Player embutido) a US$ 0,01/render com mínimo de US$ 100/mês; ou <strong>Enterprise</strong> a partir de US$ 500/mês.</p>
       </div>
@@ -347,8 +347,8 @@
 
       <h3 id="7-como-instalar-e-usar-na-pratica-comandos-oficiais" class="text-xl font-bold text-white mt-8 mb-4 scroll-mt-24">7. Como Instalar e Usar na Prática (Comandos Oficiais)</h3>
 
-      <p class="text-blue-300 font-bold mb-2">🔵 Começando com o Remotion</p>
-      <pre class="p-4 rounded-xl bg-black/60 border border-white/10 text-xs text-sky-300 overflow-x-auto leading-relaxed mb-6"># 1. Crie um novo projeto (abre o assistente de templates)
+      <p class="text-white font-bold mb-2">🔵 Começando com o Remotion</p>
+      <pre class="p-4 rounded-xl bg-black/60 border border-white/10 text-xs text-white overflow-x-auto leading-relaxed mb-6"># 1. Crie um novo projeto (abre o assistente de templates)
 npx create-video@latest
 
 # 2. Entre na pasta do projeto
@@ -364,8 +364,8 @@ npx remotion studio
 # 5. Renderize o vídeo final em MP4
 npx remotion render</pre>
 
-      <p class="text-emerald-300 font-bold mb-2">🟢 Começando com o HyperFrames <span class="text-xs font-normal text-slate-400">(requer Node.js 22.19+ e FFmpeg instalados)</span></p>
-      <pre class="p-4 rounded-xl bg-black/60 border border-white/10 text-xs text-emerald-300 overflow-x-auto leading-relaxed mb-6"># 1. Instale as skills oficiais para seu agente de IA (Antigravity, Claude Code, Codex, Cursor)
+      <p class="text-white font-bold mb-2">🟢 Começando com o HyperFrames <span class="text-xs font-normal text-slate-400">(requer Node.js 22.19+ e FFmpeg instalados)</span></p>
+      <pre class="p-4 rounded-xl bg-black/60 border border-white/10 text-xs text-white overflow-x-auto leading-relaxed mb-6"># 1. Instale as skills oficiais para seu agente de IA (Antigravity, Claude Code, Codex, Cursor)
 npx skills add heygen-com/hyperframes
 
 # 2. Crie um projeto novo (rápido e sem node_modules gigante)
@@ -397,49 +397,49 @@ claude plugin install hyperframes@hyperframes</pre>
       <ul class="space-y-2.5 text-[14px] text-slate-200">
         
           <li>
-            <a href="https://github.com/remotion-dev/remotion" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-indigo-300 hover:text-white hover:underline py-1">
+            <a href="https://github.com/remotion-dev/remotion" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-slate-300 hover:text-white hover:underline py-1">
               <span>Remotion — Repositório Oficial no GitHub</span>
               <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
             </a>
           </li>
         
           <li>
-            <a href="https://www.remotion.dev/docs/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-indigo-300 hover:text-white hover:underline py-1">
+            <a href="https://www.remotion.dev/docs/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-slate-300 hover:text-white hover:underline py-1">
               <span>Remotion — Documentação Oficial &amp; Skills</span>
               <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
             </a>
           </li>
         
           <li>
-            <a href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-indigo-300 hover:text-white hover:underline py-1">
+            <a href="https://github.com/heygen-com/hyperframes" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-slate-300 hover:text-white hover:underline py-1">
               <span>HyperFrames (HeyGen) — Repositório Oficial no GitHub</span>
               <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
             </a>
           </li>
         
           <li>
-            <a href="https://hyperframes.heygen.com/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-indigo-300 hover:text-white hover:underline py-1">
+            <a href="https://hyperframes.heygen.com/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-slate-300 hover:text-white hover:underline py-1">
               <span>HyperFrames Studio — App Desktop Gratuito &amp; Docs</span>
               <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
             </a>
           </li>
         
           <li>
-            <a href="https://orkas.ai/blog/hyperframes-vs-remotion/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-indigo-300 hover:text-white hover:underline py-1">
+            <a href="https://orkas.ai/blog/hyperframes-vs-remotion/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-slate-300 hover:text-white hover:underline py-1">
               <span>Benchmark Orkas (Nov/2026): HyperFrames vs Remotion Lado a Lado</span>
               <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
             </a>
           </li>
         
           <li>
-            <a href="https://staffos.xyz/blog/hyperframes-vs-remotion-render-benchmark" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-indigo-300 hover:text-white hover:underline py-1">
+            <a href="https://staffos.xyz/blog/hyperframes-vs-remotion-render-benchmark" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-slate-300 hover:text-white hover:underline py-1">
               <span>Benchmark StaffOS (Nov/2026): Velocidade de Render em 8 vCPUs</span>
               <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
             </a>
           </li>
         
           <li>
-            <a href="https://hyperframes.heygen.com/blog/how-we-build-our-coding-harness-for-video" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-indigo-300 hover:text-white hover:underline py-1">
+            <a href="https://hyperframes.heygen.com/blog/how-we-build-our-coding-harness-for-video" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-slate-300 hover:text-white hover:underline py-1">
               <span>HeyGen Engineering: Coding Harness &amp; Redução de Tokens (-30%)</span>
               <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
             </a>
@@ -454,7 +454,7 @@ claude plugin install hyperframes@hyperframes</pre>
           <div class="mt-12 pt-8 border-t border-white/10">
             <h2 class="text-[13px] font-mono font-semibold uppercase tracking-wider text-slate-300 mb-3">Tópicos desta matéria</h2>
             <div class="flex flex-wrap gap-2">
-              <a href="../insights.html?q=Remotion" class="inline-flex items-center px-3.5 min-h-[40px] rounded-full text-[13px] bg-white/5 hover:bg-indigo-600/25 text-slate-200 hover:text-white border border-white/10 font-medium transition-colors">#Remotion</a><a href="../insights.html?q=HyperFrames" class="inline-flex items-center px-3.5 min-h-[40px] rounded-full text-[13px] bg-white/5 hover:bg-indigo-600/25 text-slate-200 hover:text-white border border-white/10 font-medium transition-colors">#HyperFrames</a><a href="../insights.html?q=Open%20Source" class="inline-flex items-center px-3.5 min-h-[40px] rounded-full text-[13px] bg-white/5 hover:bg-indigo-600/25 text-slate-200 hover:text-white border border-white/10 font-medium transition-colors">#Open Source</a><a href="../insights.html?q=V%C3%ADdeo%20Program%C3%A1tico" class="inline-flex items-center px-3.5 min-h-[40px] rounded-full text-[13px] bg-white/5 hover:bg-indigo-600/25 text-slate-200 hover:text-white border border-white/10 font-medium transition-colors">#Vídeo Programático</a><a href="../insights.html?q=Motion%20Graphics" class="inline-flex items-center px-3.5 min-h-[40px] rounded-full text-[13px] bg-white/5 hover:bg-indigo-600/25 text-slate-200 hover:text-white border border-white/10 font-medium transition-colors">#Motion Graphics</a><a href="../insights.html?q=Tokens%20IA" class="inline-flex items-center px-3.5 min-h-[40px] rounded-full text-[13px] bg-white/5 hover:bg-indigo-600/25 text-slate-200 hover:text-white border border-white/10 font-medium transition-colors">#Tokens IA</a><a href="../insights.html?q=Claude%20Code" class="inline-flex items-center px-3.5 min-h-[40px] rounded-full text-[13px] bg-white/5 hover:bg-indigo-600/25 text-slate-200 hover:text-white border border-white/10 font-medium transition-colors">#Claude Code</a><a href="../insights.html?q=Antigravity" class="inline-flex items-center px-3.5 min-h-[40px] rounded-full text-[13px] bg-white/5 hover:bg-indigo-600/25 text-slate-200 hover:text-white border border-white/10 font-medium transition-colors">#Antigravity</a><a href="../insights.html?q=GSAP" class="inline-flex items-center px-3.5 min-h-[40px] rounded-full text-[13px] bg-white/5 hover:bg-indigo-600/25 text-slate-200 hover:text-white border border-white/10 font-medium transition-colors">#GSAP</a><a href="../insights.html?q=React" class="inline-flex items-center px-3.5 min-h-[40px] rounded-full text-[13px] bg-white/5 hover:bg-indigo-600/25 text-slate-200 hover:text-white border border-white/10 font-medium transition-colors">#React</a>
+              <a href="../insights.html?q=Remotion" class="inline-flex items-center px-3.5 min-h-[40px] rounded-full text-[13px] bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/10 font-medium transition-colors">#Remotion</a><a href="../insights.html?q=HyperFrames" class="inline-flex items-center px-3.5 min-h-[40px] rounded-full text-[13px] bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/10 font-medium transition-colors">#HyperFrames</a><a href="../insights.html?q=Open%20Source" class="inline-flex items-center px-3.5 min-h-[40px] rounded-full text-[13px] bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/10 font-medium transition-colors">#Open Source</a><a href="../insights.html?q=V%C3%ADdeo%20Program%C3%A1tico" class="inline-flex items-center px-3.5 min-h-[40px] rounded-full text-[13px] bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/10 font-medium transition-colors">#Vídeo Programático</a><a href="../insights.html?q=Motion%20Graphics" class="inline-flex items-center px-3.5 min-h-[40px] rounded-full text-[13px] bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/10 font-medium transition-colors">#Motion Graphics</a><a href="../insights.html?q=Tokens%20IA" class="inline-flex items-center px-3.5 min-h-[40px] rounded-full text-[13px] bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/10 font-medium transition-colors">#Tokens IA</a><a href="../insights.html?q=Claude%20Code" class="inline-flex items-center px-3.5 min-h-[40px] rounded-full text-[13px] bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/10 font-medium transition-colors">#Claude Code</a><a href="../insights.html?q=Antigravity" class="inline-flex items-center px-3.5 min-h-[40px] rounded-full text-[13px] bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/10 font-medium transition-colors">#Antigravity</a><a href="../insights.html?q=GSAP" class="inline-flex items-center px-3.5 min-h-[40px] rounded-full text-[13px] bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/10 font-medium transition-colors">#GSAP</a><a href="../insights.html?q=React" class="inline-flex items-center px-3.5 min-h-[40px] rounded-full text-[13px] bg-white/5 hover:bg-white/10 text-slate-200 hover:text-white border border-white/10 font-medium transition-colors">#React</a>
             </div>
           </div>
         
@@ -462,16 +462,16 @@ claude plugin install hyperframes@hyperframes</pre>
         <!-- Author Bio & CTA -->
         <section aria-label="Sobre o autor" class="mt-10 rounded-2xl border border-white/15 bg-brand-card p-6 sm:p-7 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5">
           <div class="flex items-center gap-4">
-            <img src="../assets/daniel_souza.jpg" width="64" height="64" alt="Foto de Daniel Souza" class="w-16 h-16 rounded-full object-cover border-2 border-amber-400/60 shrink-0" decoding="async">
+            <img src="../assets/daniel_souza.jpg" width="64" height="64" alt="Foto de Daniel Souza" class="w-16 h-16 rounded-full object-cover border-2 border-white/15 shrink-0" decoding="async">
             <div>
-              <div class="text-[13px] font-mono uppercase tracking-wider text-amber-300">Autor</div>
+              <div class="text-[13px] font-mono uppercase tracking-wider text-slate-300">Autor</div>
               <div class="text-lg font-bold font-display text-white">Daniel Souza</div>
               <p class="text-[14px] text-slate-300 mt-1 leading-relaxed">Editor de vídeo, motion designer e curador editorial do Motionflix — conectando 28 anos de ilha com os novos fluxos de IA.</p>
             </div>
           </div>
           <div class="flex flex-wrap items-center gap-2.5 shrink-0 w-full sm:w-auto">
             
-              <a href="https://www.instagram.com/7danielsouza/" target="_blank" rel="noopener noreferrer" class="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-4 min-h-[44px] rounded-xl bg-gradient-to-r from-pink-600 to-purple-600 hover:opacity-95 text-white text-sm font-bold transition-opacity">
+              <a href="https://www.instagram.com/7danielsouza/" target="_blank" rel="noopener noreferrer" class="flex-1 sm:flex-none inline-flex items-center justify-center gap-2 px-4 min-h-[44px] rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-white text-sm font-bold transition-opacity">
                 <span>@7danielsouza</span>
                 <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
               </a>
@@ -487,44 +487,44 @@ claude plugin install hyperframes@hyperframes</pre>
         <section aria-label="Matérias relacionadas" class="mt-12 pt-10 border-t border-white/10">
           <div class="flex items-center justify-between gap-4 mb-6">
             <h2 class="text-xl font-bold font-display text-white">Continue lendo no Motionflix</h2>
-            <a href="../insights.html" class="text-[14px] font-semibold text-indigo-300 hover:text-white hover:underline min-h-[44px] inline-flex items-center">Ver todas →</a>
+            <a href="../insights.html" class="text-[14px] font-semibold text-slate-300 hover:text-white hover:underline min-h-[44px] inline-flex items-center">Ver todas →</a>
           </div>
           <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
             
-                <a href="./remotion-video-em-codigo-react.html" class="group rounded-2xl overflow-hidden border border-white/10 hover:border-indigo-400/50 bg-brand-card flex flex-col transition-colors">
+                <a href="./remotion-video-em-codigo-react.html" class="group rounded-2xl overflow-hidden border border-white/10 hover:border-white/25 bg-brand-card flex flex-col transition-colors">
                   <div class="aspect-video w-full overflow-hidden bg-slate-900">
                     <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=1200&amp;auto=format&amp;fit=crop&amp;q=80" alt="Remotion: Criando vídeos e animações de Motion através de código React e TypeScript" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" width="1200" height="675" decoding="async">
                   </div>
                   <div class="p-4 flex-1 flex flex-col justify-between">
                     <div>
-                      <span class="text-[12px] font-semibold text-indigo-300">Repositórios Open Source</span>
-                      <h3 class="mt-1 text-[15px] font-bold text-white group-hover:text-indigo-200 leading-snug line-clamp-2">Remotion: Criando vídeos e animações de Motion através de código React e TypeScript</h3>
+                      <span class="text-[12px] font-semibold text-slate-300">Repositórios Open Source</span>
+                      <h3 class="mt-1 text-[15px] font-bold text-white group-hover:text-white leading-snug line-clamp-2">Remotion: Criando vídeos e animações de Motion através de código React e TypeScript</h3>
                     </div>
                     <span class="mt-3 text-[13px] text-slate-400">5 min de leitura</span>
                   </div>
                 </a>
               
-                <a href="./theatre-js-timeline-motion-no-navegador.html" class="group rounded-2xl overflow-hidden border border-white/10 hover:border-indigo-400/50 bg-brand-card flex flex-col transition-colors">
+                <a href="./theatre-js-timeline-motion-no-navegador.html" class="group rounded-2xl overflow-hidden border border-white/10 hover:border-white/25 bg-brand-card flex flex-col transition-colors">
                   <div class="aspect-video w-full overflow-hidden bg-slate-900">
                     <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=1200&amp;auto=format&amp;fit=crop&amp;q=80" alt="Theatre.js: A biblioteca de animação JavaScript que traz a timeline do After Effects para o navegador" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" width="1200" height="675" decoding="async">
                   </div>
                   <div class="p-4 flex-1 flex flex-col justify-between">
                     <div>
-                      <span class="text-[12px] font-semibold text-indigo-300">Repositórios Open Source</span>
-                      <h3 class="mt-1 text-[15px] font-bold text-white group-hover:text-indigo-200 leading-snug line-clamp-2">Theatre.js: A biblioteca de animação JavaScript que traz a timeline do After Effects para o navegador</h3>
+                      <span class="text-[12px] font-semibold text-slate-300">Repositórios Open Source</span>
+                      <h3 class="mt-1 text-[15px] font-bold text-white group-hover:text-white leading-snug line-clamp-2">Theatre.js: A biblioteca de animação JavaScript que traz a timeline do After Effects para o navegador</h3>
                     </div>
                     <span class="mt-3 text-[13px] text-slate-400">4 min de leitura</span>
                   </div>
                 </a>
               
-                <a href="./da-ilha-de-fita-a-era-da-ia-revolucao-edicao-mercado.html" class="group rounded-2xl overflow-hidden border border-white/10 hover:border-indigo-400/50 bg-brand-card flex flex-col transition-colors">
+                <a href="./da-ilha-de-fita-a-era-da-ia-revolucao-edicao-mercado.html" class="group rounded-2xl overflow-hidden border border-white/10 hover:border-white/25 bg-brand-card flex flex-col transition-colors">
                   <div class="aspect-video w-full overflow-hidden bg-slate-900">
                     <img src="../assets/capa-fita-para-ia.jpg" alt="Ilustração editorial evolutiva da edição de vídeo em bancada de estúdio: deck Sony Betacam SP e fitas lineares à esquerda, monitor de edição não-linear no computador ao centro e estação contemporânea com storyboard e fluxo de IA à direita." class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy" width="1200" height="675" decoding="async">
                   </div>
                   <div class="p-4 flex-1 flex flex-col justify-between">
                     <div>
-                      <span class="text-[12px] font-semibold text-indigo-300">Mercado &amp; Tendências</span>
-                      <h3 class="mt-1 text-[15px] font-bold text-white group-hover:text-indigo-200 leading-snug line-clamp-2">Da Ilha de Fita à Era da IA: O Futuro do Editor Criativo</h3>
+                      <span class="text-[12px] font-semibold text-slate-300">Mercado &amp; Tendências</span>
+                      <h3 class="mt-1 text-[15px] font-bold text-white group-hover:text-white leading-snug line-clamp-2">Da Ilha de Fita à Era da IA: O Futuro do Editor Criativo</h3>
                     </div>
                     <span class="mt-3 text-[13px] text-slate-400">13 min de leitura</span>
                   </div>
@@ -543,10 +543,10 @@ claude plugin install hyperframes@hyperframes</pre>
           <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="8" x2="21" y1="6" y2="6"/><line x1="8" x2="21" y1="12" y2="12"/><line x1="8" x2="21" y1="18" y2="18"/><line x1="3" x2="3.01" y1="6" y2="6"/><line x1="3" x2="3.01" y1="12" y2="12"/><line x1="3" x2="3.01" y1="18" y2="18"/></svg>
           <span>Neste artigo</span>
         </span>
-        <span id="reading-pct" class="text-[13px] font-mono font-semibold text-amber-300">0%</span>
+        <span id="reading-pct" class="text-[13px] font-mono font-semibold text-slate-300">0%</span>
       </div>
       <div class="h-1.5 w-full rounded-full bg-white/10 overflow-hidden mb-4">
-        <div id="sidebar-progress" class="h-full w-0 bg-gradient-to-r from-indigo-400 via-amber-400 to-rose-400 transition-all duration-150"></div>
+        <div id="sidebar-progress" class="h-full w-0 bg-white transition-all duration-150"></div>
       </div>
       <ol class="space-y-1.5 text-[14px]">
         
@@ -603,7 +603,7 @@ claude plugin install hyperframes@hyperframes</pre>
   
         <div class="rounded-2xl border border-white/10 bg-brand-card/90 p-5 space-y-3">
           <div class="text-[13px] font-bold uppercase tracking-wider text-slate-300">Ações rápidas</div>
-          <button type="button" onclick="shareArticle()" class="w-full inline-flex items-center justify-center gap-2 px-4 min-h-[44px] rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-bold transition-colors">
+          <button type="button" onclick="shareArticle()" class="w-full inline-flex items-center justify-center gap-2 px-4 min-h-[44px] rounded-xl bg-white hover:bg-slate-200 text-[#050507] text-sm font-bold transition-colors">
             <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"/><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"/></svg>
             <span>Copiar link da matéria</span>
           </button>
@@ -623,7 +623,7 @@ claude plugin install hyperframes@hyperframes</pre>
   </script>
 
   <!-- Toast Notification -->
-  <div id="toast" role="status" aria-live="polite" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-5 py-3 rounded-full bg-indigo-600 text-white text-sm font-semibold shadow-2xl opacity-0 pointer-events-none transition-opacity duration-200">
+  <div id="toast" role="status" aria-live="polite" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-5 py-3 rounded-full bg-white text-[#050507] text-sm font-semibold shadow-2xl opacity-0 pointer-events-none transition-opacity duration-200">
     Link da matéria copiado!
   </div>
 
