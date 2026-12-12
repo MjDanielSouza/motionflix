@@ -49,7 +49,7 @@ const itemsXml = articles.map((a) => {
   const link = `${SITE}/insights/${slug}.html`;
   const pubDate = parsePtDate(a.date).toUTCString();
   const author = a.author || 'Redação Motionflix';
-  const cat = a.category || 'Radar IA';
+  const cat = a.category || 'IA News';
   return `    <item>
       <title>${escXml(a.title)}</title>
       <link>${escXml(link)}</link>
@@ -64,7 +64,7 @@ const itemsXml = articles.map((a) => {
 const rss = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
-    <title>MOTIONFLIX INSIGHTS · Radar Editorial de Motion Design &amp; IA</title>
+    <title>MOTIONFLIX IA NEWS · Novidades de IA e Motion Design explicadas na prática</title>
     <link>${SITE}/insights.html</link>
     <description>Análises técnicas, tendências de mercado, repositórios open-source e workflows práticos sobre Motion Design e Inteligência Artificial.</description>
     <language>pt-BR</language>

@@ -2,7 +2,7 @@
  * MOTIONFLIX · Busca Global (Fase 2)
  * Opera em paralelo às buscas locais existentes. Carrega assets/search-index.json sob demanda
  * e pesquisa em tempo real nos 126 itens do catálogo, 50 criadores, 17 estilos,
- * 17 matérias do Radar IA e tutoriais/ferramentas de Skills.
+ * matérias da IA News e tutoriais/ferramentas de Skills.
  */
 (function () {
   'use strict';
@@ -18,7 +18,7 @@
     referencia: { label: 'Referência', cls: 'bg-brand-red/20 text-rose-200 border-brand-red/40' },
     estilo: { label: 'Estilo', cls: 'bg-amber-500/20 text-amber-200 border-amber-400/40' },
     criador: { label: 'Criador', cls: 'bg-sky-500/20 text-sky-200 border-sky-400/40' },
-    radar: { label: 'Radar IA', cls: 'bg-indigo-500/25 text-indigo-100 border-indigo-400/45' },
+    radar: { label: 'IA News', cls: 'bg-indigo-500/25 text-indigo-100 border-indigo-400/45' },
     aprender: { label: 'Tutorial', cls: 'bg-emerald-500/20 text-emerald-200 border-emerald-400/40' },
     ferramenta: { label: 'Ferramenta', cls: 'bg-teal-500/20 text-teal-200 border-teal-400/40' }
   };
@@ -87,14 +87,14 @@
       '    </div>',
       '    <div class="relative flex items-center">',
       '      <i class="ph ph-magnifying-glass text-[16px] text-slate-300 absolute left-3.5 pointer-events-none" aria-hidden="true"></i>',
-      '      <input type="search" id="mf-gs-input" autocomplete="off" placeholder="Busque referências, estilos, criadores, Radar IA ou ferramentas..." aria-label="Termo de busca global" class="w-full pl-10 pr-4 py-3 rounded-xl bg-[#050507] border border-[#1F1F26] focus:border-sky-400 text-sm text-white placeholder-slate-300 focus:outline-none">',
+      '      <input type="search" id="mf-gs-input" autocomplete="off" placeholder="Busque referências, estilos, criadores, IA News ou ferramentas..." aria-label="Termo de busca global" class="w-full pl-10 pr-4 py-3 rounded-xl bg-[#050507] border border-[#1F1F26] focus:border-sky-400 text-sm text-white placeholder-slate-300 focus:outline-none">',
       '    </div>',
       '    <div id="mf-gs-tabs" class="flex items-center gap-1.5 overflow-x-auto pb-0.5 text-[13px]">',
       '      <button type="button" data-gs-kind="todos" class="mf-gs-tab px-3 py-1 rounded-full bg-brand-red text-white font-bold whitespace-nowrap">Todos</button>',
       '      <button type="button" data-gs-kind="referencia" class="mf-gs-tab px-3 py-1 rounded-full bg-white/5 text-slate-200 hover:bg-white/10 font-semibold whitespace-nowrap">Referências</button>',
       '      <button type="button" data-gs-kind="estilo" class="mf-gs-tab px-3 py-1 rounded-full bg-white/5 text-slate-200 hover:bg-white/10 font-semibold whitespace-nowrap">Estilos</button>',
       '      <button type="button" data-gs-kind="criador" class="mf-gs-tab px-3 py-1 rounded-full bg-white/5 text-slate-200 hover:bg-white/10 font-semibold whitespace-nowrap">Criadores</button>',
-      '      <button type="button" data-gs-kind="radar" class="mf-gs-tab px-3 py-1 rounded-full bg-white/5 text-slate-200 hover:bg-white/10 font-semibold whitespace-nowrap">Radar IA</button>',
+      '      <button type="button" data-gs-kind="radar" class="mf-gs-tab px-3 py-1 rounded-full bg-white/5 text-slate-200 hover:bg-white/10 font-semibold whitespace-nowrap">IA News</button>',
       '      <button type="button" data-gs-kind="aprender" class="mf-gs-tab px-3 py-1 rounded-full bg-white/5 text-slate-200 hover:bg-white/10 font-semibold whitespace-nowrap">Aprender &amp; Tools</button>',
       '    </div>',
       '  </div>',

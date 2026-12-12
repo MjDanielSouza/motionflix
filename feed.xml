@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
-    <title>MOTIONFLIX INSIGHTS · Radar Editorial de Motion Design &amp; IA</title>
+    <title>MOTIONFLIX IA NEWS · Novidades de IA e Motion Design explicadas na prática</title>
     <link>https://motionflix.pro/insights.html</link>
     <description>Análises técnicas, tendências de mercado, repositórios open-source e workflows práticos sobre Motion Design e Inteligência Artificial.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 11 Dec 2026 23:27:27 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 00:12:10 GMT</lastBuildDate>
     <atom:link href="https://motionflix.pro/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Nano Banana 3: a IA do Google Agora Desmonta a Imagem em Peças (e Você Mexe em Cada Uma)</title>

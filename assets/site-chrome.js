@@ -168,22 +168,15 @@
   };
 
   function getBadgeHtml(page) {
-    if (page === 'insights' || page === 'article') {
-      return '<span class="hidden 2xl:inline-block text-[13px] uppercase font-bold tracking-wider px-2 py-0.5 rounded bg-indigo-500/20 text-indigo-200 border border-indigo-400/40">RADAR</span>';
-    }
-    if (page === 'skills') {
-      return '<span class="hidden 2xl:inline-block text-[13px] uppercase font-bold tracking-wider px-2 py-0.5 rounded bg-emerald-500/20 text-emerald-200 border border-emerald-400/40">FERRAMENTAS</span>';
-    }
-    if (page === 'styles') {
-      return '<span class="hidden 2xl:inline-block text-[13px] uppercase font-bold tracking-wider px-2 py-0.5 rounded bg-amber-500/20 text-amber-200 border border-amber-400/40">ESTILOS</span>';
-    }
-    if (page === 'mylist') {
-      return '<span class="hidden 2xl:inline-block text-[13px] uppercase font-bold tracking-wider px-2 py-0.5 rounded bg-rose-500/20 text-rose-200 border border-rose-400/40">MINHA LISTA</span>';
-    }
-    if (page === 'sobre') {
-      return '<span class="hidden 2xl:inline-block text-[13px] uppercase font-bold tracking-wider px-2 py-0.5 rounded bg-white/10 text-slate-200 border border-white/20">SOBRE</span>';
-    }
-    return '<span class="hidden 2xl:inline-block text-[13px] uppercase font-bold tracking-wider px-2 py-0.5 rounded bg-brand-red/20 text-rose-200 border border-brand-red/40">PRO</span>';
+    // Motion 5.0: um só chip neutro (hairline) em todas as páginas; só o texto muda.
+    var label =
+      page === 'insights' || page === 'article' ? 'IA News'
+      : page === 'skills' ? 'Ferramentas'
+      : page === 'styles' ? 'Estilos'
+      : page === 'mylist' ? 'Minha Lista'
+      : page === 'sobre' ? 'Sobre'
+      : 'Pro';
+    return '<span class="mf-page-badge hidden 2xl:inline-block">' + label + '</span>';
   }
 
   function toggleMobileDrawer() {
@@ -613,7 +606,7 @@
                 </span>
               </a>
               <p class="text-[14px] text-slate-300 leading-relaxed max-w-md">
-                Palácio Mental do Motion Design: referências técnicas dissecadas, perfis de criadores, guia de estilos, radar editorial de IA e tutoriais práticos de ferramentas.
+                Palácio Mental do Motion Design: IA News semanal, tutoriais práticos de ferramentas e IA, dicas de edição e motion, enciclopédia de estilos, perfis de criadores e referências técnicas.
               </p>
               <p class="text-[13px] text-slate-300">
                 Curadoria independente por <a href="https://www.instagram.com/7danielsouza/" target="_blank" rel="noopener noreferrer" class="text-white hover:text-rose-300 font-semibold underline underline-offset-2">Daniel Souza (@7danielsouza)</a>.
@@ -628,7 +621,7 @@
                 <li><a href="${p}minha-lista.html" class="text-rose-200 hover:text-white transition-colors">Minha Lista (Salvos &amp; Estudados)</a></li>
                 <li><a href="${p}criadores/" class="text-slate-300 hover:text-white transition-colors">Perfis de Criadores (50)</a></li>
                 <li><a href="${p}estilos/" class="text-slate-300 hover:text-white transition-colors">Enciclopédia de Estilos (17)</a></li>
-                <li><a href="${p}insights.html" class="text-indigo-200 hover:text-white transition-colors">IA News (${window.MOTIONFLIX_CONFIG.radarCadence})</a></li>
+                <li><a href="${p}insights.html" class="hover:text-white transition-colors">IA News (${window.MOTIONFLIX_CONFIG.radarCadence})</a></li>
                 <li><a href="${p}skills.html" class="text-emerald-200 hover:text-white transition-colors">Aprender · Ferramentas &amp; Repos</a></li>
               </ul>
             </div>
