@@ -4,6 +4,110 @@
 
 const DEFAULT_INSIGHTS = [
   {
+    id: "ins-020",
+    title: "IA Demite Editor de Vídeo? O Que Estão Dizendo, o Que os Dados Mostram e Como Ficar à Frente",
+    slug: "ia-demite-editor-de-video-dados-mercado-como-ser-competitivo",
+    category: "Mercado & Tendências",
+    badgeColor: "from-[#1F1F26] to-[#0E0E12]",
+    date: "14 de Dezembro de 2026",
+    isoDate: "2026-12-14",
+    readTime: "9 min de leitura",
+    author: "Daniel Souza",
+    authorAvatar: "assets/daniel_souza.jpg",
+    authorInstagram: "https://www.instagram.com/7danielsouza/",
+    coverImage: "assets/capa-novo-editor-ia.jpg",
+    coverWebp: "assets/capa-novo-editor-ia.webp",
+    coverWidth: 1024,
+    coverHeight: 576,
+    coverAlt: "Capa dividida ao meio por uma linha de luz: à esquerda, em tons frios, um braço robótico coloca miniaturas de vídeo idênticas numa esteira sem fim; à direita, em luz quente, um editor de costas opera o jog diante de uma timeline colorida, com quadros diferentes flutuando sobre a mesa.",
+    summary: "Empresas trocando editores por vídeo feito só com IA de um lado, profissionais jurando que a máquina nunca vai chegar lá do outro. Confrontamos os dois discursos com os dados de 2025 e 2026, e a resposta não agrada nenhum dos lados por inteiro.",
+    keyTakeaways: [
+      "A IA já resolve a camada mecânica da edição e, em vídeo de volume, o \"bom o suficiente\" está derrubando o preço por peça. A qualidade sozinha não protege ninguém.",
+      "Duas em cada três empresas que demitiram por IA já recontrataram parte da equipe, mas a vaga que mais encolhe é a de quem está começando.",
+      "O diferencial está no editor que usa IA para entregar mais e melhor ao mesmo tempo: mais versões, mais rodadas de ajuste e mais tempo no acabamento que o cliente percebe."
+    ],
+    contentHtml: `
+      <p class="text-lg text-slate-300 leading-relaxed mb-6 font-medium">Nesta semana, um editor contou num vlog que não teve o contrato renovado depois que a empresa passou a jogar o material bruto numa IA e aceitar o vídeo que saía dali. Para a liderança, ficou ótimo. Para quem edita, faltava ritmo. O relato não prova nada sozinho, mas funciona como aquela primeira cena que chama a atenção para algo maior: <strong>o que estão dizendo sobre IA e edição de vídeo bate com o que acontece no mercado?</strong> Fomos atrás dos dados, inclusive dos que contrariam o que a gente gostaria de ouvir.</p>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">Dois Discursos, Nenhum Inteiro</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">Hoje circulam duas narrativas opostas. Uma diz que a IA já substitui o editor e que quem não cortar a equipe vai ficar para trás. A outra diz que a máquina nunca vai chegar na qualidade de um profissional e que as empresas vão se arrepender. As duas têm um pedaço de verdade, e as duas deixam de fora a parte que incomoda.</p>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">O Que Estão Dizendo vs. o Que os Dados Mostram</h3>
+
+      <p class="text-slate-300 leading-relaxed mb-4"><strong>1. "A IA já edita sozinha." Veredito: em parte.</strong> Na camada mecânica, sim: cortar silêncios, gerar legendas, reenquadrar de 16:9 para 9:16 e criar versões por plataforma sai em minutos e quase de graça. A análise da Kompozy (set/2026) mostra que, em clipes simples de cabeça falante, o resultado muitas vezes não se distingue de uma edição manual. Mas a mesma análise aponta onde a IA ainda falha: escolher o trecho que merece ir ao ar, acertar o tempo da piada ou da emoção, manter a voz da marca e revisar legendas, que erram nomes próprios e jargões sem avisar. Na pesquisa da Adobe (mai/2026), <strong>57%</strong> dos criadores dizem que o material gerado ainda precisa de edição moderada ou extensa.</p>
+
+      <p class="text-slate-300 leading-relaxed mb-4"><strong>2. "A qualidade protege o editor." Veredito: refutada no vídeo de volume.</strong> No marketplace da Upwork, os contratos de produção criativa com IA cresceram <strong>90%</strong> no 1º trimestre de 2026, mas o ganho por contrato caiu <strong>13%</strong>. Na pesquisa da Wistia, <strong>64%</strong> das equipes reduziram a terceirização para agências e produtoras depois de adotar IA. Em vídeo informativo e de alto volume, o cliente já aceita o "bom o suficiente" para pagar menos.</p>
+
+      <p class="text-slate-300 leading-relaxed mb-4"><strong>3. "Quem trocar gente por IA vai se arrepender." Veredito: confirmada fora do audiovisual, com ressalvas.</strong> Segundo a Careerminds (fev/2026), cerca de dois terços das empresas que cortaram vagas por causa de IA já recontrataram parte delas, e só <strong>21,4%</strong> dizem que a troca funcionou sem problemas. Na Orgvue, <strong>55%</strong> dos executivos que demitiram por IA admitem que erraram. Klarna, Commonwealth Bank of Australia, Ford e IBM voltaram atrás. As ressalvas: o McDonald's, muito citado como recuo, voltou a testar IA no drive-thru. Parte das "demissões por IA" é corte comum de custo com outro nome, o chamado <strong>AI washing</strong>. E nenhum desses casos é de equipe de vídeo.</p>
+
+      <p class="text-slate-300 leading-relaxed mb-4"><strong>4. "O público rejeita vídeo feito por IA." Veredito: depende de quem publica.</strong> Um estudo da Kapwing, noticiado pelo The Guardian, encontrou <strong>278</strong> canais só de conteúdo de IA de baixa qualidade, o chamado "AI slop", entre os 15 mil maiores do YouTube. Eles somam <strong>63 bilhões</strong> de visualizações e cerca de <strong>US$ 117 milhões</strong> por ano, com 13,5 milhões de inscritos no Brasil. Ou seja, o público assiste. Já para marcas e criadores com identidade, a conta inverte: <strong>50%</strong> da Geração Z já deixou de seguir ou bloqueou alguém porque o conteúdo parecia slop (Sprout Social), e o YouTube tira da monetização o conteúdo em massa feito por template.</p>
+
+      <p class="text-slate-300 leading-relaxed mb-4"><strong>5. "A profissão de editor vai acabar." Veredito: os dados não sustentam, mas a entrada está fechando.</strong> O BLS, órgão de estatísticas de trabalho dos EUA, ainda projeta alta de <strong>3,7%</strong> no emprego de editores de filme e vídeo até 2035. Por outro lado, o Stanford Digital Economy Lab mostra que jovens de 22 a 25 anos nas funções mais expostas à IA ficaram cerca de <strong>19%</strong> atrás dos demais no emprego, e a queda se concentra onde a IA substitui tarefas, não onde ela complementa pessoas.</p>
+
+      <div class="mf-callout my-6">
+        <strong>Em uma frase:</strong> a IA não está acabando com o editor de vídeo, mas está acabando com o trabalho de edição que se resume a executar cortes.
+      </div>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">Para Onde Isso Caminha</h3>
+      <ul class="list-disc list-inside space-y-2 text-slate-300 mb-6 bg-slate-900/50 p-5 rounded-xl border border-white/5">
+        <li><strong>Mais volume com menos gente:</strong> <strong>91%</strong> das equipes da pesquisa da Wistia dizem produzir mais vídeos desde que adotaram IA. A demanda não some, ela se concentra em quem consegue atender.</li>
+        <li><strong>O preço por peça cai, o valor de quem dirige sobe:</strong> enquanto o contrato genérico encolhe, o PwC AI Jobs Barometer 2026 mostra que quem tem habilidades em IA ganha um prêmio salarial de <strong>62%</strong>.</li>
+        <li><strong>A revisão humana vira produto:</strong> segundo a Hootsuite, <strong>91%</strong> dos profissionais de marketing consideram essencial ter uma pessoa avaliando o conteúdo de IA. Com a obrigação de rotular deepfakes na Europa e conteúdo realista de IA no YouTube, alguém precisa assinar o que vai ao ar.</li>
+        <li><strong>A porta de entrada muda de lugar:</strong> a tarefa que formava o júnior, decupar e cortar bruto, é a primeira que a IA absorve. Quem começa agora vai precisar entrar operando o fluxo, não só executando.</li>
+      </ul>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">O Editor Que Já É Bom Fica Melhor: Mais Qualidade e Mais Quantidade</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">O debate costuma tratar a IA como uma escolha entre qualidade e volume. Para quem já sabe editar, ela entrega os dois ao mesmo tempo, porque devolve o tempo que antes ia para o trabalho braçal.</p>
+      <p class="text-slate-300 leading-relaxed mb-4"><strong>Mais qualidade.</strong> As horas que eram de decupagem, sincronia de legenda e reenquadramento voltam para o que o cliente percebe: cor, som, ritmo e acabamento. Dá para testar três montagens diferentes do mesmo trecho antes de escolher uma, fazer mais rodadas de ajuste dentro do mesmo prazo e chegar à reunião com alternativas, não com uma versão só.</p>
+      <p class="text-slate-300 leading-relaxed mb-4"><strong>Mais quantidade.</strong> O mesmo projeto sai em versões para cada plataforma, em cortes de 15, 30 e 60 segundos e até em outros idiomas: a dublagem automática do YouTube já cobre 27 línguas. Uma entrega que antes era um vídeo vira um pacote.</p>
+      <p class="text-slate-300 leading-relaxed mb-4">Pense em dois editores com o mesmo talento. O que usa IA no fluxo entrega o filme principal com acabamento mais cuidadoso e, no mesmo prazo, as versões para redes, os cortes curtos e as legendas revisadas. O outro entrega só o filme. Não é o software que separa os dois, é o fluxo de trabalho que cada um montou.</p>
+
+      <div class="mf-callout my-6">
+        <strong>O ponto de atenção:</strong> isso só vale para quem já tem repertório. A IA multiplica o critério que você leva para ela. Sem critério, multiplica o conteúdo genérico, e é exatamente esse que está perdendo valor.
+      </div>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">O Que os Profissionais Estão Fazendo</h3>
+      <p class="text-slate-300 leading-relaxed mb-4"><strong>1. Montando a própria esteira de pré-edição.</strong> A IA faz o primeiro corte e prepara o material, e o editor decide. Um briefing que separa bem os papéis:</p>
+      <pre class="bg-black/50 border border-white/10 rounded-xl p-4 text-sm text-slate-200 overflow-x-auto mb-6"><code>PAPEL: assistente de pré-edição. Você NÃO decide o corte final.
+
+ENTRADA: transcrição + marcações de tempo do bruto (duração: 2h)
+
+TAREFAS:
+1. Remover silêncios acima de 0,6s e vícios de linguagem óbvios
+2. Listar 8 trechos candidatos (30 a 60s) com timecode e justificativa
+3. Gerar legendas e marcar como [REVISAR] todo nome próprio,
+   sigla, número e termo técnico
+4. Sugerir reenquadramento 9:16 com o rosto rastreado
+
+NÃO FAZER:
+- escolher o trecho final
+- ajustar o tempo de piada ou de pausa dramática
+- aplicar estilo de legenda diferente do guia da marca
+
+SAÍDA: lista de candidatos + EDL do primeiro corte para revisão humana</code></pre>
+
+      <p class="text-slate-300 leading-relaxed mb-4"><strong>2. Transformando o gosto em sistema.</strong> Ritmo, paleta, tipografia, estilo de legenda e LUTs viram um guia e um conjunto de templates que a IA segue em todas as peças. Assim, a consistência de marca deixa de depender de refazer tudo à mão a cada vídeo, e o volume não desanda.</p>
+      <p class="text-slate-300 leading-relaxed mb-4"><strong>3. Vendendo pacote e resultado, não hora.</strong> Se o tempo por peça caiu, cobrar por hora joga contra você. O orçamento passa a ser por entrega: o filme, as versões, os cortes e a revisão de legenda.</p>
+      <p class="text-slate-300 leading-relaxed mb-4"><strong>4. Assinando a curadoria.</strong> Seleção, revisão de legenda e checagem de marca viram uma etapa explícita no orçamento e no cronograma, incluindo saber quando um conteúdo precisa de rótulo de IA. É a parte que o cliente não consegue terceirizar para a máquina.</p>
+      <p class="text-slate-300 leading-relaxed mb-4"><strong>5. Medindo o próprio fluxo.</strong> Quanto tempo cada etapa leva com e sem IA, quantas versões saem por projeto, quantas rodadas de ajuste cabem no prazo. Esses números viram argumento de venda e mostram onde ainda vale automatizar.</p>
+
+      <div class="mf-callout my-6">
+        <strong>Leitura do Motionflix:</strong> o relato que abriu esta matéria vai se repetir, em outras empresas e com outros nomes. A questão não é se a IA vai entrar no seu fluxo, mas quem vai decidir como ela entra. O editor que monta a esteira, assina a curadoria e entrega mais com o mesmo cuidado é quem o mercado continua procurando.
+      </div>
+    `,
+    relatedLinks: [
+      { label: "The Guardian — More than 20% of videos shown to new YouTube users are 'AI slop'", url: "https://www.theguardian.com/technology/2025/dec/27/more-than-20-of-videos-shown-to-new-youtube-users-are-ai-slop-study-finds" },
+      { label: "Kapwing — AI Slop Report: The Global Rise of Low-Quality AI Videos", url: "https://www.kapwing.com/blog/ai-slop-report-the-global-rise-of-low-quality-ai-videos/" },
+      { label: "Stanford Digital Economy Lab — Canaries in the Coal Mine", url: "https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects-of-artificial-intelligence/" },
+      { label: "PwC — 2026 Global AI Jobs Barometer", url: "https://www.pwc.com/gx/en/news-room/press-releases/2026/pwc-2026-ai-jobs-barometer.html" },
+      { label: "Orgvue — 55% of businesses admit wrong decisions in AI redundancies", url: "https://www.orgvue.com/news/55-of-businesses-admit-wrong-decisions-in-making-employees-redundant-when-bringing-ai-into-the-workforce/" },
+      { label: "Careerminds — The cost of AI layoffs", url: "https://careerminds.com/blog/cost-of-ai-layoffs" },
+      { label: "BLS — Employment Projections", url: "https://data.bls.gov/projections/occupationProj" },
+      { label: "YouTube — Políticas de monetização de canais", url: "https://support.google.com/youtube/answer/1311392?hl=pt-BR" }
+    ],
+    tags: ["Mercado Audiovisual", "IA na Edição", "Carreira em Motion", "Fluxo Híbrido", "AI Slop", "Competitividade", "YouTube"]
+  },
+  {
     id: "ins-019",
     title: "Nano Banana 3: a IA do Google Agora Desmonta a Imagem em Peças (e Você Mexe em Cada Uma)",
     slug: "nano-banana-3-google-desmonta-imagem-em-pecas-camadas-teste",
