@@ -1,0 +1,19 @@
+O MCP da Envato acabou de ficar muito mais útil para quem edita.
+
+Menos de duas semanas depois da primeira versão, a Envato trocou o endereço do conector e fechou o ciclo: a IA agora pesquisa, licencia o asset no nome do seu projeto, entrega o arquivo original e emite o certificado em PDF, tudo dentro do chat. Sem abrir aba, sem a manobra com extensão.
+
+No carrossel:
+01. O novo endereço e o login na sua conta
+02. Da busca ao arquivo licenciado
+03. A IA da Envato no mesmo chat (gerar trilha, remover fundo, upscale)
+04. O prompt para pedir a curadoria
+05. Pastas e inventário de licenças no automático
+06. Quatro cuidados antes de aprovar
+
+Atenção: a licença do Envato Elements vale por projeto. Confira o nome do projeto antes de aprovar o download, porque é ele que fica registrado no certificado.
+
+A matéria completa, com a configuração, o prompt pronto e a regra "stock primeiro, IA depois", está no IA News do Motionflix. Link na bio.
+
+Salve para consultar quando for atualizar o seu conector. E me conta: qual banco de assets você usa hoje?
+
+#edicaodevideo #motiondesign #inteligenciaartificial #mcp #envato #editordevideo #criadordeconteudo #videocomia #workflow #motionflix
