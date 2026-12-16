@@ -4,6 +4,133 @@
 
 const DEFAULT_INSIGHTS = [
   {
+    id: "ins-021",
+    title: "Envato Atualiza o MCP: Agora a IA Licencia, Baixa e Gera Mídia Direto no Chat",
+    slug: "envato-mcp-atualizado-licencia-baixa-gera-midia-chat-ia",
+    category: "Workflows & Ferramentas",
+    badgeColor: "from-[#1F1F26] to-[#0E0E12]",
+    date: "16 de Dezembro de 2026",
+    isoDate: "2026-12-16",
+    readTime: "6 min de leitura",
+    author: "Daniel Souza",
+    authorAvatar: "assets/daniel_souza.jpg",
+    authorInstagram: "https://www.instagram.com/7danielsouza/",
+    coverImage: "assets/capa-envato-mcp-v2.jpg",
+    coverWebp: "assets/capa-envato-mcp-v2.webp",
+    coverWidth: 1024,
+    coverHeight: 576,
+    coverAlt: "Ilustração editorial de uma bancada de edição na penumbra: do chat de IA no notebook sai um fluxo de luz vermelha que carrega miniaturas de vídeo, formas de onda e um certificado de licença com selo de verificação, e pousa nas pastas e na timeline do monitor.",
+    summary: "Menos de duas semanas depois da primeira versão, a Envato trocou o endereço do MCP e fechou o ciclo: o assistente pesquisa, licencia, baixa o arquivo com o certificado em PDF e ainda aciona os geradores de IA da assinatura, tudo dentro do chat.",
+    keyTakeaways: [
+      "Atualize o conector: o endereço agora é app.envato.com/api/public/v1/mcp, com login OAuth na sua conta Envato (sessão de até 30 dias) e sem chave de API. Sem login, você só busca e vê prévias.",
+      "O MCP passou a licenciar o asset para o seu projeto, entregar o arquivo original e emitir o certificado em PDF. A manobra com o Claude in Chrome da primeira versão deixou de ser necessária.",
+      "As ferramentas de IA da Envato (gerar trilha e vídeo, remover fundo, upscale) entram no mesmo chat e gastam o saldo de AI credits do plano. A regra: stock primeiro, IA depois, e a estimativa de créditos antes de gerar."
+    ],
+    contentHtml: `
+      <p class="text-lg text-slate-300 leading-relaxed mb-6 font-medium">Quem acompanhou a <a href="https://motionflix.pro/insights/envato-mcp-assets-dentro-do-chat-ia-editores-de-video.html" class="text-white underline underline-offset-4 decoration-white/40 hover:decoration-white">primeira versão do MCP da Envato</a> sabe que ela resolvia metade do problema. A IA fazia uma curadoria excelente a partir do roteiro, mas parava na porta do download: devolvia links, e baixar exigia abrir o navegador ou depender da extensão Claude in Chrome. Agora a Envato fechou essa lacuna. O conector deixou de ser um buscador e virou uma etapa completa de produção dentro do chat, em clientes como Claude, ChatGPT, Gemini, Cursor e VS Code.</p>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">O Que Mudou na Conexão (e Como Atualizar)</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">Se você já tinha o conector antigo, precisa trocar o endereço. O servidor migrou e passou a pedir o login direto na sua conta Envato, que fica ativo por até 30 dias antes de pedir uma nova aprovação.</p>
+      <pre class="bg-black/50 border border-white/10 rounded-xl p-4 text-sm text-slate-200 overflow-x-auto mb-6"><code>Conector:   Envato
+Endereço:   https://app.envato.com/api/public/v1/mcp
+Claude:     Configurações → Conectores → Conector personalizado
+ChatGPT:    Plugins / Conectores → (+) → Servidor MCP personalizado
+Login:      conta Envato na primeira ação (OAuth, até 30 dias)</code></pre>
+      <p class="text-slate-300 leading-relaxed mb-4">Como visitante, o conector continua buscando e mostrando prévias. Na hora em que você pede para licenciar, baixar, gerar ou salvar algo, o chat exibe o cartão de conexão para vincular a sua assinatura. Não há chave de API nem código para configurar.</p>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">Antes e Depois na Ilha de Edição</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">O maior ralo de energia de uma edição não é cortar, é trocar de contexto. Cada vez que você pausa a timeline para abrir o navegador, ouvir vinte trilhas, baixar arquivos com nome genérico (<code>mixkit-preview-123.mp4</code>) e salvar o PDF da licença, o ritmo quebra. Com o ciclo fechado no chat, três etapas mudam:</p>
+      <div class="overflow-x-auto my-6">
+        <table class="w-full text-left border-collapse border border-white/10 rounded-xl overflow-hidden bg-slate-900/60 text-sm">
+          <thead>
+            <tr class="bg-white/5 text-slate-200 border-b border-white/10">
+              <th class="p-3 font-semibold">Etapa</th>
+              <th class="p-3 font-semibold">Fluxo tradicional</th>
+              <th class="p-3 font-semibold">Com o novo MCP</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-white/5 text-slate-300">
+            <tr>
+              <td class="p-3 font-medium text-white">Decupagem de mídia</td>
+              <td class="p-3">Ler o roteiro, pensar em palavras-chave e buscar cena por cena.</td>
+              <td class="p-3">Colar o roteiro e receber opções filtradas por cena.</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-medium text-white">Licença e download</td>
+              <td class="p-3">Abrir cada aba, escolher o projeto, baixar e guardar o certificado.</td>
+              <td class="p-3">Aprovar a lista no chat e receber os arquivos licenciados, com o PDF.</td>
+            </tr>
+            <tr>
+              <td class="p-3 font-medium text-white">Cena que não existe no banco</td>
+              <td class="p-3">Sair para outro gerador de IA, com outra assinatura.</td>
+              <td class="p-3">Gerar o clipe ou a trilha no mesmo chat, com os AI credits do plano.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="text-slate-300 leading-relaxed mb-4">O seu papel muda de operador de busca para <strong>diretor de curadoria</strong>: a máquina faz o levantamento e a burocracia da licença, e o tempo que sobra vai para o pacing, o sound design e a narrativa.</p>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">Do Roteiro ao Arquivo Licenciado, em Um Só Fluxo</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">As prévias da busca continuam servindo só para escolher, sem licença. O licenciamento real só acontece depois da sua aprovação:</p>
+      <ol class="list-decimal list-inside space-y-2 text-slate-300 mb-6 bg-slate-900/50 p-5 rounded-xl border border-white/5">
+        <li><strong>Curadoria pelo roteiro:</strong> você envia a decupagem e pede opções filtradas por BPM, 4K, orientação vertical ou trilhas livres de Content ID.</li>
+        <li><strong>Revisão na conversa:</strong> a IA mostra os players de vídeo e áudio para você aprovar o que funciona com o corte.</li>
+        <li><strong>Licença e download:</strong> depois do seu "ok", o MCP registra a licença no nome do projeto, entrega o arquivo original e disponibiliza o certificado em PDF.</li>
+      </ol>
+      <pre class="bg-black/50 border border-white/10 rounded-xl p-4 text-sm text-slate-200 overflow-x-auto whitespace-pre-wrap mb-6"><code>Leia o roteiro abaixo e divida em cenas. Para cada cena, busque na Envato 3 opções de B-roll em 4K e 1 efeito sonoro de transição. Para o vídeo inteiro, traga 3 trilhas instrumentais entre 95 e 115 BPM, livres de Content ID. Mostre as prévias primeiro e aguarde minha aprovação antes de licenciar e baixar qualquer arquivo para o projeto "Campanha Verão 2027".</code></pre>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">Quando o Banco Não Tem a Cena: IA Dentro do Chat</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">Além de vídeos, trilhas, fontes e templates do catálogo, o servidor expôs as ferramentas de criação e edição por IA da Envato. O conector não cobra à parte: o consumo sai do mesmo saldo de AI credits do seu plano.</p>
+      <ul class="list-disc list-inside space-y-2 text-slate-300 mb-6 bg-slate-900/50 p-5 rounded-xl border border-white/5">
+        <li><strong>Geração sob medida:</strong> se nenhuma trilha do stock fecha no tempo da vinheta, peça a estimativa de créditos e gere uma faixa exclusiva de 15 segundos, com início marcado e final limpo.</li>
+        <li><strong>Edição rápida de assets:</strong> remover fundo, fazer upscale, vetorizar gráficos, expandir enquadramentos ou separar elementos em camadas, sem sair da conversa.</li>
+        <li><strong>Stock como ponto de partida:</strong> use uma foto ou um clipe licenciado do catálogo como referência ou frame inicial para gerar uma variação em vídeo por IA.</li>
+        <li><strong>Workspaces:</strong> tudo o que for gerado pode ser salvo nos seus Workspaces da Envato e sincronizado com o histórico do app web.</li>
+      </ul>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">Cinco Jeitos de Tirar Mais do Conector</h3>
+      <p class="text-slate-300 leading-relaxed mb-4">O ganho cresce quando você combina o MCP com um agente local (Claude Desktop, Cowork, Cursor ou VS Code) e regras fixas de produção:</p>
+      <ol class="list-decimal list-inside space-y-3 text-slate-300 mb-6 bg-slate-900/50 p-5 rounded-xl border border-white/5">
+        <li><strong>Um "prompt mestre" de pastas e nomes.</strong> Em vez de arquivos soltos em Downloads, instrua o agente a organizar tudo no padrão da produtora (estrutura abaixo). Meses depois, você ainda acha qualquer mídia.</li>
+        <li><strong>Um inventário de licenças.</strong> Peça para manter um <code>licencas.csv</code> na raiz do projeto com arquivo, link, data, projeto e caminho do PDF. Antes de baixar algo novo, o agente consulta o seu HD: se o clipe já existe, ele só registra a licença do novo projeto, quando o conector permitir, em vez de baixar o arquivo pesado outra vez.</li>
+        <li><strong>Ligação com o Premiere e o After Effects.</strong> Somado aos MCPs desses editores, o fluxo não para na pasta: o agente baixa na pasta certa, importa para os bins e posiciona os clipes seguindo as marcações do roteiro.</li>
+        <li><strong>Mídia em escala com Remotion e HyperFrames.</strong> Para criativos de performance e Reels em lote, peça 10 variações de fundos verticais e efeitos, baixe tudo e atualize o JSON de propriedades do template para renderizar dezenas de versões.</li>
+        <li><strong>Stock primeiro, IA depois.</strong> Nas instruções do projeto, mande buscar antes no catálogo (custo zero de créditos) e só acionar os geradores para cenas impossíveis de achar, sempre pedindo a estimativa antes.</li>
+      </ol>
+      <pre class="bg-black/50 border border-white/10 rounded-xl p-4 text-sm text-white overflow-x-auto mb-6"><code>/PROJETO_CLIENTE
+  /01_BROLL_LICENCIADO
+    2026-12_drone-noturno-4k_envato.mp4
+  /02_TRILHA_E_SFX
+    2026-12_trilha-corporativa-105bpm_envato.wav
+    2026-12_whoosh-transicao_envato.wav
+  /03_LICENCAS_PDF
+    certificado_drone-noturno_envato.pdf
+    certificado_trilha-corporativa_envato.pdf
+  licencas.csv</code></pre>
+      <div class="mf-callout my-6">
+        <strong>Regra de ouro da licença:</strong> o modelo do Envato Elements continua o mesmo. Cada download registra uma licença vinculada a um projeto. Para usar o mesmo clipe de drone em outro cliente no mês seguinte, peça uma nova licença daquele item para o novo projeto, sem custo extra enquanto a assinatura estiver ativa. Por isso, confira o nome do projeto antes de aprovar o download: é ele que fica registrado no certificado.
+      </div>
+
+      <h3 class="text-xl font-bold text-white mt-8 mb-4">O Que Ficar de Olho</h3>
+      <ul class="list-disc list-inside space-y-2 text-slate-300 mb-6 bg-slate-900/50 p-5 rounded-xl border border-white/5">
+        <li><strong>Peça a estimativa antes de gerar:</strong> buscar, ouvir prévias e consultar o custo de uma geração não gasta créditos. Mande o assistente informar o valor em AI credits e esperar o seu "ok" antes de rodar.</li>
+        <li><strong>Use só o endereço oficial:</strong> ignore os repositórios antigos de terceiros no GitHub que pedem tokens manuais da API do Envato Market. O servidor oficial roda remotamente e autentica por OAuth.</li>
+        <li><strong>Renove o login a cada 30 dias:</strong> se uma automação parar de licenciar de repente, a sessão provavelmente expirou. Abra o chat e aprove a conexão de novo.</li>
+        <li><strong>Veja o contexto:</strong> com essa atualização, a Envato se iguala ao que o MCP da Storyblocks já fazia no download direto e soma o catálogo de templates (After Effects, Premiere, DaVinci) e a geração por IA na mesma assinatura.</li>
+      </ul>
+      <div class="mf-callout my-6">
+        <strong>Leitura do Motionflix:</strong> na primeira versão, o MCP da Envato era um ótimo assistente de pesquisa que ainda deixava o trabalho braçal de baixar e licenciar com o editor. Com o novo servidor, o ciclo fechou: você delega a decupagem de assets, aprova as prévias e recebe os arquivos prontos, com certificado, e ainda integra tudo a automações de timeline e renderização em escala. A curadoria, escolher o que respira com o corte, continua sendo sua.
+      </div>
+    `,
+    relatedLinks: [
+      { label: "Envato — Envato MCP Server (anúncio oficial)", url: "https://elements.envato.com/learn/envato-mcp-server" },
+      { label: "Envato Help Center — Como conectar o MCP ao seu assistente", url: "https://help.elements.envato.com/hc/en-us/articles/64422929040025-Envato-MCP-server-Search-Envato-from-your-AI-assistant" },
+      { label: "Envato Help Center — Criar uma nova licença para outro projeto", url: "https://help.elements.envato.com/hc/en-us/articles/360000621763-Create-a-new-license" },
+      { label: "Motionflix Insights — Envato Lança MCP Oficial (primeira versão)", url: "https://motionflix.pro/insights/envato-mcp-assets-dentro-do-chat-ia-editores-de-video.html" }
+    ],
+    tags: ["Envato", "MCP", "Banco de Assets", "Edição de Vídeo", "Automação", "Produtividade", "Licenciamento", "IA Generativa", "Workflow"]
+  },
+  {
     id: "ins-020",
     title: "IA Demite Editor de Vídeo? O Que Estão Dizendo, o Que os Dados Mostram e Como Ficar à Frente",
     slug: "ia-demite-editor-de-video-dados-mercado-como-ser-competitivo",
