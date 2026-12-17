@@ -38,7 +38,8 @@
   /**
    * Configuração global de medição.
    * Google Analytics 4: preencha `ga4Id` com o ID da métrica (formato G-XXXXXXXXXX).
-   * O GA4 usa cookies; com `ga4Id` preenchido, o aviso do rodapé muda sozinho.
+   * O GA4 usa cookies, então só carrega depois do "Aceitar" no banner de
+   * consentimento (LGPD). Com `ga4Id` vazio, banner e aviso do rodapé somem.
    *
    * Alternativas sem cookies (Fase 0):
    * Para ativar o GoatCounter, preencha `goatcounterCode` com seu subdomínio
@@ -70,9 +71,99 @@
     document.head.appendChild(g);
   }
 
+  /* -----------------------------------------------------------------
+   * Consentimento de cookies (LGPD)
+   * A escolha fica em localStorage por 12 meses e pode ser trocada a
+   * qualquer momento em "Preferências de cookies", no rodapé.
+   * ----------------------------------------------------------------- */
+  var CONSENT_KEY = 'mf_cookie_consent';
+  var CONSENT_MAX_AGE = 365 * 24 * 60 * 60 * 1000;
+
+  function readConsent() {
+    try {
+      var saved = JSON.parse(localStorage.getItem(CONSENT_KEY));
+      var valid = saved && (saved.choice === 'granted' || saved.choice === 'denied');
+      if (valid && Date.now() - saved.at < CONSENT_MAX_AGE) return saved.choice;
+    } catch (e) { /* sem armazenamento: pergunta de novo */ }
+    return '';
+  }
+
+  function clearAnalyticsCookies() {
+    var parts = location.hostname.split('.');
+    document.cookie.split(';').forEach(function (pair) {
+      var name = pair.split('=')[0].trim();
+      if (!/^_ga(_|$)/.test(name)) return;
+      var expired = name + '=; expires=Thu, 01 Jan 1970 00:00:00 GMT; path=/';
+      document.cookie = expired;
+      for (var i = 0; i < parts.length - 1; i++) {
+        document.cookie = expired + '; domain=.' + parts.slice(i).join('.');
+      }
+    });
+  }
+
+  function applyConsent(choice) {
+    var id = window.MOTIONFLIX_CONFIG.ga4Id;
+    window['ga-disable-' + id] = choice !== 'granted';
+    if (choice === 'granted') initGoogleAnalytics(id);
+    else clearAnalyticsCookies();
+  }
+
+  function saveConsent(choice) {
+    try {
+      localStorage.setItem(CONSENT_KEY, JSON.stringify({ choice: choice, at: Date.now() }));
+    } catch (e) { /* sem armazenamento: vale só para esta página */ }
+    applyConsent(choice);
+  }
+
+  function closeCookieBanner() {
+    var el = document.getElementById('mf-cookie-banner');
+    if (el) el.remove();
+  }
+
+  function openCookieBanner(opener) {
+    if (!document.getElementById('mf-cookie-banner')) {
+      var current = readConsent();
+      var status = current
+        ? '<p class="mf-cookie__status">Sua escolha atual: ' + (current === 'granted' ? 'aceitos' : 'recusados') + '.</p>'
+        : '';
+      var el = document.createElement('section');
+      el.id = 'mf-cookie-banner';
+      el.className = 'mf-cookie';
+      el.tabIndex = -1;
+      el.setAttribute('aria-labelledby', 'mf-cookie-title');
+      el.innerHTML =
+        '<h2 id="mf-cookie-title" class="mf-cookie__title">Podemos medir sua visita?</h2>' +
+        '<p class="mf-cookie__text">Com sua permissão, o Google Analytics usa cookies para mostrar quais páginas são mais vistas. Se recusar, o site funciona igual. ' +
+        '<a href="https://policies.google.com/technologies/partner-sites?hl=pt-BR" target="_blank" rel="noopener noreferrer">Como o Google usa os dados</a></p>' +
+        status +
+        '<div class="mf-cookie__actions">' +
+        '<button type="button" class="mf-cookie__btn mf-btn-tactile" data-choice="denied">Recusar</button>' +
+        '<button type="button" class="mf-cookie__btn mf-btn-tactile" data-choice="granted">Aceitar</button>' +
+        '</div>';
+      el.addEventListener('click', function (e) {
+        var btn = e.target.closest('[data-choice]');
+        if (!btn) return;
+        saveConsent(btn.getAttribute('data-choice'));
+        closeCookieBanner();
+        if (opener) opener.focus({ preventScroll: true });
+      });
+      document.body.appendChild(el);
+    }
+    if (opener) document.getElementById('mf-cookie-banner').focus({ preventScroll: true });
+  }
+
+  document.addEventListener('click', function (e) {
+    var trigger = e.target.closest && e.target.closest('[data-mf-cookie-prefs]');
+    if (trigger) openCookieBanner(trigger);
+  });
+
   function initAnalytics() {
     var cfg = window.MOTIONFLIX_CONFIG;
-    if (cfg.ga4Id) initGoogleAnalytics(cfg.ga4Id);
+    if (cfg.ga4Id) {
+      var choice = readConsent();
+      applyConsent(choice);
+      if (!choice) openCookieBanner();
+    }
     if (cfg.goatcounterCode && !document.querySelector('script[data-goatcounter]')) {
       var s = document.createElement('script');
       s.async = true;
@@ -664,7 +755,7 @@
 
           <div class="mt-8 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-[13px] text-slate-300">
             <span>© 2026 Motionflix · Curadoria de Motion Design &amp; IA</span>
-            <span>${window.MOTIONFLIX_CONFIG.ga4Id ? 'Usamos cookies do Google Analytics para medir a audiência' : 'Sem cookies de rastreamento invasivos'} · <a href="${p}index.html?menu=novo" class="text-slate-200 hover:text-white underline underline-offset-2">Testar menu em 4 itens</a> · <a href="https://github.com/MjDanielSouza/motionflix" target="_blank" rel="noopener noreferrer" class="text-white hover:text-white underline underline-offset-2">GitHub</a></span>
+            <span>${window.MOTIONFLIX_CONFIG.ga4Id ? '<button type="button" data-mf-cookie-prefs class="text-slate-200 hover:text-white underline underline-offset-2">Preferências de cookies</button>' : 'Sem cookies de rastreamento invasivos'} · <a href="${p}index.html?menu=novo" class="text-slate-200 hover:text-white underline underline-offset-2">Testar menu em 4 itens</a> · <a href="https://github.com/MjDanielSouza/motionflix" target="_blank" rel="noopener noreferrer" class="text-white hover:text-white underline underline-offset-2">GitHub</a></span>
           </div>
         </div>
       </footer>
