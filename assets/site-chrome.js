@@ -1,5 +1,5 @@
 /**
- * MOTIONFLIX · Shared Header, Mobile Drawer, Footer, Cookie-Free Analytics,
+ * MOTIONFLIX · Shared Header, Mobile Drawer, Footer, Analytics,
  * ?menu=novo (4-item test flag) & Global Search trigger (Fases 1 e 2)
  */
 (function () {
@@ -36,12 +36,17 @@
   }
 
   /**
-   * Configuração global de medição sem cookies (Fase 0).
+   * Configuração global de medição.
+   * Google Analytics 4: preencha `ga4Id` com o ID da métrica (formato G-XXXXXXXXXX).
+   * O GA4 usa cookies; com `ga4Id` preenchido, o aviso do rodapé muda sozinho.
+   *
+   * Alternativas sem cookies (Fase 0):
    * Para ativar o GoatCounter, preencha `goatcounterCode` com seu subdomínio
    * (ex.: 'motionflix' -> https://motionflix.goatcounter.com/count).
    */
   window.MOTIONFLIX_CONFIG = Object.assign(
     {
+      ga4Id: 'G-VYWC2D7SBX',
       goatcounterCode: '',
       plausibleDomain: '',
       siteUrl: 'https://motionflix.pro/',
@@ -50,8 +55,24 @@
     window.MOTIONFLIX_CONFIG || {}
   );
 
+  function initGoogleAnalytics(id) {
+    // Não mede testes locais (INICIAR_MOTIONFLIX.bat, arquivo aberto direto)
+    if (/^(localhost|127\.0\.0\.1|)$/.test(location.hostname)) return;
+    if (document.querySelector('script[data-mf-ga4]')) return;
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
+    window.gtag('js', new Date());
+    window.gtag('config', id);
+    var g = document.createElement('script');
+    g.async = true;
+    g.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(id);
+    g.setAttribute('data-mf-ga4', id);
+    document.head.appendChild(g);
+  }
+
   function initAnalytics() {
     var cfg = window.MOTIONFLIX_CONFIG;
+    if (cfg.ga4Id) initGoogleAnalytics(cfg.ga4Id);
     if (cfg.goatcounterCode && !document.querySelector('script[data-goatcounter]')) {
       var s = document.createElement('script');
       s.async = true;
@@ -643,7 +664,7 @@
 
           <div class="mt-8 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-[13px] text-slate-300">
             <span>© 2026 Motionflix · Curadoria de Motion Design &amp; IA</span>
-            <span>Sem cookies de rastreamento invasivos · <a href="${p}index.html?menu=novo" class="text-slate-200 hover:text-white underline underline-offset-2">Testar menu em 4 itens</a> · <a href="https://github.com/MjDanielSouza/motionflix" target="_blank" rel="noopener noreferrer" class="text-white hover:text-white underline underline-offset-2">GitHub</a></span>
+            <span>${window.MOTIONFLIX_CONFIG.ga4Id ? 'Usamos cookies do Google Analytics para medir a audiência' : 'Sem cookies de rastreamento invasivos'} · <a href="${p}index.html?menu=novo" class="text-slate-200 hover:text-white underline underline-offset-2">Testar menu em 4 itens</a> · <a href="https://github.com/MjDanielSouza/motionflix" target="_blank" rel="noopener noreferrer" class="text-white hover:text-white underline underline-offset-2">GitHub</a></span>
           </div>
         </div>
       </footer>
