@@ -168,7 +168,9 @@ for (const st of stylesList) {
   <meta property="og:title" content="${escHtml(st.name)} (${escHtml(st.en)}) · Guia de Estilo de Motion Design">
   <meta property="og:description" content="${escHtml(pageDesc)}">
   <meta property="og:url" content="${canonical}">
-  <meta property="og:image" content="${SITE}/assets/capa-fita-para-ia.jpg">
+  <meta property="og:image" content="${SITE}/assets/og-motionflix.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
 
   <script type="application/ld+json">${JSON.stringify(jsonLd)}</script>
