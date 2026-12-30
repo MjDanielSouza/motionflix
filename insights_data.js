@@ -4,6 +4,160 @@
 
 const DEFAULT_INSIGHTS = [
   {
+    id: "ins-024",
+    title: "2026, o ano em que a IA trocou o palco pela ilha de edição",
+    slug: "retrospectiva-ia-2026-audiovisual-edicao-motion-o-que-mudou",
+    category: "Mercado & Tendências",
+    badgeColor: "from-[#1F1F26] to-[#0E0E12]",
+    date: "30 de Dezembro de 2026",
+    isoDate: "2026-12-30",
+    readTime: "6 min de leitura",
+    author: "Daniel Souza",
+    authorAvatar: "assets/daniel_souza.jpg",
+    authorInstagram: "https://www.instagram.com/7danielsouza/",
+    coverImage: "assets/capa-retrospectiva-ia-2026.jpg",
+    coverWebp: "assets/capa-retrospectiva-ia-2026.webp",
+    coverWidth: 1024,
+    coverHeight: 576,
+    coverAlt: "Ilha de edição à noite, com luminária acesa, monitor com timeline, mesa de controle, fones e café; ao fundo, um grande teatro vazio com cortinas vermelhas e um único refletor iluminando o palco sem ninguém",
+    summary: "O Sora morreu, o Kling triplicou o tamanho do clipe e os agentes entraram no After Effects e no DaVinci. O que mudou na mesa de quem edita, anima e vende vídeo, e o que esperar de 2027.",
+    keyTakeaways: [
+      "Gerar ficou fácil. Escolher, dirigir e finalizar viraram o trabalho.",
+      "Ferramenta famosa também morre: o app do Sora durou menos de sete meses.",
+      "Leve para o próximo job: um checklist contra dependência e uma cláusula de IA para a proposta."
+    ],
+    contentHtml: `
+<p class="text-lg text-slate-300 leading-relaxed mb-6 font-medium">Pense no último orçamento que você mandou em 2025. Quantas linhas dele ainda fazem sentido hoje?</p>
+<p class="text-slate-300 leading-relaxed mb-4">Decupagem, legenda, versão vertical, recorte de fundo. Em doze meses, boa parte disso saiu da coluna "horas" e foi parar na coluna "minutos". Enquanto as manchetes discutiam se a IA faria um filme sozinha, ela sentou na cadeira ao lado e começou a organizar os bins.</p>
+
+<h2 class="font-display text-[clamp(1.5rem,2.8vw,2rem)] font-bold text-white tracking-tight leading-snug mt-14 mb-5 scroll-mt-24" id="seu-trabalho">O que mudou no seu trabalho</h2>
+<div class="overflow-x-auto my-6"><table class="w-full text-left border-collapse border border-white/10 text-sm">
+<thead><tr class="bg-white/5 text-slate-200 border-b border-white/10"><th scope="col" class="p-3"><span class="sr-only">Aspecto</span></th><th scope="col" class="p-3">Dezembro de 2025</th><th scope="col" class="p-3">Dezembro de 2026</th></tr></thead>
+<tbody class="divide-y divide-white/5 text-slate-300">
+<tr><th scope="row" class="p-3 text-white font-medium">Clipe gerado</th><td class="p-3">8 a 10 segundos</td><td class="p-3">30 segundos, até 45 em prévia</td></tr>
+<tr><th scope="row" class="p-3 text-white font-medium">Som</th><td class="p-3">Diferencial de alguns modelos</td><td class="p-3">Esperado nos principais</td></tr>
+<tr><th scope="row" class="p-3 text-white font-medium">Corrigir um detalhe</th><td class="p-3">Gerar tudo de novo</td><td class="p-3">Trocar só o pedaço errado</td></tr>
+<tr><th scope="row" class="p-3 text-white font-medium">IA na edição</th><td class="p-3">Recursos isolados</td><td class="p-3">Agentes que operam o projeto</td></tr>
+</tbody></table></div>
+<p class="text-slate-300 leading-relaxed mb-4"><strong>Se você edita.</strong> O corte bruto deixou de ser o começo do trabalho e virou algo que você revisa. O Premiere ganhou máscara de objeto por IA em janeiro. Em setembro, o DaVinci Resolve Studio passou a aceitar comandos de assistentes como Claude e Codex para analisar o projeto, organizar mídia e renderizar em lote.</p>
+<p class="text-slate-300 leading-relaxed mb-4"><strong>Se você anima.</strong> O ganho apareceu antes do primeiro keyframe. O <a class="underline text-white" href="https://motionflix.pro/insights/nano-banana-3-google-desmonta-imagem-em-pecas-camadas-teste.html">Nano Banana 3</a> já entrega a imagem com o fundo reconstruído, meio caminho andado para um parallax. No After Effects, <a class="underline text-white" href="https://motionflix.pro/insights/adobe-max-2026-mcp-creative-cloud-after-effects.html">agentes criam camadas</a>, ajustam curvas e geram variações a partir de uma planilha. Com <a class="underline text-white" href="https://motionflix.pro/insights/remotion-vs-hyperframes-duelo-motores-video-codigo-benchmarks-tokens-comunidade-comandos.html">Remotion e HyperFrames</a>, animação também virou código que a IA escreve. Só que ela acerta o easing padrão. <strong>O peso, a pausa e a surpresa continuam vindo de quem anima.</strong></p>
+<p class="text-slate-300 leading-relaxed mb-4"><strong>Se você vende o projeto.</strong> Na Upwork, os contratos de produção criativa com IA cresceram <strong>90%</strong> no primeiro trimestre, mas o ganho por contrato caiu <strong>13%</strong>. Há mais trabalho, e cada peça vale menos. Quem cobra por tarefa sente primeiro. Abrimos essa conta em <a class="underline text-white" href="https://motionflix.pro/insights/ia-demite-editor-de-video-dados-mercado-como-ser-competitivo.html">IA Demite Editor de Vídeo?</a></p>
+
+<h2 class="font-display text-[clamp(1.5rem,2.8vw,2rem)] font-bold text-white tracking-tight leading-snug mt-14 mb-5 scroll-mt-24" id="linha-do-tempo">2026 em 12 marcos</h2>
+<ol class="my-8 border-l border-white/20 ml-1.5" aria-label="Linha do tempo de 2026">
+<li class="relative pl-6 pb-6 last:pb-0"><span aria-hidden="true" class="absolute -left-[6px] top-[7px] w-[11px] h-[11px] rounded-full border-2 bg-white border-white"></span><div class="flex flex-wrap items-center gap-2.5"><time datetime="2026-01-06" class="font-mono text-[13px] font-semibold text-slate-300 w-14">6 jan</time><span class="inline-block rounded-full border px-2.5 py-0.5 font-sans text-[12px] font-semibold bg-white text-[#050507] border-white">Nasceu</span></div><p class="mt-1.5 text-[16px] text-white leading-snug">LTX-2, vídeo com áudio e pesos abertos</p></li>
+<li class="relative pl-6 pb-6 last:pb-0"><span aria-hidden="true" class="absolute -left-[6px] top-[7px] w-[11px] h-[11px] rounded-full border-2 bg-[#0A0B0E] border-white"></span><div class="flex flex-wrap items-center gap-2.5"><time datetime="2026-02-04" class="font-mono text-[13px] font-semibold text-slate-300 w-14">4 fev</time><span class="inline-block rounded-full border px-2.5 py-0.5 font-sans text-[12px] font-semibold bg-transparent text-slate-200 border-white/40 border-dashed">Sobreviveu</span></div><p class="mt-1.5 text-[16px] text-white leading-snug">Adobe Animate, dois dias depois de ter o fim anunciado</p></li>
+<li class="relative pl-6 pb-6 last:pb-0"><span aria-hidden="true" class="absolute -left-[6px] top-[7px] w-[11px] h-[11px] rounded-full border-2 bg-white border-white"></span><div class="flex flex-wrap items-center gap-2.5"><time datetime="2026-02-12" class="font-mono text-[13px] font-semibold text-slate-300 w-14">12 fev</time><span class="inline-block rounded-full border px-2.5 py-0.5 font-sans text-[12px] font-semibold bg-white text-[#050507] border-white">Nasceu</span></div><p class="mt-1.5 text-[16px] text-white leading-snug">Seedance 2.0, e a briga com Hollywood</p></li>
+<li class="relative pl-6 pb-6 last:pb-0"><span aria-hidden="true" class="absolute -left-[6px] top-[7px] w-[11px] h-[11px] rounded-full border-2 bg-slate-400 border-slate-400"></span><div class="flex flex-wrap items-center gap-2.5"><time datetime="2026-03-05" class="font-mono text-[13px] font-semibold text-slate-300 w-14">5 mar</time><span class="inline-block rounded-full border px-2.5 py-0.5 font-sans text-[12px] font-semibold bg-white/10 text-white border-white/20">Consolidou</span></div><p class="mt-1.5 text-[16px] text-white leading-snug">Netflix compra a InterPositive, de IA para pós-produção</p></li>
+<li class="relative pl-6 pb-6 last:pb-0"><span aria-hidden="true" class="absolute -left-[6px] top-[7px] w-[11px] h-[11px] rounded-full border-2 bg-[#0A0B0E] border-slate-400"></span><div class="flex flex-wrap items-center gap-2.5"><time datetime="2026-04-26" class="font-mono text-[13px] font-semibold text-slate-300 w-14">26 abr</time><span class="inline-block rounded-full border px-2.5 py-0.5 font-sans text-[12px] font-semibold bg-transparent text-slate-300 border-white/25 line-through decoration-white/50">Morreu</span></div><p class="mt-1.5 text-[16px] text-white leading-snug">Aplicativo e site do Sora</p></li>
+<li class="relative pl-6 pb-6 last:pb-0"><span aria-hidden="true" class="absolute -left-[6px] top-[7px] w-[11px] h-[11px] rounded-full border-2 bg-[#0A0B0E] border-slate-400"></span><div class="flex flex-wrap items-center gap-2.5"><time datetime="2026-04-30" class="font-mono text-[13px] font-semibold text-slate-300 w-14">30 abr</time><span class="inline-block rounded-full border px-2.5 py-0.5 font-sans text-[12px] font-semibold bg-transparent text-slate-300 border-white/25 line-through decoration-white/50">Morreu</span></div><p class="mt-1.5 text-[16px] text-white leading-snug">Whisk, absorvido pelo Google Flow</p></li>
+<li class="relative pl-6 pb-6 last:pb-0"><span aria-hidden="true" class="absolute -left-[6px] top-[7px] w-[11px] h-[11px] rounded-full border-2 bg-[#0A0B0E] border-slate-400"></span><div class="flex flex-wrap items-center gap-2.5"><time datetime="2026-05-12" class="font-mono text-[13px] font-semibold text-slate-300 w-14">12 mai</time><span class="inline-block rounded-full border px-2.5 py-0.5 font-sans text-[12px] font-semibold bg-transparent text-slate-300 border-white/25 line-through decoration-white/50">Morreu</span></div><p class="mt-1.5 text-[16px] text-white leading-snug">DALL-E 2 e 3 na API da OpenAI</p></li>
+<li class="relative pl-6 pb-6 last:pb-0"><span aria-hidden="true" class="absolute -left-[6px] top-[7px] w-[11px] h-[11px] rounded-full border-2 bg-white border-white"></span><div class="flex flex-wrap items-center gap-2.5"><time datetime="2026-05-19" class="font-mono text-[13px] font-semibold text-slate-300 w-14">19 mai</time><span class="inline-block rounded-full border px-2.5 py-0.5 font-sans text-[12px] font-semibold bg-white text-[#050507] border-white">Nasceu</span></div><p class="mt-1.5 text-[16px] text-white leading-snug">Gemini Omni, que edita vídeo por conversa</p></li>
+<li class="relative pl-6 pb-6 last:pb-0"><span aria-hidden="true" class="absolute -left-[6px] top-[7px] w-[11px] h-[11px] rounded-full border-2 bg-slate-400 border-slate-400"></span><div class="flex flex-wrap items-center gap-2.5"><time datetime="2026-08-17" class="font-mono text-[13px] font-semibold text-slate-300 w-14">17 ago</time><span class="inline-block rounded-full border px-2.5 py-0.5 font-sans text-[12px] font-semibold bg-white/10 text-white border-white/20">Consolidou</span></div><p class="mt-1.5 text-[16px] text-white leading-snug">Acordo entre a MPA e a ByteDance</p></li>
+<li class="relative pl-6 pb-6 last:pb-0"><span aria-hidden="true" class="absolute -left-[6px] top-[7px] w-[11px] h-[11px] rounded-full border-2 bg-slate-400 border-slate-400"></span><div class="flex flex-wrap items-center gap-2.5"><time datetime="2026-09-08" class="font-mono text-[13px] font-semibold text-slate-300 w-14">8 set</time><span class="inline-block rounded-full border px-2.5 py-0.5 font-sans text-[12px] font-semibold bg-white/10 text-white border-white/20">Consolidou</span></div><p class="mt-1.5 text-[16px] text-white leading-snug">Agentes no DaVinci Resolve Studio</p></li>
+<li class="relative pl-6 pb-6 last:pb-0"><span aria-hidden="true" class="absolute -left-[6px] top-[7px] w-[11px] h-[11px] rounded-full border-2 bg-white border-white"></span><div class="flex flex-wrap items-center gap-2.5"><time datetime="2026-10-15" class="font-mono text-[13px] font-semibold text-slate-300 w-14">15 out</time><span class="inline-block rounded-full border px-2.5 py-0.5 font-sans text-[12px] font-semibold bg-white text-[#050507] border-white">Nasceu</span></div><p class="mt-1.5 text-[16px] text-white leading-snug">Kling 4.0, com 30 segundos por geração</p></li>
+<li class="relative pl-6 pb-6 last:pb-0"><span aria-hidden="true" class="absolute -left-[6px] top-[7px] w-[11px] h-[11px] rounded-full border-2 bg-white border-white"></span><div class="flex flex-wrap items-center gap-2.5"><time datetime="2026-12-08" class="font-mono text-[13px] font-semibold text-slate-300 w-14">8 dez</time><span class="inline-block rounded-full border px-2.5 py-0.5 font-sans text-[12px] font-semibold bg-white text-[#050507] border-white">Nasceu</span></div><p class="mt-1.5 text-[16px] text-white leading-snug">Nano Banana 3, a imagem em peças</p></li>
+</ol>
+
+<h2 class="font-display text-[clamp(1.5rem,2.8vw,2rem)] font-bold text-white tracking-tight leading-snug mt-14 mb-5 scroll-mt-24" id="cinco-historias">Cinco histórias que explicam o ano</h2>
+<h3 class="text-xl font-bold text-white mt-10 mb-4 scroll-mt-24" id="kling-proxy">1. O Kling redescobriu o proxy</h3>
+<p class="text-slate-300 leading-relaxed mb-4">Foram 15 segundos em fevereiro, 30 em outubro e 45 em dezembro, na prévia da versão 4.5. O melhor recurso, porém, é o mais humilde: um rascunho em 480p antes da versão final em 1080p. Testar barato e renderizar caro só o que presta. Quem edita faz isso há décadas.</p>
+<h3 class="text-xl font-bold text-white mt-10 mb-4 scroll-mt-24" id="sora-aviso">2. O Sora virou aviso</h3>
+<p class="text-slate-300 leading-relaxed mb-4">A OpenAI anunciou o fim em março, desligou o aplicativo em abril e a API em setembro. Não detalhou o motivo. O acordo de US$ 1 bilhão com a Disney caiu junto. Quem tinha montado o fluxo inteiro ali começou de novo.</p>
+<h3 class="text-xl font-bold text-white mt-10 mb-4 scroll-mt-24" id="hollywood-seedance">3. Hollywood brigou e depois sentou à mesa</h3>
+<p class="text-slate-300 leading-relaxed mb-4">O Seedance 2.0 estreou e logo circulava uma luta entre Tom Cruise e Brad Pitt que nunca foi filmada. Vieram as notificações. Em agosto, a associação dos estúdios e a ByteDance assinaram um memorando de proteção de obras e personagens. É trégua, não licença: gerar um personagem famoso continua não dando direito de usá-lo.</p>
+<h3 class="text-xl font-bold text-white mt-10 mb-4 scroll-mt-24" id="ia-coadjuvante">4. A IA foi melhor coadjuvante do que estrela</h3>
+<p class="text-slate-300 leading-relaxed mb-4">A Netflix disse ter usado IA generativa em cerca de <strong>300 títulos</strong>, principalmente na pós-produção, e citou <em>Brasil 70</em> entre os exemplos. Já <em>Sanxingdui: Future Past</em>, longa chinês feito com IA, fez cerca de <strong>US$ 270 mil</strong> em três semanas, com mais de 10 mil sessões na estreia. Um filme não prova uma regra, e os microdramas de celular mostram o contrário: na China, mais de <strong>95%</strong> dos lançados no primeiro trimestre usaram IA.</p>
+<h3 class="text-xl font-bold text-white mt-10 mb-4 scroll-mt-24" id="assinar">5. Assinar ficou mais importante</h3>
+<p class="text-slate-300 leading-relaxed mb-4">O Oscar passou a exigir atuação humana e roteiro de autoria humana. Os atores americanos limitaram intérpretes sintéticos em contrato até 2030. E a Coca-Cola, criticada por dois Natais com IA, voltou a filmar com gente nos Estados Unidos, embora a campanha britânica ainda use a tecnologia, segundo a Adweek.</p>
+
+<h2 class="font-display text-[clamp(1.5rem,2.8vw,2rem)] font-bold text-white tracking-tight leading-snug mt-14 mb-5 scroll-mt-24" id="brasil">Por aqui</h2>
+<p class="text-slate-300 leading-relaxed mb-4">A <strong>Not Brand</strong>, estúdio paulistano que produz com IA, colocou um comercial na transmissão brasileira do Super Bowl. A <strong>Globo</strong> tirou do ar uma chamada que transformava Marcos Mion em Tom Cruise e Luciano Huck em Hulk e, segundo a imprensa, foi notificada por um estúdio.</p>
+<p class="text-slate-300 leading-relaxed mb-4">Entre os dois casos está a pergunta que o seu cliente vai fazer: <strong>de quem é o que aparece na tela?</strong> A lei brasileira ainda não responde. A votação do marco legal da IA ficou para fevereiro.</p>
+
+<h2 class="font-display text-[clamp(1.5rem,2.8vw,2rem)] font-bold text-white tracking-tight leading-snug mt-14 mb-5 scroll-mt-24" id="copiar">Para copiar e usar</h2>
+<h3 class="text-xl font-bold text-white mt-10 mb-4 scroll-mt-24" id="checklist">Checklist: seu fluxo sobrevive se a ferramenta fechar amanhã?</h3>
+<pre class="p-4 rounded-xl bg-black/60 border border-white/10 text-sm text-slate-200 whitespace-pre-wrap leading-relaxed mb-6">[ ] Arquivos finais e brutos baixados, fora da plataforma
+[ ] Prompts e referências salvos junto do projeto
+[ ] Segundo modelo já testado para cada etapa
+[ ] Nome e versão do modelo anotados em cada plano
+[ ] Créditos comprados só para o job atual
+[ ] Projeto abre e fecha sem depender da IA</pre>
+<h3 class="text-xl font-bold text-white mt-10 mb-4 scroll-mt-24" id="clausula">Cláusula de IA para a proposta</h3>
+<pre class="p-4 rounded-xl bg-black/60 border border-white/10 text-sm text-slate-200 whitespace-pre-wrap leading-relaxed mb-6">Este projeto poderá usar inteligência artificial nas etapas de
+[decupagem / legendagem / geração de imagens / trilha / voz].
+O uso será informado ao CLIENTE, com as ferramentas utilizadas.
+Não serão recriados voz, rosto, personagem ou marca de terceiros
+sem autorização por escrito.
+Toda peça passa por revisão humana antes da entrega.
+Refação por mudança de briefing será orçada à parte.</pre>
+<div class="mf-callout my-6"><strong>Modelo de partida.</strong> Peça a um advogado para revisar antes de usar.</div>
+
+<h2 class="font-display text-[clamp(1.5rem,2.8vw,2rem)] font-bold text-white tracking-tight leading-snug mt-14 mb-5 scroll-mt-24" id="futuro-2027">O que esperar de 2027</h2>
+<h3 class="text-xl font-bold text-white mt-10 mb-4 scroll-mt-24" id="com-data">Com data ou previsão</h3>
+<ul class="list-disc pl-6 space-y-2 text-slate-300 leading-relaxed mb-4">
+<li><strong>Início do ano:</strong> Seedance 3.0, segundo a ByteDance</li>
+<li><strong>Fevereiro:</strong> votação do marco legal da IA na Câmara</li>
+<li><strong>14 de março:</strong> primeiro Oscar com as novas regras</li>
+</ul>
+<h3 class="text-xl font-bold text-white mt-10 mb-4 scroll-mt-24" id="aposta">A nossa aposta</h3>
+<ol class="list-decimal pl-6 space-y-3 text-slate-300 leading-relaxed mb-4">
+<li><strong>O plano gerado vira commodity.</strong> Com clipes perto de um minuto, ninguém se impressiona com duração. A disputa será manter o mesmo rosto, a mesma luz e a mesma intenção.</li>
+<li><strong>O motion designer vende sistema, não peça.</strong> Em vez de um vídeo, o cliente compra o modelo que gera cem, com a curva e o ritmo da marca.</li>
+<li><strong>O editor que só opera software vai perder para o cliente, não para a IA.</strong> O próprio cliente fará o básico e chamará um profissional quando não souber por que ficou ruim. Pode discordar, e a gente cobra essa daqui a um ano.</li>
+</ol>
+
+<h2 class="font-display text-[clamp(1.5rem,2.8vw,2rem)] font-bold text-white tracking-tight leading-snug mt-14 mb-5 scroll-mt-24" id="todo-inicio">Todo início é assim</h2>
+<p class="text-slate-300 leading-relaxed mb-4">Em 1998, <a class="underline text-white" href="https://motionflix.pro/insights/da-ilha-de-fita-a-era-da-ia-revolucao-edicao-mercado.html">eu editava em fita</a> quando o mercado passou a contratar quem editava no computador. Aprendi ali que julgar uma tecnologia pela primeira versão sai caro.</p>
+<p class="text-slate-300 leading-relaxed mb-4">2026 ensinou o outro lado: <strong>apostar tudo na primeira versão também sai.</strong> As ferramentas do ano trocaram de nome, de dono e de tamanho. O que atravessou os doze meses foi saber por que um corte funciona.</p>
+<p class="text-slate-300 leading-relaxed mb-4">E aquele orçamento de 2025? Talvez seja hora de reescrever.</p>
+
+<h2 class="font-display text-[clamp(1.5rem,2.8vw,2rem)] font-bold text-white tracking-tight leading-snug mt-14 mb-5 scroll-mt-24" id="fontes">Fontes</h2>
+<ul class="list-disc pl-6 space-y-1.5 text-slate-300 leading-relaxed mb-4 text-sm">
+<li><a class="underline text-white" href="https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation" target="_blank" rel="noopener noreferrer">OpenAI: o fim do Sora</a></li>
+<li><a class="underline text-white" href="https://www.cined.com/kling-4-5-preview-released-45-second-generations-480p-draft-mode-18-new-dialogue-languages/" target="_blank" rel="noopener noreferrer">CineD: Kling 4.5 Preview</a></li>
+<li><a class="underline text-white" href="https://www.cined.com/davinci-resolve-21-1-released-ai-assistant-integration-via-mcp-individual-hdr-trims-and-python-scripting-moves-to-studio/" target="_blank" rel="noopener noreferrer">CineD: DaVinci Resolve 21.1</a></li>
+<li><a class="underline text-white" href="https://blog.adobe.com/en/publish/2026/01/20/new-ai-powered-video-editing-tools-premiere-major-motion-design-upgrades-after-effects" target="_blank" rel="noopener noreferrer">Adobe: máscara de objeto por IA no Premiere</a></li>
+<li><a class="underline text-white" href="https://techcrunch.com/2026/02/04/after-backlash-adobe-cancels-adobe-animate-shutdown-and-puts-app-on-maintenance-mode" target="_blank" rel="noopener noreferrer">TechCrunch: Adobe desiste de encerrar o Animate</a></li>
+<li><a class="underline text-white" href="https://techcrunch.com/2026/03/05/netflix-buys-ben-afflecks-ai-filmmaking-company-interpositive/" target="_blank" rel="noopener noreferrer">TechCrunch: Netflix compra a InterPositive</a></li>
+<li><a class="underline text-white" href="https://www.sec.gov/Archives/edgar/data/0001065280/000106528026000211/ex991_q226.htm" target="_blank" rel="noopener noreferrer">Netflix: carta aos acionistas, 2º trimestre de 2026</a></li>
+<li><a class="underline text-white" href="https://www.motionpictures.org/advocacy/fostering-responsible-innovation/" target="_blank" rel="noopener noreferrer">MPA: acordo com a ByteDance</a></li>
+<li><a class="underline text-white" href="https://www.scmp.com/economy/china-economy/article/3374358/no-actors-no-crew-no-ticket-sales-so-obviously-ai-film-flops-chinas-box-office" target="_blank" rel="noopener noreferrer">SCMP: bilheteria de Sanxingdui: Future Past</a></li>
+<li><a class="underline text-white" href="https://www.theworldofchinese.com/2026/09/chinese-ai-micro-dramas-actors-sell-likeness/" target="_blank" rel="noopener noreferrer">The World of Chinese: microdramas com IA</a></li>
+<li><a class="underline text-white" href="https://www.npr.org/2026/05/02/nx-s1-5808894/oscars-2027-99th-academy-awards-rule-changes" target="_blank" rel="noopener noreferrer">NPR: novas regras do Oscar</a></li>
+<li><a class="underline text-white" href="https://au.variety.com/2026/film/news/sag-aftra-ratification-ai-pension-merger-37340/" target="_blank" rel="noopener noreferrer">Variety: contrato dos atores até 2030</a></li>
+<li><a class="underline text-white" href="https://www.fastcompany.com/91647554/coca-cola-ditched-the-ai-for-its-new-holiday-ad" target="_blank" rel="noopener noreferrer">Fast Company: Coca-Cola volta a filmar sem IA</a></li>
+<li><a class="underline text-white" href="https://www.adweek.com/creativity/ai-is-off-the-festive-dinner-menu-in-cokes-2026-holiday-ad/" target="_blank" rel="noopener noreferrer">Adweek: a campanha britânica da Coca-Cola</a></li>
+<li><a class="underline text-white" href="https://telaviva.com.br/01/07/2026/estudio-de-producao-com-inteligencia-artificial-not-brand-entra-no-mercado/" target="_blank" rel="noopener noreferrer">Tela Viva: Not Brand entra no mercado</a></li>
+<li><a class="underline text-white" href="https://rollingstone.com.br/entretenimento/globo-recebe-notificacao-extrajudicial-apos-comercial-com-imagens-de-atores-de-hollywood-geradas-por-ia/" target="_blank" rel="noopener noreferrer">Rolling Stone Brasil: o comercial da Globo</a></li>
+<li><a class="underline text-white" href="https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/regulamentacao-da-inteligencia-artificial-fica-para-fevereiro" target="_blank" rel="noopener noreferrer">Agência Brasil: marco legal da IA fica para fevereiro</a></li>
+<li><a class="underline text-white" href="https://technode.com/2026/12/16/bytedance-launches-seedance-2-6-with-improved-video-editing-and-extension/" target="_blank" rel="noopener noreferrer">TechNode: Seedance 2.6 e o anúncio do 3.0</a></li>
+</ul>
+
+    `,
+    relatedLinks: [
+      { label: "OpenAI: o fim do Sora", url: "https://help.openai.com/en/articles/20001152-what-to-know-about-the-sora-discontinuation" },
+      { label: "CineD: Kling 4.5 Preview", url: "https://www.cined.com/kling-4-5-preview-released-45-second-generations-480p-draft-mode-18-new-dialogue-languages/" },
+      { label: "CineD: DaVinci Resolve 21.1", url: "https://www.cined.com/davinci-resolve-21-1-released-ai-assistant-integration-via-mcp-individual-hdr-trims-and-python-scripting-moves-to-studio/" },
+      { label: "Adobe: máscara de objeto por IA no Premiere", url: "https://blog.adobe.com/en/publish/2026/01/20/new-ai-powered-video-editing-tools-premiere-major-motion-design-upgrades-after-effects" },
+      { label: "TechCrunch: Adobe desiste de encerrar o Animate", url: "https://techcrunch.com/2026/02/04/after-backlash-adobe-cancels-adobe-animate-shutdown-and-puts-app-on-maintenance-mode" },
+      { label: "TechCrunch: Netflix compra a InterPositive", url: "https://techcrunch.com/2026/03/05/netflix-buys-ben-afflecks-ai-filmmaking-company-interpositive/" },
+      { label: "Netflix: carta aos acionistas, 2º trimestre de 2026", url: "https://www.sec.gov/Archives/edgar/data/0001065280/000106528026000211/ex991_q226.htm" },
+      { label: "MPA: acordo com a ByteDance", url: "https://www.motionpictures.org/advocacy/fostering-responsible-innovation/" },
+      { label: "SCMP: bilheteria de Sanxingdui: Future Past", url: "https://www.scmp.com/economy/china-economy/article/3374358/no-actors-no-crew-no-ticket-sales-so-obviously-ai-film-flops-chinas-box-office" },
+      { label: "The World of Chinese: microdramas com IA", url: "https://www.theworldofchinese.com/2026/09/chinese-ai-micro-dramas-actors-sell-likeness/" },
+      { label: "NPR: novas regras do Oscar", url: "https://www.npr.org/2026/05/02/nx-s1-5808894/oscars-2027-99th-academy-awards-rule-changes" },
+      { label: "Variety: contrato dos atores até 2030", url: "https://au.variety.com/2026/film/news/sag-aftra-ratification-ai-pension-merger-37340/" },
+      { label: "Fast Company: Coca-Cola volta a filmar sem IA", url: "https://www.fastcompany.com/91647554/coca-cola-ditched-the-ai-for-its-new-holiday-ad" },
+      { label: "Adweek: a campanha britânica da Coca-Cola", url: "https://www.adweek.com/creativity/ai-is-off-the-festive-dinner-menu-in-cokes-2026-holiday-ad/" },
+      { label: "Tela Viva: Not Brand entra no mercado", url: "https://telaviva.com.br/01/07/2026/estudio-de-producao-com-inteligencia-artificial-not-brand-entra-no-mercado/" },
+      { label: "Rolling Stone Brasil: o comercial da Globo", url: "https://rollingstone.com.br/entretenimento/globo-recebe-notificacao-extrajudicial-apos-comercial-com-imagens-de-atores-de-hollywood-geradas-por-ia/" },
+      { label: "Agência Brasil: marco legal da IA fica para fevereiro", url: "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/regulamentacao-da-inteligencia-artificial-fica-para-fevereiro" },
+      { label: "TechNode: Seedance 2.6 e o anúncio do 3.0", url: "https://technode.com/2026/12/16/bytedance-launches-seedance-2-6-with-improved-video-editing-and-extension/" }
+    ],
+    tags: ["Retrospectiva 2026", "Edição de Vídeo", "Motion Design", "IA no Audiovisual", "Kling", "Sora", "Seedance", "DaVinci Resolve"]
+  },
+  {
     id: "ins-023",
     title: "Você assinou o Claude Code. E agora? O guia do editor e do motion designer para o primeiro dia",
     slug: "voce-assinou-claude-code-e-agora-guia-editor-motion-designer",
